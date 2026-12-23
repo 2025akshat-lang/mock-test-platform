@@ -1159,6 +1159,292 @@
     "2020"
    ],
    "explanation": "$\\mathrm{SnCl_2}$ is a standard mild reducing agent, used for example in the Fehling's and mercury tests."
+  },
+  {
+   "id": 53,
+   "section": "General",
+   "question": "Metal carbonates decompose on heating to give metal oxide and carbon dioxide. Which of the metal carbonates is most stable thermally?",
+   "options": {
+    "A": "$\\mathrm{BeCO_3}$",
+    "B": "$\\mathrm{BaCO_3}$",
+    "C": "$\\mathrm{CaCO_3}$",
+    "D": "$\\mathrm{MgCO_3}$"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Thermal stability of carbonates increases down the group, so $\\mathrm{BaCO_3}$ is the most stable."
+  },
+  {
+   "id": 54,
+   "section": "General",
+   "question": "The order of decreasing ionisation enthalpy in alkali metals is",
+   "options": {
+    "A": "$\\mathrm{Na>Li>K>Rb}$",
+    "B": "$\\mathrm{Rb>Na>K>Li}$",
+    "C": "$\\mathrm{Li>Na>K>Rb}$",
+    "D": "$\\mathrm{K>Li>Na>Rb}$"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Ionisation enthalpy falls down the group, so $\\mathrm{Li>Na>K>Rb}$."
+  },
+  {
+   "id": 55,
+   "section": "General",
+   "question": "Low concentration of oxygen in the blood and tissues of people living at high altitude is due to",
+   "options": {
+    "A": "low temperature",
+    "B": "low atmospheric pressure",
+    "C": "high atmospheric pressure",
+    "D": "both low temperature and high atmospheric pressure"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "At high altitude the partial pressure of oxygen is low, so less oxygen binds to haemoglobin."
+  },
+  {
+   "id": 56,
+   "section": "General",
+   "question": "Which of the following oxidation states is common for all lanthanoids?",
+   "options": {
+    "A": "$+2$",
+    "B": "$+3$",
+    "C": "$+4$",
+    "D": "$+5$"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "The $+3$ state is common to all lanthanoids."
+  },
+  {
+   "id": 57,
+   "section": "General",
+   "question": "Indicate the complex ion which shows geometrical isomerism",
+   "options": {
+    "A": "$[\\mathrm{Cr(H_2O)_4Cl_2}]^{+}$",
+    "B": "$[\\mathrm{Pt(NH_3)_3Cl}]^{+}$",
+    "C": "$[\\mathrm{Co(NH_3)_6}]^{3+}$",
+    "D": "$[\\mathrm{Ni(CN)_4}]^{2-}$"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "An octahedral $\\mathrm{MA_4B_2}$ complex exists as cis and trans isomers."
+  },
+  {
+   "id": 58,
+   "section": "General",
+   "question": "Which of the following is a network solid?",
+   "options": {
+    "A": "$\\mathrm{CO_2}$",
+    "B": "$\\mathrm{SiO_2}$",
+    "C": "$\\mathrm{I_2}$",
+    "D": "$\\mathrm{CH_4}$"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "$\\mathrm{SiO_2}$ forms a giant covalent network; the others are molecular solids."
+  },
+  {
+   "id": 59,
+   "section": "General",
+   "question": "Graphite is a good conductor of electricity due to the presence of",
+   "options": {
+    "A": "lone pair of electrons",
+    "B": "cations",
+    "C": "anions",
+    "D": "delocalised $\\pi$ electrons"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Each carbon is $sp^{2}$ hybridised, leaving one delocalised $\\pi$ electron per atom to carry current."
+  },
+  {
+   "id": 60,
+   "section": "General",
+   "question": "If $A=\\{x:x=4n,\\ n\\in\\mathbb{Z}\\}$ and $B=\\{x:x=6n,\\ n\\in\\mathbb{Z}\\}$, then $A\\cap B=$",
+   "options": {
+    "A": "$\\{x:x=2n,\\ n\\in\\mathbb{Z}\\}$",
+    "B": "$\\{x:x=10n,\\ n\\in\\mathbb{Z}\\}$",
+    "C": "$\\{x:x=12n,\\ n\\in\\mathbb{Z}\\}$",
+    "D": "$\\{x:x=24n,\\ n\\in\\mathbb{Z}\\}$"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "The common multiples of 4 and 6 are the multiples of their LCM, 12."
+  },
+  {
+   "id": 61,
+   "section": "General",
+   "question": "If $A$ and $B$ are two sets, then $(A-B)\\cup(A\\cap B)$ is equal to",
+   "options": {
+    "A": "$A\\cup B$",
+    "B": "$A\\cap B$",
+    "C": "$A$",
+    "D": "$B$"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "The two parts together are exactly the set $A$."
+  },
+  {
+   "id": 62,
+   "section": "General",
+   "question": "If $A=\\{1,2,3\\}$ and $B=\\{x,y\\}$, then the number of functions from $A$ into $B$ is",
+   "options": {
+    "A": "$12$",
+    "B": "$8$",
+    "C": "$6$",
+    "D": "$3$"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Each of the 3 elements has 2 choices, so $2^{3}=8$ functions."
+  },
+  {
+   "id": 63,
+   "section": "General",
+   "question": "A triangle with vertices $(4,0)$, $(-1,-1)$ and $(3,5)$ is",
+   "options": {
+    "A": "isosceles and right angled",
+    "B": "isosceles but not right angled",
+    "C": "right angled but not isosceles",
+    "D": "neither right angled nor isosceles"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "$AB=AC=\\sqrt{26}$ and $BC=\\sqrt{52}$, so $AB^{2}+AC^{2}=BC^{2}$ — isosceles and right angled."
+  },
+  {
+   "id": 64,
+   "section": "General",
+   "question": "The equation of a line which is equidistant from the lines $x=-4$ and $x=8$ is",
+   "options": {
+    "A": "$x=2$",
+    "B": "$x=6$",
+    "C": "$y=2$",
+    "D": "$y=2$"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "The mid-value of $-4$ and $8$ is $2$, so the line is $x=2$."
+  },
+  {
+   "id": 65,
+   "section": "General",
+   "question": "If a point $(\\alpha,\\beta)$ lies on the circle $x^{2}+y^{2}=1$, then the locus of the point $(3\\alpha+2,\\ \\beta)$ is",
+   "options": {
+    "A": "a straight line",
+    "B": "an ellipse",
+    "C": "a parabola",
+    "D": "none of these"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "With $\\alpha=\\dfrac{x-2}{3}$ and $\\beta=y$: $\\left(\\dfrac{x-2}{3}\\right)^{2}+y^{2}=1$, which is an ellipse."
   }
  ]
 }
