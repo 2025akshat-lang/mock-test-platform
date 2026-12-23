@@ -9,74 +9,74 @@
   {
    "id": 1,
    "section": "Architectural Aptitude",
-   "question": "Construct a regular pentagon of 4 cm side and inside it draw five equal circles, each touching one side of the pentagon and two other circles. Do not erase construction lines.",
+   "question": "Construct a regular pentagon of side $4$ cm and inside it draw five equal circles, each touching one side of the pentagon and two other circles. Do not erase construction lines.",
    "marks": {
     "pos": 0,
     "neg": 0
    },
    "timeAvg": "20:00",
    "rightPct": "—",
-   "explanation": "Steps: construct a regular pentagon of 4 cm side using 72° angles with a compass. Draw the angle bisector from every vertex; all five bisectors meet at the centre. Drop a perpendicular from the centre to any side — that length is the radius of the circles. With that radius, draw five circles, one on each side."
+   "explanation": "Interior angle of a regular pentagon $=\\dfrac{(5-2)\\times 180^{\\circ}}{5}=108^{\\circ}$. Construct the pentagon with side $4$ cm, bisect each interior angle; the five bisectors meet at the centre. The perpendicular distance from the centre to a side is the required radius $r=\\dfrac{a}{2}\\tan\\dfrac{180^{\\circ}}{5}$."
   },
   {
    "id": 2,
    "section": "Architectural Aptitude",
-   "question": "Construct a triangle whose base is 5 cm and the ratio of the three angles is 3 : 4 : 5. After constructing, calculate the area of the triangle mathematically.",
+   "question": "Construct a triangle whose base is $5$ cm and the ratio of the angles is $3:4:5$. Then calculate its area mathematically.",
    "marks": {
     "pos": 0,
     "neg": 0
    },
    "timeAvg": "20:00",
    "rightPct": "—",
-   "explanation": "Angles: 3x + 4x + 5x = 180°, so x = 15° and the angles are 45°, 60° and 75°. Draw the 5 cm base and construct 45° and 60° at its two ends. Area = (1/2) × base × height, or use Heron's formula after measuring the sides."
+   "explanation": "$3x+4x+5x=180^{\\circ}\\Rightarrow x=15^{\\circ}$, so the angles are $45^{\\circ},60^{\\circ},75^{\\circ}$. Draw the $5$ cm base and set $45^{\\circ}$ and $60^{\\circ}$ at its ends. Area $=\\tfrac{1}{2}bh$, or use Heron's formula after measuring the sides."
   },
   {
    "id": 3,
    "section": "Architectural Aptitude",
-   "question": "Write in capital letters, 12 mm high, vertical stroke, free hand - names of two famous Indian architects and the buildings constructed by them in India.",
+   "question": "Write in capital letters, $12$ mm high, vertical strokes, free hand — the names of two famous Indian architects and the buildings they designed in India.",
    "marks": {
     "pos": 0,
     "neg": 0
    },
    "timeAvg": "20:00",
    "rightPct": "—",
-   "explanation": "Free-hand lettering, 12 mm high, vertical strokes only. Examples: Charles Correa — Jawahar Kala Kendra, Jaipur; B.V. Doshi — IIM Bangalore; Laurie Baker — brick buildings, Thiruvananthapuram."
+   "explanation": "Keep the letter height exactly $12$ mm with vertical strokes. Examples: Charles Correa — Jawahar Kala Kendra, Jaipur; B.V. Doshi — IIM Bangalore; Laurie Baker — brick buildings, Thiruvananthapuram."
   },
   {
    "id": 4,
    "section": "Architectural Aptitude",
-   "question": "Sketch the named buildings (from the previous question), out of memory, in free hand.",
+   "question": "Sketch the named buildings from memory in free hand.",
    "marks": {
     "pos": 0,
     "neg": 0
    },
    "timeAvg": "20:00",
    "rightPct": "—",
-   "explanation": "Capture the massing and proportion of the building rather than fine detail. Keep the pencil light, block the overall form first, then add the features."
+   "explanation": "Capture massing and proportion rather than detail. Block the overall form first, then add features."
   },
   {
    "id": 5,
    "section": "Architectural Aptitude",
-   "question": "Make a full page sketch of a rural / urban market commonly seen in India, featuring vehicles, people, shops, vendors, streets, footpaths and traffic.",
+   "question": "Make a full-page sketch of a rural or urban market commonly seen in India, showing vehicles, people, shops, vendors, streets, footpaths and traffic.",
    "marks": {
     "pos": 0,
     "neg": 0
    },
    "timeAvg": "20:00",
    "rightPct": "—",
-   "explanation": "Use foreground, middle ground and background in the composition. Keep the scale of people and vehicles consistent with each other, and take all perspective lines to a single vanishing point."
+   "explanation": "Use foreground, middle ground and background. Keep the scale of people and vehicles consistent, and take all perspective lines to a single vanishing point."
   },
   {
    "id": 6,
    "section": "Architectural Aptitude",
-   "question": "Make a composition using the profile of various cooking vessels and equipment.",
+   "question": "Make a composition using the profiles of various cooking vessels and equipment.",
    "marks": {
     "pos": 0,
     "neg": 0
    },
    "timeAvg": "20:00",
    "rightPct": "—",
-   "explanation": "Build rhythm by repeating and overlapping the silhouettes (profile) of vessels such as a kadhai, pressure cooker, rolling pin and tawa. Treat the negative space as carefully as the objects."
+   "explanation": "Build rhythm by repeating and overlapping silhouettes — kadhai, pressure cooker, rolling pin, tawa. Treat the negative space as carefully as the objects."
   },
   {
    "id": 7,
@@ -88,19 +88,19 @@
    },
    "timeAvg": "20:00",
    "rightPct": "—",
-   "explanation": "Keep the screen proportion at 9:19. Use one large visual, one headline and two actions. Follow Apple's style: generous whitespace and clean typography."
+   "explanation": "Use a $9:19$ screen ratio. One large visual, one headline and two actions; generous whitespace and clean typography."
   },
   {
    "id": 8,
    "section": "Architectural Aptitude",
-   "question": "(Additional) Sketch a one-point perspective view of a street corner with a lamp post, a tree and two buildings.",
+   "question": "Sketch a one-point perspective view of a street corner with a lamp post, a tree and two buildings.",
    "marks": {
     "pos": 0,
     "neg": 0
    },
    "timeAvg": "20:00",
    "rightPct": "—",
-   "explanation": "One-point perspective: draw a horizon line and one vanishing point. Vertical lines stay vertical; all depth lines meet at the vanishing point."
+   "explanation": "In one-point perspective the vertical lines stay vertical and all depth lines meet at a single vanishing point on the horizon line."
   }
  ]
 }

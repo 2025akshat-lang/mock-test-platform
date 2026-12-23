@@ -9,12 +9,12 @@
   {
    "id": 1,
    "section": "Mathematics",
-   "question": "The force represented by 3j + 2k acts through the point 5i + 4j - 3k. Its moment about the point (1, 3, 1) is",
+   "question": "The force represented by $3\\hat{j}+2\\hat{k}$ acts through the point $5\\hat{i}+4\\hat{j}-3\\hat{k}$. Its moment about the point $(1,3,1)$ is",
    "options": {
-    "A": "14i - 8j + 12k",
-    "B": "-14i + 8j - 12k",
-    "C": "-6i - j + 9k",
-    "D": "6i + j - 9k"
+    "A": "$14\\hat{i}-8\\hat{j}+12\\hat{k}$",
+    "B": "$-14\\hat{i}+8\\hat{j}-12\\hat{k}$",
+    "C": "$-6\\hat{i}-\\hat{j}+9\\hat{k}$",
+    "D": "$6\\hat{i}+\\hat{j}-9\\hat{k}$"
    },
    "correct": "A",
    "marks": {
@@ -23,16 +23,16 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "r = (5-1)i + (4-3)j + (-3-1)k = 4i + j - 4k. M = r × F = i(2+12) − j(8−0) + k(12−0) = 14i − 8j + 12k."
+   "explanation": "$\\vec{r}=(5-1)\\hat{i}+(4-3)\\hat{j}+(-3-1)\\hat{k}=4\\hat{i}+\\hat{j}-4\\hat{k}$. Then $\\vec{M}=\\vec{r}\\times\\vec{F}=14\\hat{i}-8\\hat{j}+12\\hat{k}$."
   },
   {
    "id": 2,
    "section": "Mathematics",
-   "question": "The order and degree of the differential equation (1 + (dy/dx)^2)^(3/2) / (d2y/dx2) = rho are respectively",
+   "question": "The order and degree of the differential equation $\\left(1+\\left(\\frac{dy}{dx}\\right)^{2}\\right)^{3/2}\\Big/\\frac{d^{2}y}{dx^{2}}=\\rho$ are respectively",
    "options": {
-    "A": "2, 2",
-    "B": "2, 3",
-    "C": "2, 1",
+    "A": "$2,\\ 2$",
+    "B": "$2,\\ 3$",
+    "C": "$2,\\ 1$",
     "D": "none of these"
    },
    "correct": "A",
@@ -42,17 +42,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "The highest derivative present is d²y/dx², so the order is 2. Squaring the equation brings d²y/dx² to the power 2, so the degree is 2."
+   "explanation": "The highest derivative is $\\frac{d^{2}y}{dx^{2}}$, so the order is $2$. On squaring, $\\frac{d^{2}y}{dx^{2}}$ appears with power $2$, so the degree is $2$."
   },
   {
    "id": 3,
    "section": "Mathematics",
-   "question": "If A is a real skew-symmetric matrix such that A^2 + I = 0, then",
+   "question": "If $A$ is a real skew-symmetric matrix such that $A^{2}+I=0$, then",
    "options": {
-    "A": "A is a square matrix of even order with |A| = +/-1",
-    "B": "A is a square matrix of odd order with |A| = +/-1",
-    "C": "A can be a square matrix of any order with |A| = +/-1",
-    "D": "A is a skew-symmetric matrix of even order with |A| = 1"
+    "A": "$A$ is a square matrix of even order with $|A|=\\pm 1$",
+    "B": "$A$ is a square matrix of odd order with $|A|=\\pm 1$",
+    "C": "$A$ can be a square matrix of any order with $|A|=\\pm 1$",
+    "D": "$A$ is a skew-symmetric matrix of even order with $|A|=1$"
    },
    "correct": "A",
    "marks": {
@@ -61,16 +61,16 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "From A² = −I we get (det A)² = det(−I) = (−1)^n. A real skew-symmetric matrix of odd order has determinant 0, so the order must be even and |A| = ±1."
+   "explanation": "$A^{2}=-I \\Rightarrow (\\det A)^{2}=\\det(-I)=(-1)^{n}$. A real skew-symmetric matrix of odd order has $\\det A=0$, so $n$ must be even and $|A|=\\pm 1$."
   },
   {
    "id": 4,
    "section": "Mathematics",
-   "question": "Given xyz = -1, the value of the determinant with rows (x, x^2, 1+x^3), (y, y^2, 1+y^3), (z, z^2, 1+z^3) is",
+   "question": "Given $xyz=-1$, the value of $\\begin{vmatrix} x & x^{2} & 1+x^{3} \\\\ y & y^{2} & 1+y^{3} \\\\ z & z^{2} & 1+z^{3}\\end{vmatrix}$ is",
    "options": {
-    "A": "0",
-    "B": "1",
-    "C": "-1",
+    "A": "$0$",
+    "B": "$1$",
+    "C": "$-1$",
     "D": "none of these"
    },
    "correct": "A",
@@ -80,17 +80,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "The determinant can be reduced by column operations to a form containing the factor (1 + xyz). Since xyz = −1, that factor is 0 and the whole determinant is 0."
+   "explanation": "Column operations bring out the factor $(1+xyz)$. Since $xyz=-1$, that factor is $0$, so the determinant is $0$."
   },
   {
    "id": 5,
    "section": "Mathematics",
-   "question": "If lim(x->inf) { (x^2+1)/(x+1) - ax - b } = 2, then",
+   "question": "If $\\lim\\limits_{x\\to\\infty}\\left\\{\\dfrac{x^{2}+1}{x+1}-ax-b\\right\\}=2$, then",
    "options": {
-    "A": "a = 1, b = 3",
-    "B": "a = -1, b = 3",
-    "C": "a = -1, b = -3",
-    "D": "a = 1, b = -3"
+    "A": "$a=1,\\ b=3$",
+    "B": "$a=-1,\\ b=3$",
+    "C": "$a=-1,\\ b=-3$",
+    "D": "$a=1,\\ b=-3$"
    },
    "correct": "D",
    "marks": {
@@ -99,17 +99,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "(x²+1)/(x+1) = x − 1 + 2/(x+1). For the limit to exist and equal 2, a = 1 and −1 − b = 2, so b = −3."
+   "explanation": "$\\dfrac{x^{2}+1}{x+1}=x-1+\\dfrac{2}{x+1}$. For the limit to be $2$, $a=1$ and $-1-b=2$, so $b=-3$."
   },
   {
    "id": 6,
    "section": "Mathematics",
-   "question": "The point on the curve 3y = 6x - 5x^3 whose normal passes through the origin is",
+   "question": "The point on the curve $3y=6x-5x^{3}$ at which the normal passes through the origin is",
    "options": {
-    "A": "(1, 1/3)",
-    "B": "(1/3, 1)",
-    "C": "(2, -28/3)",
-    "D": "(-1, -1/3)"
+    "A": "$\\left(1,\\tfrac{1}{3}\\right)$",
+    "B": "$\\left(\\tfrac{1}{3},1\\right)$",
+    "C": "$\\left(2,-\\tfrac{28}{3}\\right)$",
+    "D": "$\\left(-1,-\\tfrac{1}{3}\\right)$"
    },
    "correct": "A",
    "marks": {
@@ -118,17 +118,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "dy/dx = 2 − 5x². The slope of the normal is −1/(2 − 5x²), and it must equal y/x. Solving gives x = 1 and y = 1/3."
+   "explanation": "$\\dfrac{dy}{dx}=2-5x^{2}$. The normal has slope $-\\dfrac{1}{2-5x^{2}}=\\dfrac{y}{x}$, which gives $x=1$ and $y=\\tfrac{1}{3}$."
   },
   {
    "id": 7,
    "section": "Mathematics",
-   "question": "The value of c in Rolle's theorem for f(x) = 2x^3 - 5x^2 - 4x + 3 on [1/2, 3] is",
+   "question": "The value of $c$ in Rolle's theorem for $f(x)=2x^{3}-5x^{2}-4x+3$ on $\\left[\\tfrac{1}{2},3\\right]$ is",
    "options": {
-    "A": "2",
-    "B": "-1/3",
-    "C": "-2",
-    "D": "2/3"
+    "A": "$2$",
+    "B": "$-\\tfrac{1}{3}$",
+    "C": "$-2$",
+    "D": "$\\tfrac{2}{3}$"
    },
    "correct": "A",
    "marks": {
@@ -137,17 +137,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "f(1/2) = 0 and f(3) = 0, so Rolle's theorem applies. f′(x) = 6x² − 10x − 4 = 0 gives x = 2 or x = −1/3; only x = 2 lies in the interval."
+   "explanation": "$f\\!\\left(\\tfrac{1}{2}\\right)=0$ and $f(3)=0$. From $f'(x)=6x^{2}-10x-4=0$, $x=2$ or $x=-\\tfrac{1}{3}$; only $x=2$ lies in the interval."
   },
   {
    "id": 8,
    "section": "Mathematics",
-   "question": "The value of a for which f(x) = a sin x + (1/3) sin 3x has an extremum at x = pi/3 is",
+   "question": "The value of $a$ for which $f(x)=a\\sin x+\\tfrac{1}{3}\\sin 3x$ has an extremum at $x=\\dfrac{\\pi}{3}$ is",
    "options": {
-    "A": "1",
-    "B": "-1",
-    "C": "0",
-    "D": "2"
+    "A": "$1$",
+    "B": "$-1$",
+    "C": "$0$",
+    "D": "$2$"
    },
    "correct": "D",
    "marks": {
@@ -156,17 +156,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "f′(x) = a cos x + cos 3x. At x = π/3: a(1/2) + cos π = 0, so a/2 − 1 = 0 and a = 2."
+   "explanation": "$f'(x)=a\\cos x+\\cos 3x$. At $x=\\tfrac{\\pi}{3}$: $\\dfrac{a}{2}+\\cos\\pi=0 \\Rightarrow a=2$."
   },
   {
    "id": 9,
    "section": "Mathematics",
-   "question": "The number of values of k for which 4x + ky + 2z = 0, kx + 4y + z = 0, 2x + 2y + z = 0 have a non-zero solution is",
+   "question": "The number of values of $k$ for which the system $4x+ky+2z=0,\\ kx+4y+z=0,\\ 2x+2y+z=0$ has a non-zero solution is",
    "options": {
-    "A": "3",
-    "B": "2",
-    "C": "1",
-    "D": "0"
+    "A": "$3$",
+    "B": "$2$",
+    "C": "$1$",
+    "D": "$0$"
    },
    "correct": "B",
    "marks": {
@@ -175,16 +175,16 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "A non-zero solution needs the determinant to vanish: −k² + 6k − 8 = 0, so k = 2 or k = 4. That gives two values."
+   "explanation": "A non-zero solution needs the determinant to vanish: $-k^{2}+6k-8=0$, so $k=2$ or $k=4$ — two values."
   },
   {
    "id": 10,
    "section": "Mathematics",
-   "question": "If alpha, beta, gamma are roots of x^3 + px + q = 0, the value of the determinant with rows (alpha, beta, gamma), (beta, gamma, alpha), (gamma, alpha, beta) is",
+   "question": "If $\\alpha,\\beta,\\gamma$ are the roots of $x^{3}+px+q=0$, the value of $\\begin{vmatrix}\\alpha & \\beta & \\gamma \\\\ \\beta & \\gamma & \\alpha \\\\ \\gamma & \\alpha & \\beta\\end{vmatrix}$ is",
    "options": {
-    "A": "p",
-    "B": "q",
-    "C": "p^2 - 2q",
+    "A": "$p$",
+    "B": "$q$",
+    "C": "$p^{2}-2q$",
     "D": "none of these"
    },
    "correct": "D",
@@ -194,17 +194,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "This is a circulant determinant equal to (α+β+γ) times a factor. Since the sum of the roots is 0, the determinant is 0, which is not among the given options."
+   "explanation": "This circulant determinant equals $(\\alpha+\\beta+\\gamma)$ times a factor. Since $\\alpha+\\beta+\\gamma=0$, the determinant is $0$, which is not among the options."
   },
   {
    "id": 11,
    "section": "Mathematics",
-   "question": "A die is thrown. A = number greater than 3, B = number less than 5. P(A union B) is",
+   "question": "A die is thrown. Let $A$ be the event that the number is greater than $3$ and $B$ that it is less than $5$. Then $P(A\\cup B)$ is",
    "options": {
-    "A": "1",
-    "B": "2/5",
-    "C": "3/5",
-    "D": "0"
+    "A": "$1$",
+    "B": "$\\tfrac{2}{5}$",
+    "C": "$\\tfrac{3}{5}$",
+    "D": "$0$"
    },
    "correct": "A",
    "marks": {
@@ -213,17 +213,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "A = {4, 5, 6} and B = {1, 2, 3, 4}. Their union is {1, 2, 3, 4, 5, 6}, so the probability is 1."
+   "explanation": "$A=\\{4,5,6\\}$, $B=\\{1,2,3,4\\}$, so $A\\cup B=\\{1,2,3,4,5,6\\}$ and $P(A\\cup B)=1$."
   },
   {
    "id": 12,
    "section": "Mathematics",
-   "question": "X speaks truth in 60% cases and Y in 50%. The probability that they contradict each other is",
+   "question": "$X$ speaks the truth in $60\\%$ of cases and $Y$ in $50\\%$. The probability that they contradict each other is",
    "options": {
-    "A": "1/4",
-    "B": "1/3",
-    "C": "1/2",
-    "D": "2/3"
+    "A": "$\\tfrac{1}{4}$",
+    "B": "$\\tfrac{1}{3}$",
+    "C": "$\\tfrac{1}{2}$",
+    "D": "$\\tfrac{2}{3}$"
    },
    "correct": "C",
    "marks": {
@@ -232,17 +232,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "They contradict each other when one speaks the truth and the other does not: 0.6 × 0.5 + 0.4 × 0.5 = 0.3 + 0.2 = 0.5."
+   "explanation": "$0.6\\times 0.5+0.4\\times 0.5=0.3+0.2=0.5$."
   },
   {
    "id": 13,
    "section": "Mathematics",
-   "question": "In eight throws of a die, getting 1 or 3 is a success. The standard deviation of the number of successes is",
+   "question": "In eight throws of a die, getting $1$ or $3$ is a success. The standard deviation of the number of successes is",
    "options": {
-    "A": "16/9",
-    "B": "8/3",
-    "C": "4/3",
-    "D": "2/3"
+    "A": "$\\tfrac{16}{9}$",
+    "B": "$\\tfrac{8}{3}$",
+    "C": "$\\tfrac{4}{3}$",
+    "D": "$\\tfrac{2}{3}$"
    },
    "correct": "C",
    "marks": {
@@ -251,17 +251,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "Here p = 2/6 = 1/3 and n = 8. Standard deviation = √(npq) = √(8 × 1/3 × 2/3) = 4/3."
+   "explanation": "$p=\\dfrac{2}{6}=\\dfrac{1}{3}$, $n=8$. $\\sigma=\\sqrt{npq}=\\sqrt{8\\cdot\\tfrac{1}{3}\\cdot\\tfrac{2}{3}}=\\dfrac{4}{3}$."
   },
   {
    "id": 14,
    "section": "Mathematics",
-   "question": "If f(x) = x - [x], then the integral of f(x) from -1 to 1 is",
+   "question": "If $f(x)=x-[x]$, then $\\displaystyle\\int_{-1}^{1} f(x)\\,dx$ is",
    "options": {
-    "A": "1",
-    "B": "2",
-    "C": "0",
-    "D": "1/2"
+    "A": "$1$",
+    "B": "$2$",
+    "C": "$0$",
+    "D": "$\\tfrac{1}{2}$"
    },
    "correct": "A",
    "marks": {
@@ -270,17 +270,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "f(x) = x − [x] is the fractional part. Over [−1, 0] and [0, 1] the areas are 1/2 each, so the total integral is 1."
+   "explanation": "$f$ is the fractional part; the area over $[-1,0]$ and $[0,1]$ is $\\tfrac{1}{2}+\\tfrac{1}{2}=1$."
   },
   {
    "id": 15,
    "section": "Mathematics",
-   "question": "The area of the region bounded by y = |x - 2|, x = 1, x = 3 and the x-axis is",
+   "question": "The area of the region bounded by $y=|x-2|$, $x=1$, $x=3$ and the $x$-axis is",
    "options": {
-    "A": "4",
-    "B": "2",
-    "C": "3",
-    "D": "1"
+    "A": "$4$",
+    "B": "$2$",
+    "C": "$3$",
+    "D": "$1$"
    },
    "correct": "D",
    "marks": {
@@ -289,17 +289,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "The region is a triangle with base 2 and height 1, so its area is (1/2) × 2 × 1 = 1."
+   "explanation": "The region is a triangle with base $2$ and height $1$, so area $=\\tfrac{1}{2}\\times 2\\times 1=1$."
   },
   {
    "id": 16,
    "section": "Reasoning",
-   "question": "Complete the series: 5, 3, 6, 2, 7, 1, ...",
+   "question": "Complete the series: $5,\\ 3,\\ 6,\\ 2,\\ 7,\\ 1,\\ \\ldots$",
    "options": {
-    "A": "2",
-    "B": "3",
-    "C": "4",
-    "D": "8"
+    "A": "$2$",
+    "B": "$3$",
+    "C": "$4$",
+    "D": "$8$"
    },
    "correct": "D",
    "marks": {
@@ -308,17 +308,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "The pattern is −2, +3, −4, +5, −6, so the next step is +7. Hence 1 + 7 = 8."
+   "explanation": "The steps are $-2,+3,-4,+5,-6$, so the next step is $+7$ and $1+7=8$."
   },
   {
    "id": 17,
    "section": "Reasoning",
-   "question": "101 : 10201 :: 107 : ?",
+   "question": "$101:10201::107:?$",
    "options": {
-    "A": "10707",
-    "B": "10749",
-    "C": "11449",
-    "D": "11407"
+    "A": "$10707$",
+    "B": "$10749$",
+    "C": "$11449$",
+    "D": "$11407$"
    },
    "correct": "C",
    "marks": {
@@ -327,16 +327,16 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "10201 = 101². Therefore 107² = 11449."
+   "explanation": "$10201=101^{2}$, so $107^{2}=11449$."
   },
   {
    "id": 18,
    "section": "Reasoning",
-   "question": "If DRLAL is coded as 62014314, how is CAMEL coded?",
+   "question": "If DRLAL is coded as $62014314$, how is CAMEL coded?",
    "options": {
-    "A": "5315714",
-    "B": "35729310",
-    "C": "5315613",
+    "A": "$5315714$",
+    "B": "$35729310$",
+    "C": "$5315613$",
     "D": "none of these"
    },
    "correct": "A",
@@ -346,7 +346,7 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "Each letter is shifted by +2 positions: D(4)→6, R(18)→20, L(12)→14, A(1)→3. Similarly C→5, A→3, M→15, E→7, L→14."
+   "explanation": "Each letter shifts by $+2$: $D(4)\\to 6$, $R(18)\\to 20$, $L(12)\\to 14$, $A(1)\\to 3$. So $C\\to5,\\ A\\to3,\\ M\\to15,\\ E\\to7,\\ L\\to14$."
   },
   {
    "id": 19,
@@ -365,17 +365,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "Each letter is shifted by +2: T→V, A→C, B→D, L→N, E→G."
+   "explanation": "Each letter shifts by $+2$: $T\\to V$, $A\\to C$, $B\\to D$, $L\\to N$, $E\\to G$."
   },
   {
    "id": 20,
    "section": "Reasoning",
-   "question": "In a code language '+' means 'x', '-' means '+', 'x' means '/', '/' means '-'. What is 12 x 6 / 5 + 4?",
+   "question": "In a code language $'+'$ means $'\\\\times'$, $'-'$ means $'+'$, $'\\\\times'$ means $'\\\\div'$ and $'\\\\div'$ means $'-'$. Then $12\\\\times 6\\\\div 5+4$ equals",
    "options": {
-    "A": "8",
-    "B": "-18",
-    "C": "42",
-    "D": "18"
+    "A": "$8$",
+    "B": "$-18$",
+    "C": "$42$",
+    "D": "$18$"
    },
    "correct": "B",
    "marks": {
@@ -384,17 +384,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "After substitution the expression becomes 12 ÷ 6 − 5 × 4 = 2 − 20 = −18."
+   "explanation": "After substitution: $12\\div 6-5\\times 4=2-20=-18$."
   },
   {
    "id": 21,
    "section": "Reasoning",
-   "question": "A cycles 10 km South then turns right and cycles 9 km. B cycles 2 km North, then West 15 km, then left 12 km. Where is B with respect to A?",
+   "question": "A cycles $10$ km south, turns right and cycles $9$ km. $B$ cycles $2$ km north, then west $15$ km, then left $12$ km. Where is $B$ with respect to $A$?",
    "options": {
-    "A": "6 km West",
-    "B": "6 km East",
-    "C": "24 km West",
-    "D": "24 km East"
+    "A": "$6$ km west",
+    "B": "$6$ km east",
+    "C": "$24$ km west",
+    "D": "$24$ km east"
    },
    "correct": "A",
    "marks": {
@@ -403,7 +403,7 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "A ends at (−9, −10) and B ends at (−15, −10). Therefore B is 6 km west of A."
+   "explanation": "$A$ ends at $(-9,-10)$ and $B$ at $(-15,-10)$, so $B$ is $6$ km west of $A$."
   },
   {
    "id": 22,
@@ -422,7 +422,7 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "'Opulent' means wealthy or rich."
+   "explanation": "'Opulent' means wealthy, i.e. rich."
   },
   {
    "id": 23,
@@ -479,17 +479,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "Anaemia is caused by a deficiency of iron, which is needed to make haemoglobin."
+   "explanation": "Anaemia results from a deficiency of iron, needed to form haemoglobin."
   },
   {
    "id": 26,
    "section": "General Awareness",
    "question": "How many pairs of ribs are present in the human body?",
    "options": {
-    "A": "12",
-    "B": "14",
-    "C": "16",
-    "D": "10"
+    "A": "$12$",
+    "B": "$14$",
+    "C": "$16$",
+    "D": "$10$"
    },
    "correct": "A",
    "marks": {
@@ -498,7 +498,7 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "The human body has 12 pairs of ribs."
+   "explanation": "The human body has $12$ pairs of ribs."
   },
   {
    "id": 27,
@@ -536,17 +536,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "Chennai Super Kings won the IPL 2021 final against Kolkata Knight Riders."
+   "explanation": "Chennai Super Kings beat Kolkata Knight Riders in the IPL 2021 final."
   },
   {
    "id": 29,
    "section": "General Awareness",
    "question": "Kailash Satyarthi won the Nobel Peace Prize in",
    "options": {
-    "A": "2010",
-    "B": "2012",
-    "C": "2014",
-    "D": "2016"
+    "A": "$2010$",
+    "B": "$2012$",
+    "C": "$2014$",
+    "D": "$2016$"
    },
    "correct": "C",
    "marks": {
@@ -555,17 +555,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "Kailash Satyarthi received the Nobel Peace Prize in 2014, jointly with Malala Yousafzai."
+   "explanation": "He received the Nobel Peace Prize in $2014$, jointly with Malala Yousafzai."
   },
   {
    "id": 30,
    "section": "General Awareness",
    "question": "Atal Bihari Vajpayee was awarded the Bharat Ratna in",
    "options": {
-    "A": "2014",
-    "B": "2015",
-    "C": "2016",
-    "D": "2017"
+    "A": "$2014$",
+    "B": "$2015$",
+    "C": "$2016$",
+    "D": "$2017$"
    },
    "correct": "B",
    "marks": {
@@ -574,17 +574,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "Atal Bihari Vajpayee was awarded the Bharat Ratna in 2015."
+   "explanation": "Atal Bihari Vajpayee received the Bharat Ratna in $2015$."
   },
   {
    "id": 31,
    "section": "General Awareness",
-   "question": "The Roman numeral MMXV stands for",
+   "question": "The Roman numeral $MMXV$ stands for",
    "options": {
-    "A": "1015",
-    "B": "2105",
-    "C": "215",
-    "D": "2015"
+    "A": "$1015$",
+    "B": "$2105$",
+    "C": "$215$",
+    "D": "$2015$"
    },
    "correct": "D",
    "marks": {
@@ -593,7 +593,7 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "M = 1000, M = 1000, X = 10, V = 5, so MMXV = 2015."
+   "explanation": "$M=1000$, $M=1000$, $X=10$, $V=5$, so $MMXV=2015$."
   },
   {
    "id": 32,
@@ -612,7 +612,7 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "New Zealand won the first ICC World Test Championship final in 2021, beating India."
+   "explanation": "New Zealand beat India in the first WTC final in $2021$."
   },
   {
    "id": 33,
@@ -631,7 +631,7 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "Dharmendra Pradhan took charge as the Union Education Minister in July 2021."
+   "explanation": "Dharmendra Pradhan took charge as Union Education Minister in July $2021$."
   },
   {
    "id": 34,
@@ -650,17 +650,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "Chetan Sharma took the first ODI hat-trick by an Indian, against New Zealand in 1987."
+   "explanation": "Chetan Sharma took the first ODI hat-trick by an Indian, against New Zealand in $1987$."
   },
   {
    "id": 35,
    "section": "Mathematics",
-   "question": "The intersection of all intervals [1 + 1/n, 6 - 2/n] for positive integers n is",
+   "question": "The intersection of all intervals $\\left[1+\\tfrac{1}{n},\\ 6-\\tfrac{2}{n}\\right]$, $n\\in\\mathbb{N}$, is",
    "options": {
-    "A": "[1, 6]",
-    "B": "(1, 6)",
-    "C": "[2, 4]",
-    "D": "[3/2, 5]"
+    "A": "$[1,6]$",
+    "B": "$(1,6)$",
+    "C": "$[2,4]$",
+    "D": "$\\left[\\tfrac{3}{2},5\\right]$"
    },
    "correct": "C",
    "marks": {
@@ -669,12 +669,12 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "For n = 1 the interval is [2, 4], which is the smallest; every later interval contains it, so the intersection is [2, 4]."
+   "explanation": "For $n=1$ the interval is $[2,4]$, the smallest; every later interval contains it, so the intersection is $[2,4]$."
   },
   {
    "id": 36,
    "section": "Mathematics",
-   "question": "On N, define aRb iff gcd(a, b) = 2. Then R is",
+   "question": "On $\\mathbb{N}$, define $aRb$ iff $\\gcd(a,b)=2$. Then $R$ is",
    "options": {
     "A": "reflexive but not symmetric",
     "B": "symmetric only",
@@ -688,17 +688,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "gcd(a, a) = a, which is not 2 in general, so R is not reflexive. gcd is symmetric, so R is symmetric."
+   "explanation": "$\\gcd(a,a)=a\\neq 2$ in general, so $R$ is not reflexive; $\\gcd$ is symmetric, so $R$ is symmetric."
   },
   {
    "id": 37,
    "section": "Mathematics",
-   "question": "If g(f(x)) = |x| and f(g(x)) = (root x)^2, then",
+   "question": "If $g(f(x))=|x|$ and $f(g(x))=(\\sqrt{x})^{2}$, then",
    "options": {
-    "A": "f(x) = x^2, g(x) = root x",
-    "B": "f(x) = x, g(x) = |x|",
-    "C": "f(x) = x^2, g(x) = |x|",
-    "D": "f and g cannot be determined"
+    "A": "$f(x)=x^{2},\\ g(x)=\\sqrt{x}$",
+    "B": "$f(x)=x,\\ g(x)=|x|$",
+    "C": "$f(x)=x^{2},\\ g(x)=|x|$",
+    "D": "$f$ and $g$ cannot be determined"
    },
    "correct": "A",
    "marks": {
@@ -707,16 +707,16 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "With f(x) = x² and g(x) = √x: g(f(x)) = √(x²) = |x| and f(g(x)) = (√x)² = x."
+   "explanation": "With $f(x)=x^{2}$ and $g(x)=\\sqrt{x}$: $g(f(x))=\\sqrt{x^{2}}=|x|$ and $f(g(x))=(\\sqrt{x})^{2}=x$."
   },
   {
    "id": 38,
    "section": "Mathematics",
-   "question": "The third term of a GP is 4. The product of the first five terms is",
+   "question": "The third term of a GP is $4$. The product of the first five terms is",
    "options": {
-    "A": "4^3",
-    "B": "4^5",
-    "C": "4^4",
+    "A": "$4^{3}$",
+    "B": "$4^{5}$",
+    "C": "$4^{4}$",
     "D": "none of these"
    },
    "correct": "B",
@@ -726,17 +726,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "The third term is ar² = 4. The product of the first five terms is a⁵r¹⁰ = (ar²)⁵ = 4⁵."
+   "explanation": "$ar^{2}=4$. The product is $a^{5}r^{10}=(ar^{2})^{5}=4^{5}$."
   },
   {
    "id": 39,
    "section": "Mathematics",
-   "question": "How many signals can be made by 5 flags chosen from 8 flags of different colours?",
+   "question": "How many signals can be made by $5$ flags chosen from $8$ flags of different colours?",
    "options": {
-    "A": "8C5",
-    "B": "8C5 x 5!",
-    "C": "5^8",
-    "D": "8^5"
+    "A": "${}^{8}C_{5}$",
+    "B": "${}^{8}C_{5}\\times 5!$",
+    "C": "$5^{8}$",
+    "D": "$8^{5}$"
    },
    "correct": "B",
    "marks": {
@@ -745,17 +745,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "The order of the flags matters, so the count is ⁸P₅ = ⁸C₅ × 5!."
+   "explanation": "The order matters, so the count is ${}^{8}P_{5}={}^{8}C_{5}\\times 5!$."
   },
   {
    "id": 40,
    "section": "Mathematics",
-   "question": "The number of ways in which a pack of 52 cards can be divided equally among four players in order is",
+   "question": "The number of ways in which a pack of $52$ cards can be divided equally among four players in order is",
    "options": {
-    "A": "52!/(13!)^4",
-    "B": "52!/((13!)^4 x 4!)",
-    "C": "52!/13!",
-    "D": "52!/(4! x 13!)"
+    "A": "$\\dfrac{52!}{(13!)^{4}}$",
+    "B": "$\\dfrac{52!}{(13!)^{4}\\,4!}$",
+    "C": "$\\dfrac{52!}{13!}$",
+    "D": "$\\dfrac{52!}{4!\\times 13!}$"
    },
    "correct": "A",
    "marks": {
@@ -764,17 +764,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "The first player gets 13 of 52 cards, the next 13 of the remaining 39, and so on, giving 52!/(13!)⁴."
+   "explanation": "The first player gets $13$ of $52$, the next $13$ of the remaining $39$, and so on: $\\dfrac{52!}{(13!)^{4}}$."
   },
   {
    "id": 41,
    "section": "Mathematics",
-   "question": "If the slopes of the two lines given by ax^2 + 2hxy + by^2 = 0 are in ratio 5:1, then",
+   "question": "If the slopes of the lines given by $ax^{2}+2hxy+by^{2}=0$ are in the ratio $5:1$, then",
    "options": {
-    "A": "5h^2 = ab",
-    "B": "5h^2 = 9ab",
-    "C": "9h^2 = 5ab",
-    "D": "h^2 = ab"
+    "A": "$5h^{2}=ab$",
+    "B": "$5h^{2}=9ab$",
+    "C": "$9h^{2}=5ab$",
+    "D": "$h^{2}=ab$"
    },
    "correct": "B",
    "marks": {
@@ -783,17 +783,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "Let the slopes be 5m and m. Then 6m = −2h/b and 5m² = a/b. Eliminating m gives 5h² = 9ab."
+   "explanation": "With slopes $5m$ and $m$: $6m=-\\dfrac{2h}{b}$ and $5m^{2}=\\dfrac{a}{b}$. Eliminating $m$ gives $5h^{2}=9ab$."
   },
   {
    "id": 42,
    "section": "Mathematics",
-   "question": "The length of the focal chord of y^2 = 4ax making an angle alpha with the x-axis is",
+   "question": "The length of the focal chord of $y^{2}=4ax$ making an angle $\\alpha$ with the $x$-axis is",
    "options": {
-    "A": "4a sin^2 alpha",
-    "B": "2a cosec^2 alpha",
-    "C": "4a cosec^2 alpha",
-    "D": "4a cos^2 alpha"
+    "A": "$4a\\sin^{2}\\alpha$",
+    "B": "$2a\\,\\mathrm{cosec}^{2}\\alpha$",
+    "C": "$4a\\,\\mathrm{cosec}^{2}\\alpha$",
+    "D": "$4a\\cos^{2}\\alpha$"
    },
    "correct": "C",
    "marks": {
@@ -802,17 +802,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "The length of a focal chord making an angle α with the axis is 4a cosec²α."
+   "explanation": "A focal chord making angle $\\alpha$ with the axis has length $4a\\,\\mathrm{cosec}^{2}\\alpha$."
   },
   {
    "id": 43,
    "section": "Mathematics",
-   "question": "A focus of an ellipse is at the origin, directrix is x = 4 and eccentricity is 1/2. The semi-major axis is",
+   "question": "A focus of an ellipse is at the origin, the directrix is $x=4$ and the eccentricity is $\\tfrac{1}{2}$. The semi-major axis is",
    "options": {
-    "A": "4/3",
-    "B": "5/3",
-    "C": "8/3",
-    "D": "2/3"
+    "A": "$\\tfrac{4}{3}$",
+    "B": "$\\tfrac{5}{3}$",
+    "C": "$\\tfrac{8}{3}$",
+    "D": "$\\tfrac{2}{3}$"
    },
    "correct": "C",
    "marks": {
@@ -821,17 +821,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "Distance from the focus to the directrix is a(1 − e²)/e = a(3/4)/(1/2) = 3a/2 = 4, so a = 8/3."
+   "explanation": "Focus-to-directrix distance $=\\dfrac{a(1-e^{2})}{e}=\\dfrac{3a}{2}=4$, so $a=\\dfrac{8}{3}$."
   },
   {
    "id": 44,
    "section": "Mathematics",
-   "question": "The eccentricity of the hyperbola 9x^2 - 16y^2 + 72x - 32y - 16 = 0 is",
+   "question": "The eccentricity of the hyperbola $9x^{2}-16y^{2}+72x-32y-16=0$ is",
    "options": {
-    "A": "5/4",
-    "B": "4/5",
-    "C": "9/16",
-    "D": "16/9"
+    "A": "$\\tfrac{5}{4}$",
+    "B": "$\\tfrac{4}{5}$",
+    "C": "$\\tfrac{9}{16}$",
+    "D": "$\\tfrac{16}{9}$"
    },
    "correct": "A",
    "marks": {
@@ -840,16 +840,16 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "Simplifying gives (x+4)²/16 − (y+1)²/9 = 1, so e = √(1 + 9/16) = 5/4."
+   "explanation": "Simplifies to $\\dfrac{(x+4)^{2}}{16}-\\dfrac{(y+1)^{2}}{9}=1$, so $e=\\sqrt{1+\\dfrac{9}{16}}=\\dfrac{5}{4}$."
   },
   {
    "id": 45,
    "section": "Mathematics",
-   "question": "If sin theta + cosec theta = 2, then sin^10 theta + cosec^10 theta is",
+   "question": "If $\\sin\\theta+\\mathrm{cosec}\\,\\theta=2$, then $\\sin^{10}\\theta+\\mathrm{cosec}^{10}\\theta$ is",
    "options": {
-    "A": "2",
-    "B": "2^4",
-    "C": "2^8",
+    "A": "$2$",
+    "B": "$2^{4}$",
+    "C": "$2^{8}$",
     "D": "none of these"
    },
    "correct": "A",
@@ -859,17 +859,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "sin θ + 1/sin θ = 2 only when sin θ = 1. Then 1 + 1 = 2."
+   "explanation": "$\\sin\\theta+\\dfrac{1}{\\sin\\theta}=2$ only when $\\sin\\theta=1$, giving $1+1=2$."
   },
   {
    "id": 46,
    "section": "Mathematics",
-   "question": "In triangle ABC, a = 2, B = 60 degrees and C = 75 degrees. Then b equals",
+   "question": "In $\\triangle ABC$, if $a=2$, $B=60^{\\circ}$ and $C=75^{\\circ}$, then $b$ equals",
    "options": {
-    "A": "root 3",
-    "B": "root 6",
-    "C": "3",
-    "D": "1 + root 2"
+    "A": "$\\sqrt{3}$",
+    "B": "$\\sqrt{6}$",
+    "C": "$3$",
+    "D": "$1+\\sqrt{2}$"
    },
    "correct": "B",
    "marks": {
@@ -878,17 +878,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "Angle A = 45°. By the sine rule, b = a sin B / sin A = 2 × (√3/2)/(1/√2) = √6."
+   "explanation": "$A=45^{\\circ}$. By the sine rule $b=\\dfrac{a\\sin B}{\\sin A}=2\\cdot\\dfrac{\\sqrt{3}/2}{1/\\sqrt{2}}=\\sqrt{6}$."
   },
   {
    "id": 47,
    "section": "Mathematics",
-   "question": "If the sides of a triangle are in ratio 1 : root3 : 2, the angles are in ratio",
+   "question": "If the sides of a triangle are in the ratio $1:\\sqrt{3}:2$, the angles are in the ratio",
    "options": {
-    "A": "1 : 3 : 5",
-    "B": "2 : 3 : 1",
-    "C": "3 : 2 : 1",
-    "D": "1 : 2 : 3"
+    "A": "$1:3:5$",
+    "B": "$2:3:1$",
+    "C": "$3:2:1$",
+    "D": "$1:2:3$"
    },
    "correct": "D",
    "marks": {
@@ -897,17 +897,17 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "Sides in the ratio 1 : √3 : 2 give a 30°–60°–90° triangle, so the angles are in the ratio 1 : 2 : 3."
+   "explanation": "The sides give a $30^{\\circ}-60^{\\circ}-90^{\\circ}$ triangle, so the angles are in the ratio $1:2:3$."
   },
   {
    "id": 48,
    "section": "Mathematics",
    "question": "In an equilateral triangle, the in-radius, circum-radius and one ex-radius are in the ratio",
    "options": {
-    "A": "2 : 3 : 5",
-    "B": "1 : 2 : 3",
-    "C": "1 : 3 : 7",
-    "D": "3 : 7 : 9"
+    "A": "$2:3:5$",
+    "B": "$1:2:3$",
+    "C": "$1:3:7$",
+    "D": "$3:7:9$"
    },
    "correct": "B",
    "marks": {
@@ -916,7 +916,7 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "For an equilateral triangle, r : R : r₁ = 1 : 2 : 3."
+   "explanation": "For an equilateral triangle $r:R:r_{1}=1:2:3$."
   }
  ]
 }
