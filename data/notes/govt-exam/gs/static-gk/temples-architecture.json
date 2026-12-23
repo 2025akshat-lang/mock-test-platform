@@ -19,22 +19,22 @@
     "caption": "Map: simplemaps.com",
     "pins": [
      {
-      "x": 529.8,
-      "y": 559.9,
+      "x": 591.1,
+      "y": 578.2,
       "label": "Konark",
       "title": "Konark Sun Temple",
       "detail": "Black Pagoda — Narasimhadeva I."
      },
      {
-      "x": 523.6,
-      "y": 562.2,
+      "x": 584.0,
+      "y": 580.6,
       "label": "Puri",
       "title": "Jagannath Temple",
       "detail": "White Pagoda — Rath Yatra."
      },
      {
-      "x": 523.3,
-      "y": 547.9,
+      "x": 583.7,
+      "y": 565.9,
       "label": "Bhubaneswar",
       "title": "Mukteshwar & Lingaraj",
       "detail": "Kalinga sthapatya."
@@ -62,15 +62,15 @@
     "caption": "Map: simplemaps.com",
     "pins": [
      {
-      "x": 529.8,
-      "y": 559.9,
+      "x": 591.1,
+      "y": 578.2,
       "label": "Konark",
       "title": "Black Pagoda",
       "detail": "Konark Sun Temple, Odisha."
      },
      {
-      "x": 523.6,
-      "y": 562.2,
+      "x": 584.0,
+      "y": 580.6,
       "label": "Puri",
       "title": "White Pagoda",
       "detail": "Jagannath Temple, Puri."
@@ -97,22 +97,22 @@
     "caption": "Map: simplemaps.com",
     "pins": [
      {
-      "x": 529.8,
-      "y": 559.9,
+      "x": 591.1,
+      "y": 578.2,
       "label": "Konark",
       "title": "Narasimhadeva I",
       "detail": "Ganga dynasty."
      },
      {
-      "x": 339.4,
-      "y": 850.9,
+      "x": 373.3,
+      "y": 876.3,
       "label": "Madurai",
       "title": "Meenakshi Temple",
       "detail": "Pandya shasak."
      },
      {
-      "x": 363.8,
-      "y": 825.8,
+      "x": 401.2,
+      "y": 850.6,
       "label": "Thanjavur",
       "title": "Brihadeshwara",
       "detail": "Rajaraja Chola I."
@@ -139,15 +139,15 @@
     "caption": "Map: simplemaps.com",
     "pins": [
      {
-      "x": 261.5,
-      "y": 184.7,
+      "x": 284.2,
+      "y": 193.9,
       "label": "Jammu",
       "title": "Raghunath Temple",
       "detail": "Ram ko samarpit."
      },
      {
-      "x": 263.7,
-      "y": 177.1,
+      "x": 286.7,
+      "y": 186.1,
       "label": "Katra",
       "title": "Vaishno Devi",
       "detail": "Pahadi gufa mandir."
@@ -174,22 +174,22 @@
     "caption": "Map: simplemaps.com",
     "pins": [
      {
-      "x": 154.9,
-      "y": 530.7,
+      "x": 162.3,
+      "y": 548.3,
       "label": "Somnath",
       "title": "Somnath Temple",
       "detail": "Pehla jyotirlinga."
      },
      {
-      "x": 120.8,
-      "y": 491.2,
+      "x": 123.3,
+      "y": 507.8,
       "label": "Dwarka",
       "title": "Dwarkadhish",
       "detail": "Gomti nadi ke kinare."
      },
      {
-      "x": 208.7,
-      "y": 462.6,
+      "x": 223.8,
+      "y": 478.5,
       "label": "Gandhinagar",
       "title": "Swaminarayan Akshardham",
       "detail": "Adhunik mandir."
@@ -216,8 +216,8 @@
     "caption": "Map: simplemaps.com",
     "pins": [
      {
-      "x": 299.7,
-      "y": 692.9,
+      "x": 327.9,
+      "y": 714.4,
       "label": "Hampi",
       "title": "Virupaksha & Vittala",
       "detail": "Vijayanagara sthapatya."
@@ -244,8 +244,8 @@
     "caption": "Map: simplemaps.com",
     "pins": [
      {
-      "x": 261.0,
-      "y": 765.0,
+      "x": 283.7,
+      "y": 788.3,
       "label": "Mangaluru",
       "title": "Kadri Manjunath",
       "detail": "Shiv ka avtar Manjunath."
@@ -272,15 +272,15 @@
     "caption": "Map: simplemaps.com",
     "pins": [
      {
-      "x": 664.8,
-      "y": 377.3,
+      "x": 745.5,
+      "y": 391.2,
       "label": "Guwahati",
       "title": "Kamakhya Devi",
       "detail": "Shakti peeth."
      },
      {
-      "x": 664.8,
-      "y": 377.3,
+      "x": 745.5,
+      "y": 391.2,
       "label": "Guwahati",
       "title": "Sukreswar Temple",
       "detail": "Brahmaputra ke kinare."
@@ -307,15 +307,15 @@
     "caption": "Map: simplemaps.com",
     "pins": [
      {
-      "x": 372.1,
-      "y": 242.8,
+      "x": 410.7,
+      "y": 253.4,
       "label": "Badrinath",
       "title": "Badrinath Temple",
       "detail": "Char dham."
      },
      {
-      "x": 362.1,
-      "y": 243.1,
+      "x": 399.3,
+      "y": 253.7,
       "label": "Kedarnath",
       "title": "Kedarnath Temple",
       "detail": "Jyotirlinga."
@@ -342,22 +342,22 @@
     "caption": "Map: simplemaps.com",
     "pins": [
      {
-      "x": 339.4,
-      "y": 850.9,
+      "x": 373.3,
+      "y": 876.3,
       "label": "Madurai",
       "title": "Meenakshi Temple",
       "detail": "Pandya daur."
      },
      {
-      "x": 367.8,
-      "y": 869.6,
+      "x": 405.8,
+      "y": 895.5,
       "label": "Rameswaram",
       "title": "Ramanathaswamy",
       "detail": "Char dham."
      },
      {
-      "x": 363.8,
-      "y": 825.8,
+      "x": 401.2,
+      "y": 850.6,
       "label": "Thanjavur",
       "title": "Brihadeshwara",
       "detail": "Chola daur."
@@ -384,22 +384,22 @@
     "caption": "Map: simplemaps.com",
     "pins": [
      {
-      "x": 570.6,
-      "y": 442.7,
+      "x": 637.8,
+      "y": 458.2,
       "label": "Tarapith",
       "title": "Tarapith Temple",
       "detail": "Shakti peeth."
      },
      {
-      "x": 584.0,
-      "y": 479.2,
+      "x": 653.1,
+      "y": 495.5,
       "label": "Dakshineswar",
       "title": "Dakshineswar Kali",
       "detail": "Kolkata ke paas."
      },
      {
-      "x": 583.5,
-      "y": 483.0,
+      "x": 652.5,
+      "y": 499.4,
       "label": "Kalighat",
       "title": "Kalighat Kali",
       "detail": "Kolkata."
@@ -426,15 +426,15 @@
     "caption": "Map: simplemaps.com",
     "pins": [
      {
-      "x": 210.1,
-      "y": 422.6,
+      "x": 225.4,
+      "y": 437.6,
       "label": "Mount Abu",
       "title": "Dilwara Jain Temple",
       "detail": "Chalukya daur."
      },
      {
-      "x": 225.2,
-      "y": 329.0,
+      "x": 242.7,
+      "y": 341.7,
       "label": "Deshnok",
       "title": "Karni Mata Temple",
       "detail": "Chuhon ka mandir."
@@ -461,15 +461,15 @@
     "caption": "Map: simplemaps.com",
     "pins": [
      {
-      "x": 347.7,
-      "y": 632.4,
+      "x": 382.8,
+      "y": 652.5,
       "label": "Hyderabad",
       "title": "Birla Mandir",
       "detail": "Telangana."
      },
      {
-      "x": 374.5,
-      "y": 615.4,
+      "x": 413.5,
+      "y": 635.1,
       "label": "Warangal",
       "title": "Bhadrakali Temple",
       "detail": "Kakatiya daur."
@@ -496,8 +496,8 @@
     "caption": "Map: simplemaps.com",
     "pins": [
      {
-      "x": 262.0,
-      "y": 217.1,
+      "x": 284.8,
+      "y": 227.1,
       "label": "Amritsar",
       "title": "Golden Temple",
       "detail": "Harmandir Sahib."
