@@ -1,86 +1,90 @@
 {
-  "id": "school-6-1",
-  "subCatId": "class-6",
-  "title": "Class 6th Science - Ch 1 Components of Food",
-  "timeMins": 20,
-  "badgeText": "CLASS 6th",
-  "badgeClass": "badge-new",
-  "questions": [
-    {
-      "id": 1,
-      "section": "Science",
-      "question": "Which nutrient gives maximum energy per gram?",
-      "options": {
-        "A": "Carbohydrates",
-        "B": "Proteins",
-        "C": "Fats",
-        "D": "Vitamins"
-      },
-      "correct": "C",
-      "marks": {
-        "pos": 1,
-        "neg": 0
-      },
-      "timeAvg": "00:12",
-      "rightPct": "90%",
-      "explanation": "Fats provide more than double the energy per gram compared to carbohydrates."
-    },
-    {
-      "id": 2,
-      "section": "Science",
-      "question": "Scurvy is caused due to deficiency of:",
-      "options": {
-        "A": "Vitamin A",
-        "B": "Vitamin B1",
-        "C": "Vitamin C",
-        "D": "Vitamin D"
-      },
-      "correct": "C",
-      "marks": {
-        "pos": 1,
-        "neg": 0
-      },
-      "timeAvg": "00:15",
-      "rightPct": "94%",
-      "explanation": "Deficiency of Vitamin C leads to bleeding gums and Scurvy."
-    },
-    {
-      "id": 3,
-      "section": "Science",
-      "question": "Iodine test is used to detect the presence of:",
-      "options": {
-        "A": "Starch",
-        "B": "Protein",
-        "C": "Fat",
-        "D": "Sugar"
-      },
-      "correct": "A",
-      "marks": {
-        "pos": 1,
-        "neg": 0
-      },
-      "timeAvg": "00:18",
-      "rightPct": "88%",
-      "explanation": "Blue-black color with iodine solution confirms Starch."
-    },
-    {
-      "id": 4,
-      "section": "Science",
-      "question": "Which mineral is required for strong bones?",
-      "options": {
-        "A": "Iron",
-        "B": "Calcium",
-        "C": "Sodium",
-        "D": "Iodine"
-      },
-      "correct": "B",
-      "marks": {
-        "pos": 1,
-        "neg": 0
-      },
-      "timeAvg": "00:10",
-      "rightPct": "99%",
-      "explanation": "Calcium is essential for healthy bones and teeth."
-    }
-  ]
+ "id": "school-6-1",
+ "subCatId": "class-6",
+ "title": "Class 6th Science - Ch 1 Components of Food",
+ "timeMins": 20,
+ "badgeText": "CLASS 6th",
+ "badgeClass": "badge-new",
+ "questions": [
+  {
+   "id": 1,
+   "section": "Science",
+   "question": "Which nutrient gives maximum energy per gram?",
+   "options": {
+    "A": "Carbohydrates",
+    "B": "Proteins",
+    "C": "Fats",
+    "D": "Vitamins"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "00:12",
+   "rightPct": "90%",
+   "explanation": "Fats provide more than double the energy per gram compared to carbohydrates.",
+   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><circle cx='80' cy='72' r='38'/><path d='M80 72V34A38 38 0 0 1 116 88z' fill='#2563eb' stroke='none' opacity='.25'/><path d='M80 72l36 16A38 38 0 0 1 44 88z' fill='#16a34a' stroke='none' opacity='.25'/><text x='80' y='132' font-size='9' text-anchor='middle' fill='#334155' stroke='none'>energy pie</text><rect x='170' y='40' width='120' height='16' rx='8' fill='#2563eb' opacity='.25'/><text x='176' y='52' font-size='8' fill='#334155' stroke='none'>carbs 4 kcal/g</text><rect x='170' y='62' width='120' height='16' rx='8' fill='#16a34a' opacity='.25'/><text x='176' y='74' font-size='8' fill='#334155' stroke='none'>protein 4 kcal/g</text><rect x='170' y='84' width='120' height='16' rx='8' fill='#dc2626' opacity='.25'/><text x='176' y='96' font-size='8' fill='#334155' stroke='none'>fats 9 kcal/g</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Fats sabse zyada energy dete hain (9 kcal/g), carbs aur protein 4 kcal/g</div></div>"
+  },
+  {
+   "id": 2,
+   "section": "Science",
+   "question": "Scurvy is caused due to deficiency of:",
+   "options": {
+    "A": "Vitamin A",
+    "B": "Vitamin B1",
+    "C": "Vitamin C",
+    "D": "Vitamin D"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "00:15",
+   "rightPct": "94%",
+   "explanation": "Deficiency of Vitamin C leads to bleeding gums and Scurvy.",
+   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><circle cx='80' cy='72' r='38'/><path d='M80 72V34A38 38 0 0 1 116 88z' fill='#2563eb' stroke='none' opacity='.25'/><path d='M80 72l36 16A38 38 0 0 1 44 88z' fill='#16a34a' stroke='none' opacity='.25'/><text x='80' y='132' font-size='9' text-anchor='middle' fill='#334155' stroke='none'>energy pie</text><rect x='170' y='40' width='120' height='16' rx='8' fill='#2563eb' opacity='.25'/><text x='176' y='52' font-size='8' fill='#334155' stroke='none'>carbs 4 kcal/g</text><rect x='170' y='62' width='120' height='16' rx='8' fill='#16a34a' opacity='.25'/><text x='176' y='74' font-size='8' fill='#334155' stroke='none'>protein 4 kcal/g</text><rect x='170' y='84' width='120' height='16' rx='8' fill='#dc2626' opacity='.25'/><text x='176' y='96' font-size='8' fill='#334155' stroke='none'>fats 9 kcal/g</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Fats sabse zyada energy dete hain (9 kcal/g), carbs aur protein 4 kcal/g</div></div>"
+  },
+  {
+   "id": 3,
+   "section": "Science",
+   "question": "Iodine test is used to detect the presence of:",
+   "options": {
+    "A": "Starch",
+    "B": "Protein",
+    "C": "Fat",
+    "D": "Sugar"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "00:18",
+   "rightPct": "88%",
+   "explanation": "Blue-black color with iodine solution confirms Starch.",
+   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><rect x='60' y='50' width='34' height='60' rx='4'/><rect x='110' y='50' width='34' height='60' rx='4'/><rect x='62' y='70' width='30' height='38' fill='#93c5fd' stroke='none' opacity='.6'/><rect x='112' y='70' width='30' height='38' fill='#1e3a8a' stroke='none' opacity='.75'/><text x='77' y='125' font-size='8' text-anchor='middle' fill='#334155' stroke='none'>starch nahi</text><text x='127' y='125' font-size='8' text-anchor='middle' fill='#334155' stroke='none'>starch → blue-black</text><text x='150' y='36' font-size='9' fill='#2563eb' stroke='none'>Iodine test</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Iodine test: starch hone par colour blue-black ho jata hai</div></div>"
+  },
+  {
+   "id": 4,
+   "section": "Science",
+   "question": "Which mineral is required for strong bones?",
+   "options": {
+    "A": "Iron",
+    "B": "Calcium",
+    "C": "Sodium",
+    "D": "Iodine"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "00:10",
+   "rightPct": "99%",
+   "explanation": "Calcium is essential for healthy bones and teeth.",
+   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><circle cx='80' cy='72' r='38'/><path d='M80 72V34A38 38 0 0 1 116 88z' fill='#2563eb' stroke='none' opacity='.25'/><path d='M80 72l36 16A38 38 0 0 1 44 88z' fill='#16a34a' stroke='none' opacity='.25'/><text x='80' y='132' font-size='9' text-anchor='middle' fill='#334155' stroke='none'>energy pie</text><rect x='170' y='40' width='120' height='16' rx='8' fill='#2563eb' opacity='.25'/><text x='176' y='52' font-size='8' fill='#334155' stroke='none'>carbs 4 kcal/g</text><rect x='170' y='62' width='120' height='16' rx='8' fill='#16a34a' opacity='.25'/><text x='176' y='74' font-size='8' fill='#334155' stroke='none'>protein 4 kcal/g</text><rect x='170' y='84' width='120' height='16' rx='8' fill='#dc2626' opacity='.25'/><text x='176' y='96' font-size='8' fill='#334155' stroke='none'>fats 9 kcal/g</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Fats sabse zyada energy dete hain (9 kcal/g), carbs aur protein 4 kcal/g</div></div>"
+  }
+ ]
 }
