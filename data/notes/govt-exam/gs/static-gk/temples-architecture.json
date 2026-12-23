@@ -16,168 +16,28 @@
     "file": "data/maps/india.svg",
     "vbw": 1000,
     "vbh": 1000,
-    "caption": "Map: simplemaps.com — 23 pramukh mandir",
+    "caption": "Map: simplemaps.com",
     "pins": [
      {
       "x": 529.8,
       "y": 559.9,
       "label": "Konark",
       "title": "Konark Sun Temple",
-      "detail": "Odisha — Black Pagoda, Narasimhadeva I."
+      "detail": "Black Pagoda — Narasimhadeva I."
      },
      {
       "x": 523.6,
       "y": 562.2,
       "label": "Puri",
       "title": "Jagannath Temple",
-      "detail": "Odisha — Rath Yatra ke liye prasiddh."
+      "detail": "White Pagoda — Rath Yatra."
      },
      {
-      "x": 339.4,
-      "y": 850.9,
-      "label": "Madurai",
-      "title": "Meenakshi Temple",
-      "detail": "Tamil Nadu — Pandya shasak."
-     },
-     {
-      "x": 363.8,
-      "y": 825.8,
-      "label": "Thanjavur",
-      "title": "Brihadeshwara Temple",
-      "detail": "Tamil Nadu — Chola raja Rajaraja I."
-     },
-     {
-      "x": 388.8,
-      "y": 772.3,
-      "label": "Mahabalipuram",
-      "title": "Shore Temple",
-      "detail": "Tamil Nadu — Pallava daur."
-     },
-     {
-      "x": 367.8,
-      "y": 869.6,
-      "label": "Rameswaram",
-      "title": "Ramanathaswamy Temple",
-      "detail": "Tamil Nadu — char dham me se ek."
-     },
-     {
-      "x": 261.5,
-      "y": 184.7,
-      "label": "Jammu",
-      "title": "Raghunath Temple",
-      "detail": "J&K — Ram ko samarpit."
-     },
-     {
-      "x": 263.7,
-      "y": 177.1,
-      "label": "Katra",
-      "title": "Vaishno Devi",
-      "detail": "J&K — pahadi gufa mandir."
-     },
-     {
-      "x": 154.9,
-      "y": 530.7,
-      "label": "Somnath",
-      "title": "Somnath Temple",
-      "detail": "Gujarat — pehla jyotirlinga."
-     },
-     {
-      "x": 120.8,
-      "y": 491.2,
-      "label": "Dwarka",
-      "title": "Dwarkadhish Temple",
-      "detail": "Gujarat — Gomti nadi ke kinare."
-     },
-     {
-      "x": 210.1,
-      "y": 422.6,
-      "label": "Mount Abu",
-      "title": "Dilwara Jain Temple",
-      "detail": "Rajasthan — Chalukya daur."
-     },
-     {
-      "x": 225.2,
-      "y": 329.0,
-      "label": "Deshnok",
-      "title": "Karni Mata Temple",
-      "detail": "Rajasthan — chuhon ka mandir."
-     },
-     {
-      "x": 299.7,
-      "y": 692.9,
-      "label": "Hampi",
-      "title": "Virupaksha & Vittala Temple",
-      "detail": "Karnataka — Vijayanagara daur."
-     },
-     {
-      "x": 261.0,
-      "y": 765.0,
-      "label": "Mangaluru",
-      "title": "Kadri Manjunath Temple",
-      "detail": "Karnataka."
-     },
-     {
-      "x": 664.8,
-      "y": 377.3,
-      "label": "Guwahati",
-      "title": "Kamakhya Temple",
-      "detail": "Assam — shakti peeth."
-     },
-     {
-      "x": 372.1,
-      "y": 242.8,
-      "label": "Badrinath",
-      "title": "Badrinath Temple",
-      "detail": "Uttarakhand — char dham."
-     },
-     {
-      "x": 362.1,
-      "y": 243.1,
-      "label": "Kedarnath",
-      "title": "Kedarnath Temple",
-      "detail": "Uttarakhand — jyotirlinga."
-     },
-     {
-      "x": 570.6,
-      "y": 442.7,
-      "label": "Tarapith",
-      "title": "Tarapith Temple",
-      "detail": "West Bengal — shakti peeth."
-     },
-     {
-      "x": 584.0,
-      "y": 479.2,
-      "label": "Dakshineswar",
-      "title": "Dakshineswar Kali Temple",
-      "detail": "West Bengal — Kolkata ke paas."
-     },
-     {
-      "x": 583.5,
-      "y": 483.0,
-      "label": "Kalighat",
-      "title": "Kalighat Kali Temple",
-      "detail": "West Bengal — Kolkata."
-     },
-     {
-      "x": 347.7,
-      "y": 632.4,
-      "label": "Hyderabad",
-      "title": "Birla Mandir",
-      "detail": "Telangana."
-     },
-     {
-      "x": 374.5,
-      "y": 615.4,
-      "label": "Warangal",
-      "title": "Bhadrakali Temple",
-      "detail": "Telangana."
-     },
-     {
-      "x": 262.0,
-      "y": 217.1,
-      "label": "Amritsar",
-      "title": "Golden Temple",
-      "detail": "Punjab — Harmandir Sahib."
+      "x": 523.3,
+      "y": 547.9,
+      "label": "Bhubaneswar",
+      "title": "Mukteshwar & Lingaraj",
+      "detail": "Kalinga sthapatya."
      }
     ]
    }
@@ -194,7 +54,29 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: Surya ki dhoop me koi bhi rahe → kala PAKODA ban jaata hai → Black Pagoda = Surya Mandir (Konark). Jagna = savera = white → Jagannath White Pagoda. ODIsha = 'oDessi hole' = side ho ja, warna black pakoda ban jaayega."
+   "extra_info_content": "🧠 Trick: Surya ki dhoop me koi bhi rahe → kala PAKODA ban jaata hai → Black Pagoda = Surya Mandir (Konark). Jagna = savera = white → Jagannath White Pagoda. ODIsha = 'oDessi hole' = side ho ja, warna black pakoda ban jaayega.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 529.8,
+      "y": 559.9,
+      "label": "Konark",
+      "title": "Black Pagoda",
+      "detail": "Konark Sun Temple, Odisha."
+     },
+     {
+      "x": 523.6,
+      "y": 562.2,
+      "label": "Puri",
+      "title": "White Pagoda",
+      "detail": "Jagannath Temple, Puri."
+     }
+    ]
+   }
   },
   {
    "id": "mandir-builders",
@@ -207,7 +89,36 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: Surya (nar) → Narasimha. Meena + KASI (kudaal) = Pandit log kasi nahi chalate → PANDE → Pandya. Brihad-ESHWAR = ishwar ki daya se raja RAJ karta hai → Rajaraja Chola. Dilwara: dil me jise baadte ho wo CHAL ke aata hai → Chalukya."
+   "extra_info_content": "🧠 Trick: Surya (nar) → Narasimha. Meena + KASI (kudaal) = Pandit log kasi nahi chalate → PANDE → Pandya. Brihad-ESHWAR = ishwar ki daya se raja RAJ karta hai → Rajaraja Chola. Dilwara: dil me jise baadte ho wo CHAL ke aata hai → Chalukya.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 529.8,
+      "y": 559.9,
+      "label": "Konark",
+      "title": "Narasimhadeva I",
+      "detail": "Ganga dynasty."
+     },
+     {
+      "x": 339.4,
+      "y": 850.9,
+      "label": "Madurai",
+      "title": "Meenakshi Temple",
+      "detail": "Pandya shasak."
+     },
+     {
+      "x": 363.8,
+      "y": 825.8,
+      "label": "Thanjavur",
+      "title": "Brihadeshwara",
+      "detail": "Rajaraja Chola I."
+     }
+    ]
+   }
   },
   {
    "id": "jk-temples",
@@ -220,7 +131,29 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: Raghunath = Ram (Raghukul); J&K map ka taaj → Ram ko taaj → Raghunath. Vaishno = VESH badal ke aatankwadi ghuste hain. Amarnath = jahan sabse zyada fight, wahan sabse zyada 'amar' (shaheed). Martand = MARna/MAAR-kaat. Kheer = barf ka rang kheer jaisa safed."
+   "extra_info_content": "🧠 Trick: Raghunath = Ram (Raghukul); J&K map ka taaj → Ram ko taaj → Raghunath. Vaishno = VESH badal ke aatankwadi ghuste hain. Amarnath = jahan sabse zyada fight, wahan sabse zyada 'amar' (shaheed). Martand = MARna/MAAR-kaat. Kheer = barf ka rang kheer jaisa safed.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 261.5,
+      "y": 184.7,
+      "label": "Jammu",
+      "title": "Raghunath Temple",
+      "detail": "Ram ko samarpit."
+     },
+     {
+      "x": 263.7,
+      "y": 177.1,
+      "label": "Katra",
+      "title": "Vaishno Devi",
+      "detail": "Pahadi gufa mandir."
+     }
+    ]
+   }
   },
   {
    "id": "gujarat-temples",
@@ -233,7 +166,36 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: GUJ-RAAT = raat gujaarna. Somnath: Somvaar aa gaya, 'nath uth le', raat yahin nahi gujaarni → Somnath. Dwarka samudra ke neeche → samundar ka kinara Gujarat. Dwarkadhish → Gomti (gota maarke jaana padega → GOmti). Swaminarayan: Narayan = Krishna, Krishna = Dwarkadhish. Galteshwar: GALAT kaam raat ko → Gujarat. Modhera: 'Mo' = main bhi raat ko DHERI (dher) ho jaata hoon. ⚠️ Delhi me bhi Akshardham hai, par 'Swaminarayan Akshardham' Gujarat me hota hai (PYQ)."
+   "extra_info_content": "🧠 Trick: GUJ-RAAT = raat gujaarna. Somnath: Somvaar aa gaya, 'nath uth le', raat yahin nahi gujaarni → Somnath. Dwarka samudra ke neeche → samundar ka kinara Gujarat. Dwarkadhish → Gomti (gota maarke jaana padega → GOmti). Swaminarayan: Narayan = Krishna, Krishna = Dwarkadhish. Galteshwar: GALAT kaam raat ko → Gujarat. Modhera: 'Mo' = main bhi raat ko DHERI (dher) ho jaata hoon. ⚠️ Delhi me bhi Akshardham hai, par 'Swaminarayan Akshardham' Gujarat me hota hai (PYQ).",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 154.9,
+      "y": 530.7,
+      "label": "Somnath",
+      "title": "Somnath Temple",
+      "detail": "Pehla jyotirlinga."
+     },
+     {
+      "x": 120.8,
+      "y": 491.2,
+      "label": "Dwarka",
+      "title": "Dwarkadhish",
+      "detail": "Gomti nadi ke kinare."
+     },
+     {
+      "x": 208.7,
+      "y": 462.6,
+      "label": "Gandhinagar",
+      "title": "Swaminarayan Akshardham",
+      "detail": "Adhunik mandir."
+     }
+    ]
+   }
   },
   {
    "id": "karnataka-temples",
@@ -246,7 +208,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: KARNATAKA = NATAK. Viru (Sehwag) team select karte time pakshpaat ka natak nahi karta → Virupaksha. Collar upar karne ka natak → Kollur (collar) Mookambika, mukam tak nahi pahuncha. Sharavan = 'bal ka gola' hone ka natak. Chamunda = 'chhoo chhoo' natak. Vithala = khaali (thaali) baitha aadmi natak karta hai. Hoysala = HOLEsale: purana maal sasta bechne ka natak → UNESCO 2023. Lad = zyada LAAD → Aankh me HOLE (Aihole) → Ladkhan. Buddha ke paas sone ka mandir? Natak → Karnataka (Tibetan Golden Temple). Navalinga: direct yaad (Rashtrakuta)."
+   "extra_info_content": "🧠 Trick: KARNATAKA = NATAK. Viru (Sehwag) team select karte time pakshpaat ka natak nahi karta → Virupaksha. Collar upar karne ka natak → Kollur (collar) Mookambika, mukam tak nahi pahuncha. Sharavan = 'bal ka gola' hone ka natak. Chamunda = 'chhoo chhoo' natak. Vithala = khaali (thaali) baitha aadmi natak karta hai. Hoysala = HOLEsale: purana maal sasta bechne ka natak → UNESCO 2023. Lad = zyada LAAD → Aankh me HOLE (Aihole) → Ladkhan. Buddha ke paas sone ka mandir? Natak → Karnataka (Tibetan Golden Temple). Navalinga: direct yaad (Rashtrakuta).",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 299.7,
+      "y": 692.9,
+      "label": "Hampi",
+      "title": "Virupaksha & Vittala",
+      "detail": "Vijayanagara sthapatya."
+     }
+    ]
+   }
   },
   {
    "id": "karnataka-extra",
@@ -259,7 +236,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: Direct yaad kar lo, koi trick nahi. ⚠️ Note: Asli me Kadri Manjunath Mangaluru me hai; exam me options me ye hi sahi mana gaya tha."
+   "extra_info_content": "🧠 Trick: Direct yaad kar lo, koi trick nahi. ⚠️ Note: Asli me Kadri Manjunath Mangaluru me hai; exam me options me ye hi sahi mana gaya tha.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 261.0,
+      "y": 765.0,
+      "label": "Mangaluru",
+      "title": "Kadri Manjunath",
+      "detail": "Shiv ka avtar Manjunath."
+     }
+    ]
+   }
   },
   {
    "id": "assam-temples",
@@ -272,7 +264,29 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: ASAM = ASAMAAN. KAAM kisi ka bhi samaan nahi hota, 'asamaan' hota hai → Kamakhya (Kaam) → Assam. Sukreswar: 'Shukr hai Bhagwan ka sab asamaan banaya' → Assam."
+   "extra_info_content": "🧠 Trick: ASAM = ASAMAAN. KAAM kisi ka bhi samaan nahi hota, 'asamaan' hota hai → Kamakhya (Kaam) → Assam. Sukreswar: 'Shukr hai Bhagwan ka sab asamaan banaya' → Assam.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 664.8,
+      "y": 377.3,
+      "label": "Guwahati",
+      "title": "Kamakhya Devi",
+      "detail": "Shakti peeth."
+     },
+     {
+      "x": 664.8,
+      "y": 377.3,
+      "label": "Guwahati",
+      "title": "Sukreswar Temple",
+      "detail": "Brahmaputra ke kinare."
+     }
+    ]
+   }
   },
   {
    "id": "uttarakhand-temples",
@@ -285,7 +299,29 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: Uttara-KHAND = pahadon ke hisse (khand). Badri-NATH + Kedar-NATH = dono 'nath' pahadi dham. Direct yaad. (Swarn Mandir = Punjab, Amritsar.)"
+   "extra_info_content": "🧠 Trick: Uttara-KHAND = pahadon ke hisse (khand). Badri-NATH + Kedar-NATH = dono 'nath' pahadi dham. Direct yaad. (Swarn Mandir = Punjab, Amritsar.)",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 372.1,
+      "y": 242.8,
+      "label": "Badrinath",
+      "title": "Badrinath Temple",
+      "detail": "Char dham."
+     },
+     {
+      "x": 362.1,
+      "y": 243.1,
+      "label": "Kedarnath",
+      "title": "Kedarnath Temple",
+      "detail": "Jyotirlinga."
+     }
+    ]
+   }
   },
   {
    "id": "tamilnadu-temples",
@@ -298,7 +334,36 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Master Trick: 'He Meenakshi, RAAM ki daya se ek baar tu mere se BAAHAR (Brihad) TU-MIL (Tamil), KAAM-KAAM ke saare RANG (Rang-nath) dikha doonga.' → Meenakshi, Rameswaram, Brihadeeswara, Tamilnadu, Kamakshi, Ranganathaswamy. Airavatesh: TANNA (tan ke) → 'tu mil to sahi, tanav dikhaunga'. Shore: 'tu mil to sahi, tera SHOR (awaaz) nikalwa dunga'. Kapaleeswarar: direct yaad, Shiv."
+   "extra_info_content": "🧠 Master Trick: 'He Meenakshi, RAAM ki daya se ek baar tu mere se BAAHAR (Brihad) TU-MIL (Tamil), KAAM-KAAM ke saare RANG (Rang-nath) dikha doonga.' → Meenakshi, Rameswaram, Brihadeeswara, Tamilnadu, Kamakshi, Ranganathaswamy. Airavatesh: TANNA (tan ke) → 'tu mil to sahi, tanav dikhaunga'. Shore: 'tu mil to sahi, tera SHOR (awaaz) nikalwa dunga'. Kapaleeswarar: direct yaad, Shiv.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 339.4,
+      "y": 850.9,
+      "label": "Madurai",
+      "title": "Meenakshi Temple",
+      "detail": "Pandya daur."
+     },
+     {
+      "x": 367.8,
+      "y": 869.6,
+      "label": "Rameswaram",
+      "title": "Ramanathaswamy",
+      "detail": "Char dham."
+     },
+     {
+      "x": 363.8,
+      "y": 825.8,
+      "label": "Thanjavur",
+      "title": "Brihadeshwara",
+      "detail": "Chola daur."
+     }
+    ]
+   }
   },
   {
    "id": "westbengal-temples",
@@ -311,7 +376,36 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: TAARA (sitara/Surya) pehle Poorv me, phir PEETH ki taraf Paschim me jaata hai → Tarapith = Paschim Bengal. Kaali (Kaala rang) → Bengal/Bihar side dhoop zyada → Dakshineswar + Kalighat Kali Mandir. Jangipur: JANG (lohe pe lagi) ka rang kaala → Bengal."
+   "extra_info_content": "🧠 Trick: TAARA (sitara/Surya) pehle Poorv me, phir PEETH ki taraf Paschim me jaata hai → Tarapith = Paschim Bengal. Kaali (Kaala rang) → Bengal/Bihar side dhoop zyada → Dakshineswar + Kalighat Kali Mandir. Jangipur: JANG (lohe pe lagi) ka rang kaala → Bengal.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 570.6,
+      "y": 442.7,
+      "label": "Tarapith",
+      "title": "Tarapith Temple",
+      "detail": "Shakti peeth."
+     },
+     {
+      "x": 584.0,
+      "y": 479.2,
+      "label": "Dakshineswar",
+      "title": "Dakshineswar Kali",
+      "detail": "Kolkata ke paas."
+     },
+     {
+      "x": 583.5,
+      "y": 483.0,
+      "label": "Kalighat",
+      "title": "Kalighat Kali",
+      "detail": "Kolkata."
+     }
+    ]
+   }
   },
   {
    "id": "rajasthan-temples",
@@ -324,7 +418,29 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: Dilwara = dil me BAADA jise, usse RAJA ka sthaan deta ho → RAJasthan; wo CHAL ke aata hai → Chalukya. Karni = RAJA ke sthaan par baithe ho to maatao/bahno ke prati achchhe KARM karni padegi + unhe CHUHON se bachana → Karni Mata = chuhon wala mandir. Govind = Krishna (raja se bhi upar). Eklingji: EK-LINGji → KALING → raja ka sthaan."
+   "extra_info_content": "🧠 Trick: Dilwara = dil me BAADA jise, usse RAJA ka sthaan deta ho → RAJasthan; wo CHAL ke aata hai → Chalukya. Karni = RAJA ke sthaan par baithe ho to maatao/bahno ke prati achchhe KARM karni padegi + unhe CHUHON se bachana → Karni Mata = chuhon wala mandir. Govind = Krishna (raja se bhi upar). Eklingji: EK-LINGji → KALING → raja ka sthaan.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 210.1,
+      "y": 422.6,
+      "label": "Mount Abu",
+      "title": "Dilwara Jain Temple",
+      "detail": "Chalukya daur."
+     },
+     {
+      "x": 225.2,
+      "y": 329.0,
+      "label": "Deshnok",
+      "title": "Karni Mata Temple",
+      "detail": "Chuhon ka mandir."
+     }
+    ]
+   }
   },
   {
    "id": "telangana-temples",
@@ -337,7 +453,29 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: TEL-ANGANA = TEL lagana. BIRLA = BHIDLE (tel lagake bhidoge to grip nahi banegi). BhadraKALI: KALA tel koi nahi lagata. KALEshwar MUKTEshwar: kaale tel se mukti. CHILKUR: chhote chilkut bachche kaala tel laga lete hain. YADAgiri: unhe yaad nahi rehta (yaad se gir jaata hai) isliye."
+   "extra_info_content": "🧠 Trick: TEL-ANGANA = TEL lagana. BIRLA = BHIDLE (tel lagake bhidoge to grip nahi banegi). BhadraKALI: KALA tel koi nahi lagata. KALEshwar MUKTEshwar: kaale tel se mukti. CHILKUR: chhote chilkut bachche kaala tel laga lete hain. YADAgiri: unhe yaad nahi rehta (yaad se gir jaata hai) isliye.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 347.7,
+      "y": 632.4,
+      "label": "Hyderabad",
+      "title": "Birla Mandir",
+      "detail": "Telangana."
+     },
+     {
+      "x": 374.5,
+      "y": 615.4,
+      "label": "Warangal",
+      "title": "Bhadrakali Temple",
+      "detail": "Kakatiya daur."
+     }
+    ]
+   }
   },
   {
    "id": "punjab-temple",
@@ -350,7 +488,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: Swarn (sone) wala mandir = Punjab. Direct yaad."
+   "extra_info_content": "🧠 Trick: Swarn (sone) wala mandir = Punjab. Direct yaad.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 262.0,
+      "y": 217.1,
+      "label": "Amritsar",
+      "title": "Golden Temple",
+      "detail": "Harmandir Sahib."
+     }
+    ]
+   }
   }
  ]
 }

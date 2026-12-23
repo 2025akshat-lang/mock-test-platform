@@ -12,162 +12,7 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: Supreme Court = Samvidhan ki highest judicial authority. Article 124 → Supreme Court ki establishment/constitution se joda hua. Article 32 ko Dr. B. R. Ambedkar ne Samvidhan ka 'Heart and Soul' kaha tha.",
-   "map": {
-    "file": "data/maps/india.svg",
-    "vbw": 1000,
-    "vbh": 1000,
-    "caption": "Map: simplemaps.com — 21 sansthanon ke headquarters",
-    "pins": [
-     {
-      "x": 214.2,
-      "y": 583.6,
-      "label": "📈 SEBI",
-      "title": "📈 SEBI",
-      "detail": "Mumbai — headquarters."
-     },
-     {
-      "x": 317.6,
-      "y": 305.1,
-      "label": "🛡️ DRDO",
-      "title": "🛡️ DRDO",
-      "detail": "Delhi — headquarters."
-     },
-     {
-      "x": 317.6,
-      "y": 305.1,
-      "label": "🚆 Bharatiya Railway Board",
-      "title": "🚆 Bharatiya Railway Board",
-      "detail": "New Delhi — headquarters."
-     },
-     {
-      "x": 317.6,
-      "y": 305.1,
-      "label": "🏅 IOC",
-      "title": "🏅 IOC",
-      "detail": "New Delhi — headquarters."
-     },
-     {
-      "x": 317.6,
-      "y": 305.1,
-      "label": "🛡️ CISF",
-      "title": "🛡️ CISF",
-      "detail": "New Delhi — headquarters."
-     },
-     {
-      "x": 214.2,
-      "y": 583.6,
-      "label": "🏦 RBI",
-      "title": "🏦 RBI",
-      "detail": "Mumbai — headquarters."
-     },
-     {
-      "x": 317.6,
-      "y": 305.1,
-      "label": "🏭 CII",
-      "title": "🏭 CII",
-      "detail": "New Delhi — headquarters."
-     },
-     {
-      "x": 317.6,
-      "y": 305.1,
-      "label": "🏛️ NITI Aayog",
-      "title": "🏛️ NITI Aayog",
-      "detail": "New Delhi — headquarters."
-     },
-     {
-      "x": 317.6,
-      "y": 305.1,
-      "label": "🪪 UIDAI",
-      "title": "🪪 UIDAI",
-      "detail": "Delhi — headquarters."
-     },
-     {
-      "x": 214.2,
-      "y": 583.6,
-      "label": "🌾 NABARD",
-      "title": "🌾 NABARD",
-      "detail": "Mumbai — headquarters."
-     },
-     {
-      "x": 214.2,
-      "y": 583.6,
-      "label": "🏏 BCCI",
-      "title": "🏏 BCCI",
-      "detail": "Mumbai — headquarters."
-     },
-     {
-      "x": 348.2,
-      "y": 633.0,
-      "label": "🛡️ IRDAI",
-      "title": "🛡️ IRDAI",
-      "detail": "Hyderabad — headquarters."
-     },
-     {
-      "x": 317.6,
-      "y": 305.1,
-      "label": "🏠 NHB",
-      "title": "🏠 NHB",
-      "detail": "New Delhi — headquarters."
-     },
-     {
-      "x": 214.2,
-      "y": 583.6,
-      "label": "🏦 HDFC",
-      "title": "🏦 HDFC",
-      "detail": "Mumbai — headquarters."
-     },
-     {
-      "x": 214.2,
-      "y": 583.6,
-      "label": "📈 NSE",
-      "title": "📈 NSE",
-      "detail": "Mumbai — headquarters."
-     },
-     {
-      "x": 407.0,
-      "y": 356.5,
-      "label": "🏭 SIDBI",
-      "title": "🏭 SIDBI",
-      "detail": "Lucknow — headquarters."
-     },
-     {
-      "x": 214.2,
-      "y": 583.6,
-      "label": "📊 CDSL",
-      "title": "📊 CDSL",
-      "detail": "Mumbai — headquarters."
-     },
-     {
-      "x": 214.2,
-      "y": 583.6,
-      "label": "⛽ HPCL",
-      "title": "⛽ HPCL",
-      "detail": "Mumbai — headquarters."
-     },
-     {
-      "x": 214.2,
-      "y": 583.6,
-      "label": "🏦 SBI",
-      "title": "🏦 SBI",
-      "detail": "Mumbai — headquarters."
-     },
-     {
-      "x": 214.2,
-      "y": 583.6,
-      "label": "⚛️ BARC",
-      "title": "⚛️ BARC",
-      "detail": "Mumbai — headquarters."
-     },
-     {
-      "x": 311.2,
-      "y": 892.1,
-      "label": "🚀 VSSC",
-      "title": "🚀 VSSC",
-      "detail": "Thiruvananthapuram — headquarters."
-     }
-    ]
-   }
+   "extra_info_content": "🧠 Trick: Supreme Court = Samvidhan ki highest judicial authority. Article 124 → Supreme Court ki establishment/constitution se joda hua. Article 32 ko Dr. B. R. Ambedkar ne Samvidhan ka 'Heart and Soul' kaha tha."
   },
   {
    "id": "sebi",
@@ -181,7 +26,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: SEBI = Share market ki SECURITY. SEBI ko yaad rakho → Securities + Exchange + Board + India. Main focus = investors ke interests ki protection."
+   "extra_info_content": "🧠 Trick: SEBI = Share market ki SECURITY. SEBI ko yaad rakho → Securities + Exchange + Board + India. Main focus = investors ke interests ki protection.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 214.2,
+      "y": 583.6,
+      "label": "📈 SEBI",
+      "title": "📈 SEBI",
+      "detail": "Headquarters: Mumbai"
+     }
+    ]
+   }
   },
   {
    "id": "drdo",
@@ -195,7 +55,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: DRDO = Defence Research & Development Organisation → Defence ke liye Research + Development. 1958 ko DRDO se directly link karke yaad rakho."
+   "extra_info_content": "🧠 Trick: DRDO = Defence Research & Development Organisation → Defence ke liye Research + Development. 1958 ko DRDO se directly link karke yaad rakho.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 317.6,
+      "y": 305.1,
+      "label": "🛡️ DRDO",
+      "title": "🛡️ DRDO",
+      "detail": "Headquarters: Delhi"
+     }
+    ]
+   }
   },
   {
    "id": "railway-board",
@@ -209,7 +84,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: Railway Board → Railway ka central board. March 1905 = Railway Board ko yaad rakhne ki key date."
+   "extra_info_content": "🧠 Trick: Railway Board → Railway ka central board. March 1905 = Railway Board ko yaad rakhne ki key date.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 317.6,
+      "y": 305.1,
+      "label": "🚆 Bharatiya Railway Board",
+      "title": "🚆 Bharatiya Railway Board",
+      "detail": "Headquarters: New Delhi"
+     }
+    ]
+   }
   },
   {
    "id": "indian-olympic-association",
@@ -222,7 +112,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: Indian Olympic Association = India + Olympics. 1927 ko sports organizations ke context mein yaad rakho. Founders: Dorabji Tata + A. G. Noehren."
+   "extra_info_content": "🧠 Trick: Indian Olympic Association = India + Olympics. 1927 ko sports organizations ke context mein yaad rakho. Founders: Dorabji Tata + A. G. Noehren.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 317.6,
+      "y": 305.1,
+      "label": "🏅 IOC",
+      "title": "🏅 IOC",
+      "detail": "Headquarters: New Delhi"
+     }
+    ]
+   }
   },
   {
    "id": "cisf",
@@ -236,7 +141,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: CISF = Industrial installations ki Security Force. 'Sanrakshan evam Suraksha' → CISF ka direct motto."
+   "extra_info_content": "🧠 Trick: CISF = Industrial installations ki Security Force. 'Sanrakshan evam Suraksha' → CISF ka direct motto.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 317.6,
+      "y": 305.1,
+      "label": "🛡️ CISF",
+      "title": "🛡️ CISF",
+      "detail": "Headquarters: New Delhi"
+     }
+    ]
+   }
   },
   {
    "id": "rbi",
@@ -251,7 +171,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: RBI = India ka central banking institution. 1935 = establishment, 1949 = nationalization. Hilton Young Commission ko RBI se connect karo. First Indian Governor = C. D. Deshmukh."
+   "extra_info_content": "🧠 Trick: RBI = India ka central banking institution. 1935 = establishment, 1949 = nationalization. Hilton Young Commission ko RBI se connect karo. First Indian Governor = C. D. Deshmukh.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 214.2,
+      "y": 583.6,
+      "label": "🏦 RBI",
+      "title": "🏦 RBI",
+      "detail": "Headquarters: Mumbai"
+     }
+    ]
+   }
   },
   {
    "id": "cii",
@@ -265,7 +200,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: CII = Indian Industry ka representative organization. CII ko 'Industry' word se directly connect karke yaad rakho."
+   "extra_info_content": "🧠 Trick: CII = Indian Industry ka representative organization. CII ko 'Industry' word se directly connect karke yaad rakho.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 317.6,
+      "y": 305.1,
+      "label": "🏭 CII",
+      "title": "🏭 CII",
+      "detail": "Headquarters: New Delhi"
+     }
+    ]
+   }
   },
   {
    "id": "niti-aayog",
@@ -280,7 +230,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: NITI = National Institution for Transforming India. 2015 mein Planning Commission ke replacement ke roop mein NITI Aayog ko yaad karo. Chairman = Prime Minister."
+   "extra_info_content": "🧠 Trick: NITI = National Institution for Transforming India. 2015 mein Planning Commission ke replacement ke roop mein NITI Aayog ko yaad karo. Chairman = Prime Minister.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 317.6,
+      "y": 305.1,
+      "label": "🏛️ NITI Aayog",
+      "title": "🏛️ NITI Aayog",
+      "detail": "Headquarters: New Delhi"
+     }
+    ]
+   }
   },
   {
    "id": "ndrf",
@@ -307,7 +272,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: UIDAI = Unique Identification Authority → Aadhaar se direct connection. 28 January 2009 ko UIDAI se link karo."
+   "extra_info_content": "🧠 Trick: UIDAI = Unique Identification Authority → Aadhaar se direct connection. 28 January 2009 ko UIDAI se link karo.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 317.6,
+      "y": 305.1,
+      "label": "🪪 UIDAI",
+      "title": "🪪 UIDAI",
+      "detail": "Headquarters: Delhi"
+     }
+    ]
+   }
   },
   {
    "id": "trai",
@@ -404,7 +384,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: NABARD naam mein hi Agriculture + Rural Development ka clue hai. NABARD = rural/agricultural development finance."
+   "extra_info_content": "🧠 Trick: NABARD naam mein hi Agriculture + Rural Development ka clue hai. NABARD = rural/agricultural development finance.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 214.2,
+      "y": 583.6,
+      "label": "🌾 NABARD",
+      "title": "🌾 NABARD",
+      "detail": "Headquarters: Mumbai"
+     }
+    ]
+   }
   },
   {
    "id": "nasscom",
@@ -462,7 +457,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: BCCI = Cricket in India ka Board. BCCI ko India + Cricket se direct connect karo. 1928 = establishment."
+   "extra_info_content": "🧠 Trick: BCCI = Cricket in India ka Board. BCCI ko India + Cricket se direct connect karo. 1928 = establishment.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 214.2,
+      "y": 583.6,
+      "label": "🏏 BCCI",
+      "title": "🏏 BCCI",
+      "detail": "Headquarters: Mumbai"
+     }
+    ]
+   }
   },
   {
    "id": "isro",
@@ -491,7 +501,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: IRDAI = Insurance Regulatory + Development Authority. Insurance sector ka regulator yaad karo."
+   "extra_info_content": "🧠 Trick: IRDAI = Insurance Regulatory + Development Authority. Insurance sector ka regulator yaad karo.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 348.2,
+      "y": 633.0,
+      "label": "🛡️ IRDAI",
+      "title": "🛡️ IRDAI",
+      "detail": "Headquarters: Hyderabad"
+     }
+    ]
+   }
   },
   {
    "id": "nhb",
@@ -505,7 +530,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: NHB = National Housing Bank → Housing finance/banking se direct connection. 9 July 1988 = establishment."
+   "extra_info_content": "🧠 Trick: NHB = National Housing Bank → Housing finance/banking se direct connection. 9 July 1988 = establishment.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 317.6,
+      "y": 305.1,
+      "label": "🏠 NHB",
+      "title": "🏠 NHB",
+      "detail": "Headquarters: New Delhi"
+     }
+    ]
+   }
   },
   {
    "id": "bsnl",
@@ -562,7 +602,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: HDFC = Housing Development Finance Corporation. H = Housing, D = Development, F = Finance, C = Corporation."
+   "extra_info_content": "🧠 Trick: HDFC = Housing Development Finance Corporation. H = Housing, D = Development, F = Finance, C = Corporation.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 214.2,
+      "y": 583.6,
+      "label": "🏦 HDFC",
+      "title": "🏦 HDFC",
+      "detail": "Headquarters: Mumbai"
+     }
+    ]
+   }
   },
   {
    "id": "cvc",
@@ -604,7 +659,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: NSE = National Stock Exchange → Stock market se direct connection. Mumbai = major financial centre."
+   "extra_info_content": "🧠 Trick: NSE = National Stock Exchange → Stock market se direct connection. Mumbai = major financial centre.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 214.2,
+      "y": 583.6,
+      "label": "📈 NSE",
+      "title": "📈 NSE",
+      "detail": "Headquarters: Mumbai"
+     }
+    ]
+   }
   },
   {
    "id": "cag",
@@ -633,7 +703,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: SIDBI = Small Industries Development Bank → Small Industries/MSME finance se direct connection. Headquarters = Lucknow."
+   "extra_info_content": "🧠 Trick: SIDBI = Small Industries Development Bank → Small Industries/MSME finance se direct connection. Headquarters = Lucknow.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 407.0,
+      "y": 356.5,
+      "label": "🏭 SIDBI",
+      "title": "🏭 SIDBI",
+      "detail": "Headquarters: Lucknow"
+     }
+    ]
+   }
   },
   {
    "id": "bis",
@@ -690,7 +775,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: CDSL = Central Depository Services → shares/securities ke dematerialized records/depository system se connection."
+   "extra_info_content": "🧠 Trick: CDSL = Central Depository Services → shares/securities ke dematerialized records/depository system se connection.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 214.2,
+      "y": 583.6,
+      "label": "📊 CDSL",
+      "title": "📊 CDSL",
+      "detail": "Headquarters: Mumbai"
+     }
+    ]
+   }
   },
   {
    "id": "lic",
@@ -718,7 +818,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: HPCL = Hindustan Petroleum Corporation Limited → Petroleum sector ka PSU. Mumbai headquarters ko HPCL se connect karo."
+   "extra_info_content": "🧠 Trick: HPCL = Hindustan Petroleum Corporation Limited → Petroleum sector ka PSU. Mumbai headquarters ko HPCL se connect karo.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 214.2,
+      "y": 583.6,
+      "label": "⛽ HPCL",
+      "title": "⛽ HPCL",
+      "detail": "Headquarters: Mumbai"
+     }
+    ]
+   }
   },
   {
    "id": "ongc",
@@ -748,7 +863,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: SBI = State Bank of India. 1 July 1955 ko SBI se directly connect karo. Headquarters = Mumbai."
+   "extra_info_content": "🧠 Trick: SBI = State Bank of India. 1 July 1955 ko SBI se directly connect karo. Headquarters = Mumbai.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 214.2,
+      "y": 583.6,
+      "label": "🏦 SBI",
+      "title": "🏦 SBI",
+      "detail": "Headquarters: Mumbai"
+     }
+    ]
+   }
   },
   {
    "id": "barc",
@@ -763,7 +893,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: BARC = Bhabha + Atomic Research Centre. Atomic/Nuclear research ko BARC se direct connect karo."
+   "extra_info_content": "🧠 Trick: BARC = Bhabha + Atomic Research Centre. Atomic/Nuclear research ko BARC se direct connect karo.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 214.2,
+      "y": 583.6,
+      "label": "⚛️ BARC",
+      "title": "⚛️ BARC",
+      "detail": "Headquarters: Mumbai"
+     }
+    ]
+   }
   },
   {
    "id": "vssc",
@@ -778,7 +923,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#0d9488",
-   "extra_info_content": "🧠 Trick: VSSC = Vikram Sarabhai Space Centre → Space research + Vikram Sarabhai. Location = Thiruvananthapuram."
+   "extra_info_content": "🧠 Trick: VSSC = Vikram Sarabhai Space Centre → Space research + Vikram Sarabhai. Location = Thiruvananthapuram.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 311.2,
+      "y": 892.1,
+      "label": "🚀 VSSC",
+      "title": "🚀 VSSC",
+      "detail": "Headquarters: Thiruvananthapuram"
+     }
+    ]
+   }
   },
   {
    "id": "cbi",
