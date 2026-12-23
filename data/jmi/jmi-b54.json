@@ -23,7 +23,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "$\\vec{r}=(5-1)\\hat{i}+(4-3)\\hat{j}+(-3-1)\\hat{k}=4\\hat{i}+\\hat{j}-4\\hat{k}$. Then $\\vec{M}=\\vec{r}\\times\\vec{F}=14\\hat{i}-8\\hat{j}+12\\hat{k}$."
+   "explanation": "$\\vec{r}=(5-1)\\hat{i}+(4-3)\\hat{j}+(-3-1)\\hat{k}=4\\hat{i}+\\hat{j}-4\\hat{k}$. Then $\\vec{M}=\\vec{r}\\times\\vec{F}=14\\hat{i}-8\\hat{j}+12\\hat{k}$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 2,
@@ -42,7 +45,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "The highest derivative is $\\frac{d^{2}y}{dx^{2}}$, so the order is $2$. On squaring, $\\frac{d^{2}y}{dx^{2}}$ appears with power $2$, so the degree is $2$."
+   "explanation": "The highest derivative is $\\frac{d^{2}y}{dx^{2}}$, so the order is $2$. On squaring, $\\frac{d^{2}y}{dx^{2}}$ appears with power $2$, so the degree is $2$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 3,
@@ -61,7 +67,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "$A^{2}=-I \\Rightarrow (\\det A)^{2}=\\det(-I)=(-1)^{n}$. A real skew-symmetric matrix of odd order has $\\det A=0$, so $n$ must be even and $|A|=\\pm 1$."
+   "explanation": "$A^{2}=-I \\Rightarrow (\\det A)^{2}=\\det(-I)=(-1)^{n}$. A real skew-symmetric matrix of odd order has $\\det A=0$, so $n$ must be even and $|A|=\\pm 1$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 4,
@@ -80,7 +89,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "Column operations bring out the factor $(1+xyz)$. Since $xyz=-1$, that factor is $0$, so the determinant is $0$."
+   "explanation": "Column operations bring out the factor $(1+xyz)$. Since $xyz=-1$, that factor is $0$, so the determinant is $0$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 5,
@@ -99,7 +111,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "$\\dfrac{x^{2}+1}{x+1}=x-1+\\dfrac{2}{x+1}$. For the limit to be $2$, $a=1$ and $-1-b=2$, so $b=-3$."
+   "explanation": "$\\dfrac{x^{2}+1}{x+1}=x-1+\\dfrac{2}{x+1}$. For the limit to be $2$, $a=1$ and $-1-b=2$, so $b=-3$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 6,
@@ -118,7 +133,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "$\\dfrac{dy}{dx}=2-5x^{2}$. The normal has slope $-\\dfrac{1}{2-5x^{2}}=\\dfrac{y}{x}$, which gives $x=1$ and $y=\\tfrac{1}{3}$."
+   "explanation": "$\\dfrac{dy}{dx}=2-5x^{2}$. The normal has slope $-\\dfrac{1}{2-5x^{2}}=\\dfrac{y}{x}$, which gives $x=1$ and $y=\\tfrac{1}{3}$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 7,
@@ -137,7 +155,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "$f\\!\\left(\\tfrac{1}{2}\\right)=0$ and $f(3)=0$. From $f'(x)=6x^{2}-10x-4=0$, $x=2$ or $x=-\\tfrac{1}{3}$; only $x=2$ lies in the interval."
+   "explanation": "$f\\!\\left(\\tfrac{1}{2}\\right)=0$ and $f(3)=0$. From $f'(x)=6x^{2}-10x-4=0$, $x=2$ or $x=-\\tfrac{1}{3}$; only $x=2$ lies in the interval.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 8,
@@ -156,7 +177,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "$f'(x)=a\\cos x+\\cos 3x$. At $x=\\tfrac{\\pi}{3}$: $\\dfrac{a}{2}+\\cos\\pi=0 \\Rightarrow a=2$."
+   "explanation": "$f'(x)=a\\cos x+\\cos 3x$. At $x=\\tfrac{\\pi}{3}$: $\\dfrac{a}{2}+\\cos\\pi=0 \\Rightarrow a=2$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 9,
@@ -175,7 +199,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "A non-zero solution needs the determinant to vanish: $-k^{2}+6k-8=0$, so $k=2$ or $k=4$ — two values."
+   "explanation": "A non-zero solution needs the determinant to vanish: $-k^{2}+6k-8=0$, so $k=2$ or $k=4$ — two values.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 10,
@@ -194,7 +221,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "This circulant determinant equals $(\\alpha+\\beta+\\gamma)$ times a factor. Since $\\alpha+\\beta+\\gamma=0$, the determinant is $0$, which is not among the options."
+   "explanation": "This circulant determinant equals $(\\alpha+\\beta+\\gamma)$ times a factor. Since $\\alpha+\\beta+\\gamma=0$, the determinant is $0$, which is not among the options.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 11,
@@ -213,7 +243,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "$A=\\{4,5,6\\}$, $B=\\{1,2,3,4\\}$, so $A\\cup B=\\{1,2,3,4,5,6\\}$ and $P(A\\cup B)=1$."
+   "explanation": "$A=\\{4,5,6\\}$, $B=\\{1,2,3,4\\}$, so $A\\cup B=\\{1,2,3,4,5,6\\}$ and $P(A\\cup B)=1$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 12,
@@ -232,7 +265,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "$0.6\\times 0.5+0.4\\times 0.5=0.3+0.2=0.5$."
+   "explanation": "$0.6\\times 0.5+0.4\\times 0.5=0.3+0.2=0.5$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 13,
@@ -251,7 +287,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "$p=\\dfrac{2}{6}=\\dfrac{1}{3}$, $n=8$. $\\sigma=\\sqrt{npq}=\\sqrt{8\\cdot\\tfrac{1}{3}\\cdot\\tfrac{2}{3}}=\\dfrac{4}{3}$."
+   "explanation": "$p=\\dfrac{2}{6}=\\dfrac{1}{3}$, $n=8$. $\\sigma=\\sqrt{npq}=\\sqrt{8\\cdot\\tfrac{1}{3}\\cdot\\tfrac{2}{3}}=\\dfrac{4}{3}$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 14,
@@ -270,7 +309,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "$f$ is the fractional part; the area over $[-1,0]$ and $[0,1]$ is $\\tfrac{1}{2}+\\tfrac{1}{2}=1$."
+   "explanation": "$f$ is the fractional part; the area over $[-1,0]$ and $[0,1]$ is $\\tfrac{1}{2}+\\tfrac{1}{2}=1$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 15,
@@ -289,7 +331,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "The region is a triangle with base $2$ and height $1$, so area $=\\tfrac{1}{2}\\times 2\\times 1=1$."
+   "explanation": "The region is a triangle with base $2$ and height $1$, so area $=\\tfrac{1}{2}\\times 2\\times 1=1$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 16,
@@ -308,7 +353,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "The steps are $-2,+3,-4,+5,-6$, so the next step is $+7$ and $1+7=8$."
+   "explanation": "The steps are $-2,+3,-4,+5,-6$, so the next step is $+7$ and $1+7=8$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 17,
@@ -327,7 +375,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "$10201=101^{2}$, so $107^{2}=11449$."
+   "explanation": "$10201=101^{2}$, so $107^{2}=11449$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 18,
@@ -346,7 +397,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "Each letter shifts by $+2$: $D(4)\\to 6$, $R(18)\\to 20$, $L(12)\\to 14$, $A(1)\\to 3$. So $C\\to5,\\ A\\to3,\\ M\\to15,\\ E\\to7,\\ L\\to14$."
+   "explanation": "Each letter shifts by $+2$: $D(4)\\to 6$, $R(18)\\to 20$, $L(12)\\to 14$, $A(1)\\to 3$. So $C\\to5,\\ A\\to3,\\ M\\to15,\\ E\\to7,\\ L\\to14$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 19,
@@ -365,7 +419,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "Each letter shifts by $+2$: $T\\to V$, $A\\to C$, $B\\to D$, $L\\to N$, $E\\to G$."
+   "explanation": "Each letter shifts by $+2$: $T\\to V$, $A\\to C$, $B\\to D$, $L\\to N$, $E\\to G$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 20,
@@ -384,7 +441,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "After substitution: $12\\div 6-5\\times 4=2-20=-18$."
+   "explanation": "After substitution: $12\\div 6-5\\times 4=2-20=-18$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 21,
@@ -403,7 +463,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "$A$ ends at $(-9,-10)$ and $B$ at $(-15,-10)$, so $B$ is $6$ km west of $A$."
+   "explanation": "$A$ ends at $(-9,-10)$ and $B$ at $(-15,-10)$, so $B$ is $6$ km west of $A$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 22,
@@ -422,7 +485,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "'Opulent' means wealthy, i.e. rich."
+   "explanation": "'Opulent' means wealthy, i.e. rich.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 23,
@@ -441,7 +507,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "'Irk' means to annoy; its opposite is 'please'."
+   "explanation": "'Irk' means to annoy; its opposite is 'please'.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 24,
@@ -460,7 +529,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "The correct spelling is 'Niece'."
+   "explanation": "The correct spelling is 'Niece'.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 25,
@@ -479,7 +551,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "Anaemia results from a deficiency of iron, needed to form haemoglobin."
+   "explanation": "Anaemia results from a deficiency of iron, needed to form haemoglobin.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 26,
@@ -498,7 +573,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "The human body has $12$ pairs of ribs."
+   "explanation": "The human body has $12$ pairs of ribs.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 27,
@@ -517,7 +595,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "A barometer measures atmospheric (air) pressure."
+   "explanation": "A barometer measures atmospheric (air) pressure.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 28,
@@ -536,7 +617,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "Chennai Super Kings beat Kolkata Knight Riders in the IPL 2021 final."
+   "explanation": "Chennai Super Kings beat Kolkata Knight Riders in the IPL 2021 final.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 29,
@@ -555,7 +639,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "He received the Nobel Peace Prize in $2014$, jointly with Malala Yousafzai."
+   "explanation": "He received the Nobel Peace Prize in $2014$, jointly with Malala Yousafzai.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 30,
@@ -574,7 +661,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "Atal Bihari Vajpayee received the Bharat Ratna in $2015$."
+   "explanation": "Atal Bihari Vajpayee received the Bharat Ratna in $2015$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 31,
@@ -593,7 +683,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "$M=1000$, $M=1000$, $X=10$, $V=5$, so $MMXV=2015$."
+   "explanation": "$M=1000$, $M=1000$, $X=10$, $V=5$, so $MMXV=2015$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 32,
@@ -612,7 +705,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "New Zealand beat India in the first WTC final in $2021$."
+   "explanation": "New Zealand beat India in the first WTC final in $2021$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 33,
@@ -631,7 +727,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "Dharmendra Pradhan took charge as Union Education Minister in July $2021$."
+   "explanation": "Dharmendra Pradhan took charge as Union Education Minister in July $2021$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 34,
@@ -650,7 +749,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "Chetan Sharma took the first ODI hat-trick by an Indian, against New Zealand in $1987$."
+   "explanation": "Chetan Sharma took the first ODI hat-trick by an Indian, against New Zealand in $1987$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 35,
@@ -669,7 +771,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "For $n=1$ the interval is $[2,4]$, the smallest; every later interval contains it, so the intersection is $[2,4]$."
+   "explanation": "For $n=1$ the interval is $[2,4]$, the smallest; every later interval contains it, so the intersection is $[2,4]$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 36,
@@ -688,7 +793,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "$\\gcd(a,a)=a\\neq 2$ in general, so $R$ is not reflexive; $\\gcd$ is symmetric, so $R$ is symmetric."
+   "explanation": "$\\gcd(a,a)=a\\neq 2$ in general, so $R$ is not reflexive; $\\gcd$ is symmetric, so $R$ is symmetric.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 37,
@@ -707,7 +815,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "With $f(x)=x^{2}$ and $g(x)=\\sqrt{x}$: $g(f(x))=\\sqrt{x^{2}}=|x|$ and $f(g(x))=(\\sqrt{x})^{2}=x$."
+   "explanation": "With $f(x)=x^{2}$ and $g(x)=\\sqrt{x}$: $g(f(x))=\\sqrt{x^{2}}=|x|$ and $f(g(x))=(\\sqrt{x})^{2}=x$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 38,
@@ -726,7 +837,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "$ar^{2}=4$. The product is $a^{5}r^{10}=(ar^{2})^{5}=4^{5}$."
+   "explanation": "$ar^{2}=4$. The product is $a^{5}r^{10}=(ar^{2})^{5}=4^{5}$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 39,
@@ -745,7 +859,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "The order matters, so the count is ${}^{8}P_{5}={}^{8}C_{5}\\times 5!$."
+   "explanation": "The order matters, so the count is ${}^{8}P_{5}={}^{8}C_{5}\\times 5!$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 40,
@@ -764,7 +881,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "The first player gets $13$ of $52$, the next $13$ of the remaining $39$, and so on: $\\dfrac{52!}{(13!)^{4}}$."
+   "explanation": "The first player gets $13$ of $52$, the next $13$ of the remaining $39$, and so on: $\\dfrac{52!}{(13!)^{4}}$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 41,
@@ -783,7 +903,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "With slopes $5m$ and $m$: $6m=-\\dfrac{2h}{b}$ and $5m^{2}=\\dfrac{a}{b}$. Eliminating $m$ gives $5h^{2}=9ab$."
+   "explanation": "With slopes $5m$ and $m$: $6m=-\\dfrac{2h}{b}$ and $5m^{2}=\\dfrac{a}{b}$. Eliminating $m$ gives $5h^{2}=9ab$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 42,
@@ -802,7 +925,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "A focal chord making angle $\\alpha$ with the axis has length $4a\\,\\mathrm{cosec}^{2}\\alpha$."
+   "explanation": "A focal chord making angle $\\alpha$ with the axis has length $4a\\,\\mathrm{cosec}^{2}\\alpha$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 43,
@@ -821,7 +947,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "Focus-to-directrix distance $=\\dfrac{a(1-e^{2})}{e}=\\dfrac{3a}{2}=4$, so $a=\\dfrac{8}{3}$."
+   "explanation": "Focus-to-directrix distance $=\\dfrac{a(1-e^{2})}{e}=\\dfrac{3a}{2}=4$, so $a=\\dfrac{8}{3}$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 44,
@@ -840,7 +969,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "Simplifies to $\\dfrac{(x+4)^{2}}{16}-\\dfrac{(y+1)^{2}}{9}=1$, so $e=\\sqrt{1+\\dfrac{9}{16}}=\\dfrac{5}{4}$."
+   "explanation": "Simplifies to $\\dfrac{(x+4)^{2}}{16}-\\dfrac{(y+1)^{2}}{9}=1$, so $e=\\sqrt{1+\\dfrac{9}{16}}=\\dfrac{5}{4}$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 45,
@@ -859,7 +991,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "$\\sin\\theta+\\dfrac{1}{\\sin\\theta}=2$ only when $\\sin\\theta=1$, giving $1+1=2$."
+   "explanation": "$\\sin\\theta+\\dfrac{1}{\\sin\\theta}=2$ only when $\\sin\\theta=1$, giving $1+1=2$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 46,
@@ -878,7 +1013,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "$A=45^{\\circ}$. By the sine rule $b=\\dfrac{a\\sin B}{\\sin A}=2\\cdot\\dfrac{\\sqrt{3}/2}{1/\\sqrt{2}}=\\sqrt{6}$."
+   "explanation": "$A=45^{\\circ}$. By the sine rule $b=\\dfrac{a\\sin B}{\\sin A}=2\\cdot\\dfrac{\\sqrt{3}/2}{1/\\sqrt{2}}=\\sqrt{6}$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 47,
@@ -897,7 +1035,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "The sides give a $30^{\\circ}-60^{\\circ}-90^{\\circ}$ triangle, so the angles are in the ratio $1:2:3$."
+   "explanation": "The sides give a $30^{\\circ}-60^{\\circ}-90^{\\circ}$ triangle, so the angles are in the ratio $1:2:3$.",
+   "years": [
+    "2022"
+   ]
   },
   {
    "id": 48,
@@ -916,7 +1057,10 @@
    },
    "timeAvg": "01:00",
    "rightPct": "—",
-   "explanation": "For an equilateral triangle $r:R:r_{1}=1:2:3$."
+   "explanation": "For an equilateral triangle $r:R:r_{1}=1:2:3$.",
+   "years": [
+    "2022"
+   ]
   }
  ]
 }

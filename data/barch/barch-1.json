@@ -16,7 +16,10 @@
    },
    "timeAvg": "20:00",
    "rightPct": "—",
-   "explanation": "Interior angle of a regular pentagon $=\\dfrac{(5-2)\\times 180^{\\circ}}{5}=108^{\\circ}$. Construct the pentagon with side $4$ cm, bisect each interior angle; the five bisectors meet at the centre. The perpendicular distance from the centre to a side is the required radius $r=\\dfrac{a}{2}\\tan\\dfrac{180^{\\circ}}{5}$."
+   "explanation": "Interior angle of a regular pentagon $=\\dfrac{(5-2)\\times 180^{\\circ}}{5}=108^{\\circ}$. Construct the pentagon with side $4$ cm, bisect each interior angle; the five bisectors meet at the centre. The perpendicular distance from the centre to a side is the required radius $r=\\dfrac{a}{2}\\tan\\dfrac{180^{\\circ}}{5}$.",
+   "years": [
+    "2021"
+   ]
   },
   {
    "id": 2,
@@ -28,7 +31,10 @@
    },
    "timeAvg": "20:00",
    "rightPct": "—",
-   "explanation": "$3x+4x+5x=180^{\\circ}\\Rightarrow x=15^{\\circ}$, so the angles are $45^{\\circ},60^{\\circ},75^{\\circ}$. Draw the $5$ cm base and set $45^{\\circ}$ and $60^{\\circ}$ at its ends. Area $=\\tfrac{1}{2}bh$, or use Heron's formula after measuring the sides."
+   "explanation": "$3x+4x+5x=180^{\\circ}\\Rightarrow x=15^{\\circ}$, so the angles are $45^{\\circ},60^{\\circ},75^{\\circ}$. Draw the $5$ cm base and set $45^{\\circ}$ and $60^{\\circ}$ at its ends. Area $=\\tfrac{1}{2}bh$, or use Heron's formula after measuring the sides.",
+   "years": [
+    "2021"
+   ]
   },
   {
    "id": 3,
@@ -40,7 +46,10 @@
    },
    "timeAvg": "20:00",
    "rightPct": "—",
-   "explanation": "Keep the letter height exactly $12$ mm with vertical strokes. Examples: Charles Correa — Jawahar Kala Kendra, Jaipur; B.V. Doshi — IIM Bangalore; Laurie Baker — brick buildings, Thiruvananthapuram."
+   "explanation": "Keep the letter height exactly $12$ mm with vertical strokes. Examples: Charles Correa — Jawahar Kala Kendra, Jaipur; B.V. Doshi — IIM Bangalore; Laurie Baker — brick buildings, Thiruvananthapuram.",
+   "years": [
+    "2021"
+   ]
   },
   {
    "id": 4,
@@ -52,7 +61,10 @@
    },
    "timeAvg": "20:00",
    "rightPct": "—",
-   "explanation": "Capture massing and proportion rather than detail. Block the overall form first, then add features."
+   "explanation": "Capture massing and proportion rather than detail. Block the overall form first, then add features.",
+   "years": [
+    "2021"
+   ]
   },
   {
    "id": 5,
@@ -64,7 +76,10 @@
    },
    "timeAvg": "20:00",
    "rightPct": "—",
-   "explanation": "Use foreground, middle ground and background. Keep the scale of people and vehicles consistent, and take all perspective lines to a single vanishing point."
+   "explanation": "Use foreground, middle ground and background. Keep the scale of people and vehicles consistent, and take all perspective lines to a single vanishing point.",
+   "years": [
+    "2021"
+   ]
   },
   {
    "id": 6,
@@ -76,7 +91,10 @@
    },
    "timeAvg": "20:00",
    "rightPct": "—",
-   "explanation": "Build rhythm by repeating and overlapping silhouettes — kadhai, pressure cooker, rolling pin, tawa. Treat the negative space as carefully as the objects."
+   "explanation": "Build rhythm by repeating and overlapping silhouettes — kadhai, pressure cooker, rolling pin, tawa. Treat the negative space as carefully as the objects.",
+   "years": [
+    "2021"
+   ]
   },
   {
    "id": 7,
@@ -88,7 +106,10 @@
    },
    "timeAvg": "20:00",
    "rightPct": "—",
-   "explanation": "Use a $9:19$ screen ratio. One large visual, one headline and two actions; generous whitespace and clean typography."
+   "explanation": "Use a $9:19$ screen ratio. One large visual, one headline and two actions; generous whitespace and clean typography.",
+   "years": [
+    "2021"
+   ]
   },
   {
    "id": 8,
@@ -100,7 +121,10 @@
    },
    "timeAvg": "20:00",
    "rightPct": "—",
-   "explanation": "In one-point perspective the vertical lines stay vertical and all depth lines meet at a single vanishing point on the horizon line."
+   "explanation": "In one-point perspective the vertical lines stay vertical and all depth lines meet at a single vanishing point on the horizon line.",
+   "years": [
+    "2021"
+   ]
   }
  ]
 }
