@@ -1,0 +1,106 @@
+{
+ "id": "barch-1",
+ "subCatId": "barch",
+ "title": "B.Arch Aptitude (2021-22) Paper 21395 — Drawing Tasks",
+ "timeMins": 180,
+ "badgeText": "B.ARCH",
+ "badgeClass": "badge-new",
+ "questions": [
+  {
+   "id": 1,
+   "section": "Architectural Aptitude",
+   "question": "Construct a regular pentagon of 4 cm side and inside it draw five equal circles, each touching one side of the pentagon and two other circles. Do not erase construction lines.",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "20:00",
+   "rightPct": "—",
+   "explanation": "Steps: 4 cm side ka pentagon banao (compass se 72° angles). Har vertex se angle bisector nikaalo - paanch lines ek centre par milengi. Centre se har side par perpendicular girao, wahi circle ka radius hai. Wahi radius le kar paanch circles banao."
+  },
+  {
+   "id": 2,
+   "section": "Architectural Aptitude",
+   "question": "Construct a triangle whose base is 5 cm and the ratio of the three angles is 3 : 4 : 5. After constructing, calculate the area of the triangle mathematically.",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "20:00",
+   "rightPct": "—",
+   "explanation": "Angles: 3x + 4x + 5x = 180, x = 15, yani 45°, 60°, 75°. Base 5 cm par dono sire se 45° aur 60° banao. Area = (1/2) x base x height, ya Heron's formula se."
+  },
+  {
+   "id": 3,
+   "section": "Architectural Aptitude",
+   "question": "Write in capital letters, 12 mm high, vertical stroke, free hand - names of two famous Indian architects and the buildings constructed by them in India.",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "20:00",
+   "rightPct": "—",
+   "explanation": "Lettering free hand, 12 mm height, vertical strokes. Jaise: Charles Correa - Jawahar Kala Kendra, Jaipur; B.V. Doshi - IIM Bangalore; Laurie Baker - brick buildings, Trivandrum."
+  },
+  {
+   "id": 4,
+   "section": "Architectural Aptitude",
+   "question": "Sketch the named buildings (from the previous question), out of memory, in free hand.",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "20:00",
+   "rightPct": "—",
+   "explanation": "Building ka massing aur proportion pakadna zaroori hai - detail se zyada overall form. Pencil halka rakho, pehle box banao, phir feature add karo."
+  },
+  {
+   "id": 5,
+   "section": "Architectural Aptitude",
+   "question": "Make a full page sketch of a rural / urban market commonly seen in India, featuring vehicles, people, shops, vendors, streets, footpaths and traffic.",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "20:00",
+   "rightPct": "—",
+   "explanation": "Composition me foreground, middle ground aur background rakho. Log aur vehicles ka scale ek doosre se match kare. Perspective lines ek hi vanishing point par le jao."
+  },
+  {
+   "id": 6,
+   "section": "Architectural Aptitude",
+   "question": "Make a composition using the profile of various cooking vessels and equipment.",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "20:00",
+   "rightPct": "—",
+   "explanation": "Vessels ke silhouettes (profile) ko repeat aur overlap karke rhythm banao - jaise kadhai, pressure cooker, belan, tawa. Negative space ko bhi equally socho."
+  },
+  {
+   "id": 7,
+   "section": "Architectural Aptitude",
+   "question": "Design a mobile display screen for a new mobile to be launched by Apple.",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "20:00",
+   "rightPct": "—",
+   "explanation": "Screen ka proportion 9:19 rakho. Hierarchy: ek bada visual, ek headline, do actions. Apple ke style me whitespace zyada aur type clean rakho."
+  },
+  {
+   "id": 8,
+   "section": "Architectural Aptitude",
+   "question": "(Additional) Sketch a one-point perspective view of a street corner with a lamp post, a tree and two buildings.",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "20:00",
+   "rightPct": "—",
+   "explanation": "One-point perspective: horizon line aur ek vanishing point. Vertical lines vertical hi rehti hain, depth wali lines VP par milti hain."
+  }
+ ]
+}
