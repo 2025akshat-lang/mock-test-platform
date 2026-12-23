@@ -103,10 +103,10 @@
   "id": "jmi-b06-2020-b",
   "file": "jmi-b06-2020-b.json",
   "title": "JMI Entrance 2020 (B06, Set B) — Practice Paper",
-  "timeMins": 45,
+  "timeMins": 60,
   "badgeText": "B06 2020",
   "badgeClass": "badge-new",
-  "questionCount": 20,
-  "maxMarks": 20.0
+  "questionCount": 32,
+  "maxMarks": 32.0
  }
 ]
