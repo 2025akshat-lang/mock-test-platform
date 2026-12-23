@@ -121,6 +121,54 @@ const MockPanel = (() => {
     if(errScreen) errScreen.style.display = 'flex';
   }
 
+  // ---------- YEARS + IMP ----------
+  function yearsList(q){
+    if(!q) return [];
+    if(Array.isArray(q.years)) return q.years.filter(Boolean);
+    if(q.year) return [String(q.year)];
+    return [];
+  }
+  function isImp(q){ return yearsList(q).length >= 2; }
+
+  function yearsRowHtml(q, all){
+    const ys = yearsList(q);
+    if(!ys.length) return '';
+    const show = all ? ys : ys.slice(0,2);
+    const rest = all ? [] : ys.slice(2);
+    const chips = show.map(y => `<span style="display:inline-block;font-size:11px;font-weight:700;color:#1d4ed8;background:#eff6ff;border:1px solid #dbeafe;border-radius:20px;padding:2px 8px;">${y}</span>`).join('');
+    const more = rest.length ? `<button onclick="MockPanel.toggleYears(this)" data-rest="${rest.join('|')}" style="font-size:11px;font-weight:800;color:#fff;background:#2563eb;border:0;border-radius:20px;padding:2px 9px;cursor:pointer;">+${rest.length}</button>` : '';
+    return `<div class="q-years" style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-top:10px;">
+      <span style="font-size:10.5px;font-weight:800;letter-spacing:.4px;color:#64748b;">ASKED IN</span>${chips}${more}</div>`;
+  }
+
+  function toggleYears(btn){
+    if(!btn) return;
+    const rest = (btn.dataset.rest || '').split('|').filter(Boolean);
+    const wrap = btn.parentNode;
+    rest.forEach(y => {
+      const s = document.createElement('span');
+      s.style.cssText = 'display:inline-block;font-size:11px;font-weight:700;color:#1d4ed8;background:#eff6ff;border:1px solid #dbeafe;border-radius:20px;padding:2px 8px;';
+      s.textContent = y;
+      wrap.insertBefore(s, btn);
+    });
+    btn.remove();
+  }
+
+  function impBadge(q){
+    return isImp(q)
+      ? `<span style="display:inline-block;margin-left:8px;font-size:9.5px;font-weight:900;letter-spacing:.6px;color:#fff;background:#dc2626;border-radius:4px;padding:2px 6px;vertical-align:middle;">IMP</span>`
+      : '';
+  }
+
+  // ---------- BACK ----------
+  const backStack = [];
+  function pushBack(fn){ if(typeof fn === 'function') backStack.push(fn); }
+  function goBack(){
+    const fn = backStack.pop();
+    if(fn){ try { fn(); } catch(e){ console.error('back failed', e); } return; }
+    goToHome();
+  }
+
   function goToHome() {
     examActive = false;
     clearInterval(timerInterval);
@@ -463,9 +511,10 @@ const MockPanel = (() => {
     const qContainer = document.getElementById('question-container');
     if(qContainer) {
       qContainer.innerHTML = `
-        <div class="q-text-content">${q.question}</div>
+        <div class="q-text-content">${q.question}${impBadge(q)}</div>
         <div id="q-diagram">${q.diagram || ''}</div>
         <div class="options-list" id="options-container" style="margin-top: 15px;"></div>
+        ${yearsRowHtml(q, false)}
       `;
     }
 
@@ -631,6 +680,12 @@ const MockPanel = (() => {
 
     renderSolutionsList();
     document.getElementById('test-analysis-screen').style.display = 'block';
+    // Back button: pehle analysis band, phir home dashboard (nested exit)
+    pushBack(() => {
+      const sc = document.getElementById('test-analysis-screen');
+      if(sc) sc.style.display = 'none';
+      goToHome();
+    });
   }
 
   function switchAnalysisTab(tab) {
@@ -681,6 +736,7 @@ const MockPanel = (() => {
     const overlay = document.getElementById('solution-detail-overlay');
     if(overlay) overlay.classList.add('active');
     renderSolutionQuestionView(currentSolutionIndex);
+    pushBack(() => { const ov = document.getElementById('solution-detail-overlay'); if(ov) ov.classList.remove('active'); });
   }
 
   function renderSolutionQuestionView(i) {
@@ -692,7 +748,7 @@ const MockPanel = (() => {
     if(timeMeta) timeMeta.innerHTML = `⏱️ Time: ${q.timeAvg || '00:15'} | 🎯 Section: ${q.section || 'General'}`;
 
     const qText = document.getElementById('sol-question-text');
-    if(qText) qText.innerHTML = `Q${i + 1}. ${q.question}`;
+    if(qText) qText.innerHTML = `Q${i + 1}. ${q.question}${impBadge(q)}` + yearsRowHtml(q, true);
 
     const optionsContainer = document.getElementById('sol-options-container');
     if (optionsContainer && q.options) {
@@ -777,7 +833,7 @@ const MockPanel = (() => {
 
   return {
     init, openLevel2, openLevel3, startMock, loadQuestion, selectOption,
-    saveAndNext, submitExam, goToHome, goBackStep, promptUserEmail,
+    saveAndNext, submitExam, goToHome, goBackStep, promptUserEmail, toggleYears, goBack, pushBack,
     openAttemptedList, exitToHome, toggleDrawer, clearResponse,
     markReview, prevQuestion, reattemptTest, switchSection,
     switchAnalysisTab, openSolutionDetail, closeSolutionDetail, submitTestModal,
