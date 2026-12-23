@@ -1,0 +1,1858 @@
+{
+ "id": "jmi-b62-2022-c",
+ "subCatId": "jmi",
+ "title": "JMI Entrance 2022 (B62, Set C) — Practice Paper",
+ "timeMins": 90,
+ "badgeText": "B62 2022",
+ "badgeClass": "badge-new",
+ "questions": [
+  {
+   "id": 1,
+   "section": "General",
+   "question": "Crystal field splitting energy value of octahedral (oₕ) and tetrahedral (tₕ)",
+   "options": {
+    "A": "Δₜ = 1/2Δₒ",
+    "B": "Δₜ = 9/4Δₒ",
+    "C": "Δₒ = 9/4Δₜ",
+    "D": "Δₒ = 4/9Δₜ"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 2,
+   "section": "General",
+   "question": "The spin only magnetic moment values for [Fe(CN)₆]⁴- and [FeF₆]³- respectively are",
+   "options": {
+    "A": "1.73 and 5.92 BM",
+    "B": "Zero and 5.92 BM",
+    "C": "Zero and 1.73 BM",
+    "D": "1.73 and 1.73 BM"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 3,
+   "section": "General",
+   "question": "The formula of Nessler's reagent is",
+   "options": {
+    "A": "K₃Hgl₄",
+    "B": "KHgl₃.H₂O",
+    "C": "Cu₂Hgl₄",
+    "D": "K₂Hgl₄ *Text and Numbers**: - At the top left, there is the text \"3d\" followed by a circled number \"5\". - Below this, there is a checkmark."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 4,
+   "section": "General",
+   "question": "The IUPAC name of the [Co(NH₃)₅(CO₃)]Cl complex is",
+   "options": {
+    "A": "Cobalt(III)pentaamminecarbonato chloride",
+    "B": "Carbonatopentaammineccobalt(III) chloride",
+    "C": "Pentaamminecarbonatocobalt(III) chloride 1 ##",
+    "D": "Carbonatopentaammineccobalt(II) chloride"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 5,
+   "section": "General",
+   "question": "Poisonous nature of CO is due to",
+   "options": {
+    "A": "Undergoes combustion and form CO₂ with the liberation of heat",
+    "B": "Low solubility in water",
+    "C": "Formation of complex with hemoglobin",
+    "D": "Powerful reducing agent and acidic in nature"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 6,
+   "section": "General",
+   "question": "The geometrical structure of [PCl₄]^+ and [PCl₆]^- ions are",
+   "options": {
+    "A": "Octahedral and tetrahedral respectively",
+    "B": "Tetrahedral and octahedral respectively",
+    "C": "Both tetrahedral",
+    "D": "Both octahedral *Nodes and Edges**: The graph has 4 nodes and 3 directed edges."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 7,
+   "section": "General",
+   "question": "An aqueous sol",
+   "options": {
+    "A": "Neutral",
+    "B": "Alkaline",
+    "C": "Acidic",
+    "D": "Amphoteric *First Circle (Left)** - **Content**: The letter \"P\" - **Position**: The letter \"P\" is centered within the circle. - **Style**: The letter \"P\" is written in a casual, freehand style."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 8,
+   "section": "General",
+   "question": "Chemical formula of gypsum is",
+   "options": {
+    "A": "(CaSO₄)₂.H₂O",
+    "B": "CaCO₃.10H₂O",
+    "C": "CaSO₄. 2H₂O",
+    "D": "CaOCl₂"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 9,
+   "section": "General",
+   "question": "Oxidation number of K in KO₂",
+   "options": {
+    "A": "-1",
+    "B": "+1",
+    "C": "-2",
+    "D": "+2"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 10,
+   "section": "General",
+   "question": "The melting point of Zn is lower than that of Cu because",
+   "options": {
+    "A": "Cu has a bcc structure",
+    "B": "the atomic volume of Cu is higher",
+    "C": "the electrons of Cu are involved in metallic bonding",
+    "D": "thes- as well as d-electrons of Cu are involved in metallic bonding"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 11,
+   "section": "General",
+   "question": "The following ions are coloured: Cu^+, Ti⁴+, Co²+ and Fe²+",
+   "options": {
+    "A": "Cu^+, Ti⁴+, Co²+ and Fe²+",
+    "B": "Co²+, Fe²+",
+    "C": "Ti⁴+, Co²+",
+    "D": "Cu^+, Ti⁴+"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 12,
+   "section": "General",
+   "question": "Potassium permanganate is prepared from",
+   "options": {
+    "A": "Pyrolusite ore",
+    "B": "Chromite ore",
+    "C": "Chromyl chloride",
+    "D": "Potassium dichromate"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 13,
+   "section": "General",
+   "question": "Which of the following metal ions has tendency to act as an oxidizing agent",
+   "options": {
+    "A": "Sm²+",
+    "B": "Gd³+",
+    "C": "Ce⁴+",
+    "D": "Lu³+ 3"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 14,
+   "section": "General",
+   "question": "The number of ions are produced from the Co(NH₃)₆Cl₃ complex in solution",
+   "options": {
+    "A": "6",
+    "B": "4",
+    "C": "3",
+    "D": "2"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 15,
+   "section": "General",
+   "question": "The IUPAC name of the complex [Co(NH₃)₄Cl(NO₂)]Cl is",
+   "options": {
+    "A": "Tetraaminechloronitrito-N-cobalt(III) chloride",
+    "B": "Chlorotetraaminenitrito-N-cobalt(III) chloride",
+    "C": "Tetraaminechloronitritocobalt(II) chloride",
+    "D": "Tetraaminenitrito-N-chlorocobalt(III) chloride"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 16,
+   "section": "General",
+   "question": "Which of the following is not chelating agent",
+   "options": {
+    "A": "Oxalato",
+    "B": "Glycenato",
+    "C": "Ethylenediamine",
+    "D": "Thiosulphato"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 17,
+   "section": "General",
+   "question": "When boron combines with caustic soda to form",
+   "options": {
+    "A": "Molecular oxygen",
+    "B": "Washing soda",
+    "C": "Boron nitride",
+    "D": "Sodium borate"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 18,
+   "section": "General",
+   "question": "The correct order of acidic strength is",
+   "options": {
+    "A": "HOCl>HOCIO> HOCIO₂> HOCIO₃",
+    "B": "HOCl<HOCIO< HOCIO₂< HOCIO₃",
+    "C": "HOCl>HOCIO> HOCIO₂>> HOCIO₃",
+    "D": "HOCl>>HOCIO> HOCIO₂> HOCIO₃"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 19,
+   "section": "General",
+   "question": "The expected products from the disproportionation reaction of hypochlorous a",
+   "options": {
+    "A": "HCl and Cl₂O",
+    "B": "HCl and HClO₃",
+    "C": "HClO₂ and HClO₄",
+    "D": "HClO₃ and Cl₂O *Overexposure**: The image is heavily overexposed, which means it has too much light, causing the details to be washed out. This results in a lack of contrast and makes it challenging to discern specific elements."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 20,
+   "section": "General",
+   "question": "Lanthanide contraction is caused due to",
+   "options": {
+    "A": "the appreciable shielding on outer electrons by 4f electrons from the nuclear charge",
+    "B": "the imperfect shielding on outer electrons by 4f electrons from the nuclear charge",
+    "C": "the same effective nuclear charge from Ce to Lu",
+    "D": "the appreciable shielding on outer electrons by 5d electrons from the nuclear charge"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 21,
+   "section": "General",
+   "question": "The correct order of atomic radii in group 13 elements is",
+   "options": {
+    "A": "B < Al < Ga < In < Tl",
+    "B": "B < Ga < Al < Tl < In",
+    "C": "B < Al < In < Ga < Tl",
+    "D": "B < Ga < Al < In < Tl"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 22,
+   "section": "General",
+   "question": "Which of the following compound having the similar structure to graphite",
+   "options": {
+    "A": "B₄C",
+    "B": "BH₃",
+    "C": "B₂H₆",
+    "D": "BN"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 23,
+   "section": "General",
+   "question": "The ionic mobility of alkali metal ions in aqueous solution is maximum for",
+   "options": {
+    "A": "Li^+",
+    "B": "Na^+",
+    "C": "K^+",
+    "D": "Rb^+ 5"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 24,
+   "section": "General",
+   "question": "Which one of the following depletes the ozone layer",
+   "options": {
+    "A": "NO and freons",
+    "B": "SO₂ and NO",
+    "C": "CO and SO₂",
+    "D": "CO₂ and CO *\\( C \\)**: This is a constant or a matrix, depending on the context."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 25,
+   "section": "General",
+   "question": "The number of P-O-P bonds in cyclotrimetaphosphoric acid (HPO₃)₃ is",
+   "options": {
+    "A": "2",
+    "B": "0",
+    "C": "3",
+    "D": "4 *Ring Structure**: The main feature of the structure is a ring, which is a closed loop of atoms. The ring appears to be a heterocyclic compound, meaning it contains at least one atom other than carbon in the ring."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 26,
+   "section": "General",
+   "question": "Catenation property is maximum in",
+   "options": {
+    "A": "Phosphorus",
+    "B": "Carbon",
+    "C": "Sulphur",
+    "D": "Nitrogen *Material and Texture**: - The material looks like it could be paper or a thin fabric. - The surface is uneven with multiple creases and folds, indicating it has been crumpled or manipulated. - The texture is rough, with visible lines and ridges."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 27,
+   "section": "General",
+   "question": "Which of the following reaction is used to prepare phenol?",
+   "options": {
+    "A": "Dow Process",
+    "B": "Hinsberg Process",
+    "C": "Kilyani Process",
+    "D": "Ruff Degradation Process *Character Identification**: The primary character in the image is the number \"3\". This is identified based on its distinctive shape, which includes two curves connected by a diagonal line."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 28,
+   "section": "General",
+   "question": "The position of -Br in the compound in CH₃CH=CHC(Br)(CH₃)₂ can be classified as . The position of -",
+   "options": {
+    "A": "Allyl",
+    "B": "Vinyl",
+    "C": "Aryl",
+    "D": "Seconda $CH_{3}-CH=CH-C-CH_{2}-CH_{2}$ $Br$ $CH_{3}Br \\rightarrow$ Allyl methyl Bromide - 7"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 29,
+   "section": "General",
+   "question": "A primary alkyl halide would prefer to undergo",
+   "options": {
+    "A": "S_N¹",
+    "B": "S_N²",
+    "C": "E₁",
+    "D": "Racemization $SN_{1}\\rightarrow$"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 30,
+   "section": "General",
+   "question": "How many alcohols with molecular formula C₄H₁₀O are chiral in nature?",
+   "options": {
+    "A": "2",
+    "B": "3",
+    "C": "4",
+    "D": "5"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 31,
+   "section": "General",
+   "question": "Which of the following cannot be used to convert RCHO into RCH₂OH?",
+   "options": {
+    "A": "LiAlH₄",
+    "B": "NaBH₄",
+    "C": "H₂/Pd",
+    "D": "RMgX"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 32,
+   "section": "General",
+   "question": "The reagent which does not react with both, acetone and benzaldehyde.",
+   "options": {
+    "A": "Sodium borohydride",
+    "B": "Phenyl hydrazine",
+    "C": "Fehling's solution",
+    "D": "Grignard reagent"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 33,
+   "section": "General",
+   "question": "Reduction of aromatic nitro compounds using Fe and HCl gives",
+   "options": {
+    "A": "aromatic oxime",
+    "B": "aromatic hydrocarbon",
+    "C": "aromatic primary amine",
+    "D": "aromatic amide *Reactant:** - Five-membered ring with one nitrogen atom (likely pyrrolidine) **Reaction Arrow:** - Points to the right **Reagent/Condition:** - Pc1hcy ``` ### Analysis and Description:"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 34,
+   "section": "General",
+   "question": "Best method for preparing primary amines from alkyl halides without changing the number of carbon atoms in the chain is",
+   "options": {
+    "A": "Hoffmann Bromamide reaction",
+    "B": "Gabriel phthalimide synthesis",
+    "C": "Sandmeyer reaction",
+    "D": "Reaction with NH₃"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 35,
+   "section": "General",
+   "question": "Base catalysed polymerization of caprolactam leads to the formation of",
+   "options": {
+    "A": "Nylon 6",
+    "B": "Nylon6,6",
+    "C": "Nylon6,4",
+    "D": "Melamine *Background**: The background is primarily white, which makes the dark shapes stand out."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 36,
+   "section": "General",
+   "question": "Which of the following acids is vitamin C?",
+   "options": {
+    "A": "Aspartic acid",
+    "B": "Adipic acid",
+    "C": "Ascorbic acid",
+    "D": "Succinic acid"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 37,
+   "section": "General",
+   "question": "Which of the following bases is not present in DNA?",
+   "options": {
+    "A": "Adenine",
+    "B": "Thymine",
+    "C": "Cytosine",
+    "D": "Uracil"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 38,
+   "section": "General",
+   "question": "The fragrance of flowers is due to the presence of some steam volatile organic compounds called essential oils. These are generally insoluble in water at room temperature but are miscible with water vapour in vapour phase. A suitable method for the extraction of these oils from the flowers is",
+   "options": {
+    "A": "Crystallization",
+    "B": "Distillation 9",
+    "C": "Steam distillation",
+    "D": "Distillation under reduced pressure"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 39,
+   "section": "General",
+   "question": "Which of the following is most acidic?",
+   "options": {
+    "A": "Oxalic acid",
+    "B": "Ascorbic acid",
+    "C": "Phenol",
+    "D": "Ethanol"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 40,
+   "section": "General",
+   "question": "In order to prepare a primary amine from an alkyl halide with simultaneous addition of one CH₂ group in the carbon chain, the reagent used as source of nitrogen is",
+   "options": {
+    "A": "Sodium azide",
+    "B": "Sodium nitrite",
+    "C": "Sodamide",
+    "D": "Sodium cyanide 10 <no_text>"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 41,
+   "section": "General",
+   "question": "Hoffmann Bromamide Degradation reaction is shown by",
+   "options": {
+    "A": "ArCONH₂",
+    "B": "ArNH₂",
+    "C": "ArCHO",
+    "D": "ArCOCH₃"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 42,
+   "section": "General",
+   "question": "Which of the following polymer is stored in the liver of animals?",
+   "options": {
+    "A": "Amylopectin",
+    "B": "Amylose",
+    "C": "Glycogen",
+    "D": "Cellulose"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 43,
+   "section": "General",
+   "question": "Nucleic acids are the polymers of",
+   "options": {
+    "A": "Nucleosides",
+    "B": "Nucleotides",
+    "C": "Sugar",
+    "D": "Bases"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 44,
+   "section": "General",
+   "question": "Which of the following statements is not true about glucose?",
+   "options": {
+    "A": "On heating with HI, it forms n-hexane.",
+    "B": "It is present in furanose form.",
+    "C": "It is an aldohexose.",
+    "D": "It does not give 2,4-DNP test. 57 An example of disproportionation reaction is: A) Cannizaro reaction B) Aldol reaction C) Rosemond Reaction D) Carbyl amine reaction"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 45,
+   "section": "General",
+   "question": "Which of the following is not the electron deficient reactive intermediates?",
+   "options": {
+    "A": "Carbocation",
+    "B": "Carbanion",
+    "C": "Carbene",
+    "D": "Carbon free radical"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 46,
+   "section": "General",
+   "question": "Which compound does not have a conjugated system?",
+   "options": {
+    "A": "1,3-pentadiene",
+    "B": "1,3,5-hexatriene",
+    "C": "Benzene",
+    "D": "1,2-pentadiene *Head**: The head is represented by a circular shape, which is slightly tilted to one side. This gives the figure a sense of motion or imbalance."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 47,
+   "section": "General",
+   "question": "The displacement of electrons in a multiple bond in the presence of attacking reagent is called",
+   "options": {
+    "A": "Inductive effect",
+    "B": "Electromeric effect",
+    "C": "Mesomeric effect",
+    "D": "Hyperconjugative effect *A Polygonal Shape**: - The shape appears to be a rough, irregular polygon. - It has five sides, making it a pentagon, though the sides are not straight and the angles are not uniform. - Inside the polygon, there is a small circle. - Above the circle, there is a small dot, wh"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 48,
+   "section": "General",
+   "question": "At physiological pH which of the following will exist predominantly in zwitterionic form?",
+   "options": {
+    "A": "Adipic acid",
+    "B": "Stearic acid",
+    "C": "Isoleucine",
+    "D": "Uracil"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 49,
+   "section": "General",
+   "question": "Which compound does not have a conjugated system?",
+   "options": {
+    "A": "1,3-pentadiene",
+    "B": "1,3,5-hexatriene",
+    "C": "Benzene",
+    "D": "1,2-pentadiene"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 50,
+   "section": "General",
+   "question": "Most reactive carbonyl compounds towards a nucleophile is:",
+   "options": {
+    "A": "Benzaldehyde 14",
+    "B": "Anisaldehyde",
+    "C": "Ninhydrin",
+    "D": "Acetophenone"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 51,
+   "section": "General",
+   "question": "At low concentrations, the statements that equimolal solutions under a given set of experimental conditions have equal osmotic pressure is true for",
+   "options": {
+    "A": "All solution",
+    "B": "Solutions of non-electrolytes only",
+    "C": "Solutions of electrolytes only",
+    "D": "None of these"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 52,
+   "section": "General",
+   "question": "The freezing point of a 0.025 M solution of a weak acid HA is -0.06 ^○C. The percent dissociation is",
+   "options": {
+    "A": "29%",
+    "B": "50%",
+    "C": "21%",
+    "D": "31%"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 53,
+   "section": "General",
+   "question": "The osmotic pressure of a solution increases if",
+   "options": {
+    "A": "Temperature is decreased",
+    "B": "Solution constant is increased",
+    "C": "The number of solute molecules is increased",
+    "D": "The volume of the solution is increased *Lines and Curves**: The image is composed of several curved lines that intersect and overlap. The lines are not uniform in thickness, suggesting they were drawn by hand."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 54,
+   "section": "General",
+   "question": "Which one of the statements given below concerning the properties if solutions describe a colligative effect?",
+   "options": {
+    "A": "Boiling point of pure water decreases by the addition of ethanol",
+    "B": "Vapour pressure of pure water decreases by the addition of nitric acid",
+    "C": "Vapour pressure of pure benzene decreases by the addition of naphthalene",
+    "D": "Boiling point of pure benzene increases by the addition of toluene 15"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 55,
+   "section": "General",
+   "question": "0.004 M Na₂SO₄ is isotonic with 0.01 M glucose. The degree of dissociation of Na₂SO₄ is",
+   "options": {
+    "A": "75%",
+    "B": "50%",
+    "C": "25%",
+    "D": "85% P O _ { 2 } N R T"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 56,
+   "section": "General",
+   "question": "Which one of the following statement is false?",
+   "options": {
+    "A": "Osmotic pressure, π= MRT, M is the molarity of the solution",
+    "B": "Raoult's law states that the vapour pressure of a component over a binary solution of volatile liquids is directly proportional to its mole fractions",
+    "C": "The correct order of osmotic pressure is 0.01 M solution of each compound is BaCl₂ > KCl > CH₃COOH > Glucose",
+    "D": "Two sucrose solutions of the same molality prepared in different solvents will have the same depression of freezing point"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 57,
+   "section": "General",
+   "question": "Beckmann's thermometer measures",
+   "options": {
+    "A": "Boiling point of the solution",
+    "B": "Freezing point of the solution",
+    "C": "Elevation in boiling point or depression in freezing point",
+    "D": "Any temperature"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 58,
+   "section": "General",
+   "question": "Nitrogen reacts with hydrogen to form ammonia: $N_{2}(g) + 3 H_{2}(g) \\rightleftharpoons 2 NH_{3}(g)$ At a certain temperature the equilibrium constant is Kc = 2.0. An equilibrium mixture is found to contain concentrations of N₂ equal to 0.15 M and H₂ equal to 0.30 M. What is the concentration of NH₃ in this mixture?",
+   "options": {
+    "A": "2.7 x 10^{-2} M",
+    "B": "0.16 M",
+    "C": "8.1 x 10^{-3} M",
+    "D": "9.0 x 10^{-2} M 16"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 59,
+   "section": "General",
+   "question": "The balanced reaction is given as: CO(g) + \\frac{1}{2}O_2(g) \\rightleftharpoons CO_2(g) What would be relationship between the equilibrium constant for the forward (Kc) and backward (Kc') reaction?",
+   "options": {
+    "A": "Kc' = Kc",
+    "B": "Kc' = (Kc)¹/2",
+    "C": "Kc' = Kc²",
+    "D": "Kc' = 1/ Kc"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 60,
+   "section": "General",
+   "question": "When Kc >> 1 for a chemical reaction:",
+   "options": {
+    "A": "the equilibrium would be achieved rapidly.",
+    "B": "the equilibrium would be achieved slowly. u _ { 1 } = \\frac {[ P ] } { [ R ] } > > 1",
+    "C": "product concentrations would be much greater than reactant concentrations at equilibrium.",
+    "D": "reactant concentrations would be much greater than product concentrations at equilibrium."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 61,
+   "section": "General",
+   "question": "A simple unimolecular reaction A B has an equilibrium constant Kc = 2.5. If initially the concentration of A in the reaction vessel is 1.0 M and there is no B present, what will be the concentration of A and B when the system reaches equilibrium?",
+   "options": {
+    "A": "[A] = 1.0 M, [B] = 2.5 M",
+    "B": "[A] = 2.5 M, [B] = 1.0 M",
+    "C": "[A] = 0.330 M, [B] = 0.825 M",
+    "D": "[A] = 0.286 M, [B] = 0.714 M"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 62,
+   "section": "General",
+   "question": "Which of the following is not a standard condition?",
+   "options": {
+    "A": "298 K",
+    "B": "100kPa",
+    "C": "100 atm",
+    "D": "1 mol dm^-3 solutions 17 , 8th group"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 63,
+   "section": "General",
+   "question": "15 g of octane is burned and used to heat 50 cm³ of water by 15 ^○C. What is the amount of energy transferred to the water? Assume a water density of 1 g cm^-3 and a specific heat capacity of 4.18 J g^-1 K^-1.",
+   "options": {
+    "A": "940.5 J",
+    "B": "3135 J",
+    "C": "940.5 kJ",
+    "D": "3135 Kj"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 64,
+   "section": "General",
+   "question": "According to law of mass action, rate of reaction is directly proportional to",
+   "options": {
+    "A": "Molar concentration of product",
+    "B": "Concentration of product",
+    "C": "Concentration of reaction",
+    "D": "Molar concentration of reactant"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 65,
+   "section": "General",
+   "question": "Which reaction is not used to make a Hess cycle for the following reaction? C₂H₄(g) + H₂O(l) →C₂H₅OH(l)",
+   "options": {
+    "A": "Δf H ethanol",
+    "B": "Δc H ethene",
+    "C": "Δc H hydrogen",
+    "D": "Δf H ethane 18"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 66,
+   "section": "General",
+   "question": "Which does not increase rate by affecting the number or nature of collisions?",
+   "options": {
+    "A": "adding a catalyst",
+    "B": "increasing the pressure",
+    "C": "increasing the surface area",
+    "D": "increasing the temperature"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 67,
+   "section": "General",
+   "question": "What is the meaning of a heterogeneous catalyst?",
+   "options": {
+    "A": "A catalyst which stays the same throughout the reaction.",
+    "B": "A catalyst which changes throughout the reaction.",
+    "C": "A catalyst in the same state as the reactants.",
+    "D": "A catalyst in a different state to the reactants."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 68,
+   "section": "General",
+   "question": "Consider a reaction, 3Ag →4Bg + 2Cg Starting with pure A at 1.5atm, it is observed that 10 min, the pressure becomes 3 atm. What could be the order of the reaction",
+   "options": {
+    "A": "1",
+    "B": "1.5",
+    "C": "0.75",
+    "D": "2"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 69,
+   "section": "General",
+   "question": "Which does not describe a reaction at equilibrium?",
+   "options": {
+    "A": "Forward and backward reactions occur at equal rate.",
+    "B": "The system must be closed.",
+    "C": "Kc increases as the reaction progresses.",
+    "D": "Concentrations of reactants and products are constant."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 70,
+   "section": "General",
+   "question": "Which statement(s) is/are true regarding the reaction below? N₂(g) + 3H₂(g) 2NH₃(g); ΔH = -92 kJ mol^-1 (1) An increase in pressure will increase the rate and shift the equilibrium to the right. (2) An increase in temperature will increase the rate and shift the equilibrium to the right. \\Delta H = \\sqrt { 1 9 } \\times 8 2 (3) A catalyst will increase the rate and shift the equilibrium to the right.",
+   "options": {
+    "A": "1,2 and 3",
+    "B": "only 1 and 2",
+    "C": "only 2 and 3",
+    "D": "only 1"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 71,
+   "section": "General",
+   "question": "Which is the equivalent to the formation of carbon dioxide?",
+   "options": {
+    "A": "combustion of hydrogen(g)",
+    "B": "complete combustion of carbon(s)",
+    "C": "complete combustion of propane(l)",
+    "D": "incomplete combustion of propane(g)"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 72,
+   "section": "General",
+   "question": "The ratio of time period in first and third orbit of hydrogen atom is",
+   "options": {
+    "A": "1:3",
+    "B": "1:4",
+    "C": "1:27",
+    "D": "1:9"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 73,
+   "section": "General",
+   "question": "The volume of a tetragonal cubic lattice is given by",
+   "options": {
+    "A": "V = abc",
+    "B": "V = a²c",
+    "C": "V = a³",
+    "D": "V = 1/√(2)a²c"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 74,
+   "section": "General",
+   "question": "The packing efficiency of a cubic crystal is given by",
+   "options": {
+    "A": "π/4",
+    "B": "π/3",
+    "C": "π/8",
+    "D": "π/6"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 75,
+   "section": "General",
+   "question": "Zeolites are",
+   "options": {
+    "A": "Enzyme catalysts 20",
+    "B": "Liquid catalysts",
+    "C": "Shape-selective catalysts",
+    "D": "Nonspecific catalysts"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 76,
+   "section": "General",
+   "question": "H₂ gas is adsorbed on amental surface like tungsten. This follows a",
+   "options": {
+    "A": "3ʳᵈ order reaction",
+    "B": "2ⁿᵈ order reaction",
+    "C": "0 order reaction",
+    "D": "1ˢᵗ order reaction"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 77,
+   "section": "General",
+   "question": "Micelles are also called",
+   "options": {
+    "A": "Associated colloids",
+    "B": "Macromolecular colloids",
+    "C": "Micromolecular colloids",
+    "D": "Peptizing agents"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 78,
+   "section": "General",
+   "question": "The rate of physisorption increases with",
+   "options": {
+    "A": "The decrease in temperature",
+    "B": "The increase in temperature",
+    "C": "The decrease in pressure",
+    "D": "The decrease in surface area"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 79,
+   "section": "General",
+   "question": "Which of the following cells are rechargeable?",
+   "options": {
+    "A": "Lead storage cell",
+    "B": "Ni-Cd Cell",
+    "C": "Edison Cell",
+    "D": "All of these"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 80,
+   "section": "General",
+   "question": "The conductance (G) is the",
+   "options": {
+    "A": "Reciprocal of specific resistance",
+    "B": "Reciprocal of resistance",
+    "C": "Reciprocal of current 21 ##",
+    "D": "Reciprocal of concentration"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 81,
+   "section": "General",
+   "question": "If a neutral solution has pkw = 13.36, the pH of the solution is",
+   "options": {
+    "A": "6.68",
+    "B": "7.0",
+    "C": "7.63",
+    "D": "None of these"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 82,
+   "section": "General",
+   "question": "Which of the alternative expression for hydrolysis constant of NH₄CN?",
+   "options": {
+    "A": "√(Kw/Kₐ)",
+    "B": "Kw/Kₐ Kb",
+    "C": "√(Kb/Kₐ)",
+    "D": "Kₐ/Kb"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 83,
+   "section": "General",
+   "question": "What is the pH of a 0.01 M glycine solution? For glycine, Kₐ₁ = 4.5 ×10^-3 and Kₐ₂ = 1.7 ×10^-10 at 298 K",
+   "options": {
+    "A": "3.0",
+    "B": "10.0",
+    "C": "6.1",
+    "D": "7.2"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 84,
+   "section": "General",
+   "question": "The structures of XeF₂ and XeO₂F₂ respectively are",
+   "options": {
+    "A": "Trigonalbipyramidaland see-saw",
+    "B": "Linear and trigonalbipyramidal",
+    "C": "Linear and see-saw",
+    "D": "See-saw and tetrahedral *Nodes and Edges**: - There are three circular nodes, each containing a simple face with two dots for eyes and a curved line for a mouth. - The nodes are connected by lines, forming a triangular shape. - Each node is labeled with a letter: \"f\", \"e\", and \"a\". - The connections"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2022"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  }
+ ]
+}

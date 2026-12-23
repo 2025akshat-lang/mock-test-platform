@@ -1,0 +1,1968 @@
+{
+ "id": "jmi-b06-2020-c",
+ "subCatId": "jmi",
+ "title": "JMI Entrance 2020 (B06, Set C) — Practice Paper",
+ "timeMins": 90,
+ "badgeText": "B06 2020",
+ "badgeClass": "badge-new",
+ "questions": [
+  {
+   "id": 1,
+   "section": "General",
+   "question": "Shah Jahan was kept in prison by Aurangzeb at",
+   "options": {
+    "A": "Ajmer",
+    "B": "Agra",
+    "C": "Delhi",
+    "D": "Daulatabad *Numerator**: The number \"47\" is written as the numerator."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 2,
+   "section": "General",
+   "question": "Which was the language adopted by the Bhakti saints to preach their ideas to the masses?",
+   "options": {
+    "A": "Hindi",
+    "B": "Sanskrit",
+    "C": "Ardha-Magadhi",
+    "D": "Regional vernacular languages"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 3,
+   "section": "General",
+   "question": "Who is the author of the famous book Gita Gobinda?",
+   "options": {
+    "A": "Kalidas",
+    "B": "Jaydev",
+    "C": "Mirabai",
+    "D": "Kautilya"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 4,
+   "section": "General",
+   "question": "During whose reign did William Hawkins visit the Mughal court to secure a right. to trade in Mughal ports?",
+   "options": {
+    "A": "Aurangzeb",
+    "B": "Shah Jahan",
+    "C": "Akbar",
+    "D": "Jahangir *Function Notation**: The function is denoted as \\( g(x) \\), indicating that \\( g \\) is a function of \\( x \\)."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 5,
+   "section": "General",
+   "question": "If f(x) = |x - 2| and g(x) = f(f(x)), then for x > 20, g'(x) equals to",
+   "options": {
+    "A": "-1",
+    "B": "1",
+    "C": "0",
+    "D": "None of these *Mathematical Expression**: - The primary expression is \\( f(x) = f(x-2) \\). This is a functional equation where the function \\( f \\) evaluated at \\( x \\) is equal to the function \\( f \\) evaluated at \\( x-2 \\). This type of equation suggests a periodic or recursive nature of the funct"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 6,
+   "section": "General",
+   "question": "The degree of the differential equation (d³y/dx³)²/3 + 4 - 3 d²y/dx² + 5 dy/dx = 0, is",
+   "options": {
+    "A": "1",
+    "B": "4",
+    "C": "3",
+    "D": "2 *Mathematical Notation**: - The notation includes derivatives and integrals. - There is a fraction with a numerator and a denominator. - The numerator seems to be \\( d^2y \\). - The denominator is \\( (dx)^2 \\). - There is a square root symbol (\\( \\sqrt{} \\)) encompassing part of the notation. - The"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 7,
+   "section": "General",
+   "question": "The general solution of the differential equation xdy + ydx + 2x³dx = 0, is",
+   "options": {
+    "A": "xy + x⁴ = C",
+    "B": "xy - 1/2x⁴ = C",
+    "C": "x + y + 1/2x⁴ = 0",
+    "D": "xy + 1/2x⁴ = C"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 8,
+   "section": "General",
+   "question": "The integrating factor of the differential equation (1 - x²) dy/dx - xy = 1, is",
+   "options": {
+    "A": "-x",
+    "B": "x/1 + x²",
+    "C": "√(1 - x²)",
+    "D": "1/2 (1 - x²)"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 9,
+   "section": "General",
+   "question": "If x is an integrating factor of the differential equation dy/dx + Py = Q, then P can be",
+   "options": {
+    "A": "x",
+    "B": "x",
+    "C": "x.",
+    "D": "x"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 10,
+   "section": "General",
+   "question": "If a⃗, b⃗ are the position vector of A, B respectively and C is a point on AB produced such that AC = 3AB, then position vector of C is",
+   "options": {
+    "A": "3a⃗ - 2b⃗",
+    "B": "3b⃗ - 2a⃗",
+    "C": "3b⃗ + 2a⃗",
+    "D": "2a⃗ - 3b⃗"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 11,
+   "section": "General",
+   "question": "The first woman ruler of India was",
+   "options": {
+    "A": "Rani of Jhansi",
+    "B": "Razia Sultan",
+    "C": "Indira Gandhi",
+    "D": "Noorjahan"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 12,
+   "section": "General",
+   "question": "Who among the following had shifted the capital of the Mughal empire from Agra to Delhi?",
+   "options": {
+    "A": "Shah Jahan",
+    "B": "Aurangzeb",
+    "C": "Jahangir",
+    "D": "Humayun Paper Code : B-06 / Set-C Paper Code : B-06 / Set-C D. Hamayun [ 2 ] 5 Entrance Examination - 2020"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 13,
+   "section": "General",
+   "question": "Who is the author of Padmawat?",
+   "options": {
+    "A": "Faizi",
+    "B": "Abul Fazl",
+    "C": "Malik Mohammad Jaysai",
+    "D": "Amir Khusrau"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 14,
+   "section": "General",
+   "question": "The Sikh Guru who had been killed at the instance of Aurangzeb was",
+   "options": {
+    "A": "Guru Atjan Dev",
+    "B": "Guru Hargobind",
+    "C": "Guru Tegh Bahadur",
+    "D": "Guru Gobind *Shape and Structure**: - The cross is a geometric shape formed by two intersecting lines. - The lines intersect at their midpoints, creating four equal angles."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 15,
+   "section": "General",
+   "question": "In what session did Congress declared complete Independence (Poorna Swaraj) as its goal?",
+   "options": {
+    "A": "Lahore session held in 1929",
+    "B": "Madras session held in 1927",
+    "C": "Ahmadabad session held in 1921",
+    "D": "Gaya session held in 1922 *Line Characteristics**: - The line is continuous and unbroken. - It has a smooth, flowing curve. - The thickness of the line is consistent throughout."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 16,
+   "section": "General",
+   "question": "The probability that an event A happens in one trial of an experiment is 0.4. Three independent trials of the experiment are formed. The probability that event A happens at least once is",
+   "options": {
+    "A": "0.936",
+    "B": "0.784",
+    "C": "0.904",
+    "D": "none of these"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 17,
+   "section": "General",
+   "question": "A dice is tossed 5 times. Getting an odd number is considered a success. Then, the variance of distribution of success, is",
+   "options": {
+    "A": "8/3",
+    "B": "3/8",
+    "C": "4/5",
+    "D": "5/4 C. 4/5 D. 5/4"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 18,
+   "section": "General",
+   "question": "∫e³ x (x⁴ + 1)^-1 dx is equal to",
+   "options": {
+    "A": "(x⁴ + 1) + C",
+    "B": "1/4 (x⁴ + 1) + C",
+    "C": "-(x⁴ + 1) + C",
+    "D": "none of these Paper Code : B-06 / Set-C *Mathematical Expression**: - The numerator of the fraction is \\(4x^3\\). - The denominator of the fraction is \\(\\log x^4 + 1\\). - The logarithm function \\(\\log\\) is typically understood to be the natural logarithm (base \\(e\\)) unless otherwise specified."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 19,
+   "section": "General",
+   "question": "If ∫₀ᵃ 4/1/4 + 4x² dx = π/8. then a equals",
+   "options": {
+    "A": "π/2",
+    "B": "π/4",
+    "C": "1",
+    "D": "1/2 *Integral Sign**: The integral sign \\(\\int\\) is clearly visible, indicating that this is an indefinite integral."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 20,
+   "section": "General",
+   "question": "Let f(θ) = θ(θ+ 3θ). Then, f(θ) is",
+   "options": {
+    "A": "≥0 only when θ≥0",
+    "B": "≤0 for all real θ",
+    "C": "≥0 for all real θ",
+    "D": "≥0 only when θ≤0 C. ≥0 for all real θ"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 21,
+   "section": "General",
+   "question": "Who was the British Prime Minister who convened the First Round Table Conference in London",
+   "options": {
+    "A": "Churchill",
+    "B": "Ramsay McDonald",
+    "C": "Chamberlain",
+    "D": "Disraeli"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 22,
+   "section": "General",
+   "question": "Satyagraha Sabha was formed by Gandhi at",
+   "options": {
+    "A": "Bombay",
+    "B": "Calcutta",
+    "C": "Gujarat",
+    "D": "Poona"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 23,
+   "section": "General",
+   "question": "Dandi March Started from from ........ in 1930.",
+   "options": {
+    "A": "Surat",
+    "B": "Sabarmati Ashram",
+    "C": "Delhi Durbar Hall",
+    "D": "Vedaranyan"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 24,
+   "section": "General",
+   "question": "The Bardoli Satyagraha was led by",
+   "options": {
+    "A": "Rajendra Prasad",
+    "B": "Mahatma Gandhi",
+    "C": "Vallabhbhai Patel",
+    "D": "Morarji Desai *Shape and Structure**: - The primary feature of the image is the \"X\" shape. - The two lines intersect at an angle, forming a cross. - The lines are not perfectly straight, indicating a hand-drawn nature."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 25,
+   "section": "General",
+   "question": "Frequency of a wave whose time period is 0.05s is",
+   "options": {
+    "A": "20 Hz",
+    "B": "30 Hz",
+    "C": "40 HZ",
+    "D": "50 Hz"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 26,
+   "section": "General",
+   "question": "The slope of a velocity-Time graph gives",
+   "options": {
+    "A": "Force",
+    "B": "Displacement",
+    "C": "Acceleration",
+    "D": "Momentum"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 27,
+   "section": "General",
+   "question": "The angular velocity of a cycle wheel is 10 rad/s. If the diameter of the wheel is 80cm, then the speed of the cycle in m/s is",
+   "options": {
+    "A": "4 m/s",
+    "B": "8 m/s",
+    "C": "12 m/s",
+    "D": "0 m/s"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 28,
+   "section": "General",
+   "question": "Even if the force on the rocket remains the same, its acceleration",
+   "options": {
+    "A": "increases",
+    "B": "decreases",
+    "C": "remains the same",
+    "D": "first increases then decreases"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 29,
+   "section": "General",
+   "question": "The reddish appearance of the sun at sunrise and sunset is due to",
+   "options": {
+    "A": "Scattering",
+    "B": "Dispersion",
+    "C": "Total internal reflection",
+    "D": "Red Shift *Lines**: The primary elements in the image are two curved lines. - **Color**: Dark blue or black. - **Orientation**: Diagonal, from bottom left to top right. - **Curvature**: Gentle, smooth curves. - **Parallelism**: The lines are roughly parallel, maintaining a consistent distance apart."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 30,
+   "section": "General",
+   "question": "Rabindranath Tagore surrendered his knighthood in protest against",
+   "options": {
+    "A": "Martial law in the Punjab",
+    "B": "Jallianwala Bagh tragedy",
+    "C": "Rawlatt Acts",
+    "D": "All the above"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 31,
+   "section": "General",
+   "question": "The Servants of India Society was founded in 1905 by",
+   "options": {
+    "A": "BG Tilak",
+    "B": "Lala Lajpat Rai",
+    "C": "Gopal Krishna Gokhale",
+    "D": "Aurobindo Ghosh *Drawing Style**: - The \"X\" is drawn with a freehand style, suggesting it was created without the aid of a ruler or other straight-edge tools. - The lines are slightly curved and uneven, which is typical of hand-drawn illustrations."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 32,
+   "section": "General",
+   "question": "Who composed the song \"Sare Jahan Se Achha Hindostan Hamara\"?",
+   "options": {
+    "A": "Mohammed Iqbal",
+    "B": "Josh Malihabadi",
+    "C": "Bhagat Singh",
+    "D": "Chandra Shekhar Azad [ 5 ] Paper Code : B-06 / Set-C Entrance Examination - 2020 9"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 33,
+   "section": "General",
+   "question": "The Communist Party of India was founded in 1921 by",
+   "options": {
+    "A": "Hiren Mukherjee",
+    "B": "SM Joshi",
+    "C": "RC Dutt",
+    "D": "MN Roy *Lines and Shape**: - The image contains two intersecting lines forming an \"X\". - The lines are curved and vary in thickness. - The intersection point is not perfectly centered."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 34,
+   "section": "General",
+   "question": "The slogan of 'Bande Matram' was first adopted during the ............ Movements?",
+   "options": {
+    "A": "Swadeshi",
+    "B": "Non-cooperation",
+    "C": "Civil Disobedience",
+    "D": "Quit India *Character Identification**: The symbol resembles a cursive \"K\" or a similar character."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 35,
+   "section": "General",
+   "question": "The potential energy function for a particle executing linear SHM is given by - V(x) = kx²/2. A particle of total energy E turns back when it reaches x = ±A. If V and K indicate the P.E. and K.E., respectively of the particle at x = +A, then which of the following is correct?",
+   "options": {
+    "A": "V = 0, K = E",
+    "B": "V = E, K = 0",
+    "C": "V < E, K = 0",
+    "D": "V = 0, K < E."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 36,
+   "section": "General",
+   "question": "For which of the following objects does the centre of mass lie outside the body?",
+   "options": {
+    "A": "A pencil",
+    "B": "A shotput .",
+    "C": "A dice",
+    "D": "A bangle"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 37,
+   "section": "General",
+   "question": "Along a streamline",
+   "options": {
+    "A": "the velocity of a fluid particle remains constant.",
+    "B": "the velocity of all fluid particles at a given instant is constant.",
+    "C": "the velocity of all fluid particles crossing a given position is constant.",
+    "D": "the speed of a fluid particle remains constant. *Shape and Structure**: - The symbol is a cross, which is a common shape in various contexts, such as religious symbols, mathematical notation, or simple artistic designs. - The asymmetry of the cross suggests a casual or spontaneous drawing rather tha"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 38,
+   "section": "General",
+   "question": "The radius of a metal sphere at room temperature T is R, and the coefficient of linear expansion of the metal is α. The sphere is heated a little by a temperature ΔT so that its new temperature is T + ΔT. The increase in the volume of the sphere is approximately",
+   "options": {
+    "A": "2πR αΔT",
+    "B": "πR² αΔT",
+    "C": "4πR³ αΔT / 3",
+    "D": "4πR³ αΔT Paper Code : B-06 / Set-C 6 2 Entrance Examination - 2020"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 39,
+   "section": "General",
+   "question": "Consider two containers A and B containing identical gases at the same pressure, volume and temperature. The gas in container A is compressed to half of its original volume isothermally while the gas in container B is compressed to half of its original value adiabatically. The ratio of final pressure of gas in B to that of gas in A is",
+   "options": {
+    "A": "2^γ-1",
+    "B": "1/2^γ-1",
+    "C": "1/(1-γ)²",
+    "D": "1/(1-γ)² *Line Characteristics**: - The line is continuous and smooth, indicating it was drawn in a single motion. - The curve at the beginning and the diagonal extension suggest a deliberate design, possibly to mimic a specific shape or symbol."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 40,
+   "section": "General",
+   "question": "Boyle's law is applicable for an",
+   "options": {
+    "A": "adiabatic process.",
+    "B": "isothermal process.",
+    "C": "isobaric process.",
+    "D": "isochoric process. *T₁ (T subscript 1)**: This represents a variable, likely a physical quantity, on the left-hand side of the equation."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 41,
+   "section": "General",
+   "question": "The displacement of a particle is represented by the equation y = ³ ωt. The motion is",
+   "options": {
+    "A": "non-periodic.",
+    "B": "periodic but not simple harmonic.",
+    "C": "simple harmonic with period 2π/ω",
+    "D": "simple harmonic with period π/ω"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 42,
+   "section": "General",
+   "question": "Sound waves of wavelength X travelling in a medium with a speed of v m/s enter into another medium where its speed is 2v m/s. Wavelength of sound waves in the second medium is",
+   "options": {
+    "A": "λ",
+    "B": "2λ",
+    "C": "2λ",
+    "D": "4λ *Line Characteristics**: - **Shape**: The line forms a wave-like or shallow \"U\" shape. - **Continuity**: The line is continuous without any breaks. - **Thickness**: The line has a consistent thickness, indicating it was drawn in one motion."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 43,
+   "section": "General",
+   "question": "If the flux of the electric field over a closed surface vanishes, then",
+   "options": {
+    "A": "the electric field inside the surface and on it is always Zero.",
+    "B": "the electric field inside the surface is necessarily uniform.",
+    "C": "the number of ?ux lines entering the surface must be equal to the number of flux lines leaving it.",
+    "D": "the number of flux lines entering the surface is not equal to the number of flux lines leaving it. *2v**: On the left side of the equation, \"2v\" is written. This likely represents twice the velocity (v)."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 44,
+   "section": "General",
+   "question": "A positively charged particle is released from rest in a uniform electric field. The elec potential energy of the charge",
+   "options": {
+    "A": "remains a constant because the electric field is uniform.",
+    "B": "increases because the charge moves along the electric field.",
+    "C": "decreases because the charge moves opposite to the electric field",
+    "D": "decreases because the charge moves along the electric field."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 45,
+   "section": "General",
+   "question": "A parallel plate capacitor is made of two dielectric blocks in series. One of the blocks thickness d₁ and dielectric constant k₁ and the other has thickness d₂ and dielectric constant This arrangement can be thought as a dielectric slab of thickness d (= d₁ + d₂) and effect dielectric constant k. Then k is",
+   "options": {
+    "A": "k₁ k₂ (d₁ + d₂) / (k₁ d₂ + k₂ d₂)",
+    "B": "(k₁ d₁ + k₂ d₂) / (d₁ + d₂)",
+    "C": "2k₁ k₂ / (k₁ + k₂)",
+    "D": "(k₁ d₁ + k₂ d₂) / (k₁ + k₂)"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 46,
+   "section": "General",
+   "question": "An electron is projected with uniform velocity along the axis of a current carrying long solenoid. Which of the following is true?",
+   "options": {
+    "A": "The electron will be accelerated along the axis.",
+    "B": "The electron path will be circular about the axis.",
+    "C": "The electron will experience a force at 45^○ to the axis and hence execute a helical path.",
+    "D": "The electron will continue to move with uniform velocity along the axis of the solenoid. *Horizontal Lines**: There are three horizontal lines that span across the image. These lines are roughly parallel to each other and appear to be drawn with a pen or pencil."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 47,
+   "section": "General",
+   "question": "A square of side L meters lies in the x-y plane in a region, where the magnetic field is given by B = B₀ (2 i + 3 j + 4 k) Tesla, where B₀ is a constant. The magnitude of flux passing through the square is",
+   "options": {
+    "A": "2 B₀ L² Wb.",
+    "B": "3 B₀ L² Wb.",
+    "C": "4 B₀ L² Wb.",
+    "D": "(√(29)) B₀ L² Wb. Paper Code : B-06 / Set-C [ 8 ] Entrance Examination - 2020 Signature of Invigilator <no_text> *Line Orientation**: The line is diagonal, slanting upwards from left to right."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 48,
+   "section": "General",
+   "question": "An inductor of reactance 1 Ω and a resistor of 2 Ω are connected in series to the terminals of a 6 V (rms) a.c. source. The power dissipated in the circuit is",
+   "options": {
+    "A": "8 W.",
+    "B": "12 W.",
+    "C": "14.4 W",
+    "D": "18 W."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 49,
+   "section": "General",
+   "question": "Electrolytic refining is used to purify which of the following metals?",
+   "options": {
+    "A": "Cu and Zn",
+    "B": "Ge and Si",
+    "C": "Zr and Ti",
+    "D": "Zn and Hg"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 50,
+   "section": "General",
+   "question": "α-D-Glucose and β-D-Glucose are related as :",
+   "options": {
+    "A": "Anomers",
+    "B": "Epimers",
+    "C": "Enantiomers",
+    "D": "Structural isomers *Main Fraction**: - **Numerator**: The numerator of the main fraction is \\( \\sqrt{p} \\), which represents the square root of \\( p \\). - **Denominator**: The denominator of the main fraction is \\( \\sqrt{x} \\), which represents the square root of \\( x \\)."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 51,
+   "section": "General",
+   "question": "Most acidic species from the following is",
+   "options": {
+    "A": "H₂O",
+    "B": "C₂H₂",
+    "C": "CH₄",
+    "D": "C₂H₆ *Line Characteristics**: - **Start Point**: The line begins at the bottom left corner of the image. - **Trajectory**: It curves upward and to the right, creating a gentle arc. - **Bend**: After the initial curve, the line bends slightly downward. - **End Point**: The line extends horizontally t"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 52,
+   "section": "General",
+   "question": "The magnetic nature of elements depends on the presence of unpaired electrons. identify the configuration of transition element, which shows highest magnetic moment.",
+   "options": {
+    "A": "3d⁷",
+    "B": "3d⁵",
+    "C": "3d⁹",
+    "D": "3d⁶"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 53,
+   "section": "General",
+   "question": "Nonplanar species among the following is:",
+   "options": {
+    "A": "XeF₄",
+    "B": "XeF₆",
+    "C": "BF₃",
+    "D": "AlCl₃"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 54,
+   "section": "General",
+   "question": "Among the following species the diamagnetic molecule is",
+   "options": {
+    "A": "C₂",
+    "B": "O₂",
+    "C": "B₂",
+    "D": "NO *Lines and Curves**: - **First Line**: This line starts from the left side, curves upward, and then curves downward to the right. - **Second Line**: This line starts from the bottom left, moves upward and to the right, intersects the first line, and continues to the right side."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 55,
+   "section": "General",
+   "question": "Hinsburg reagent is",
+   "options": {
+    "A": "AlCl₃",
+    "B": "Benzenesulfonylchloride",
+    "C": "Anhydrous AlCl₃",
+    "D": "Anhdrous ZnCl₂"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 56,
+   "section": "General",
+   "question": "Among F^-, O²-, Na^+ and Mg²+ ions, those having the highest and lowest ionic radii respective 66 are",
+   "options": {
+    "A": "F^- and O²-",
+    "B": "O²- and Mg²+",
+    "C": "F^- and Mg²+",
+    "D": "Na^+ and Mg²+"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 57,
+   "section": "General",
+   "question": "The number of radial nodes for 3p orbital is",
+   "options": {
+    "A": "3",
+    "B": "4",
+    "C": "2",
+    "D": "1"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 58,
+   "section": "General",
+   "question": "Orbital angular momentum depends upon",
+   "options": {
+    "A": "I",
+    "B": "l and m",
+    "C": "m and n",
+    "D": "l and n *A. I** - **C. m and n** There is a diagonal line crossing out the option \"C. m and n,\" indicating that this option has been marked as incorrect or not chosen. ### Analysis and Description"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 59,
+   "section": "General",
+   "question": "In which of the following compounds, an element exhibits two different oxidation states.",
+   "options": {
+    "A": "NH₂OH",
+    "B": "NH₄NO₃",
+    "C": "N₂H₄",
+    "D": "N₂O₅ *Curved Line**: - The main feature of the image is a curved line. - It starts from the bottom left and arcs upwards towards the top right. - The curve is smooth, suggesting a gentle, flowing motion."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 60,
+   "section": "General",
+   "question": "Which of the following oxides is acidic in nature?",
+   "options": {
+    "A": "Al₂O₃",
+    "B": "BaO",
+    "C": "CO₂",
+    "D": "Na₂O"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 61,
+   "section": "General",
+   "question": "The most commonly used reducing agent is",
+   "options": {
+    "A": "AlCl₃",
+    "B": "SnCl₄",
+    "C": "SnCl₂",
+    "D": "PbCl₄"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 62,
+   "section": "General",
+   "question": "Metal carbonates decompose on heating to give metal oxide and carbon dioxide. Which of the metal carbonates is most stable thermally?",
+   "options": {
+    "A": "BeCO₃",
+    "B": "BaCO₃",
+    "C": "CaCO₃",
+    "D": "MgCO₃ Paper Code : B-06 / Set-C Entrance Examination - 2020 *First Symbol (Left Side)**: - **Shape**: The symbol is a circular shape with a line extending from the bottom right. - **Similarity**: It resembles a lowercase \"q\" or a loop with a tail. - **Stroke**: The line appears to be drawn with a si"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 63,
+   "section": "General",
+   "question": "Which of the following oxidation state is common for all lanthanoids?",
+   "options": {
+    "A": "+2",
+    "B": "+3",
+    "C": "+4",
+    "D": "+5 *Lines**: - **First Line**: Curves upward from left to right. - **Second Line**: Curves upward from bottom left to top right, intersecting the first line."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 64,
+   "section": "General",
+   "question": "Indicate the complex ion which shows geometrical isomerism.",
+   "options": {
+    "A": "[Zn(NH₃)₂(Cl)₂]",
+    "B": "[Pt(NH₃)₂(Cl)₂]",
+    "C": "[Mn(NH₃)₂(Cl)₂]",
+    "D": "[Ni(NH₃)₄]^+2"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 65,
+   "section": "General",
+   "question": "Which of the following is a network solid?",
+   "options": {
+    "A": "CO₂",
+    "B": "SiO₂",
+    "C": "Ice",
+    "D": "CH₄ *Feather**: - **Central Shaft**: The main line that runs through the center of the feather. - **Barbs**: The lines branching off from the central shaft, representing the individual strands of the feather."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 66,
+   "section": "General",
+   "question": "Graphite is a good conductor of electricity due to the presence of",
+   "options": {
+    "A": "lone pair of electrons",
+    "B": "cations",
+    "C": "anions",
+    "D": "delocalized π electrons *Line Characteristics**: - **Thickness**: The line is of uniform thickness, indicating it was likely drawn with a pen or marker. - **Color**: The line is dark, possibly black or dark blue. - **Shape**: The line forms a gentle, continuous curve, resembling a wave or a stylized"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 67,
+   "section": "General",
+   "question": "If A = {x : x = 4n, n ∈Z} B = {x : x = 6n, n ∈Z}, then A ∩B =",
+   "options": {
+    "A": "{x : x = 2n, n ∈Z}",
+    "B": "{x : x = 10n, n ∈Z}",
+    "C": "{x : x = 12n, n ∈Z}",
+    "D": "{x : x = 24n, n ∈Z} Entrance Examination . *Answer:** The image is of a handwritten signature. **Chain of Thought (CoT):**"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 68,
+   "section": "General",
+   "question": "If A and B are two sets, then (A - B) ∪(B -",
+   "options": {
+    "A": "∪(A ∩B) is equal to A. A ∪B",
+    "B": "A ∩B",
+    "C": "A",
+    "D": "B *Lines and Shapes**: The image primarily consists of lines. These lines are thin and appear to be drawn with a pen or pencil. The lines intersect and extend in various directions, creating an abstract pattern."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 69,
+   "section": "General",
+   "question": "If A = {1, 2, 3}, B = {x, y}, then the number of functions can be defined from A into B is",
+   "options": {
+    "A": "12",
+    "B": "08",
+    "C": "06",
+    "D": "03"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 70,
+   "section": "General",
+   "question": "A-triangle with vertices (4, 0), (-1, -1), (3, 5) is",
+   "options": {
+    "A": "isosceles and right angled",
+    "B": "isosceles but not right angled",
+    "C": "right angled but not isosceles",
+    "D": "neither right angled nor isosceles *Fraction with a Crossed-Out Number**: The numerator of this fraction is crossed out, making it unclear what the original number was. The denominator is 11."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 71,
+   "section": "General",
+   "question": "The equation of a line which is equidistant from the lines x = -4 and x = 8 is",
+   "options": {
+    "A": "x = 2",
+    "B": "x = 6",
+    "C": "y = 2",
+    "D": "y = 2 *Textual Elements**: - At the top left, there is a number \"26\". - Below that, there is an equation: \\( = \\sqrt{4.2} \\). - Further down, the text reads: \" = -4 and x = 8 is\". - Below this, there are two more equations: - \\( x = 6 \\) - \\( y = 2 \\)"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 72,
+   "section": "General",
+   "question": "The position vectors of the points A, B, C are 2î + ĵ - k̂, 3î - 2ĵ + k̂, and î + 4ĵ - 3k̂ respectively. These points",
+   "options": {
+    "A": "form an isosceles triangle",
+    "B": "form a right triangle",
+    "C": "are collinear",
+    "D": "form a scalene triangle *Lines**: - **Straight Lines**: There are a few straight lines that run diagonally across the image. - **Curved Lines**: There are also curved lines that intersect with the straight lines, adding complexity to the pattern."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 73,
+   "section": "General",
+   "question": "If a⃗ and b⃗ are unit vectors such that a⃗ ·b⃗ = θ, then the value of |a⃗ + b⃗| is",
+   "options": {
+    "A": "2 θ/2",
+    "B": "2 θ",
+    "C": "2 θ/2",
+    "D": "2 θ *Variable \\( x \\)**: This is the primary variable in the equation."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 74,
+   "section": "General",
+   "question": "If a⃗ = 2î - 3ĵ - k̂ and b⃗ = î + 4ĵ - 2k̂ then a⃗ ×b⃗ is",
+   "options": {
+    "A": "10î + 2ĵ + 11k̂",
+    "B": "10î - 3ĵ - 11k̂",
+    "C": "10î - 3ĵ + 11k̂",
+    "D": "10î + 3ĵ + 11k̂ { \\mathrm { ~ c ~ } \\mathrm { ~ J ~ u ~ } } C. 10î - 3ĵ + 11k̂ If θ+ θ= 2, then the value of ¹⁰ θ+ ¹⁰ θ, is A. 2 B. 2⁴ C. 2⁸ D. None of these"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 75,
+   "section": "General",
+   "question": "(π/8 + i π/8)⁸/(π/8 - i π/8)⁸ =",
+   "options": {
+    "A": "-1",
+    "B": "0",
+    "C": "1",
+    "D": "2i *Starting Equation**: \\[ \\sin^2 \\theta + 1 = 2 \\]"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 76,
+   "section": "General",
+   "question": "If E and B represent electric and magnetic field vectors of the electromagnetic wave, the direction of propagation of electromagnetic wave is along",
+   "options": {
+    "A": "E.",
+    "B": "B.",
+    "C": "B ×E.",
+    "D": "E ×B. light is incident from air to a glass slab at normal incidence. After *Printed Text**: - The visible portion of the printed text reads: \"etic wave, the direction\". - The text is likely part of a larger sentence or paragraph, possibly related to a scientific or technical topic, given the mentio"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 77,
+   "section": "General",
+   "question": "A short pulse of white light is incident from air to a glass slab at normal incidence. After travelling through the slab, the first colour to emerge is",
+   "options": {
+    "A": "blue.",
+    "B": "red",
+    "C": "green.",
+    "D": "violet. A. blue. C. green."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 78,
+   "section": "General",
+   "question": "The simple Bohr model cannot be directly applied to calculate the energy levels of an atom with many electrons. This is because",
+   "options": {
+    "A": "of the electrons not being subject to a central force.",
+    "B": "of the electrons colliding with each other",
+    "C": "of screening effects",
+    "D": "the force between the nucleus and an electron will no longer be given by Coulomb's law. Entrance Examination - 2020 *Shape and Line**: - The primary element in the image is a single, continuous line. - The line forms a closed loop, creating an irregular, oval-like shape. - The line thickness varies "
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 79,
+   "section": "General",
+   "question": "Which of the following is a network solid?",
+   "options": {
+    "A": "SO₂ solid",
+    "B": "I₂",
+    "C": "Diamond",
+    "D": "Ice *Line Characteristics**: - The line is continuous and unbroken. - It has a consistent thickness, suggesting it was drawn with a pen or marker. - The line is smooth, without any jagged edges or interruptions."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 80,
+   "section": "General",
+   "question": "The lattice site in a pure crystal cannot be occupied by",
+   "options": {
+    "A": "molecule",
+    "B": "Ion",
+    "C": "Atom",
+    "D": "electron"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 81,
+   "section": "General",
+   "question": "Most basic species among the following is:",
+   "options": {
+    "A": "NH₃",
+    "B": "CH₃NH₂",
+    "C": "C₆H₅NH₂",
+    "D": "H₂O *Line Characteristics**: - **Direction**: Diagonal from top left to bottom right. - **Curvature**: Slightly curved. - **Thickness**: Consistent and relatively thick. - **Color**: Black. - **Medium**: Likely a pen or similar writing instrument."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 82,
+   "section": "General",
+   "question": "Considering the formation, breaking and strength of hydrogen bond, predict which of the following mixtures will show a positive deviation from Raoult's law?",
+   "options": {
+    "A": "Methanol and acetone.",
+    "B": "Chloroform and acetone.",
+    "C": "Nitric acid and water.",
+    "D": "Phenol and aniline. A Paper Code : B-06 / Set-C [ 14 ] *Lines**: The image contains two lines that intersect. - **Intersection**: The lines cross each other, forming an \"X\" shape. - **Thickness**: Both lines are of uniform thickness. - **Color**: The lines are dark, likely black or dark blue."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 83,
+   "section": "General",
+   "question": "Veteran Journalist and TV anchor Karan Thapar is the author of which of the following boo",
+   "options": {
+    "A": "Happyness",
+    "B": "Rebel Sultan",
+    "C": "Devil's Advocate",
+    "D": "Dandin"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 84,
+   "section": "General",
+   "question": "With which of the following sports is Saina Nehwal associated?",
+   "options": {
+    "A": "Cricket",
+    "B": "Badminton",
+    "C": "Lawn Tennis",
+    "D": "Swimming *Top Symbol:** - **Shape:** The top symbol consists of a single, continuous line that starts with a small loop or curve on the left side. The line then extends to the right, forming a gentle curve. - **Mark:** There is a small dot or mark near the beginning of the line, which might be an ac"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 85,
+   "section": "General",
+   "question": "Scissor Cup is associated with which sports?",
+   "options": {
+    "A": "Cricket",
+    "B": "Football",
+    "C": "Table Tennis",
+    "D": "Kabaddi"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 86,
+   "section": "General",
+   "question": "When Alexander invaded India, Magadha was being ruled by the",
+   "options": {
+    "A": "Haryankas",
+    "B": "Sisunagas",
+    "C": "Nandas",
+    "D": "Mauryas *Lines**: - **Horizontal Line**: This line is slightly curved and extends from the left to the right side of the image. It is the longer of the two lines. - **Vertical Line**: This line intersects the horizontal line at a slight angle, tilting to the right. It is shorter than the horizontal "
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 87,
+   "section": "General",
+   "question": "If a point (α, β) lies on the circle x² + y² = 1, then the locus of the point (3α+ 2, β) is",
+   "options": {
+    "A": "a straight line",
+    "B": "an ellipse",
+    "C": "a parabola",
+    "D": "none of these *Line Characteristics**: - **Color**: The line is dark, likely black or deep blue. - **Thickness**: The line is of uniform thickness, suggesting it was drawn with a consistent pressure. - **Curvature**: The line has a gentle curve, starting from the lower left and moving towards the up"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 88,
+   "section": "General",
+   "question": "If A = bmatrix θ& θ -θ& θbmatrix, then A² = I, is true",
+   "options": {
+    "A": "θ= 0",
+    "B": "θ= π/4",
+    "C": "θ= π/2",
+    "D": "None of these"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 89,
+   "section": "General",
+   "question": "If A = bmatrix α& 0 & 0 0 & α& 0 0 & 0 & αbmatrix, then the value of |adj A| is",
+   "options": {
+    "A": "a²⁷",
+    "B": "a⁹",
+    "C": "a⁶",
+    "D": "a²"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  }
+ ]
+}

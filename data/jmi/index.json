@@ -38,5 +38,65 @@
   "badgeClass": "badge-new",
   "questionCount": 48,
   "maxMarks": 48.0
+ },
+ {
+  "id": "jmi-b62-2022-c",
+  "file": "jmi-b62-2022-c.json",
+  "title": "JMI Entrance 2022 (B62, Set C) — Practice Paper",
+  "timeMins": 90,
+  "badgeText": "B62 2022",
+  "badgeClass": "badge-new",
+  "questionCount": 84,
+  "maxMarks": 0.0
+ },
+ {
+  "id": "jmi-b39-2020-d",
+  "file": "jmi-b39-2020-d.json",
+  "title": "JMI Entrance 2020 (B39, Set D) — Practice Paper",
+  "timeMins": 90,
+  "badgeText": "B39 2020",
+  "badgeClass": "badge-new",
+  "questionCount": 22,
+  "maxMarks": 0.0
+ },
+ {
+  "id": "jmi-b06-2020-c",
+  "file": "jmi-b06-2020-c.json",
+  "title": "JMI Entrance 2020 (B06, Set C) — Practice Paper",
+  "timeMins": 90,
+  "badgeText": "B06 2020",
+  "badgeClass": "badge-new",
+  "questionCount": 89,
+  "maxMarks": 0.0
+ },
+ {
+  "id": "jmi-b54-2020-b",
+  "file": "jmi-b54-2020-b.json",
+  "title": "JMI Entrance 2020 (B54, Set B) — Practice Paper",
+  "timeMins": 90,
+  "badgeText": "B54 2020",
+  "badgeClass": "badge-new",
+  "questionCount": 93,
+  "maxMarks": 0.0
+ },
+ {
+  "id": "jmi-b53-2020-a",
+  "file": "jmi-b53-2020-a.json",
+  "title": "JMI Entrance 2020 (B-53, Set A) — Practice Paper",
+  "timeMins": 90,
+  "badgeText": "B-53 2020",
+  "badgeClass": "badge-new",
+  "questionCount": 67,
+  "maxMarks": 0.0
+ },
+ {
+  "id": "jmi-d01-2021-a",
+  "file": "jmi-d01-2021-a.json",
+  "title": "JMI Entrance 2021 (D01, Set A) — Practice Paper",
+  "timeMins": 90,
+  "badgeText": "D01 2021",
+  "badgeClass": "badge-new",
+  "questionCount": 88,
+  "maxMarks": 0.0
  }
 ]
