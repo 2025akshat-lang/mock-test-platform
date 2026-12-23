@@ -2,7 +2,7 @@
  "id": "jmi-b06-2020-b",
  "subCatId": "jmi",
  "title": "JMI Entrance 2020 (B06, Set B) — Practice Paper",
- "timeMins": 60,
+ "timeMins": 90,
  "badgeText": "B06 2020",
  "badgeClass": "badge-new",
  "instructions": [
@@ -719,6 +719,446 @@
     "2020"
    ],
    "explanation": "He renounced the title in May 1919 after the Jallianwala Bagh massacre."
+  },
+  {
+   "id": 33,
+   "section": "General",
+   "question": "Sound waves of wavelength $\\lambda$ travelling in a medium with speed $v$ m/s enter another medium where the speed is $2v$ m/s. The wavelength in the second medium is",
+   "options": {
+    "A": "$\\lambda$",
+    "B": "$2\\lambda$",
+    "C": "$\\lambda/2$",
+    "D": "$4\\lambda$"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Frequency does not change across a medium, so $\\lambda'=\\dfrac{2v}{f}=2\\lambda$."
+  },
+  {
+   "id": 34,
+   "section": "General",
+   "question": "If the flux of the electric field over a closed surface vanishes, then",
+   "options": {
+    "A": "the electric field inside the surface and on it is always zero.",
+    "B": "the electric field inside the surface is necessarily uniform.",
+    "C": "the number of flux lines entering the surface must be equal to the number of flux lines leaving it.",
+    "D": "the number of flux lines entering the surface is not equal to the number of flux lines leaving it."
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Zero net flux means as many field lines enter as leave, i.e. no net charge inside."
+  },
+  {
+   "id": 35,
+   "section": "General",
+   "question": "A positively charged particle is released from rest in a uniform electric field. The electric potential energy of the charge",
+   "options": {
+    "A": "remains constant because the electric field is uniform.",
+    "B": "increases because the charge moves along the electric field.",
+    "C": "decreases because the charge moves opposite to the electric field.",
+    "D": "decreases because the charge moves along the electric field."
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "The charge moves along $\\vec{E}$, the field does positive work, so potential energy decreases."
+  },
+  {
+   "id": 36,
+   "section": "General",
+   "question": "A parallel plate capacitor is made of two dielectric blocks in series, of thickness $d_1$, $d_2$ and dielectric constants $k_1$, $k_2$. The effective dielectric constant $k$ is",
+   "options": {
+    "A": "$\\dfrac{k_1k_2(d_1+d_2)}{k_1d_2+k_2d_1}$",
+    "B": "$\\dfrac{k_1d_1+k_2d_2}{d_1+d_2}$",
+    "C": "$\\dfrac{2k_1k_2}{k_1+k_2}$",
+    "D": "$\\dfrac{k_1d_1+k_2d_2}{k_1+k_2}$"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Series combination: $\\dfrac{d_1+d_2}{k}=\\dfrac{d_1}{k_1}+\\dfrac{d_2}{k_2}$, which gives option A."
+  },
+  {
+   "id": 37,
+   "section": "General",
+   "question": "Kirchhoff's junction rule is a reflection of",
+   "options": {
+    "A": "conservation of current density vector.",
+    "B": "conservation of charge.",
+    "C": "the fact that the momentum with which a charged particle approaches a junction is unchanged as it leaves the junction.",
+    "D": "conservation of energy."
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Charge cannot accumulate at a junction, so the total current entering equals the current leaving."
+  },
+  {
+   "id": 38,
+   "section": "General",
+   "question": "The Servants of India Society was founded in 1905 by",
+   "options": {
+    "A": "B.G. Tilak",
+    "B": "Lala Lajpat Rai",
+    "C": "Gopal Krishna Gokhale",
+    "D": "Aurobindo Ghosh"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Gokhale founded the Servants of India Society in 1905."
+  },
+  {
+   "id": 39,
+   "section": "General",
+   "question": "Who composed the song \"Sare Jahan Se Achha Hindustan Hamara\"?",
+   "options": {
+    "A": "Mohammed Iqbal",
+    "B": "Josh Malihabadi",
+    "C": "Bhagat Singh",
+    "D": "Chandra Shekhar Azad"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "It was written by Muhammad Iqbal in 1904."
+  },
+  {
+   "id": 40,
+   "section": "General",
+   "question": "The Communist Party of India was founded in 1921 by",
+   "options": {
+    "A": "Hiren Mukherjee",
+    "B": "S.M. Joshi",
+    "C": "R.C. Dutt",
+    "D": "M.N. Roy"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "The CPI was founded at Tashkent in 1920-21 with M.N. Roy as a leading figure."
+  },
+  {
+   "id": 41,
+   "section": "General",
+   "question": "The slogan of 'Bande Mataram' was first adopted during the ............ Movement?",
+   "options": {
+    "A": "Swadeshi",
+    "B": "Non-cooperation",
+    "C": "Civil Disobedience",
+    "D": "Quit India"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "'Bande Mataram' became the rallying cry of the Swadeshi movement (1905)."
+  },
+  {
+   "id": 42,
+   "section": "General",
+   "question": "Who is the author of the famous book 'War and Peace'?",
+   "options": {
+    "A": "Anton Chekhov",
+    "B": "Charles Dickens",
+    "C": "Leo Tolstoy",
+    "D": "John Milton"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "War and Peace was written by Leo Tolstoy."
+  },
+  {
+   "id": 43,
+   "section": "General",
+   "question": "............ is the branch of biology that deals with the study of the structure of organisms and their organs",
+   "options": {
+    "A": "Ecology",
+    "B": "Anatomy",
+    "C": "Cardiology",
+    "D": "Mycology"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Anatomy studies the structure of organisms and their parts."
+  },
+  {
+   "id": 44,
+   "section": "General",
+   "question": "Veteran journalist and TV anchor Karan Thapar is the author of which of the following books?",
+   "options": {
+    "A": "Happiness",
+    "B": "Rebel Sultan",
+    "C": "Devil's Advocate",
+    "D": "Dandin"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Karan Thapar wrote 'Devil's Advocate: Selected Writings'."
+  },
+  {
+   "id": 45,
+   "section": "General",
+   "question": "With which of the following sports is Saina Nehwal associated?",
+   "options": {
+    "A": "Cricket",
+    "B": "Badminton",
+    "C": "Lawn Tennis",
+    "D": "Swimming"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Saina Nehwal is an Indian badminton player."
+  },
+  {
+   "id": 46,
+   "section": "General",
+   "question": "When Alexander invaded India, Magadha was being ruled by the",
+   "options": {
+    "A": "Haryankas",
+    "B": "Sisunagas",
+    "C": "Nandas",
+    "D": "Mauryas"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "At the time of Alexander's invasion (326 BCE) Magadha was ruled by the Nandas."
+  },
+  {
+   "id": 47,
+   "section": "General",
+   "question": "Shah Jahan was kept in prison by Aurangzeb at",
+   "options": {
+    "A": "Ajmer",
+    "B": "Agra",
+    "C": "Delhi",
+    "D": "Daulatabad"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "He was imprisoned in Agra Fort, where he died in 1666."
+  },
+  {
+   "id": 48,
+   "section": "General",
+   "question": "Which was the language adopted by the Bhakti saints to preach their ideas to the masses?",
+   "options": {
+    "A": "Hindi",
+    "B": "Sanskrit",
+    "C": "Ardha-Magadhi",
+    "D": "Regional vernacular languages"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Bhakti saints used the regional vernaculars so that ordinary people could follow them."
+  },
+  {
+   "id": 49,
+   "section": "General",
+   "question": "Who is the author of the famous book 'Gita Govinda'?",
+   "options": {
+    "A": "Kalidasa",
+    "B": "Jayadev",
+    "C": "Mirabai",
+    "D": "Kautilya"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "The Gita Govinda was composed by Jayadeva."
+  },
+  {
+   "id": 50,
+   "section": "General",
+   "question": "In which of the following compounds does an element exhibit two different oxidation states?",
+   "options": {
+    "A": "$\\mathrm{NH_2OH}$",
+    "B": "$\\mathrm{NH_4NO_3}$",
+    "C": "$\\mathrm{N_2H_4}$",
+    "D": "$\\mathrm{N_2O_5}$"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "In $\\mathrm{NH_4NO_3}$ nitrogen is $-3$ in the ammonium ion and $+5$ in the nitrate ion."
+  },
+  {
+   "id": 51,
+   "section": "General",
+   "question": "Which of the following oxides is acidic in nature?",
+   "options": {
+    "A": "$\\mathrm{Al_2O_3}$",
+    "B": "$\\mathrm{BaO}$",
+    "C": "$\\mathrm{CO_2}$",
+    "D": "$\\mathrm{Na_2O}$"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "$\\mathrm{CO_2}$ is an acidic oxide; it forms carbonic acid with water."
+  },
+  {
+   "id": 52,
+   "section": "General",
+   "question": "The most commonly used reducing agent is",
+   "options": {
+    "A": "$\\mathrm{AlCl_3}$",
+    "B": "$\\mathrm{SnCl_4}$",
+    "C": "$\\mathrm{SnCl_2}$",
+    "D": "$\\mathrm{PbCl_4}$"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "$\\mathrm{SnCl_2}$ is a standard mild reducing agent, used for example in the Fehling's and mercury tests."
   }
  ]
 }
