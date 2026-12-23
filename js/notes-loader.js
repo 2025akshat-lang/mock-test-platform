@@ -398,10 +398,15 @@ const NotesEngine = {
     st.id = 'pz-map-style';
     st.textContent = `
       .pz-map-hold{position:relative;border:1px solid #e2e8f0;border-radius:12px;background:#fff;overflow:hidden}
-      .pz-pin{position:absolute;transform:translate(-50%,-50%);background:none;border:0;padding:0;cursor:pointer;display:flex;align-items:center;gap:4px;-webkit-tap-highlight-color:transparent;z-index:2}
-      .pz-pin-dot{width:13px;height:13px;border-radius:50%;background:#dc2626;border:2px solid #fff;box-shadow:0 1px 4px rgba(15,23,42,.35);flex-shrink:0}
-      .pz-pin.on .pz-pin-dot{background:#2563eb;transform:scale(1.2)}
-      .pz-pin-lbl{display:none;font-size:10px;font-weight:700;color:#0f172a;background:rgba(255,255,255,.9);padding:1px 5px;border-radius:4px;white-space:nowrap;border:1px solid #e2e8f0}
+      /* Anchor point: 0x0 box, isliye label khulne par dot hilta nahi */
+      .pz-pin{position:absolute;width:0;height:0;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent;z-index:2}
+      .pz-pin::before{content:"";position:absolute;left:-17px;top:-17px;width:34px;height:34px;border-radius:50%}
+      .pz-pin-dot{position:absolute;left:-7px;top:-7px;width:14px;height:14px;border-radius:50%;background:#dc2626;border:2px solid #fff;box-shadow:0 1px 4px rgba(15,23,42,.35)}
+      .pz-pin.on .pz-pin-dot{background:#2563eb;left:-8.5px;top:-8.5px;width:17px;height:17px}
+      .pz-pin-lbl{display:none;position:absolute;left:11px;top:-9px;font-size:10px;font-weight:700;color:#0f172a;background:rgba(255,255,255,.92);padding:1px 5px;border-radius:4px;white-space:nowrap;border:1px solid #e2e8f0}
+
+
+
       .pz-pin.on .pz-pin-lbl{display:inline}
       .pz-pin-card{background:#fff;border:1px solid #e2e8f0;border-left:4px solid #dc2626;border-radius:10px;padding:10px 12px;margin-top:8px}
     `;
