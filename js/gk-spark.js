@@ -13,10 +13,12 @@
   var CFG = {
     base: 'data/gk-spark/',
     retries: 12,
-    retryMs: 500
+    retryMs: 500,
+    rotateMs: 5000,   // har 5s me agla card (Day & Themes jaisa)
+    fadeMs: 350
   };
 
-  var state = { list: [], i: 0, card: null, sheet: null, observer: null };
+  var state = { list: [], i: 0, card: null, sheet: null, observer: null, timer: null };
 
   function $(s) { try { return document.querySelector(s); } catch (e) { return null; } }
 
@@ -58,8 +60,10 @@
   function injectStyle() {
     if ($('#gk-style')) return;
     var css =
-      '.gk-card{display:flex;align-items:center;gap:12px;margin:12px 16px;padding:12px 14px;background:#fff;border:1px solid #e5e9f2;border-radius:16px;cursor:pointer;-webkit-tap-highlight-color:transparent;box-sizing:border-box}' +
+      '.gk-card{display:flex;align-items:center;gap:12px;margin:12px 16px;padding:12px 14px;background:#fff;border:1px solid #e5e9f2;border-radius:16px;cursor:pointer;-webkit-tap-highlight-color:transparent;box-sizing:border-box;transition:opacity .35s ease}' +
       '.gk-card:active{transform:scale(.98)}' +
+      '.gk-card.gk-out{opacity:0}' +
+      '@media (prefers-reduced-motion:reduce){.gk-card{transition:none}}' +
       '.gk-ico{flex:0 0 44px;width:44px;height:44px}' +
       '.gk-ray{transform-origin:22px 22px;animation:gkPulse 2.2s ease-in-out infinite}' +
       '.gk-ray.r2{animation-delay:.4s}' +
@@ -118,6 +122,44 @@
     box.appendChild(el('div', 'gk-hook', e.hook || e.title));
     box.appendChild(el('div', 'gk-sub', 'Tap karke exam points padho'));
     c.appendChild(box);
+  }
+
+  /* ---------- auto-rotate (fade in place) ---------- */
+  function reducedMotion() {
+    try { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; }
+  }
+
+  // Rotate only jab card sach me user ke saamne ho.
+  function canRotate() {
+    if (state.list.length < 2) return false;        // ek hi entry: ghumane ki cheez nahi
+    if (state.sheet) return false;                  // sheet khuli hai: neeche ka card na badle
+    if (document.hidden) return false;               // tab background me hai
+    if (state.card && state.card.style.display === 'none') return false; // level 2/3 khula hai
+    return true;
+  }
+
+  function nextCard() {
+    state.i = (state.i + 1) % state.list.length;
+    renderCard();
+  }
+
+  function tick() {
+    if (!canRotate() || !state.card) return;
+    if (reducedMotion()) { nextCard(); return; }
+    var c = state.card;
+    c.classList.add('gk-out');
+    setTimeout(function () {
+      if (!state.card) return;
+      nextCard();
+      void state.card.offsetWidth;   // reflow, warna fade-in nahi chalega
+      state.card.classList.remove('gk-out');
+    }, CFG.fadeMs);
+  }
+
+  function startAuto() {
+    if (state.timer) { clearInterval(state.timer); state.timer = null; }
+    if (state.list.length < 2) return;
+    state.timer = setInterval(tick, CFG.rotateMs);
   }
 
   /* ---------- bottom sheet ---------- */
@@ -263,6 +305,7 @@
         if (!state.list.length) return;
         renderCard();
         mount(CFG.retries);
+        startAuto();
       }).catch(function () { /* silent: module just stays hidden */ });
     } catch (e) { /* never break the host page */ }
   }
