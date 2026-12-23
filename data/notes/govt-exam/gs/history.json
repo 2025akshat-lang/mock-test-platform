@@ -26,7 +26,64 @@
               "has_extra_info": true,
               "extra_info_btn_color": "#92400e",
               "extra_info_content": "Important features include planned cities, drainage systems, standardized weights and measures, craft production and long-distance trade. The script remains undeciphered."
-            },
+            ,
+              "map": {
+                "file": "data/maps/india.svg",
+                "vbw": 1000,
+                "vbh": 1000,
+                "caption": "Map: simplemaps.com — Indus Valley sites",
+                "pins": [
+                  {
+                    "x": 213.7,
+                    "y": 246.1,
+                    "label": "Harappa",
+                    "title": "Harappa",
+                    "detail": "Punjab (Pakistan) — sabse pehle khoji gayi IVC site."
+                  },
+                  {
+                    "x": 101.0,
+                    "y": 342.5,
+                    "label": "Mohenjo-daro",
+                    "title": "Mohenjo-daro",
+                    "detail": "Sindh — 'Mound of the Dead', bada snanagar aur anaj bhandar."
+                  },
+                  {
+                    "x": 150.4,
+                    "y": 443.3,
+                    "label": "Dholavira",
+                    "title": "Dholavira",
+                    "detail": "Kutch — paani ke teen talab aur stadium jaisa maidan."
+                  },
+                  {
+                    "x": 199.1,
+                    "y": 483.0,
+                    "label": "Lothal",
+                    "title": "Lothal",
+                    "detail": "Gujarat — dockyard, vyapar ka bandargah."
+                  },
+                  {
+                    "x": 244.1,
+                    "y": 280.0,
+                    "label": "Kalibangan",
+                    "title": "Kalibangan",
+                    "detail": "Rajasthan — 'kaale til', hal par jotne ke nishaan."
+                  },
+                  {
+                    "x": 291.4,
+                    "y": 285.2,
+                    "label": "Rakhigarhi",
+                    "title": "Rakhigarhi",
+                    "detail": "Haryana — IVC ki sabse badi site (India me)."
+                  },
+                  {
+                    "x": 301.4,
+                    "y": 236.1,
+                    "label": "Ropar",
+                    "title": "Ropar",
+                    "detail": "Punjab — Sutlej ke kinare, dog ke saath dafan."
+                  }
+                ]
+              }},
             {
               "id": "h102",
               "title": "Town Planning and Drainage",
@@ -74,7 +131,57 @@
               "has_extra_info": true,
               "extra_info_btn_color": "#ca8a04",
               "extra_info_content": "Important Mahajanapadas included Magadha, Kosala, Vatsa, Avanti, Vajji, Anga and Kuru. Magadha eventually became the dominant power in northern India."
-            }
+            ,
+              "map": {
+                "file": "data/maps/india.svg",
+                "vbw": 1000,
+                "vbh": 1000,
+                "caption": "Map: simplemaps.com — Mahajanapadas ke pramukh rajya",
+                "pins": [
+                  {
+                    "x": 513.8,
+                    "y": 409.7,
+                    "label": "Magadha (Rajgir)",
+                    "title": "Magadha",
+                    "detail": "Sabse shaktishali mahajanapada; aage Maurya samrajya ka base."
+                  },
+                  {
+                    "x": 436.9,
+                    "y": 358.0,
+                    "label": "Kosala (Ayodhya)",
+                    "title": "Kosala",
+                    "detail": "Ramayana ka desh; Shravasti bhi isi me."
+                  },
+                  {
+                    "x": 417.5,
+                    "y": 400.6,
+                    "label": "Vatsa (Kaushambi)",
+                    "title": "Vatsa",
+                    "detail": "Yamuna ke kinare; Udayana ka rajya."
+                  },
+                  {
+                    "x": 283.5,
+                    "y": 463.8,
+                    "label": "Avanti (Ujjain)",
+                    "title": "Avanti",
+                    "detail": "Malwa ka rajya; Chandragupta ne yahan kaam kiya."
+                  },
+                  {
+                    "x": 212.0,
+                    "y": 154.9,
+                    "label": "Gandhara (Taxila)",
+                    "title": "Gandhara",
+                    "detail": "Uttar-pashchim; Taxila vishwavidyalaya ke liye prasiddh."
+                  },
+                  {
+                    "x": 337.0,
+                    "y": 289.0,
+                    "label": "Kuru (Hastinapur)",
+                    "title": "Kuru",
+                    "detail": "Doab ka rajya; Mahabharata se juda."
+                  }
+                ]
+              }}
           ]
         },
         {
@@ -89,7 +196,57 @@
               "has_extra_info": true,
               "extra_info_btn_color": "#16a34a",
               "extra_info_content": "Key teachings include the Four Noble Truths and the Eightfold Path. Major Buddhist councils were held at different locations under various rulers."
-            },
+            ,
+              "map": {
+                "file": "data/maps/india.svg",
+                "vbw": 1000,
+                "vbh": 1000,
+                "caption": "Map: simplemaps.com — Buddha ke jeevan ke sthal",
+                "pins": [
+                  {
+                    "x": 462.7,
+                    "y": 338.1,
+                    "label": "Lumbini",
+                    "title": "Lumbini",
+                    "detail": "Janm sthal (Nepal)."
+                  },
+                  {
+                    "x": 503.5,
+                    "y": 419.3,
+                    "label": "Bodh Gaya",
+                    "title": "Bodh Gaya",
+                    "detail": "Bodhi vriksh ke neeche gyaan prapti."
+                  },
+                  {
+                    "x": 456.5,
+                    "y": 399.5,
+                    "label": "Sarnath",
+                    "title": "Sarnath",
+                    "detail": "Pehla updesh — Dharmachakra pravartan."
+                  },
+                  {
+                    "x": 477.2,
+                    "y": 359.7,
+                    "label": "Kushinagar",
+                    "title": "Kushinagar",
+                    "detail": "Mahaparinirvana."
+                  },
+                  {
+                    "x": 513.8,
+                    "y": 409.7,
+                    "label": "Rajgir",
+                    "title": "Rajgir",
+                    "detail": "Pehli Buddhist sangiti."
+                  },
+                  {
+                    "x": 433.3,
+                    "y": 337.2,
+                    "label": "Shravasti",
+                    "title": "Shravasti",
+                    "detail": "Sabse zyada varshavas; Jetavana vihar."
+                  }
+                ]
+              }},
             {
               "id": "h107",
               "title": "Mahavira and Jainism",
@@ -113,7 +270,43 @@
               "has_extra_info": true,
               "extra_info_btn_color": "#2563eb",
               "extra_info_content": "Chandragupta was associated with Chanakya. The Mauryan state developed an extensive administrative system and maintained diplomatic relations with Hellenistic kingdoms."
-            },
+            ,
+              "map": {
+                "file": "data/maps/india.svg",
+                "vbw": 1000,
+                "vbh": 1000,
+                "caption": "Map: simplemaps.com — Maurya samrajya ke kendr",
+                "pins": [
+                  {
+                    "x": 507.1,
+                    "y": 392.8,
+                    "label": "Pataliputra",
+                    "title": "Pataliputra",
+                    "detail": "Rajdhani — Ganga ke kinare."
+                  },
+                  {
+                    "x": 212.0,
+                    "y": 154.9,
+                    "label": "Taxila",
+                    "title": "Taxila",
+                    "detail": "Uttar-pashchim ka pradesh (province)."
+                  },
+                  {
+                    "x": 283.5,
+                    "y": 463.8,
+                    "label": "Ujjain",
+                    "title": "Ujjain",
+                    "detail": "Pashchim ka pradesh."
+                  },
+                  {
+                    "x": 523.8,
+                    "y": 551.1,
+                    "label": "Tosali (Dhauli)",
+                    "title": "Tosali",
+                    "detail": "Kalinga — Kalinga yuddh ke baad Ashoka ka pachtawa."
+                  }
+                ]
+              }},
             {
               "id": "h109",
               "title": "Ashoka",
@@ -137,7 +330,43 @@
               "has_extra_info": true,
               "extra_info_btn_color": "#7c3aed",
               "extra_info_content": "Important rulers include Chandragupta I, Samudragupta and Chandragupta II. The period is associated with works of Kalidasa and advances in mathematics and astronomy."
-            }
+            ,
+              "map": {
+                "file": "data/maps/india.svg",
+                "vbw": 1000,
+                "vbh": 1000,
+                "caption": "Map: simplemaps.com — Gupta kaal ke kendr",
+                "pins": [
+                  {
+                    "x": 507.1,
+                    "y": 392.8,
+                    "label": "Pataliputra",
+                    "title": "Pataliputra",
+                    "detail": "Gupta rajdhani."
+                  },
+                  {
+                    "x": 283.5,
+                    "y": 463.8,
+                    "label": "Ujjain",
+                    "title": "Ujjain",
+                    "detail": "Vigyan aur kala ka kendra; Kalidasa se juda."
+                  },
+                  {
+                    "x": 514.3,
+                    "y": 406.8,
+                    "label": "Nalanda",
+                    "title": "Nalanda",
+                    "detail": "Vishwavidyalaya — Kumaragupta ke daur me phala."
+                  },
+                  {
+                    "x": 428.5,
+                    "y": 397.7,
+                    "label": "Prayagraj",
+                    "title": "Prayagraj",
+                    "detail": "Samudragupta ka Ashwamedha aur Allahabad prashasti."
+                  }
+                ]
+              }}
           ]
         },
         {
@@ -152,7 +381,43 @@
               "has_extra_info": true,
               "extra_info_btn_color": "#92400e",
               "extra_info_content": "Sangam literature contains information about political life, trade, warfare, social groups and cultural practices in ancient Tamilakam."
-            }
+            ,
+              "map": {
+                "file": "data/maps/india.svg",
+                "vbw": 1000,
+                "vbh": 1000,
+                "caption": "Map: simplemaps.com — Dakshin Bharat ke rajya",
+                "pins": [
+                  {
+                    "x": 339.4,
+                    "y": 850.9,
+                    "label": "Madurai (Pandya)",
+                    "title": "Pandya",
+                    "detail": "Sangam sahitya ka kendra."
+                  },
+                  {
+                    "x": 363.8,
+                    "y": 825.8,
+                    "label": "Thanjavur (Chola)",
+                    "title": "Chola",
+                    "detail": "Brihadeshwara mandir; samudri shakti."
+                  },
+                  {
+                    "x": 377.1,
+                    "y": 766.2,
+                    "label": "Kanchipuram (Pallava)",
+                    "title": "Pallava",
+                    "detail": "Mahabalipuram ke mandir inhi ke daur ke."
+                  },
+                  {
+                    "x": 281.1,
+                    "y": 675.9,
+                    "label": "Badami (Chalukya)",
+                    "title": "Chalukya",
+                    "detail": "Vatapi — Badami ki gufaen."
+                  }
+                ]
+              }}
           ]
         }
       ]
@@ -181,7 +446,43 @@
               "has_extra_info": true,
               "extra_info_btn_color": "#dc2626",
               "extra_info_content": "Qutb-ud-din Aibak established the Mamluk line. Iltutmish consolidated the Sultanate, while Alauddin Khalji and Muhammad bin Tughlaq introduced significant administrative and economic measures."
-            },
+            ,
+              "map": {
+                "file": "data/maps/india.svg",
+                "vbw": 1000,
+                "vbh": 1000,
+                "caption": "Map: simplemaps.com — Delhi Sultanate ke kendr",
+                "pins": [
+                  {
+                    "x": 317.6,
+                    "y": 305.1,
+                    "label": "Delhi",
+                    "title": "Delhi",
+                    "detail": "Qutubuddin Aibak se Lodi tak — rajdhani."
+                  },
+                  {
+                    "x": 269.9,
+                    "y": 558.4,
+                    "label": "Daulatabad",
+                    "title": "Daulatabad",
+                    "detail": "Muhammad bin Tughlaq ne rajdhani yahan shift ki (devgiri)."
+                  },
+                  {
+                    "x": 337.0,
+                    "y": 346.9,
+                    "label": "Agra",
+                    "title": "Agra",
+                    "detail": "Sikandar Lodi ka kendra."
+                  },
+                  {
+                    "x": 340.8,
+                    "y": 374.9,
+                    "label": "Gwalior",
+                    "title": "Gwalior",
+                    "detail": "Khalji-Tughlaq ke daur ka mahatvapurn kila."
+                  }
+                ]
+              }},
             {
               "id": "h202",
               "title": "Alauddin Khalji",
@@ -214,7 +515,50 @@
               "has_extra_info": true,
               "extra_info_btn_color": "#16a34a",
               "extra_info_content": "Babur later defeated Rana Sanga at Khanwa in 1527. His memoir, Baburnama, is an important source for his reign."
-            },
+            ,
+              "map": {
+                "file": "data/maps/india.svg",
+                "vbw": 1000,
+                "vbh": 1000,
+                "caption": "Map: simplemaps.com — Mughal samrajya ke kendr",
+                "pins": [
+                  {
+                    "x": 337.0,
+                    "y": 346.9,
+                    "label": "Agra",
+                    "title": "Agra",
+                    "detail": "Babur ne 1526 me Ibrahim Lodi ko haraya; Taj Mahal."
+                  },
+                  {
+                    "x": 317.6,
+                    "y": 305.1,
+                    "label": "Delhi",
+                    "title": "Delhi",
+                    "detail": "Shahjahanabad — Mughalon ki rajdhani."
+                  },
+                  {
+                    "x": 328.4,
+                    "y": 349.5,
+                    "label": "Fatehpur Sikri",
+                    "title": "Fatehpur Sikri",
+                    "detail": "Akbar ki nayi rajdhani; Buland Darwaza."
+                  },
+                  {
+                    "x": 249.1,
+                    "y": 219.2,
+                    "label": "Lahore",
+                    "title": "Lahore",
+                    "detail": "Mughal daur ka bada kendra; Jahangir yahan rahe."
+                  },
+                  {
+                    "x": 125.6,
+                    "y": 132.1,
+                    "label": "Kabul",
+                    "title": "Kabul",
+                    "detail": "Babur ki shuruaati rajdhani."
+                  }
+                ]
+              }},
             {
               "id": "h205",
               "title": "Akbar",
@@ -286,7 +630,43 @@
               "has_extra_info": true,
               "extra_info_btn_color": "#ca8a04",
               "extra_info_content": "Hampi was the imperial capital. Krishnadevaraya was one of the most prominent rulers. The empire was defeated in the Battle of Talikota in 1565."
-            }
+            ,
+              "map": {
+                "file": "data/maps/india.svg",
+                "vbw": 1000,
+                "vbh": 1000,
+                "caption": "Map: simplemaps.com — Vijayanagara ke kendr",
+                "pins": [
+                  {
+                    "x": 299.7,
+                    "y": 692.9,
+                    "label": "Hampi",
+                    "title": "Hampi",
+                    "detail": "Rajdhani — Tungabhadra ke kinare."
+                  },
+                  {
+                    "x": 291.8,
+                    "y": 659.8,
+                    "label": "Talikota",
+                    "title": "Talikota",
+                    "detail": "1565 ka yuddh — Vijayanagara ka patan."
+                  },
+                  {
+                    "x": 319.8,
+                    "y": 729.4,
+                    "label": "Penukonda",
+                    "title": "Penukonda",
+                    "detail": "Patan ke baad nayi rajdhani."
+                  },
+                  {
+                    "x": 368.1,
+                    "y": 744.0,
+                    "label": "Chandragiri",
+                    "title": "Chandragiri",
+                    "detail": "Aakhri rajdhani; ab museum."
+                  }
+                ]
+              }}
           ]
         },
         {
@@ -301,7 +681,50 @@
               "has_extra_info": true,
               "extra_info_btn_color": "#d97706",
               "extra_info_content": "Shivaji was crowned at Raigad in 1674. His administration included the Ashtapradhan council and his military strategy made extensive use of forts and mobile warfare."
-            }
+            ,
+              "map": {
+                "file": "data/maps/india.svg",
+                "vbw": 1000,
+                "vbh": 1000,
+                "caption": "Map: simplemaps.com — Shivaji aur Maratha shakti",
+                "pins": [
+                  {
+                    "x": 237.6,
+                    "y": 599.9,
+                    "label": "Pune",
+                    "title": "Pune",
+                    "detail": "Shivaji ka kendra; Lal Mahal."
+                  },
+                  {
+                    "x": 227.6,
+                    "y": 608.4,
+                    "label": "Raigad",
+                    "title": "Raigad",
+                    "detail": "1674 me rajtilak — 'Chhatrapati'."
+                  },
+                  {
+                    "x": 241.0,
+                    "y": 624.5,
+                    "label": "Satara",
+                    "title": "Satara",
+                    "detail": "Maratha rajya ka kendra."
+                  },
+                  {
+                    "x": 246.7,
+                    "y": 653.1,
+                    "label": "Kolhapur",
+                    "title": "Kolhapur",
+                    "detail": "Shivaji ke vansh ka rajya."
+                  },
+                  {
+                    "x": 340.8,
+                    "y": 374.9,
+                    "label": "Gwalior",
+                    "title": "Gwalior",
+                    "detail": "Mahadji Shinde ke adheen; 1857 me bhi kendra."
+                  }
+                ]
+              }}
           ]
         }
       ]
@@ -330,7 +753,36 @@
               "has_extra_info": true,
               "extra_info_btn_color": "#92400e",
               "extra_info_content": "Robert Clive led the Company forces against Siraj ud-Daulah. The Company's victory strengthened its position in Bengal."
-            },
+            ,
+              "map": {
+                "file": "data/maps/india.svg",
+                "vbw": 1000,
+                "vbh": 1000,
+                "caption": "Map: simplemaps.com — Plassey 1757",
+                "pins": [
+                  {
+                    "x": 581.4,
+                    "y": 445.6,
+                    "label": "Plassey",
+                    "title": "Plassey",
+                    "detail": "23 June 1757 — Clive ne Siraj-ud-Daulah ko haraya."
+                  },
+                  {
+                    "x": 581.9,
+                    "y": 434.5,
+                    "label": "Murshidabad",
+                    "title": "Murshidabad",
+                    "detail": "Bengal ki rajdhani; Mir Jafar gaddi par."
+                  },
+                  {
+                    "x": 584.0,
+                    "y": 481.6,
+                    "label": "Kolkata",
+                    "title": "Kolkata",
+                    "detail": "Fort William; Company ka mukhya adda."
+                  }
+                ]
+              }},
             {
               "id": "h302",
               "title": "Battle of Buxar (1764)",
@@ -339,7 +791,43 @@
               "has_extra_info": true,
               "extra_info_btn_color": "#92400e",
               "extra_info_content": "The Company's victory was followed by the Treaty of Allahabad and contributed to the Company obtaining Diwani rights in Bengal, Bihar and Orissa."
-            }
+            ,
+              "map": {
+                "file": "data/maps/india.svg",
+                "vbw": 1000,
+                "vbh": 1000,
+                "caption": "Map: simplemaps.com — Buxar 1764",
+                "pins": [
+                  {
+                    "x": 479.4,
+                    "y": 394.2,
+                    "label": "Buxar",
+                    "title": "Buxar",
+                    "detail": "22 Oct 1764 — Mir Qasim, Shuja-ud-Daulah aur Shah Alam II ki haar."
+                  },
+                  {
+                    "x": 507.1,
+                    "y": 393.3,
+                    "label": "Patna",
+                    "title": "Patna",
+                    "detail": "Bihar ka kendra."
+                  },
+                  {
+                    "x": 407.0,
+                    "y": 356.5,
+                    "label": "Lucknow",
+                    "title": "Lucknow",
+                    "detail": "Awadh ke nabab — Buxar me shamil."
+                  },
+                  {
+                    "x": 317.6,
+                    "y": 305.1,
+                    "label": "Delhi",
+                    "title": "Delhi",
+                    "detail": "Shah Alam II — Mughal badshah."
+                  }
+                ]
+              }}
           ]
         },
         {
@@ -386,7 +874,22 @@
               "basic_overview": "The revolt spread across several regions, with different leaders and centres playing important roles.",
               "has_extra_info": true,
               "extra_info_btn_color": "#dc2626",
-              "extra_info_content": "Delhi was associated with Bahadur Shah Zafar, Kanpur with Nana Saheb, Lucknow with Begum Hazrat Mahal, Jhansi with Rani Lakshmibai and Bihar with Kunwar Singh."
+              "extra_info_content": "Delhi was associated with Bahadur Shah Zafar, Kanpur with Nana Saheb, Lucknow with Begum Hazrat Mahal, Jhansi with Rani Lakshmibai and Bihar with Kunwar Singh.",
+              "map": {
+                "file": "data/maps/india.svg",
+                "vbw": 1000,
+                "vbh": 1000,
+                "caption": "Map: simplemaps.com — nishaan tap karke padho",
+                "pins": [
+                { "x": 317.6, "y": 305.1, "label": "Delhi", "title": "Delhi", "detail": "11 May 1857 — Bahadur Shah Zafar ko badshah ghoshit kiya gaya." },
+                { "x": 329.6, "y": 294.3, "label": "Meerut", "title": "Meerut", "detail": "10 May 1857 — vidroh yahin se shuru hua, phir Delhi ki taraf badha." },
+                { "x": 392.7, "y": 368.2, "label": "Kanpur", "title": "Kanpur", "detail": "Nana Saheb aur Tantia Tope ka markaz." },
+                { "x": 407.0, "y": 356.5, "label": "Lucknow", "title": "Lucknow", "detail": "Begum Hazrat Mahal; residency ka lamba siege." },
+                { "x": 350.1, "y": 397.4, "label": "Jhansi", "title": "Jhansi", "detail": "Rani Lakshmibai ka markaz." },
+                { "x": 489.4, "y": 398.9, "label": "Jagdishpur", "title": "Jagdishpur (Bihar)", "detail": "Kunwar Singh ka markaz." },
+                { "x": 584.3, "y": 476.0, "label": "Barrackpore", "title": "Barrackpore", "detail": "29 March 1857 — Mangal Pandey ka vidroh." }
+                ]
+              }
             }
           ]
         },
@@ -441,7 +944,36 @@
               "has_extra_info": true,
               "extra_info_btn_color": "#16a34a",
               "extra_info_content": "The movement challenged colonial laws, particularly the salt laws, and involved participation by people in different regions and social groups."
-            }
+            ,
+              "map": {
+                "file": "data/maps/india.svg",
+                "vbw": 1000,
+                "vbh": 1000,
+                "caption": "Map: simplemaps.com — Dandi March 1930",
+                "pins": [
+                  {
+                    "x": 207.0,
+                    "y": 468.1,
+                    "label": "Sabarmati Ashram",
+                    "title": "Sabarmati",
+                    "detail": "12 March 1930 — yahin se yatra shuru."
+                  },
+                  {
+                    "x": 211.1,
+                    "y": 530.7,
+                    "label": "Dandi",
+                    "title": "Dandi",
+                    "detail": "6 April 1930 — namak kanoon toda."
+                  },
+                  {
+                    "x": 213.0,
+                    "y": 522.5,
+                    "label": "Surat",
+                    "title": "Surat",
+                    "detail": "Raste ka pramukh padav."
+                  }
+                ]
+              }}
           ]
         },
         {
