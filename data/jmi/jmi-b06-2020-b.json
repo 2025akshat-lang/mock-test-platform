@@ -2,7 +2,7 @@
  "id": "jmi-b06-2020-b",
  "subCatId": "jmi",
  "title": "JMI Entrance 2020 (B06, Set B) — Practice Paper",
- "timeMins": 45,
+ "timeMins": 60,
  "badgeText": "B06 2020",
  "badgeClass": "badge-new",
  "instructions": [
@@ -18,6 +18,270 @@
  "questions": [
   {
    "id": 1,
+   "section": "General",
+   "question": "Frequency of a wave whose time period is $0.05$ s is",
+   "options": {
+    "A": "$20$ Hz",
+    "B": "$30$ Hz",
+    "C": "$40$ Hz",
+    "D": "$50$ Hz"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "$f=\\dfrac{1}{T}=\\dfrac{1}{0.05}=20$ Hz."
+  },
+  {
+   "id": 2,
+   "section": "General",
+   "question": "The slope of a velocity-time graph gives",
+   "options": {
+    "A": "Force",
+    "B": "Displacement",
+    "C": "Acceleration",
+    "D": "Momentum"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "The slope of a $v$-$t$ graph is $\\dfrac{dv}{dt}$, which is acceleration."
+  },
+  {
+   "id": 3,
+   "section": "General",
+   "question": "The angular velocity of a cycle wheel is $10$ rad/s. If the diameter of the wheel is $80$ cm, then the speed of the cycle in m/s is",
+   "options": {
+    "A": "$4$ m/s",
+    "B": "$8$ m/s",
+    "C": "$12$ m/s",
+    "D": "$0$ m/s"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "$r=0.4$ m, $v=\\omega r=10\\times 0.4=4$ m/s."
+  },
+  {
+   "id": 4,
+   "section": "General",
+   "question": "Even if the force on the rocket remains the same, its acceleration",
+   "options": {
+    "A": "increases",
+    "B": "decreases",
+    "C": "remains the same",
+    "D": "first increases then decreases"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Acceleration $=\\dfrac{F}{m}$; as fuel burns the mass falls, so acceleration increases."
+  },
+  {
+   "id": 5,
+   "section": "General",
+   "question": "The reddish appearance of the sun at sunrise and sunset is due to",
+   "options": {
+    "A": "Scattering",
+    "B": "Dispersion",
+    "C": "Total internal reflection",
+    "D": "Red Shift"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Blue light is scattered away over a long path, so the direct beam looks red."
+  },
+  {
+   "id": 6,
+   "section": "General",
+   "question": "The potential energy function for a particle executing linear SHM is $V(x)=kx^{2}/2$. A particle of total energy $E$ turns back when it reaches $x=\\pm A$. If $V$ and $K$ are the P.E. and K.E. at $x=+A$, then",
+   "options": {
+    "A": "$V=0,\\ K=E$",
+    "B": "$V=E,\\ K=0$",
+    "C": "$V<E,\\ K=0$",
+    "D": "$V=0,\\ K<E$"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "At the turning point the particle stops, so $K=0$ and all the energy is potential: $V=E$."
+  },
+  {
+   "id": 7,
+   "section": "General",
+   "question": "For which of the following objects does the centre of mass lie outside the body?",
+   "options": {
+    "A": "A pencil",
+    "B": "A shotput",
+    "C": "A dice",
+    "D": "A bangle"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "For a ring (bangle) the centre of mass is at the centre of the circle, outside the material."
+  },
+  {
+   "id": 8,
+   "section": "General",
+   "question": "Along a streamline",
+   "options": {
+    "A": "the velocity of a fluid particle remains constant.",
+    "B": "the velocity of all fluid particles at a given instant is constant.",
+    "C": "the velocity of all fluid particles crossing a given position is constant.",
+    "D": "the speed of a fluid particle remains constant."
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "A streamline is defined so that the velocity of every particle passing a fixed point is the same at all times."
+  },
+  {
+   "id": 9,
+   "section": "General",
+   "question": "The radius of a metal sphere at room temperature $T$ is $R$, and the coefficient of linear expansion of the metal is $\\alpha$. The sphere is heated a little by $\\Delta T$ so that its new temperature is $T+\\Delta T$. The increase in the volume of the sphere is approximately",
+   "options": {
+    "A": "$2\\pi R\\alpha\\Delta T$",
+    "B": "$\\pi R^{2}\\alpha\\Delta T$",
+    "C": "$4\\pi R^{3}\\alpha\\Delta T/3$",
+    "D": "$4\\pi R^{3}\\alpha\\Delta T$"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "$V=\\tfrac{4}{3}\\pi R^{3}$, so $\\Delta V=V\\cdot 3\\alpha\\Delta T=4\\pi R^{3}\\alpha\\Delta T$."
+  },
+  {
+   "id": 10,
+   "section": "General",
+   "question": "Two containers A and B hold identical gases at the same pressure, volume and temperature. Gas A is compressed to half its volume isothermally, while gas B is compressed to half its volume adiabatically. The ratio of the final pressure of gas B to that of gas A is",
+   "options": {
+    "A": "$2^{\\gamma-1}$",
+    "B": "$1/2^{\\gamma-1}$",
+    "C": "$1/(1-\\gamma)^{2}$",
+    "D": "$1/(1-\\gamma)^{2}$"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Isothermal: $P_A=2P$. Adiabatic: $P_B=P\\,2^{\\gamma}$. Ratio $=2^{\\gamma-1}$."
+  },
+  {
+   "id": 11,
+   "section": "General",
+   "question": "Boyle's law is applicable for an",
+   "options": {
+    "A": "adiabatic process.",
+    "B": "isothermal process.",
+    "C": "isobaric process.",
+    "D": "isochoric process."
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Boyle's law ($PV=$ constant) holds at constant temperature."
+  },
+  {
+   "id": 12,
+   "section": "General",
+   "question": "The displacement of a particle is represented by $y=A\\sin^{3}\\omega t$. The motion is",
+   "options": {
+    "A": "non-periodic.",
+    "B": "periodic but not simple harmonic.",
+    "C": "simple harmonic with period $2\\pi/\\omega$.",
+    "D": "simple harmonic with period $\\pi/\\omega$."
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "$\\sin^{3}\\omega t=\\tfrac{1}{4}(3\\sin\\omega t-\\sin 3\\omega t)$ — periodic, but not a single SHM."
+  },
+  {
+   "id": 13,
    "section": "General",
    "question": "An electron is projected with uniform velocity along the axis of a current carrying long solenoid. Which of the following is true?",
    "options": {
@@ -39,7 +303,7 @@
    "explanation": "Along the axis of a solenoid $\\vec{B}$ is parallel to $\\vec{v}$, so $\\vec{F}=q\\vec{v}\\times\\vec{B}=0$."
   },
   {
-   "id": 2,
+   "id": 14,
    "section": "General",
    "question": "A square of side $L$ metres lies in the $xy$-plane in a region where the magnetic field is $\\vec{B}=B_0(2\\hat{i}+3\\hat{j}+4\\hat{k})$ Tesla. The magnitude of flux passing through the square is",
    "options": {
@@ -61,7 +325,7 @@
    "explanation": "Area vector is along $\\hat{k}$, so flux $=B_z\\times L^{2}=4B_0L^{2}$ Wb."
   },
   {
-   "id": 3,
+   "id": 15,
    "section": "General",
    "question": "An inductor of reactance $1\\,\\Omega$ and a resistor of $2\\,\\Omega$ are connected in series to the terminals of a $6$ V (rms) a.c. source. The power dissipated in the circuit is",
    "options": {
@@ -83,7 +347,7 @@
    "explanation": "$Z=\\sqrt{1^{2}+2^{2}}=\\sqrt{5}$, $I=\\dfrac{6}{\\sqrt{5}}$, $P=I^{2}R=\\dfrac{36}{5}\\times 2=14.4$ W."
   },
   {
-   "id": 4,
+   "id": 16,
    "section": "General",
    "question": "If $\\vec{E}$ and $\\vec{B}$ represent electric and magnetic field vectors of the electromagnetic wave, the direction of propagation is along",
    "options": {
@@ -105,7 +369,7 @@
    "explanation": "An electromagnetic wave propagates along $\\vec{E}\\times\\vec{B}$."
   },
   {
-   "id": 5,
+   "id": 17,
    "section": "General",
    "question": "A short pulse of white light is incident from air to a glass slab at normal incidence. After travelling through the slab, the first colour to emerge is",
    "options": {
@@ -127,7 +391,7 @@
    "explanation": "Red has the largest wavelength and the largest speed in glass, so it emerges first."
   },
   {
-   "id": 6,
+   "id": 18,
    "section": "General",
    "question": "The simple Bohr model cannot be directly applied to calculate the energy levels of an atom with many electrons. This is because",
    "options": {
@@ -149,7 +413,7 @@
    "explanation": "Inner electrons screen the nuclear charge, so the effective charge seen by outer electrons changes."
   },
   {
-   "id": 7,
+   "id": 19,
    "section": "General",
    "question": "The conductivity of a semiconductor increases with increase in temperature because",
    "options": {
@@ -171,7 +435,7 @@
    "explanation": "In a semiconductor the carrier density rises steeply with temperature; the fall in relaxation time is comparatively small."
   },
   {
-   "id": 8,
+   "id": 20,
    "section": "General",
    "question": "Suppose we consider a large number of containers each containing initially 10000 atoms of a radioactive material with a half-life of 1 year. After 1 year,",
    "options": {
@@ -193,7 +457,7 @@
    "explanation": "Radioactive decay is statistical: each container varies, but the average over many containers is about half."
   },
   {
-   "id": 9,
+   "id": 21,
    "section": "General",
    "question": "During whose reign did William Hawkins visit the Mughal court to secure a right to trade in Mughal ports?",
    "options": {
@@ -215,7 +479,7 @@
    "explanation": "William Hawkins visited Jahangir's court in 1608-1611."
   },
   {
-   "id": 10,
+   "id": 22,
    "section": "General",
    "question": "The first woman ruler of India was",
    "options": {
@@ -237,7 +501,7 @@
    "explanation": "Razia Sultan ruled Delhi from 1236 to 1240."
   },
   {
-   "id": 11,
+   "id": 23,
    "section": "General",
    "question": "Who among the following had shifted the capital of the Mughal empire from Agra to Delhi?",
    "options": {
@@ -259,7 +523,7 @@
    "explanation": "Shah Jahan shifted the capital to Shahjahanabad (Delhi) in 1648."
   },
   {
-   "id": 12,
+   "id": 24,
    "section": "General",
    "question": "Who is the author of Padmavat?",
    "options": {
@@ -281,7 +545,7 @@
    "explanation": "Padmavat was written by Malik Muhammad Jayasi in 1540."
   },
   {
-   "id": 13,
+   "id": 25,
    "section": "General",
    "question": "The Sikh Guru who had been killed at the instance of Aurangzeb was",
    "options": {
@@ -303,7 +567,7 @@
    "explanation": "Guru Tegh Bahadur was executed in Delhi in 1675 during Aurangzeb's reign."
   },
   {
-   "id": 14,
+   "id": 26,
    "section": "General",
    "question": "In what session did Congress declare complete Independence (Poorna Swaraj) as its goal?",
    "options": {
@@ -325,7 +589,7 @@
    "explanation": "At the Lahore session of December 1929, under Nehru's presidency, Poorna Swaraj was adopted."
   },
   {
-   "id": 15,
+   "id": 27,
    "section": "General",
    "question": "Who was the British Prime Minister who convened the First Round Table Conference in London?",
    "options": {
@@ -347,7 +611,7 @@
    "explanation": "The first Round Table Conference (1930-31) was convened by Ramsay MacDonald."
   },
   {
-   "id": 16,
+   "id": 28,
    "section": "General",
    "question": "Satyagraha Sabha was formed by Gandhi at",
    "options": {
@@ -369,7 +633,7 @@
    "explanation": "Gandhi founded the Satyagraha Sabha at Bombay in February 1919."
   },
   {
-   "id": 17,
+   "id": 29,
    "section": "General",
    "question": "Dandi March started from ........... in 1930.",
    "options": {
@@ -391,7 +655,7 @@
    "explanation": "The march began at Sabarmati Ashram on 12 March 1930."
   },
   {
-   "id": 18,
+   "id": 30,
    "section": "General",
    "question": "The Bardoli Satyagraha was led by",
    "options": {
@@ -413,7 +677,7 @@
    "explanation": "Vallabhbhai Patel led the Bardoli Satyagraha of 1928."
   },
   {
-   "id": 19,
+   "id": 31,
    "section": "General",
    "question": "The capital of Tipu Sultan, where he died while fighting the Fourth Anglo-Mysore war in 1799, was",
    "options": {
@@ -435,7 +699,7 @@
    "explanation": "Tipu Sultan died defending Seringapatam in May 1799."
   },
   {
-   "id": 20,
+   "id": 32,
    "section": "General",
    "question": "Rabindranath Tagore surrendered his knighthood in protest against",
    "options": {
