@@ -16,7 +16,7 @@
    },
    "timeAvg": "20:00",
    "rightPct": "—",
-   "explanation": "Steps: 4 cm side ka pentagon banao (compass se 72° angles). Har vertex se angle bisector nikaalo - paanch lines ek centre par milengi. Centre se har side par perpendicular girao, wahi circle ka radius hai. Wahi radius le kar paanch circles banao."
+   "explanation": "Steps: construct a regular pentagon of 4 cm side using 72° angles with a compass. Draw the angle bisector from every vertex; all five bisectors meet at the centre. Drop a perpendicular from the centre to any side — that length is the radius of the circles. With that radius, draw five circles, one on each side."
   },
   {
    "id": 2,
@@ -28,7 +28,7 @@
    },
    "timeAvg": "20:00",
    "rightPct": "—",
-   "explanation": "Angles: 3x + 4x + 5x = 180, x = 15, yani 45°, 60°, 75°. Base 5 cm par dono sire se 45° aur 60° banao. Area = (1/2) x base x height, ya Heron's formula se."
+   "explanation": "Angles: 3x + 4x + 5x = 180°, so x = 15° and the angles are 45°, 60° and 75°. Draw the 5 cm base and construct 45° and 60° at its two ends. Area = (1/2) × base × height, or use Heron's formula after measuring the sides."
   },
   {
    "id": 3,
@@ -40,7 +40,7 @@
    },
    "timeAvg": "20:00",
    "rightPct": "—",
-   "explanation": "Lettering free hand, 12 mm height, vertical strokes. Jaise: Charles Correa - Jawahar Kala Kendra, Jaipur; B.V. Doshi - IIM Bangalore; Laurie Baker - brick buildings, Trivandrum."
+   "explanation": "Free-hand lettering, 12 mm high, vertical strokes only. Examples: Charles Correa — Jawahar Kala Kendra, Jaipur; B.V. Doshi — IIM Bangalore; Laurie Baker — brick buildings, Thiruvananthapuram."
   },
   {
    "id": 4,
@@ -52,7 +52,7 @@
    },
    "timeAvg": "20:00",
    "rightPct": "—",
-   "explanation": "Building ka massing aur proportion pakadna zaroori hai - detail se zyada overall form. Pencil halka rakho, pehle box banao, phir feature add karo."
+   "explanation": "Capture the massing and proportion of the building rather than fine detail. Keep the pencil light, block the overall form first, then add the features."
   },
   {
    "id": 5,
@@ -64,7 +64,7 @@
    },
    "timeAvg": "20:00",
    "rightPct": "—",
-   "explanation": "Composition me foreground, middle ground aur background rakho. Log aur vehicles ka scale ek doosre se match kare. Perspective lines ek hi vanishing point par le jao."
+   "explanation": "Use foreground, middle ground and background in the composition. Keep the scale of people and vehicles consistent with each other, and take all perspective lines to a single vanishing point."
   },
   {
    "id": 6,
@@ -76,7 +76,7 @@
    },
    "timeAvg": "20:00",
    "rightPct": "—",
-   "explanation": "Vessels ke silhouettes (profile) ko repeat aur overlap karke rhythm banao - jaise kadhai, pressure cooker, belan, tawa. Negative space ko bhi equally socho."
+   "explanation": "Build rhythm by repeating and overlapping the silhouettes (profile) of vessels such as a kadhai, pressure cooker, rolling pin and tawa. Treat the negative space as carefully as the objects."
   },
   {
    "id": 7,
@@ -88,7 +88,7 @@
    },
    "timeAvg": "20:00",
    "rightPct": "—",
-   "explanation": "Screen ka proportion 9:19 rakho. Hierarchy: ek bada visual, ek headline, do actions. Apple ke style me whitespace zyada aur type clean rakho."
+   "explanation": "Keep the screen proportion at 9:19. Use one large visual, one headline and two actions. Follow Apple's style: generous whitespace and clean typography."
   },
   {
    "id": 8,
@@ -100,7 +100,7 @@
    },
    "timeAvg": "20:00",
    "rightPct": "—",
-   "explanation": "One-point perspective: horizon line aur ek vanishing point. Vertical lines vertical hi rehti hain, depth wali lines VP par milti hain."
+   "explanation": "One-point perspective: draw a horizon line and one vanishing point. Vertical lines stay vertical; all depth lines meet at the vanishing point."
   }
  ]
 }
