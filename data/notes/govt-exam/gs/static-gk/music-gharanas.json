@@ -15,98 +15,14 @@
     "file": "data/maps/india.svg",
     "vbw": 1000,
     "vbh": 1000,
-    "caption": "Map: simplemaps.com — 13 gharanon ke kendra",
+    "caption": "Map: simplemaps.com",
     "pins": [
      {
       "x": 340.8,
       "y": 374.9,
       "label": "Gwalior",
       "title": "Gwalior Gharana",
-      "detail": "Gwalior — gharana ka kendra."
-     },
-     {
-      "x": 285.4,
-      "y": 477.2,
-      "label": "Indore",
-      "title": "Indore Gharana",
-      "detail": "Indore — gharana ka kendra."
-     },
-     {
-      "x": 455.3,
-      "y": 401.2,
-      "label": "Banaras",
-      "title": "Banaras Gharana",
-      "detail": "Banaras — gharana ka kendra."
-     },
-     {
-      "x": 361.1,
-      "y": 299.2,
-      "label": "Rampur",
-      "title": "Rampur-Sahaswan Gharana",
-      "detail": "Rampur — gharana ka kendra."
-     },
-     {
-      "x": 317.6,
-      "y": 305.1,
-      "label": "Delhi",
-      "title": "Delhi Gharana",
-      "detail": "Delhi — gharana ka kendra."
-     },
-     {
-      "x": 298.1,
-      "y": 254.5,
-      "label": "Patiala",
-      "title": "Patiala Gharana",
-      "detail": "Patiala — gharana ka kendra."
-     },
-     {
-      "x": 303.8,
-      "y": 336.1,
-      "label": "Mewat (Alwar)",
-      "title": "Mewati Gharana",
-      "detail": "Mewat (Alwar) — gharana ka kendra."
-     },
-     {
-      "x": 283.7,
-      "y": 354.8,
-      "label": "Jaipur",
-      "title": "Jaipur-Atrauli Gharana",
-      "detail": "Jaipur — gharana ka kendra."
-     },
-     {
-      "x": 402.5,
-      "y": 431.9,
-      "label": "Maihar",
-      "title": "Maihar Gharana",
-      "detail": "Maihar — gharana ka kendra."
-     },
-     {
-      "x": 213.0,
-      "y": 587.1,
-      "label": "Bhendi Bazaar, Mumbai",
-      "title": "Mandi (Bhendi) Bazaar Gharana",
-      "detail": "Bhendi Bazaar, Mumbai — gharana ka kendra."
-     },
-     {
-      "x": 491.8,
-      "y": 358.0,
-      "label": "Bettiah",
-      "title": "Bettiah Gharana",
-      "detail": "Bettiah — gharana ka kendra."
-     },
-     {
-      "x": 317.4,
-      "y": 282.0,
-      "label": "Kirana (Kairana)",
-      "title": "Kirana Gharana",
-      "detail": "Kirana (Kairana) — gharana ka kendra."
-     },
-     {
-      "x": 337.0,
-      "y": 346.9,
-      "label": "Agra",
-      "title": "Agra Gharana",
-      "detail": "Agra — gharana ka kendra."
+      "detail": "Gwalior — gharana ka kendra"
      }
     ]
    }
@@ -121,7 +37,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#7c3aed",
-   "extra_info_content": "🧠 Trick: Indore ka 'Amir' sheher → Amir Khan."
+   "extra_info_content": "🧠 Trick: Indore ka 'Amir' sheher → Amir Khan.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 285.4,
+      "y": 477.2,
+      "label": "Indore",
+      "title": "Indore Gharana",
+      "detail": "Indore — gharana ka kendra"
+     }
+    ]
+   }
   },
   {
    "id": "banaras",
@@ -133,7 +64,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#7c3aed",
-   "extra_info_content": "🧠 Trick: Banaras = Shiv ki nagri → Shiv Kumar. Ganga ghat par 'Bismillah' bolke shehnai → Bismillah Khan. Maharaj log (Kishan, Kanthe) tabla ke Maharaj."
+   "extra_info_content": "🧠 Trick: Banaras = Shiv ki nagri → Shiv Kumar. Ganga ghat par 'Bismillah' bolke shehnai → Bismillah Khan. Maharaj log (Kishan, Kanthe) tabla ke Maharaj.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 455.3,
+      "y": 401.2,
+      "label": "Banaras",
+      "title": "Banaras Gharana",
+      "detail": "Banaras — gharana ka kendra"
+     }
+    ]
+   }
   },
   {
    "id": "rampur-sahaswan",
@@ -145,7 +91,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#7c3aed",
-   "extra_info_content": "🧠 Trick: Rampur ka Rashid → R-R (Rampur–Rashid). Inayat = 'inayat' (meherbani) karke gharana shuru kiya."
+   "extra_info_content": "🧠 Trick: Rampur ka Rashid → R-R (Rampur–Rashid). Inayat = 'inayat' (meherbani) karke gharana shuru kiya.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 361.1,
+      "y": 299.2,
+      "label": "Rampur",
+      "title": "Rampur-Sahaswan Gharana",
+      "detail": "Rampur — gharana ka kendra"
+     }
+    ]
+   }
   },
   {
    "id": "delhi",
@@ -157,7 +118,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#7c3aed",
-   "extra_info_content": "🧠 Trick: Dilli ka 'Iqbal' buland hai → Iqbal Ahmad Khan. Tanras = Tan + ras → Delhi ke tabla/gayaki ki ras."
+   "extra_info_content": "🧠 Trick: Dilli ka 'Iqbal' buland hai → Iqbal Ahmad Khan. Tanras = Tan + ras → Delhi ke tabla/gayaki ki ras.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 317.6,
+      "y": 305.1,
+      "label": "Delhi",
+      "title": "Delhi Gharana",
+      "detail": "Delhi — gharana ka kendra"
+     }
+    ]
+   }
   },
   {
    "id": "patiala",
@@ -169,7 +145,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#7c3aed",
-   "extra_info_content": "🧠 Trick: Patiala peg = BADA peg → 'Bade' Ghulam Ali, 'Bade' Fateh Ali. Bade log = 20vi sadi ke Tansen."
+   "extra_info_content": "🧠 Trick: Patiala peg = BADA peg → 'Bade' Ghulam Ali, 'Bade' Fateh Ali. Bade log = 20vi sadi ke Tansen.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 298.1,
+      "y": 254.5,
+      "label": "Patiala",
+      "title": "Patiala Gharana",
+      "detail": "Patiala — gharana ka kendra"
+     }
+    ]
+   }
   },
   {
    "id": "mewati",
@@ -181,7 +172,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#7c3aed",
-   "extra_info_content": "🧠 Trick: Mewat → 'Mewa' khao to 'Jas' (yash) milega → Pt. Jasraj."
+   "extra_info_content": "🧠 Trick: Mewat → 'Mewa' khao to 'Jas' (yash) milega → Pt. Jasraj.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 303.8,
+      "y": 336.1,
+      "label": "Mewat (Alwar)",
+      "title": "Mewati Gharana",
+      "detail": "Mewat (Alwar) — gharana ka kendra"
+     }
+    ]
+   }
   },
   {
    "id": "jaipur-atrauli",
@@ -193,7 +199,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#7c3aed",
-   "extra_info_content": "🧠 Trick: Kishore Kumar ke 'atrangi' gaane → Kishori Amonkar → Jaipur-Atrauli (Atrauli = atrangi). Mallika + Arjun → Mallikarjun Mansur."
+   "extra_info_content": "🧠 Trick: Kishore Kumar ke 'atrangi' gaane → Kishori Amonkar → Jaipur-Atrauli (Atrauli = atrangi). Mallika + Arjun → Mallikarjun Mansur.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 283.7,
+      "y": 354.8,
+      "label": "Jaipur",
+      "title": "Jaipur-Atrauli Gharana",
+      "detail": "Jaipur — gharana ka kendra"
+     }
+    ]
+   }
   },
   {
    "id": "maihar",
@@ -205,7 +226,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#7c3aed",
-   "extra_info_content": "🧠 Trick: Maihar = Maa ka ghar → 'Baba' (pita samaan) Allauddin ne sikhaya → beta Ali Akbar. Maihar me Ali Akbar (sarod) aur Ravi Shankar (sitar) dono."
+   "extra_info_content": "🧠 Trick: Maihar = Maa ka ghar → 'Baba' (pita samaan) Allauddin ne sikhaya → beta Ali Akbar. Maihar me Ali Akbar (sarod) aur Ravi Shankar (sitar) dono.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 402.5,
+      "y": 431.9,
+      "label": "Maihar",
+      "title": "Maihar Gharana",
+      "detail": "Maihar — gharana ka kendra"
+     }
+    ]
+   }
   },
   {
    "id": "bhendibazaar",
@@ -217,7 +253,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#7c3aed",
-   "extra_info_content": "🧠 Trick: Mandi Bazaar me 'Chhajju' sabzi bech raha tha, Lata Mangeshkar ne Amanat (jama) ki → Chhajju Khan, Amanat Ali, Lata."
+   "extra_info_content": "🧠 Trick: Mandi Bazaar me 'Chhajju' sabzi bech raha tha, Lata Mangeshkar ne Amanat (jama) ki → Chhajju Khan, Amanat Ali, Lata.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 213.0,
+      "y": 587.1,
+      "label": "Bhendi Bazaar, Mumbai",
+      "title": "Mandi (Bhendi) Bazaar Gharana",
+      "detail": "Bhendi Bazaar, Mumbai — gharana ka kendra"
+     }
+    ]
+   }
   },
   {
    "id": "bettiah",
@@ -229,7 +280,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#7c3aed",
-   "extra_info_content": "🧠 Trick: Bettiah = 'Betiya' → Indra ki Betiya → Indra Kishore Mishra (dhrupad)."
+   "extra_info_content": "🧠 Trick: Bettiah = 'Betiya' → Indra ki Betiya → Indra Kishore Mishra (dhrupad).",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 491.8,
+      "y": 358.0,
+      "label": "Bettiah",
+      "title": "Bettiah Gharana",
+      "detail": "Bettiah — gharana ka kendra"
+     }
+    ]
+   }
   },
   {
    "id": "kirana",
@@ -241,7 +307,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#7c3aed",
-   "extra_info_content": "🧠 Trick: Kirana store se Gangubai ne cream li, Prabha ne neem li → Gangubai Hangal, Prabha Atre. Bhimsen = Bheem jaisi taakat wali awaaz. Abdul KARIM = KIRANA (K-K)."
+   "extra_info_content": "🧠 Trick: Kirana store se Gangubai ne cream li, Prabha ne neem li → Gangubai Hangal, Prabha Atre. Bhimsen = Bheem jaisi taakat wali awaaz. Abdul KARIM = KIRANA (K-K).",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 317.4,
+      "y": 282.0,
+      "label": "Kirana (Kairana)",
+      "title": "Kirana Gharana",
+      "detail": "Kirana (Kairana) — gharana ka kendra"
+     }
+    ]
+   }
   },
   {
    "id": "agra",
@@ -253,7 +334,22 @@
    ],
    "has_extra_info": true,
    "extra_info_btn_color": "#7c3aed",
-   "extra_info_content": "🧠 Trick: Agra me 'Sujan' (sujaan = samajhdaar) damad mila Tansen ko → Haji Sujan Khan. Agra ka Faiyaz = 'fayda' dene wala."
+   "extra_info_content": "🧠 Trick: Agra me 'Sujan' (sujaan = samajhdaar) damad mila Tansen ko → Haji Sujan Khan. Agra ka Faiyaz = 'fayda' dene wala.",
+   "map": {
+    "file": "data/maps/india.svg",
+    "vbw": 1000,
+    "vbh": 1000,
+    "caption": "Map: simplemaps.com",
+    "pins": [
+     {
+      "x": 337.0,
+      "y": 346.9,
+      "label": "Agra",
+      "title": "Agra Gharana",
+      "detail": "Agra — gharana ka kendra"
+     }
+    ]
+   }
   },
   {
    "id": "tabla",
