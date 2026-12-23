@@ -1062,5 +1062,15 @@
     "2022"
    ]
   }
+ ],
+ "instructions": [
+  "This is a digital mock test of a paper that is actually conducted in pen-and-paper (OMR) mode.",
+  "The original paper contains 100 multiple-choice questions of 1 mark each.",
+  "There is negative marking. Check the marks shown for each question before answering.",
+  "All questions are compulsory.",
+  "Rough work is allowed on your own sheet; the original paper provides space at the beginning and end.",
+  "The timer cannot be paused. The test is submitted automatically when the time is over.",
+  "Use of calculators, mobile phones or any external material is not allowed.",
+  "Personal details such as roll number, question booklet number and signature are not required here."
  ]
 }
