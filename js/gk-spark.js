@@ -14,7 +14,7 @@
     base: 'data/gk-spark/',
     retries: 12,
     retryMs: 500,
-    rotateMs: 12000,   // har 5s me agla card (Day & Themes jaisa)
+    rotateMs: 5000,   // har 5s me agla card (Day & Themes jaisa)
     fadeMs: 350
   };
 
