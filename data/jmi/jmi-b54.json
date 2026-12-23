@@ -1,0 +1,922 @@
+{
+ "id": "jmi-b54",
+ "subCatId": "jmi",
+ "title": "JMI Entrance (2022-23) B54 — Set B Practice",
+ "timeMins": 90,
+ "badgeText": "JMI B54",
+ "badgeClass": "badge-new",
+ "questions": [
+  {
+   "id": 1,
+   "section": "Mathematics",
+   "question": "The force represented by 3j + 2k acts through the point 5i + 4j - 3k. Its moment about the point (1, 3, 1) is",
+   "options": {
+    "A": "14i - 8j + 12k",
+    "B": "-14i + 8j - 12k",
+    "C": "-6i - j + 9k",
+    "D": "6i + j - 9k"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "r = (5-1)i + (4-3)j + (-3-1)k = 4i + j - 4k. M = r x F = i(2+12) - j(8-0) + k(12-0) = 14i - 8j + 12k."
+  },
+  {
+   "id": 2,
+   "section": "Mathematics",
+   "question": "The order and degree of the differential equation (1 + (dy/dx)^2)^(3/2) / (d2y/dx2) = rho are respectively",
+   "options": {
+    "A": "2, 2",
+    "B": "2, 3",
+    "C": "2, 1",
+    "D": "none of these"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "Sabse ooncha derivative d2y/dx2 hai, isliye order 2. Square karke d2y/dx2 ki power 2 aati hai, isliye degree 2."
+  },
+  {
+   "id": 3,
+   "section": "Mathematics",
+   "question": "If A is a real skew-symmetric matrix such that A^2 + I = 0, then",
+   "options": {
+    "A": "A is a square matrix of even order with |A| = +/-1",
+    "B": "A is a square matrix of odd order with |A| = +/-1",
+    "C": "A can be a square matrix of any order with |A| = +/-1",
+    "D": "A is a skew-symmetric matrix of even order with |A| = 1"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "A^2 = -I lene par (det A)^2 = det(-I) = (-1)^n. Skew-symmetric matrix ka det odd order par 0 hota hai, isliye order even hona chahiye aur |A| = +/-1."
+  },
+  {
+   "id": 4,
+   "section": "Mathematics",
+   "question": "Given xyz = -1, the value of the determinant with rows (x, x^2, 1+x^3), (y, y^2, 1+y^3), (z, z^2, 1+z^3) is",
+   "options": {
+    "A": "0",
+    "B": "1",
+    "C": "-1",
+    "D": "none of these"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "Determinant ko column operations se (1+xyz) ke roop me likha ja sakta hai; xyz = -1 hone par poora determinant 0 ho jata hai."
+  },
+  {
+   "id": 5,
+   "section": "Mathematics",
+   "question": "If lim(x->inf) { (x^2+1)/(x+1) - ax - b } = 2, then",
+   "options": {
+    "A": "a = 1, b = 3",
+    "B": "a = -1, b = 3",
+    "C": "a = -1, b = -3",
+    "D": "a = 1, b = -3"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "(x^2+1)/(x+1) = x - 1 + 2/(x+1). To limit ke liye a = 1 aur -1 - b = 2, yani b = -3."
+  },
+  {
+   "id": 6,
+   "section": "Mathematics",
+   "question": "The point on the curve 3y = 6x - 5x^3 whose normal passes through the origin is",
+   "options": {
+    "A": "(1, 1/3)",
+    "B": "(1/3, 1)",
+    "C": "(2, -28/3)",
+    "D": "(-1, -1/3)"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "dy/dx = 2 - 5x^2. Normal ka slope = -1/(2-5x^2) = y/x. Solve karne par x = 1, y = 1/3."
+  },
+  {
+   "id": 7,
+   "section": "Mathematics",
+   "question": "The value of c in Rolle's theorem for f(x) = 2x^3 - 5x^2 - 4x + 3 on [1/2, 3] is",
+   "options": {
+    "A": "2",
+    "B": "-1/3",
+    "C": "-2",
+    "D": "2/3"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "f(1/2) = 0 aur f(3) = 0. f'(x) = 6x^2 - 10x - 4 = 0 se x = 2 ya -1/3; interval me sirf 2 aata hai."
+  },
+  {
+   "id": 8,
+   "section": "Mathematics",
+   "question": "The value of a for which f(x) = a sin x + (1/3) sin 3x has an extremum at x = pi/3 is",
+   "options": {
+    "A": "1",
+    "B": "-1",
+    "C": "0",
+    "D": "2"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "f'(x) = a cos x + cos 3x. x = pi/3 par: a(1/2) + cos pi = 0, yani a/2 - 1 = 0, a = 2."
+  },
+  {
+   "id": 9,
+   "section": "Mathematics",
+   "question": "The number of values of k for which 4x + ky + 2z = 0, kx + 4y + z = 0, 2x + 2y + z = 0 have a non-zero solution is",
+   "options": {
+    "A": "3",
+    "B": "2",
+    "C": "1",
+    "D": "0"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "Non-zero solution ke liye determinant 0: -k^2 + 6k - 8 = 0, yani k = 2 ya 4. Do values."
+  },
+  {
+   "id": 10,
+   "section": "Mathematics",
+   "question": "If alpha, beta, gamma are roots of x^3 + px + q = 0, the value of the determinant with rows (alpha, beta, gamma), (beta, gamma, alpha), (gamma, alpha, beta) is",
+   "options": {
+    "A": "p",
+    "B": "q",
+    "C": "p^2 - 2q",
+    "D": "none of these"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "Yeh circulant determinant (alpha+beta+gamma) ka guna hai. Roots ka sum 0 hai, isliye determinant 0 - jo kisi option me nahi hai."
+  },
+  {
+   "id": 11,
+   "section": "Mathematics",
+   "question": "A die is thrown. A = number greater than 3, B = number less than 5. P(A union B) is",
+   "options": {
+    "A": "1",
+    "B": "2/5",
+    "C": "3/5",
+    "D": "0"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "A = {4,5,6}, B = {1,2,3,4}; union = {1..6}, isliye probability 1."
+  },
+  {
+   "id": 12,
+   "section": "Mathematics",
+   "question": "X speaks truth in 60% cases and Y in 50%. The probability that they contradict each other is",
+   "options": {
+    "A": "1/4",
+    "B": "1/3",
+    "C": "1/2",
+    "D": "2/3"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "Contradiction = 0.6 x 0.5 + 0.4 x 0.5 = 0.3 + 0.2 = 0.5."
+  },
+  {
+   "id": 13,
+   "section": "Mathematics",
+   "question": "In eight throws of a die, getting 1 or 3 is a success. The standard deviation of the number of successes is",
+   "options": {
+    "A": "16/9",
+    "B": "8/3",
+    "C": "4/3",
+    "D": "2/3"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "p = 2/6 = 1/3, n = 8. SD = root(npq) = root(8 x 1/3 x 2/3) = 4/3."
+  },
+  {
+   "id": 14,
+   "section": "Mathematics",
+   "question": "If f(x) = x - [x], then the integral of f(x) from -1 to 1 is",
+   "options": {
+    "A": "1",
+    "B": "2",
+    "C": "0",
+    "D": "1/2"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "Yeh fractional part hai; -1 se 0 aur 0 se 1, dono me area 1/2 + 1/2 = 1."
+  },
+  {
+   "id": 15,
+   "section": "Mathematics",
+   "question": "The area of the region bounded by y = |x - 2|, x = 1, x = 3 and the x-axis is",
+   "options": {
+    "A": "4",
+    "B": "2",
+    "C": "3",
+    "D": "1"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "Yeh base 2 aur height 1 wala triangle hai, area = 1/2 x 2 x 1 = 1."
+  },
+  {
+   "id": 16,
+   "section": "Reasoning",
+   "question": "Complete the series: 5, 3, 6, 2, 7, 1, ...",
+   "options": {
+    "A": "2",
+    "B": "3",
+    "C": "4",
+    "D": "8"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "Pattern: -2, +3, -4, +5, -6, phir +7. Isliye 1 + 7 = 8."
+  },
+  {
+   "id": 17,
+   "section": "Reasoning",
+   "question": "101 : 10201 :: 107 : ?",
+   "options": {
+    "A": "10707",
+    "B": "10749",
+    "C": "11449",
+    "D": "11407"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "10201 = 101 ka square. 107 ka square = 11449."
+  },
+  {
+   "id": 18,
+   "section": "Reasoning",
+   "question": "If DRLAL is coded as 62014314, how is CAMEL coded?",
+   "options": {
+    "A": "5315714",
+    "B": "35729310",
+    "C": "5315613",
+    "D": "none of these"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "Har letter ka position +2: D(4)->6, R(18)->20, L(12)->14, A(1)->3. Isi tarah C->5, A->3, M->15, E->7, L->14."
+  },
+  {
+   "id": 19,
+   "section": "Reasoning",
+   "question": "In a certain language CLERK is written as EOIWQ. How is TABLE written?",
+   "options": {
+    "A": "VCDNG",
+    "B": "VCDGN",
+    "C": "VDFQK",
+    "D": "VDFOK"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "Har letter +2: T->V, A->C, B->D, L->N, E->G."
+  },
+  {
+   "id": 20,
+   "section": "Reasoning",
+   "question": "In a code language '+' means 'x', '-' means '+', 'x' means '/', '/' means '-'. What is 12 x 6 / 5 + 4?",
+   "options": {
+    "A": "8",
+    "B": "-18",
+    "C": "42",
+    "D": "18"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "Badalne par: 12 / 6 - 5 x 4 = 2 - 20 = -18."
+  },
+  {
+   "id": 21,
+   "section": "Reasoning",
+   "question": "A cycles 10 km South then turns right and cycles 9 km. B cycles 2 km North, then West 15 km, then left 12 km. Where is B with respect to A?",
+   "options": {
+    "A": "6 km West",
+    "B": "6 km East",
+    "C": "24 km West",
+    "D": "24 km East"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "A = (-9, -10), B = (-15, -10). B, A se 6 km pashchim me hai."
+  },
+  {
+   "id": 22,
+   "section": "English",
+   "question": "The word similar in meaning to 'opulent' is",
+   "options": {
+    "A": "Fake",
+    "B": "Gloomy",
+    "C": "Rich",
+    "D": "Selfish"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "Opulent ka matlab hai dhanwan / samriddh, yani rich."
+  },
+  {
+   "id": 23,
+   "section": "English",
+   "question": "The word opposite in meaning to 'Irk' is",
+   "options": {
+    "A": "Attract",
+    "B": "Discourage",
+    "C": "Irritate",
+    "D": "Please"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "Irk ka matlab hai chidhana; uska ulta hai please (khush karna)."
+  },
+  {
+   "id": 24,
+   "section": "English",
+   "question": "Select the incorrectly spelt word",
+   "options": {
+    "A": "Conceive",
+    "B": "Leisure",
+    "C": "Neice",
+    "D": "Reign"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "Sahi spelling 'Niece' hoti hai."
+  },
+  {
+   "id": 25,
+   "section": "General Awareness",
+   "question": "Which mineral deficiency can cause anaemia?",
+   "options": {
+    "A": "Calcium",
+    "B": "Phosphorus",
+    "C": "Iron",
+    "D": "Nephrons"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "Anaemia iron ki kami se hota hai (haemoglobin kam)."
+  },
+  {
+   "id": 26,
+   "section": "General Awareness",
+   "question": "How many pairs of ribs are present in the human body?",
+   "options": {
+    "A": "12",
+    "B": "14",
+    "C": "16",
+    "D": "10"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "Manav shareer me 12 jodi ribs hoti hain."
+  },
+  {
+   "id": 27,
+   "section": "General Awareness",
+   "question": "Barometer measures",
+   "options": {
+    "A": "Speed of winds",
+    "B": "Air pressure",
+    "C": "Amount of light",
+    "D": "Temperature"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "Barometer vayumandal ke dabav (air pressure) ko naapta hai."
+  },
+  {
+   "id": 28,
+   "section": "General Awareness",
+   "question": "Which team won IPL 2021?",
+   "options": {
+    "A": "Chennai Super Kings",
+    "B": "Delhi Capitals",
+    "C": "Punjab Kings",
+    "D": "Mumbai Indians"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "IPL 2021 ka final CSK ne KKR ke khilaf jeeta tha."
+  },
+  {
+   "id": 29,
+   "section": "General Awareness",
+   "question": "Kailash Satyarthi won the Nobel Peace Prize in",
+   "options": {
+    "A": "2010",
+    "B": "2012",
+    "C": "2014",
+    "D": "2016"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "Kailash Satyarthi ko 2014 me Nobel Peace Prize mila (Malala ke saath)."
+  },
+  {
+   "id": 30,
+   "section": "General Awareness",
+   "question": "Atal Bihari Vajpayee was awarded the Bharat Ratna in",
+   "options": {
+    "A": "2014",
+    "B": "2015",
+    "C": "2016",
+    "D": "2017"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "Vajpayee ji ko 2015 me Bharat Ratna mila."
+  },
+  {
+   "id": 31,
+   "section": "General Awareness",
+   "question": "The Roman numeral MMXV stands for",
+   "options": {
+    "A": "1015",
+    "B": "2105",
+    "C": "215",
+    "D": "2015"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "M=1000, M=1000, X=10, V=5 -> 2015."
+  },
+  {
+   "id": 32,
+   "section": "General Awareness",
+   "question": "Who won the inaugural ICC World Test Championship?",
+   "options": {
+    "A": "New Zealand",
+    "B": "India",
+    "C": "England",
+    "D": "Australia"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "WTC ka pehla final 2021 me New Zealand ne India ko haraya."
+  },
+  {
+   "id": 33,
+   "section": "General Awareness",
+   "question": "Who was the Education Minister of India when this paper (2021-22) was set?",
+   "options": {
+    "A": "Narendra Singh Tomar",
+    "B": "Rajnath Singh",
+    "C": "Dharmendra Pradhan",
+    "D": "Ramesh Pokhriyal"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "July 2021 me Dharmendra Pradhan ne shiksha mantri ka kaam sambhala."
+  },
+  {
+   "id": 34,
+   "section": "General Awareness",
+   "question": "The first Indian bowler to take a hat-trick in ODI cricket is",
+   "options": {
+    "A": "Kapil Dev",
+    "B": "Chetan Sharma",
+    "C": "Javagal Srinath",
+    "D": "Anil Kumble"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "Chetan Sharma ne 1987 World Cup me New Zealand ke khilaf hat-trick li thi."
+  },
+  {
+   "id": 35,
+   "section": "Mathematics",
+   "question": "The intersection of all intervals [1 + 1/n, 6 - 2/n] for positive integers n is",
+   "options": {
+    "A": "[1, 6]",
+    "B": "(1, 6)",
+    "C": "[2, 4]",
+    "D": "[3/2, 5]"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "n = 1 ka interval [2, 4] hai, aur wahi sabse chhota. Aage ke saare intervals isko cover karte hain, isliye intersection [2, 4]."
+  },
+  {
+   "id": 36,
+   "section": "Mathematics",
+   "question": "On N, define aRb iff gcd(a, b) = 2. Then R is",
+   "options": {
+    "A": "reflexive but not symmetric",
+    "B": "symmetric only",
+    "C": "equivalence",
+    "D": "neither reflexive nor symmetric"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "gcd(a, a) = a, jo 2 nahi hota - isliye reflexive nahi. gcd symmetric hai, isliye symmetric."
+  },
+  {
+   "id": 37,
+   "section": "Mathematics",
+   "question": "If g(f(x)) = |x| and f(g(x)) = (root x)^2, then",
+   "options": {
+    "A": "f(x) = x^2, g(x) = root x",
+    "B": "f(x) = x, g(x) = |x|",
+    "C": "f(x) = x^2, g(x) = |x|",
+    "D": "f and g cannot be determined"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "f(x) = x^2 aur g(x) = root x rakhne par g(f(x)) = root(x^2) = |x| aur f(g(x)) = (root x)^2 = x."
+  },
+  {
+   "id": 38,
+   "section": "Mathematics",
+   "question": "The third term of a GP is 4. The product of the first five terms is",
+   "options": {
+    "A": "4^3",
+    "B": "4^5",
+    "C": "4^4",
+    "D": "none of these"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "ar^2 = 4. Product = a^5 r^10 = (ar^2)^5 = 4^5."
+  },
+  {
+   "id": 39,
+   "section": "Mathematics",
+   "question": "How many signals can be made by 5 flags chosen from 8 flags of different colours?",
+   "options": {
+    "A": "8C5",
+    "B": "8C5 x 5!",
+    "C": "5^8",
+    "D": "8^5"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "5 flags ka order matter karta hai, isliye 8P5 = 8C5 x 5!."
+  },
+  {
+   "id": 40,
+   "section": "Mathematics",
+   "question": "The number of ways in which a pack of 52 cards can be divided equally among four players in order is",
+   "options": {
+    "A": "52!/(13!)^4",
+    "B": "52!/((13!)^4 x 4!)",
+    "C": "52!/13!",
+    "D": "52!/(4! x 13!)"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "Pehle ko 13, dusre ko baaki 39 me se 13... isliye 52!/(13!)^4."
+  },
+  {
+   "id": 41,
+   "section": "Mathematics",
+   "question": "If the slopes of the two lines given by ax^2 + 2hxy + by^2 = 0 are in ratio 5:1, then",
+   "options": {
+    "A": "5h^2 = ab",
+    "B": "5h^2 = 9ab",
+    "C": "9h^2 = 5ab",
+    "D": "h^2 = ab"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "m1 = 5m2, m1+m2 = -2h/b, m1m2 = a/b. Solve karne par 5h^2 = 9ab."
+  },
+  {
+   "id": 42,
+   "section": "Mathematics",
+   "question": "The length of the focal chord of y^2 = 4ax making an angle alpha with the x-axis is",
+   "options": {
+    "A": "4a sin^2 alpha",
+    "B": "2a cosec^2 alpha",
+    "C": "4a cosec^2 alpha",
+    "D": "4a cos^2 alpha"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "Focal chord ki lambai 4a cosec^2 alpha hoti hai."
+  },
+  {
+   "id": 43,
+   "section": "Mathematics",
+   "question": "A focus of an ellipse is at the origin, directrix is x = 4 and eccentricity is 1/2. The semi-major axis is",
+   "options": {
+    "A": "4/3",
+    "B": "5/3",
+    "C": "8/3",
+    "D": "2/3"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "Focus se directrix ki doori = a(1-e^2)/e = a(3/4)/(1/2) = 3a/2 = 4, isliye a = 8/3."
+  },
+  {
+   "id": 44,
+   "section": "Mathematics",
+   "question": "The eccentricity of the hyperbola 9x^2 - 16y^2 + 72x - 32y - 16 = 0 is",
+   "options": {
+    "A": "5/4",
+    "B": "4/5",
+    "C": "9/16",
+    "D": "16/9"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "Simplify: (x+4)^2/16 - (y+1)^2/9 = 1. e = root(1 + 9/16) = 5/4."
+  },
+  {
+   "id": 45,
+   "section": "Mathematics",
+   "question": "If sin theta + cosec theta = 2, then sin^10 theta + cosec^10 theta is",
+   "options": {
+    "A": "2",
+    "B": "2^4",
+    "C": "2^8",
+    "D": "none of these"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "sin theta + 1/sin theta = 2 sirf sin theta = 1 par. Isliye 1 + 1 = 2."
+  },
+  {
+   "id": 46,
+   "section": "Mathematics",
+   "question": "In triangle ABC, a = 2, B = 60 degrees and C = 75 degrees. Then b equals",
+   "options": {
+    "A": "root 3",
+    "B": "root 6",
+    "C": "3",
+    "D": "1 + root 2"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "A = 45 degrees. b = a sinB / sinA = 2 x (root3/2)/(1/root2) = root 6."
+  },
+  {
+   "id": 47,
+   "section": "Mathematics",
+   "question": "If the sides of a triangle are in ratio 1 : root3 : 2, the angles are in ratio",
+   "options": {
+    "A": "1 : 3 : 5",
+    "B": "2 : 3 : 1",
+    "C": "3 : 2 : 1",
+    "D": "1 : 2 : 3"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "Yeh 30-60-90 triangle hai, isliye angles 30, 60, 90 = 1 : 2 : 3."
+  },
+  {
+   "id": 48,
+   "section": "Mathematics",
+   "question": "In an equilateral triangle, the in-radius, circum-radius and one ex-radius are in the ratio",
+   "options": {
+    "A": "2 : 3 : 5",
+    "B": "1 : 2 : 3",
+    "C": "1 : 3 : 7",
+    "D": "3 : 7 : 9"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "explanation": "Equilateral triangle me r : R : r1 = 1 : 2 : 3."
+  }
+ ]
+}

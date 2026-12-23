@@ -41,6 +41,10 @@
         {
           "id": "bhu",
           "name": "Banaras Hindu University (BHU)"
+        },
+        {
+          "id": "barch",
+          "name": "B.Arch Aptitude"
         }
       ]
     },
