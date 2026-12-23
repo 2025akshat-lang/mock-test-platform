@@ -321,24 +321,30 @@ const NotesEngine = {
     let out = '';
     notes.forEach((note, idx) => {
       try {
-        const btnColor = note.extra_info_btn_color || '#2563eb';
+        const btnColor = note.extra_info_btn_color || ['#2563eb', '#16a34a', '#f59e0b', '#db2777'][idx % 4];
         const noteKey = `${topicKey}__${note.id || ('n' + idx)}`;
         const diagramHtml = this._renderDiagram(note);
         const hasDiagram = !!(note.diagram && typeof note.diagram === 'object' && note.diagram.svg);
-        const hasExtra = !!(note.has_extra_info || hasDiagram);
+        const hasExtra = !!(note.has_extra_info || note.extra_info_content || hasDiagram);
+        const num = idx + 1;
+        // Kuch notes me title aur basic_overview ek hi hai - use do baar na dikhao
+        const _ov = String(note.basic_overview || '').trim();
+        const _ti = String(note.title || '').trim();
+        const _same = _ov.toLowerCase() === _ti.toLowerCase();
+        const _body = _same ? '' : ' — ' + this._safe(_ov);
 
         out += `
-          <div style="border-bottom:1px dashed #e2e8f0;padding-bottom:10px;margin-bottom:5px;width:100%;box-sizing:border-box;">
-            <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:6px;">
-              <h4 style="margin:0;color:#0f172a;font-size:0.95rem;font-weight:700;line-height:1.4;">${this._safe(note.title)}</h4>
-              ${hasExtra ? `
-                <button onclick="NotesEngine.toggleExtraInfo(event, '${this._esc(noteKey)}')" style="background:${btnColor};color:#fff;border:none;width:24px;height:32px;border-radius:6px;font-weight:900;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:0.75rem;letter-spacing:-1px;writing-mode:vertical-lr;-webkit-tap-highlight-color:transparent;box-shadow:0 2px 4px rgba(0,0,0,0.25);flex-shrink:0;" title="Tap for more detail">|||</button>
-              ` : ''}
-            </div>
-            <p style="margin:0;color:#334155;font-size:0.9rem;line-height:1.5;white-space:pre-wrap;">${this._safe(note.basic_overview)}</p>
+          <div style="padding:2px 0 4px;width:100%;box-sizing:border-box;">
+            <p style="margin:0 0 10px;color:#334155;font-size:0.92rem;line-height:1.7;white-space:pre-wrap;">${hasExtra ? `<button onclick="NotesEngine.toggleExtraInfo(event, '${this._esc(noteKey)}')" aria-label="Extra points" style="display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:6px;background:${btnColor};color:#fff;border:0;font-size:11px;font-weight:800;margin-right:7px;vertical-align:-3px;cursor:pointer;box-shadow:0 1px 3px rgba(15,23,42,.18);-webkit-tap-highlight-color:transparent;flex-shrink:0;">${num}</button>` : ''}<strong style="color:#0f172a;font-weight:700;">${this._safe(note.title)}</strong>${_body}</p>
             ${hasExtra ? `
-              <div id="extra-${noteKey}" style="display:none;margin-top:8px;padding:10px 12px;background:#fff8e1;border-left:4px solid ${btnColor};border-radius:4px;">
-                ${note.extra_info_content ? `<div style="font-size:0.85rem;color:#b78103;white-space:pre-wrap;font-weight:600;line-height:1.4;">${this._safe(note.extra_info_content)}</div>` : ''}
+              <div id="extra-${noteKey}" style="display:none;margin:0 0 12px;padding:10px 12px 12px;background:#f8fbff;border:1px solid #e2e8f0;border-left:4px solid ${btnColor};border-radius:10px;">
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;">
+                  <span style="font-size:0.66rem;font-weight:800;letter-spacing:.4px;text-transform:uppercase;color:${btnColor};">Extra points</span>
+                  <button onclick="NotesEngine.toggleExtraInfo(event, '${this._esc(noteKey)}')" aria-label="Close" style="width:24px;height:24px;border-radius:50%;border:0;background:#eef2f7;color:#475569;font-size:12px;font-weight:800;line-height:1;cursor:pointer;-webkit-tap-highlight-color:transparent;flex-shrink:0;">✕</button>
+                </div>
+                ${note.extra_info_content ? `<div style="font-size:0.86rem;color:#1f2937;white-space:pre-wrap;line-height:1.6;margin-bottom:6px;">${this._safe(note.extra_info_content)}</div>` : ''}
+                ${note.examples ? `<div style="font-size:0.84rem;color:#334155;line-height:1.6;margin-bottom:6px;"><span style="font-weight:800;color:${btnColor};">Example:</span> ${this._safe(note.examples)}</div>` : ''}
+                ${note.common_traps ? `<div style="font-size:0.84rem;color:#7c2d12;background:#fff7ed;border-radius:6px;padding:6px 8px;line-height:1.6;margin-bottom:6px;"><span style="font-weight:800;">Trap:</span> ${this._safe(note.common_traps)}</div>` : ''}
                 ${diagramHtml}
               </div>
             ` : ''}
