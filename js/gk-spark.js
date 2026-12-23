@@ -14,7 +14,7 @@
     base: 'data/gk-spark/',
     retries: 12,
     retryMs: 500,
-    rotateMs: 5000,   // har 5s me agla card (Day & Themes jaisa)
+    rotateMs: 12000,  // har 12s me agla card (padhne ke liye poora time)
     fadeMs: 350
   };
 
@@ -60,14 +60,15 @@
   function injectStyle() {
     if ($('#gk-style')) return;
     var css =
-      '.gk-card{display:flex;align-items:center;gap:12px;margin:12px 16px;padding:12px 14px;background:#fff;border:1px solid #e5e9f2;border-radius:16px;cursor:pointer;-webkit-tap-highlight-color:transparent;box-sizing:border-box;transition:opacity .35s ease}' +
-      '.gk-card:active{transform:scale(.98)}' +
+      '.gk-card{display:flex;align-items:center;gap:14px;width:100%;margin:12px 0;padding:14px 16px;background:linear-gradient(135deg,#eaf2ff 0%,#f7fbff 48%,#fff7e8 100%);border:1px solid #e2e8f0;border-left:0;border-right:0;cursor:pointer;-webkit-tap-highlight-color:transparent;box-sizing:border-box;transition:opacity .35s ease;position:relative;overflow:hidden}' +
+      '.gk-card::after{content:"";position:absolute;right:-36px;top:-48px;width:132px;height:132px;border-radius:50%;background:radial-gradient(circle,rgba(37,99,235,.12),rgba(37,99,235,0) 70%);pointer-events:none}' +
+      '.gk-card:active{transform:scale(.99)}' +
       '.gk-card.gk-out{opacity:0}' +
-      '@media (prefers-reduced-motion:reduce){.gk-card{transition:none}}' +
-      '.gk-ico{flex:0 0 44px;width:44px;height:44px}' +
-      '.gk-ray{transform-origin:22px 22px;animation:gkPulse 2.2s ease-in-out infinite}' +
-      '.gk-ray.r2{animation-delay:.4s}' +
-      '@keyframes gkPulse{0%,100%{opacity:.25;transform:scale(.9)}50%{opacity:1;transform:scale(1.08)}}' +
+      '@media (prefers-reduced-motion:reduce){.gk-card{transition:none}.gk-badge{animation:none}}' +
+      '.gk-badge{flex:0 0 46px;width:46px;height:46px;border-radius:15px;display:flex;align-items:center;justify-content:center;background:linear-gradient(150deg,#ffffff,#e4eeff);box-shadow:0 2px 6px rgba(37,99,235,.14),inset 0 0 0 1px rgba(37,99,235,.10);animation:gkGlow 3.2s ease-in-out infinite}' +
+      '.gk-emoji{font-size:23px;line-height:1}' +
+      '@keyframes gkGlow{0%,100%{box-shadow:0 2px 6px rgba(37,99,235,.14),inset 0 0 0 1px rgba(37,99,235,.10)}50%{box-shadow:0 4px 14px rgba(37,99,235,.28),inset 0 0 0 1px rgba(37,99,235,.18)}}' +
+      '.gk-body{flex:1;min-width:0}' +
       '.gk-tag{font-size:11px;font-weight:700;letter-spacing:.4px;color:#2563eb;text-transform:uppercase}' +
       '.gk-hook{font-size:15px;font-weight:600;color:#111827;line-height:1.35;margin-top:2px}' +
       '.gk-sub{font-size:12px;color:#6b7280;margin-top:3px}' +
@@ -93,17 +94,11 @@
   }
 
   /* ---------- teaser card ---------- */
-  function iconSvg() {
-    var ns = 'http://www.w3.org/2000/svg';
-    var svg = document.createElementNS(ns, 'svg');
-    svg.setAttribute('viewBox', '0 0 44 44');
-    svg.setAttribute('class', 'gk-ico');
-    svg.innerHTML =
-      "<circle cx='22' cy='22' r='20' fill='#eff6ff'/>" +
-      "<path class='gk-ray' d='M22 5v5M22 34v5M5 22h5M34 22h5' stroke='#f59e0b' stroke-width='2.5' stroke-linecap='round' fill='none'/>" +
-      "<path class='gk-ray r2' d='M10 10l3.5 3.5M30.5 30.5L34 34M34 10l-3.5 3.5M13.5 30.5L10 34' stroke='#f59e0b' stroke-width='2.5' stroke-linecap='round' fill='none'/>" +
-      "<circle cx='22' cy='22' r='7' fill='#fbbf24'/>";
-    return svg;
+  // Har entry ka apna symbol (index.json ka `icon`), warna ek sparkle.
+  function badge(icon) {
+    var b = el('div', 'gk-badge');
+    b.appendChild(el('span', 'gk-emoji', icon || '\u2728'));
+    return b;
   }
 
   function renderCard() {
@@ -116,8 +111,8 @@
     }
     var c = state.card;
     c.textContent = '';
-    c.appendChild(iconSvg());
-    var box = el('div');
+    c.appendChild(badge(e.icon));
+    var box = el('div', 'gk-body');
     box.appendChild(el('div', 'gk-tag', e.date ? 'Aaj ka GK Spark' : 'GK Spark'));
     box.appendChild(el('div', 'gk-hook', e.hook || e.title));
     box.appendChild(el('div', 'gk-sub', 'Tap karke exam points padho'));

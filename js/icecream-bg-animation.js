@@ -50,10 +50,19 @@
         transform-origin: bottom center;
         pointer-events: none;
         user-select: none;
-        z-index: 11; /* home-dashboard (z:10) se upar, isliye ab dikhega */
+        z-index: 9; /* content ke PEECHE: app-screen z:10 ke neeche, isliye card dhakta nahi */
         opacity: 0;
         filter: saturate(0.65) brightness(1.12);
         transition: opacity 0.6s ease;
+      }
+      /* Home screen ka apna opaque background hata do, warna peeche wala
+         animation dikhega hi nahi. Baaki screens waisi hi rahengi. */
+      #home-dashboard {
+        background: transparent !important;
+      }
+      /* Settings ka on/off switch isi attribute se chalta hai */
+      html[data-bg-anim="off"] #icl-bg-wrap {
+        display: none !important;
       }
       #${WRAP_ID}.icl-bg-visible {
         opacity: ${VISIBLE_OPACITY};
