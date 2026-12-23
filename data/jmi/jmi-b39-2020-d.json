@@ -1,0 +1,494 @@
+{
+ "id": "jmi-b39-2020-d",
+ "subCatId": "jmi",
+ "title": "JMI Entrance 2020 (B39, Set D) — Practice Paper",
+ "timeMins": 90,
+ "badgeText": "B39 2020",
+ "badgeClass": "badge-new",
+ "questions": [
+  {
+   "id": 1,
+   "section": "General",
+   "question": "AlCl₃ dissolves in NaOH to form:",
+   "options": {
+    "A": "Al₂O₃",
+    "B": "Na[Al(OH)₄]",
+    "C": "Na[Al(OH)₆]",
+    "D": "Na₃AlO₃"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 2,
+   "section": "General",
+   "question": "The IUPAC name of the compound: $${}^{1}CH_{3}-{}^{2}C(=O)-{}^{3}CH_{2}-{}^{4}CH_{2}OH$$. Bot - 2",
+   "options": {
+    "A": "3-Oxobutane-1-ol",
+    "B": "1-Hydroxybutane-3-one",
+    "C": "4-Hydroxybutane-2-one",
+    "D": "2-Oxobutane-4-ol"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 3,
+   "section": "General",
+   "question": "Benzene reacts with C₆H₅COCl in the presence of anhydrous AlCl₃ to give",
+   "options": {
+    "A": "Toluene",
+    "B": "Naphthalene",
+    "C": "Acetophenone",
+    "D": "Benzophenone"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 4,
+   "section": "General",
+   "question": "An ion with mass number 56 contains 3 units of positive charge and 30.4% more neutrons than electrons. Assign the symbol for the ion.",
+   "options": {
+    "A": "¹⁰₂₇Al³+",
+    "B": "²⁸₆₉Ga³+",
+    "C": "⁵⁶₂₆Fe³+",
+    "D": "²₁₁B"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 5,
+   "section": "General",
+   "question": "In H-atom electron falls from 3 to 2 energy level, the energy released is-",
+   "options": {
+    "A": "3.03 ×10^-19 J/atom",
+    "B": "1.03 ×10^-19 J/atom",
+    "C": "3.03 ×10^-12 J/atom",
+    "D": "6.06 ×10^-19 J/atom E = -13.6 z² [ 1/nf² - 1/nᵢ² ]"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 6,
+   "section": "General",
+   "question": "The correct set of quantum numbers (n, l and mₗ) respectively for unpaired electron of chlorine atom is Electronic Config: 1s² 2s² 2p⁶ 3s² 3p⁵ So n = 3.",
+   "options": {
+    "A": "2, 1, 0",
+    "B": "2, 1, 1 for p orbital l = 1 and m = -1, 0, +1",
+    "C": "3, 1, 1",
+    "D": "3, 2, -1"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 7,
+   "section": "General",
+   "question": "Transition metal have the general electronic configuration-",
+   "options": {
+    "A": "ns²nd¹-10",
+    "B": "ns²np¹(n-1)d¹-10",
+    "C": "ns¹,2(n-1)d¹-10",
+    "D": "ns²np⁶(n-1)d¹-10"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 8,
+   "section": "General",
+   "question": "Which of the following has largest negative electron gain enthalpy-",
+   "options": {
+    "A": "F",
+    "B": "Cl",
+    "C": "Br",
+    "D": "I"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 9,
+   "section": "General",
+   "question": "Which of the following oxide is most acidic-",
+   "options": {
+    "A": "BeO",
+    "B": "MgO",
+    "C": "CaO",
+    "D": "BaO acidity of oxides decreases with increases in electropositive character of central metal atom."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 10,
+   "section": "General",
+   "question": "Ionic radii are -",
+   "options": {
+    "A": "Inversely proportional to square of effective nuclear charge more charge more $e^-$ attracted and",
+    "B": "Directly proportional to effective nuclear charge",
+    "C": "Directly proportional to square of effective nuclear charge",
+    "D": "Inversely proportional to effective nuclear charge"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 11,
+   "section": "General",
+   "question": "Which of the following statements is not correct for sigma (σ) and pi (π) bonds formed between two C atoms-",
+   "options": {
+    "A": "Sigma (σ) bond is stronger than pi (π) bond",
+    "B": "Bond energies of sigma (σ) and Pi (π) bonds are of the order of 264 kJmole^-1",
+    "C": "Free rotation of atoms around a sigma (σ) bod is allowed but not in case of a pi (π) bond",
+    "D": "Sigma (σ) bond determines the direction between carbon atoms but a pi (π) bond has no primary effect in this regard."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 12,
+   "section": "General",
+   "question": "As the temperature is raised from 20 ^○C to 40 ^○C the average kinetic energy of Ne atoms changes by a factor of which of the following",
+   "options": {
+    "A": "313/293 K.Ed T",
+    "B": "",
+    "C": "$\\sqrt{313/293}$ K.E = \\frac{3}{2} \\frac{RT}{N_{0}}",
+    "D": "2"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 13,
+   "section": "General",
+   "question": "Positive deviation from ideal gas behaviour takes place because of-",
+   "options": {
+    "A": "molecular interaction between atoms and PV/nRT > 1",
+    "B": "molecular interaction between atoms and PV/nRT < 1",
+    "C": "finite size of atoms and PV/nRT > 1 force",
+    "D": "finite size of atoms and PV/nRT < 1"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 14,
+   "section": "General",
+   "question": "The enthalpy change in freezing 1 g of water (DfᵤₛH = 6.0 kJmol^-1) will be",
+   "options": {
+    "A": "-6000.0 J",
+    "B": "-333 J",
+    "C": "333.33 J",
+    "D": "60.0 J"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 15,
+   "section": "General",
+   "question": "If Δf G^○ for NH₃(g) is -16.4 kJmol^-1 then ΔG^○ for the reaction: N₂(g) + 3H₂(g) →2NH₃(g) is",
+   "options": {
+    "A": "32.8 kJmol^-1",
+    "B": "16.4 kJmol^-1",
+    "C": "-16.4 kJmol^-1",
+    "D": "-32.8 kJmol^-1"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 16,
+   "section": "General",
+   "question": "Change in enthalpy for the reaction: $2H_{2}O_{2}(g) \\rightarrow 2H_{2}O (l) + O_{2}(g)$ \\begin{array}{r} - 2 \\, 8 6 \\\\ - 1 \\, 8 8 \\\\ \\hline 9 \\, 8 6 4 \\end{array} If heat of formation of H₂O₂ (l) and H₂O (l) are -188 kJmol^-1 and -286 kJmol^-1 respectively is",
+   "options": {
+    "A": "-196 kJmol^-1",
+    "B": "+196 kJmol^-1",
+    "C": "+948 kJmol^-1",
+    "D": "-948 kJmol^-1"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 17,
+   "section": "General",
+   "question": "The equilibrium constant for the reaction 1.57 ×10^-5 α= (3.4 ×10^-9)¹⁰^-9 $N_2(g) + O_2(g) \\rightleftharpoons 2 NO(g)$ At temperature T is 4 ×10^-4. The value of Kc for the reaction (a - 3.4 \\times 10 - 4) $NO (g) \\rightleftharpoons \\frac{1}{2} N_{2}(g) + \\frac{1}{2} O_{2}(g) \\qquad a = 6.8 \\times 10^{-3}$ At the same temperature will be",
+   "options": {
+    "A": "4 ×10^-4 $$K _ { C } = \\frac {[ N O _ { 2 } ] ^ { 2} }{ [ N _ { 2 } ] [ O _ { 2 } ] } = 4 \\times 1 0 ^ { - 4 } \\quad",
+    "B": "50$$ $$K _ { C } ' = \\frac{[N _ { 2} ] ^ { 1 / 2 } [ O _ { 2} ] ^ { 1 / 2} }{ [ N O ] } = \\frac { 1 } { \\sqrt { 4 \\times 1 0 ^ { - 4 } } } = \\frac { 1 } { 2 }$$ Entrance Examination - 2020 B39 SET - D",
+    "C": "$2.5 \\times 10^{2}$",
+    "D": "0.02"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 18,
+   "section": "General",
+   "question": "The standard E.M.F. for the cell reaction: $Zn + Cu^{2+} \\rightarrow Cu + Zn^{2+}$ is 1.10 V at 25°C. The E.M.F. of the cell when 0.1 M Cu²+ and 0.1 M Zn²+ solutions are used at 25 °C, is",
+   "options": {
+    "A": "1.10 V",
+    "B": "$0.110 \\text{ V}$",
+    "C": "-1.10 V E = E ^ { \\theta} - \\frac{0.059}{n} \\log u$$ $$= 1.10 - \\frac{0.059}{2} \\log \\frac{0.01}{0.1}",
+    "D": "$-0.110 \\text{ V}$"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 19,
+   "section": "General",
+   "question": "The rate constant for the reaction: $N_{2}O_{5}(g) \\rightarrow 2NO_{2}(g) + \\frac{1}{2}O_{2}(g)$ first order reaction is 2.3 ×10^-2 S^-1 which equation given below describes the change of [N₂O₅] with time? [N₂O₅]₀and [N₂O₅]ₜ corresponds to concentration of N₂O₅ initially and at time t.",
+   "options": {
+    "A": "$[N₂O₅]ₜ = [N₂O₅]₀ + kt$",
+    "B": "$[N₂O₅]₀ = [N₂O₅]ₜ e^{kt}$ 1st order reaction $[6] A = A₀ e^{-kt}$ 0 order reaction $A = A₀ - kt$ Entrance Examination - 2020 B39 SET - D",
+    "C": "$\\log[N_2O_5]_t = \\log[N_2O_5]_0 + kt$",
+    "D": "$log \\frac{[N_2O_5]_0}{[N_2O_5]_t} = kt$"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 20,
+   "section": "General",
+   "question": "During the decomposition of H₂O₂ to give oxygen, 48 g of oxygen is formed per minute at a certain point of time. The rate of formation of water at this point is- 2H₂O₂ →2H₂O + O₂ Rate = -1/2 d[H₂O₂]/dt = d[H₂O]/dt",
+   "options": {
+    "A": "0.75 mol min^-1 Rate of formation of O₂ = 48 g min^-1",
+    "B": "1.5 mol min^-1 = 48/32 = 1.5 mol min^-1",
+    "C": "2.25 mol min^-1 ∴ Rate of formation of H₂O",
+    "D": "3.0 mol min^-1 = 2 ×1.5 = 3 mol min^-1"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 21,
+   "section": "General",
+   "question": "Which of the following statement is not true",
+   "options": {
+    "A": "The Ellingham diagram show the plot of ΔG Vs T.",
+    "B": "In froth floatation process depressants are added to enhance the formation of froth.",
+    "C": "Extraction of zinc oxide is done by coke. process known redox",
+    "D": "CO is more effective reducing agent below 983 K above 983K 2C + O₂ →CO₂ below 983K CO + O₂ →CO₂ co have -ve ΔG so it is more effective; on above 983k it reversibly."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 22,
+   "section": "General",
+   "question": "KO₂ (Potassium superoxide) is used in oxygen cylinders in space and submarines because it",
+   "options": {
+    "A": "Absorbs CO₂ and increase O₂ content",
+    "B": "Eliminates moisture",
+    "C": "Absorbs CO₂",
+    "D": "Produces Ozone"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  }
+ ]
+}

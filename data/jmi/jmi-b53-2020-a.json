@@ -1,0 +1,1484 @@
+{
+ "id": "jmi-b53-2020-a",
+ "subCatId": "jmi",
+ "title": "JMI Entrance 2020 (B-53, Set A) — Practice Paper",
+ "timeMins": 90,
+ "badgeText": "B-53 2020",
+ "badgeClass": "badge-new",
+ "questions": [
+  {
+   "id": 1,
+   "section": "General",
+   "question": "What do we call the cell that converts the potential energy from a fuel electricity?",
+   "options": {
+    "A": "Electrolytic cell",
+    "B": "Galvanic cell",
+    "C": "Dry cell",
+    "D": "Fuel cell A small magnet M is allowed to fall through a fixed horizontal conducting ring Let g be the acceleration due to gravity. The acceleration of M will be: *Magnet (M)**: - A rectangular magnet is shown at the top of the image. - The magnet is oriented vertically, with its longer side aligned "
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 2,
+   "section": "General",
+   "question": "**Effect on Magnet**: - The induced current in the loop creates a magnetic field that opposes the motion of the magnet. - This opposition can be felt as a resistive force on the magnet, slowing its motion towards the loop. By understanding these principles, one can predict and explain the behavior of the system depicted in the image.* < g when it is above R and moving toward R (II) > g when it is above R and moving toward R (III) < g when it is below R and moving away from R (IV) > g when it is below R and moving away from R",
+   "options": {
+    "A": "I and III",
+    "B": "II",
+    "C": "II and IV",
+    "D": "III A force F is given by F = at + bt², where t is time. What are the dimension constant a and b? (a) $[a]=[MLT^{3}], [b]=[MLT^{4}]$ *Numerator**: The numerator of the fraction is the letter \"m\"."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 3,
+   "section": "General",
+   "question": "A rectangular, a square, a cricular and an elliptical loop, all in the (x-y) plane, are moving out of a uniform field with a constant velocity V = Vi (in the X-direction). The magnet field is directed along the negative z-axis direction. The induced emf, during the passage of these loops, out of the field region will not remain constant for",
+   "options": {
+    "A": "the rectangular and square loops",
+    "B": "the circular and elliptical loops",
+    "C": "only the rectangle and elliptical loops",
+    "D": "all the four loops"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 4,
+   "section": "General",
+   "question": "A dc ammeter and a hot wire ammeter are connected to a circuit in series. When a direct current is passed through circuit, the dc ammeter shows 6A. When ac current flows through circuit, the ac ammeter shows 8A. What will be reading of each ammeter if dc and ac current flows simultaneously through the circuit?",
+   "options": {
+    "A": "dc = 6A, ac = 10A",
+    "B": "dc = 6A, ac = 5A",
+    "C": "dc = 5A, ac = 8A",
+    "D": "dc = 2A, ac = 3A"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 5,
+   "section": "General",
+   "question": "Mass M is split into two parts m and M-m, which are then separated by certain distance. What is the ratio of m/M which maximises the gravitational forces between them?",
+   "options": {
+    "A": "3/2",
+    "B": "1/2",
+    "C": "2",
+    "D": "2/3 *Circle**: - **Color**: Red - **Shape**: Slightly irregular, hand-drawn - **Position**: Central in the image"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 6,
+   "section": "General",
+   "question": "Two point particles with masses m₁ and m₂ are thrown at angles θ₁ and θ₂ with horizontal with speeds v₁ and v₂ respectively. R, H and T are range, height and total time of flight respectively. Let v₁ θ₁ = v₂ θ₂. Then for both particles, which of the following is true?",
+   "options": {
+    "A": "T, H and R are different.",
+    "B": "H and R will be the same but T will be different",
+    "C": "T and R are same but H will be different",
+    "D": "T and H are same but R is different"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 7,
+   "section": "General",
+   "question": "A body is moving with uniform velocity of 8m/s. When the body just crossed another body, the second one starts and moves with uniform acceleration of 4m/s. The time after which two bodies meet will be",
+   "options": {
+    "A": "2s",
+    "B": "4s",
+    "C": "6s",
+    "D": "8s"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 8,
+   "section": "General",
+   "question": "A monkey of mass m (in kg) slides down a light rope attached to a fixed spring balance, with an acceleration",
+   "options": {
+    "A": "The reading on the spring balance is W (in kg) [g is an acceleration due to gravity]. Which of the following is true? (I) The force of friction exerted by the rope on the monkey is m (g-a) (II) m = Wg/(g-a) (III) m = W/(1 + a/g) (IV) The tension in the rope is Wg (a) I, II",
+    "B": "II, IV",
+    "C": "I, II, III",
+    "D": "I, II, IV P.T.O. B-53 (SET-A) (6)"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 9,
+   "section": "General",
+   "question": "A machine gun is mounted on a 2000 kg car on a horizontal frictionless surface. At some instant the gun fires bullets of mass 10 gm velocity of 500 m/s with respect to the car. The number of bullets fired per second is 10. The average thrust on the system is:",
+   "options": {
+    "A": "40 N",
+    "B": "50N",
+    "C": "0.0002 N",
+    "D": "0.002 N m = m _ { 0 } g"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 10,
+   "section": "General",
+   "question": "A cylindrical block of wood of mass m and area of cross-section A is floating in water (density ρ) with its axis vertical. It is depressed a little and released. If the motion of the block is simple harmonic, the period of oscillation is:",
+   "options": {
+    "A": "2π√(m / ρAg)",
+    "B": "2π√(mg / ρA)",
+    "C": "2π√(ρAg / m)",
+    "D": "(2π/ mg)√(ρA) B-53 (SET-A) (7)"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 11,
+   "section": "General",
+   "question": "What is the time taken by the body to slide down an inclined plane if the length of the inclined plane is L, a as the retardation, and θ is the angle of inclination.",
+   "options": {
+    "A": "√(2l/g θ)",
+    "B": "√(2l/a θ)",
+    "C": "√(2l/(a + g) θ)",
+    "D": "√(2l/(a - g) θ)"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 12,
+   "section": "General",
+   "question": "A Proton and an a-particle have the same de Broglie wavelength. What is the same for both of them?",
+   "options": {
+    "A": "Energy",
+    "B": "momentum",
+    "C": "Frequency",
+    "D": "Mass"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 13,
+   "section": "General",
+   "question": "Which of the following statements is correct regarding the photoelectric experiment?",
+   "options": {
+    "A": "The photocurrent increases with intensity of light",
+    "B": "Stopping potential increases with increase in intensity of incident light",
+    "C": "the photocurrent increases with increase in frequency",
+    "D": "All of the above"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 14,
+   "section": "General",
+   "question": "A free neutron decays to a proton but a free proton does not decay to a neutron. This is because",
+   "options": {
+    "A": "neutron is an uncharged particle whereas proton is a charged particle",
+    "B": "neutron is a composite particle made up of a proton and an electron whereas proton is fundamental particle",
+    "C": "neutron has larger rest mass than the proton",
+    "D": "weak forces can operate in a neutron but not in a proton. P.T.O. B-53 (SET-A) (8)"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 15,
+   "section": "General",
+   "question": "Two coherent monochromatic light beams of intensities I and 4I superimpose. The maximum and minimum possible intensities in the resulting bean are:",
+   "options": {
+    "A": "8I and I",
+    "B": "5I and 3I",
+    "C": "3I and I",
+    "D": "9I and I"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 16,
+   "section": "General",
+   "question": "Two identical monoatomic gases at temperature T₁ and T₂ are mixed so that there is no loss of energy. If the masses and the number of the molecules of the two gases are m₁, m₂ and n₁, n₂ respectively. The temperature of the mixture is :",
+   "options": {
+    "A": "T = n₁ T₂ + n₂ T₁/n₁ + n₂",
+    "B": "T = n₁ T₁ + n₂ T₂/n₁ + n₂",
+    "C": "T = √(n₁ T₂ + n₂ T₂/n₁ + n₂)",
+    "D": "T = n₁ √(T₂) + n₂ √(T₂)/n₁ + n₂"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 17,
+   "section": "General",
+   "question": "If the earth were to suddenly expand to two times of its present radius without any change in its mass, the duration of the new day will be nearly (in hours)",
+   "options": {
+    "A": "48 hours",
+    "B": "36 hours",
+    "C": "12 hours",
+    "D": "96 hours"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 18,
+   "section": "General",
+   "question": "Four solid sphere A, B, C and D each of mass m and radius a, are placed with their centres on the four corner of a square of side b. What is the moment of inertia of the system about one side of the square?",
+   "options": {
+    "A": "2/5m(4a² + 5b²)",
+    "B": "2/5m(5a² + 4b²)",
+    "C": "2/5m(4a² + 9b²)",
+    "D": "2/5m(7a² + 4b²) (9) <no_text> B-53 (SET-A)"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 19,
+   "section": "General",
+   "question": "The heat involved in a reversible process between two states can be made integrable when multiplied with an integrating factor",
+   "options": {
+    "A": "1/V",
+    "B": "V",
+    "C": "T",
+    "D": "1/T"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 20,
+   "section": "General",
+   "question": "If f(x) = |x| + x² then f'(-1) = ?",
+   "options": {
+    "A": "-3",
+    "B": "-1",
+    "C": "1",
+    "D": "3"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 21,
+   "section": "General",
+   "question": "If â and b̂ are unit vectors, then what is the angle between â and b̂ for (√(3)â-b̂) to be a unit vector ?",
+   "options": {
+    "A": "30^○",
+    "B": "45^○",
+    "C": "60^○",
+    "D": "90^○"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 22,
+   "section": "General",
+   "question": "For which of the following distribution means and variance are equal ?",
+   "options": {
+    "A": "Normal Distribution",
+    "B": "Poisson Distribution",
+    "C": "Binomial Distribution",
+    "D": "Negative Binomial Distribution"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 23,
+   "section": "General",
+   "question": "Find the equation of the tangent to the curve y = e^-2x for x = 2",
+   "options": {
+    "A": "2y = x + 22",
+    "B": "2y = -x + 22",
+    "C": "4y = 2x + 1 + 22",
+    "D": "4y = -2x + 1 + 22"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 24,
+   "section": "General",
+   "question": "What is the first derivative of y = xᵉˣ ?",
+   "options": {
+    "A": "xᵉˣ + x",
+    "B": "xᵉˣ [eˣ + eˣ x]",
+    "C": "xᵉˣ [ eˣ/x + eˣ x ]",
+    "D": "xᵉˣ x + eˣ"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 25,
+   "section": "General",
+   "question": "Calculate ₓ →0 1 - x/2x² = ?",
+   "options": {
+    "A": "0",
+    "B": "1/2",
+    "C": "1/4",
+    "D": "1 B-53 (SET-A)"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 26,
+   "section": "General",
+   "question": "Co-efficient of x⁵ in the expansion of (1+x²)⁵ (1+x)⁴ is",
+   "options": {
+    "A": "30",
+    "B": "40",
+    "C": "50",
+    "D": "60 (10)"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 27,
+   "section": "General",
+   "question": "If the 2ⁿᵈ, 5ᵗʰ and 9ᵗʰ of an A.P are in G.P, then the common ratio of this G.P is:",
+   "options": {
+    "A": "8/5",
+    "B": "4/3",
+    "C": "1",
+    "D": "7/4"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 28,
+   "section": "General",
+   "question": "A value of θ for which 2+3i θ/1-2i θ is purely imaginary, is:",
+   "options": {
+    "A": "π/3",
+    "B": "π/6",
+    "C": "^-1(√(3)/4)",
+    "D": "^-1(1/√(3))"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 29,
+   "section": "General",
+   "question": "If A = bmatrix 1 & 2 & 2 2 & 1 & -2 a & 2 & b bmatrix is a matrix satisfying the equation AA^T = 9I, where I is 3 ×3 identity matrix, then the pair (a, b) is equal to:",
+   "options": {
+    "A": "(2, -1)",
+    "B": "(-2, 1)",
+    "C": "(2, 1)",
+    "D": "(-2, -1)"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 30,
+   "section": "General",
+   "question": "The integral f(1+x-1/x)e^(x+1/x)dx is equal to",
+   "options": {
+    "A": "(x+1)e^(x+1/x)+c",
+    "B": "$-xe^{\\left(x+\\frac{1}{x}\\right)} + c$ P.T.O.",
+    "C": "(x-1)e^(x+1/x) + c",
+    "D": "xe^(x+1/x) + c 2 B-53 (SET-A) (11)"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 31,
+   "section": "General",
+   "question": "A bird is sitting on the top of a vertical pole 20m high and its elevation from a point O on the ground is 45^○. It flies off horizontally straight away from the point O. After one second, the elevation of the bird from O is reduced to 30^○. Then the speed (in m/sec) of the bird is",
+   "options": {
+    "A": "20√(2)",
+    "B": "20(√(3) - 1)",
+    "C": "20(√(2) - 1)",
+    "D": "20(√(3) - √(2))"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 32,
+   "section": "General",
+   "question": "The number of HCL molecules present in 10 ml of 0.1 N HCL solution is:",
+   "options": {
+    "A": "6.022 ×10²³",
+    "B": "6.022 ×10²²",
+    "C": "6.022 ×10²¹",
+    "D": "6.022 ×10²⁰"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 33,
+   "section": "General",
+   "question": "In a reaction ΔH and ΔS both are more than zero. In which of the following cases the reaction would be spontaneous ?",
+   "options": {
+    "A": "ΔH > TΔS",
+    "B": "TΔS > ΔH",
+    "C": "ΔH = TΔS",
+    "D": "none of these *Handwriting Style**: The handwriting is cursive, which is a style of writing where letters are joined together in a flowing manner. This style is often used for faster writing and can be more artistic."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 34,
+   "section": "General",
+   "question": "Heats of combustion of CH₄, C₂H₄, C₂H₆ are -890, -1411 and -1560 kJ/mol respectively. Which has the lowest fuel value in kJ/g?",
+   "options": {
+    "A": "CH₄",
+    "B": "C₂H₄",
+    "C": "C₂H₆",
+    "D": "all same 42 The half-life period of a radioactive nuclide is 3 hours. In 8 hours its activity will be reduced by a factor of (a) 1/9 (b) 1/8 (c) 1/27 (d) 1/6 P.T.C B-53 (SET-A) (12) *Primary Element: Number \"3\"** - The number \"3\" is the focal point of the image. - It is written in a cursive, flowing"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 35,
+   "section": "General",
+   "question": "Which of the following colligative properties is associated with the concentration term 'molarity' ?",
+   "options": {
+    "A": "Lowering of vapour pressure",
+    "B": "Osmotic pressure",
+    "C": "Depression in freezing point",
+    "D": "Elevation in boiling point"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 36,
+   "section": "General",
+   "question": "A one-litre container contains 2 moles of PCl₅ initially. If at equilibrium, Kc is found to be 1, degree of dissociation of PCl₅ is:",
+   "options": {
+    "A": "1",
+    "B": "-1",
+    "C": "1/2",
+    "D": "50"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 37,
+   "section": "General",
+   "question": "For a reversible reaction if the concentration of the reactants are doubled, equilibrium constant will be:",
+   "options": {
+    "A": "doubled",
+    "B": "halved",
+    "C": "one-fourth",
+    "D": "same"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 38,
+   "section": "General",
+   "question": "The pH of 0.1 M NH₃ solution (Kb = 1.8 ×10^-5) is",
+   "options": {
+    "A": "11.3",
+    "B": "1",
+    "C": "13",
+    "D": "none of these"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 39,
+   "section": "General",
+   "question": "A first order reaction is carried out with an initial concentration of 10 mole per litre and 80% of the reactant changed into product. Now if the same reaction is carried out with an initial concentration of 5 mole per litre, the % of the reactant changing to the product is",
+   "options": {
+    "A": "40",
+    "B": "80",
+    "C": "160.",
+    "D": "can't be calculated B-53 (SET-A) (13) (13)"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 40,
+   "section": "General",
+   "question": "In a galvanic cell",
+   "options": {
+    "A": "Chemical reaction produces electrical energy",
+    "B": "electrical energy produces chemical reaction",
+    "C": "Reduction occurs at anode",
+    "D": "Oxidation occurs at cathode *Number \"50\"**: The primary element in the image is the number \"50.\" The \"5\" is written in a cursive style, with the top part of the \"5\" curving slightly to the right. The \"0\" is a closed loop, connected seamlessly to the \"5.\""
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 41,
+   "section": "General",
+   "question": "The number of atoms per unit cell in a simple cube, face-centred cube and body centred cube are respectively",
+   "options": {
+    "A": "1, 2, 4",
+    "B": "8, 14, 9",
+    "C": "8, 4, 2",
+    "D": "1, 4, 2"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 42,
+   "section": "General",
+   "question": "In the Froth Floatation process, zinc sulphide and lead sulphide can be separated by",
+   "options": {
+    "A": "using collectors",
+    "B": "Adjusting the proportion of oil to water 58.",
+    "C": "Using water",
+    "D": "using froth stabilisers"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 43,
+   "section": "General",
+   "question": "Which of the following is the most stable complex species ?",
+   "options": {
+    "A": "[Fe(CO)₅]",
+    "B": "[Fe(CN)₆]³-",
+    "C": "[Fe(H₂O)₆]³+",
+    "D": "[Fe(C₂O₄)₃]³-"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 44,
+   "section": "General",
+   "question": "Which of the following elements does not show allotropy?",
+   "options": {
+    "A": "Nitrogen",
+    "B": "Bismuth",
+    "C": "Antimony",
+    "D": "Arsenic"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 45,
+   "section": "General",
+   "question": "The oxidation state of central atom in the anion of compound NaH₂PO₂ will be:",
+   "options": {
+    "A": "+3",
+    "B": "+5",
+    "C": "+1",
+    "D": "-3 P.T. B-53 (SET-A) *Number \"2\"**: - **Style**: The number \"2\" is written in a cursive style, which means it has a flowing, connected appearance. - **Shape**: The top of the \"2\" has a slight curve, and the bottom part has a sharp angle, which is characteristic of cursive writing. - **Color**: The c"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 46,
+   "section": "General",
+   "question": "Element of group- 15 form compounds in +5 oxidation state. However, bismuth forms only one well characterized compound in +5 oxidation state which is:",
+   "options": {
+    "A": "Bi₂O₅",
+    "B": "BiF₅",
+    "C": "BiCl₅",
+    "D": "Bi₂S₅ Which of the following is isoelectronic pair? (a) ICl₂, ClO₂ (b) BrO₂, BrF₂ (c) ClO₂, BrF (d) CN^-, O₃ Interstitial compounds are formed when small atoms are trapped inside the crystal lattice of metals. Which of the following is not the characteristic property of interstitial compounds ? (a) "
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 47,
+   "section": "General",
+   "question": "Which of the following lanthanoids show +2 oxidation state besides the characteristic oxidation state +3 of lanthanoids?",
+   "options": {
+    "A": "Ce",
+    "B": "Eu",
+    "C": "Yb",
+    "D": "Both B and C (15) *Letter \"B\"**: - **Style**: The \"B\" is written in a cursive, flowing style. - **Stroke**: It is created with a single, continuous stroke, starting from the top, curving down to form the left side of the \"B,\" then looping back up and around to form the two rounded parts of the \"B.\" "
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 48,
+   "section": "General",
+   "question": "Due to the presence of ambidentate ligands coordination compounds show isomerism. Palladium complexes of the type [Pd(C₆H₅)₂(SCN)₂] and [Pd(C₆H₅)₂(NCS)₂] are",
+   "options": {
+    "A": "linkage isomers",
+    "B": "coordination isomers",
+    "C": "ionisation isomers",
+    "D": "geometrical isomers Atomic number of Mn, Fe, and Co are 25, 26 and 27 respectively. Which of the following inner orbital octahedral complex ions are diamagnetic ? (a) [Co(NH₃)₆]³+ (b) [Mn(CN)₆]³- (c) [Fe(CN)₆]⁴- (d) Both A and C"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 49,
+   "section": "General",
+   "question": "Asprin is known as:",
+   "options": {
+    "A": "acetyl salicyclic acid",
+    "B": "phenyl salicylate",
+    "C": "acetyl salicylate",
+    "D": "salicyclic acid B-53 (SET-A) (16) *Handwritten Number**: The number \"2\" is written in a cursive style, indicating a personal touch."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 50,
+   "section": "General",
+   "question": "When cyclohexane is poured in water, it floats, because:",
+   "options": {
+    "A": "Cyclohexane is in 'boat' form ✗",
+    "B": "Cyclohexane is less dense than water",
+    "C": "Cyclohexane is in 'chair' form",
+    "D": "Cyclohexane is in 'crown' form P.T.O B-53 (SET-A) (17) *Primary Shape**: The primary shape in the image is an incomplete circle or oval. This shape is created by a single, continuous line that does not fully close, leaving a small gap."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 51,
+   "section": "General",
+   "question": "Which of the vitamins given below is water soluble?",
+   "options": {
+    "A": "Vitamin K",
+    "B": "Vitamin D",
+    "C": "Vitamin E",
+    "D": "Vitamin C"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 52,
+   "section": "General",
+   "question": "Which compound has the highest melting point?",
+   "options": {
+    "A": "p-Dibromobenzene",
+    "B": "o-Dibromobenzene",
+    "C": "m-Dibromobenzene",
+    "D": "Bromobenzene How many 2⁰ and 3⁰ carbon atoms are present in the given compound respectively? *Ring 1**: This is a six-membered ring. The carbons in this ring are numbered 1, 2, 3, 4, 9, and 10."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 53,
+   "section": "General",
+   "question": "Which of the following compound has linear structure?",
+   "options": {
+    "A": "methane",
+    "B": "ethane",
+    "C": "acetylene 4 3 4 2 Which among the following is most acidic?",
+    "D": "ethylene $CH_{3}COOH$ (b) CF₃COOH (c) CCl₃COOH *Number Identification**: The number in the image is \"75\". This is a two-digit number composed of the digits \"7\" and \"5\"."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 54,
+   "section": "General",
+   "question": "The move to allow the dumping of mercury _______ an outcry from residents of th area who ______ that high levels of mercury will affect their health.",
+   "options": {
+    "A": "resulted, insist",
+    "B": "provoked, fear",
+    "C": "incited, determined",
+    "D": "activated, accept"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 55,
+   "section": "General",
+   "question": "In the sentence given below a word is printed **bold**. Below it four choices are given. Select the word which is closest in meaning to the word printed in bold and can replace it without altering the meaning of the sentence. The leader nodded his **approbation**.",
+   "options": {
+    "A": "understanding",
+    "B": "approval",
+    "C": "admiration",
+    "D": "adulation In the following question choose the word which best expresses the meaning of given word: Meld (a) Soothe (b) Merge (c) Purchase (d) Glisten *Number \"81\"**: - The number \"81\" is written in a cursive, flowing style. - The \"8\" is written first, followed by the \"1\". - The \"8\" has a looped, ro"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 56,
+   "section": "General",
+   "question": "Rashid is well acquainted ___ him.",
+   "options": {
+    "A": "of",
+    "B": "at",
+    "C": "with",
+    "D": "by"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 57,
+   "section": "General",
+   "question": "Choose the word which is the exact OPPOSITE of the word: Expand",
+   "options": {
+    "A": "Convert",
+    "B": "Condense",
+    "C": "Congest",
+    "D": "Conclude"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 58,
+   "section": "General",
+   "question": "Which scientist discovered the radioactive element radium?",
+   "options": {
+    "A": "Isaac Newton X",
+    "B": "Albert Einstein",
+    "C": "Benjamin Franklin X",
+    "D": "Marie Curie X"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 59,
+   "section": "General",
+   "question": "**Conclude based on available information**: The image is a stylized representation of the letters \"SS\" with no additional context provided. ### Conclusion The image is a simple, stylized depiction of the letters \"SS\" in a cursive font. The letters are dark and contrast against a white background. Without additional context, the specific meaning of \"SS\" in this image remains ambiguous.* ## 88. What number should come in the place of the question mark?",
+   "options": {
+    "A": "46",
+    "B": "36",
+    "C": "49",
+    "D": "52"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 60,
+   "section": "General",
+   "question": "Milk of magnesia is:",
+   "options": {
+    "A": "Antacids",
+    "B": "Bleaching powder",
+    "C": "Sodium chloride",
+    "D": "Methyl orange 90 An earthquake can also be known by which of the following terms? (a) Quake (b) Tremor (c) Temblor (d) all of the above"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 61,
+   "section": "General",
+   "question": "In which of the following is the \"ring of fire\" located?",
+   "options": {
+    "A": "Antarctica",
+    "B": "Atlantic Ocean",
+    "C": "Indian Ocean",
+    "D": "Pacific Ocean"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 62,
+   "section": "General",
+   "question": "Remote sensing involves the use of",
+   "options": {
+    "A": "EMR",
+    "B": "NMR",
+    "C": "ESR",
+    "D": "SSR B-53 (SET-A) *Number \"3\"**: - The number \"3\" is centrally positioned within the circle. - It is drawn with a single, continuous line, starting from the top left, curving to the right, then making a downward curve, and finally completing the bottom curve. - The line is of a consistent red color, "
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 63,
+   "section": "General",
+   "question": "The absorption of ink by blotting paper involves",
+   "options": {
+    "A": "Diffusion",
+    "B": "Capillary action",
+    "C": "Viscosity",
+    "D": "Surface tension"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 64,
+   "section": "General",
+   "question": "Which of the following is the smallest temperature?",
+   "options": {
+    "A": "1 ^○F",
+    "B": "1 ^○R",
+    "C": "1 K",
+    "D": "1 ^○C"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 65,
+   "section": "General",
+   "question": "A body at rest can have",
+   "options": {
+    "A": "Speed",
+    "B": "Velocity",
+    "C": "Momentum",
+    "D": "Energy"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 66,
+   "section": "General",
+   "question": "Which of the following is a scalar quantity?",
+   "options": {
+    "A": "Moment of a force",
+    "B": "Power",
+    "C": "Acceleration",
+    "D": "Electric field"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 67,
+   "section": "General",
+   "question": "Pakyong Airport is greenfield airport near",
+   "options": {
+    "A": "Gangtok",
+    "B": "Assam",
+    "C": "Mizoram",
+    "D": "None"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  }
+ ]
+}

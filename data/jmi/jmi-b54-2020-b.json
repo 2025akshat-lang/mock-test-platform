@@ -1,0 +1,2056 @@
+{
+ "id": "jmi-b54-2020-b",
+ "subCatId": "jmi",
+ "title": "JMI Entrance 2020 (B54, Set B) — Practice Paper",
+ "timeMins": 90,
+ "badgeText": "B54 2020",
+ "badgeClass": "badge-new",
+ "questions": [
+  {
+   "id": 1,
+   "section": "General",
+   "question": "The set of all 2 ×2 matrices which commute with the matrix bmatrix 1 & 1 1 & 0 bmatrix with respect to matrix multiplication is :",
+   "options": {
+    "A": "{ bmatrix p & q r & r bmatrix : p, q, r ∈R }",
+    "B": "{ bmatrix p & q q & r bmatrix : p, q, r ∈R }",
+    "C": "{ bmatrix p-q & p q & r bmatrix : p, q, r ∈R }",
+    "D": "{ bmatrix p & q q & p-q bmatrix : p, q ∈R }"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 2,
+   "section": "General",
+   "question": "If A is a non-singular matrix of order 3 ×3, then adj (adj",
+   "options": {
+    "A": "is equal to : A. |A| A",
+    "B": "|A|² A",
+    "C": "|A|^-1 A",
+    "D": "None of these"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 3,
+   "section": "General",
+   "question": "If Δ= vmatrix 0 & b-a & c-a a-b & 0 & c-b a-c & b-c & 0 vmatrix, then Δ equals :",
+   "options": {
+    "A": "a + b + c",
+    "B": "-(a + b +",
+    "C": "C. abc",
+    "D": "0"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 4,
+   "section": "General",
+   "question": "If the system of linear equations x + 4ay + az = 0, x + 3b + bz = 0, c-a[(b-a)(c-b) + (a-b)(b-c)] = (c-a)(a-b)[b-c-c+b] x + 2cy + cz = 0, have a non-trivial solution, then a,b,c are in",
+   "options": {
+    "A": "H.P.",
+    "B": "G.P.",
+    "C": "A.P.",
+    "D": "None of these er Code : B-54 / Set-B Entran Entrance Examination - 2020 ⇒1 (3bc - 2bc) - (4ac - 2ac) + 4ab - 3ab = bc - 2ac + ab"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 5,
+   "section": "General",
+   "question": "Four fair dice D₁, D₂, D₃ and D₄, each having six faces numbered 1, 2, 3, 4, 5 and 6 are roll simultaneously. The probability that D₄ shows a number on one of D₁, D₂ and D₃ is :",
+   "options": {
+    "A": "91/216",
+    "B": "127/216",
+    "C": "125/216",
+    "D": "108/216"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 6,
+   "section": "General",
+   "question": "The probability that A speaks truth is 4/5, while this probability for B is 3/4. The probability that th contradict each other when asked to speak on a fact is :",
+   "options": {
+    "A": "4/5",
+    "B": "1/5",
+    "C": "7/20",
+    "D": "3/20"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 7,
+   "section": "General",
+   "question": "Find the image of the point P(4, -13) in the line mirror 5x + y + 6 = 0, is :",
+   "options": {
+    "A": "(1, -14)",
+    "B": "(6, -15)",
+    "C": "(-1, -14)",
+    "D": "None of these"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 8,
+   "section": "General",
+   "question": "If the sum of the slopes of the lines given by x² + 2cxy - y² = 0 is four times their product, then c has the value :",
+   "options": {
+    "A": "-2",
+    "B": "-1",
+    "C": "2",
+    "D": "1"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 9,
+   "section": "General",
+   "question": "The locus of the centre of the circles which touches both the axes is given by :",
+   "options": {
+    "A": "x² - y² = 0",
+    "B": "x² + y² = 0",
+    "C": "x² - y² = 1",
+    "D": "x² + y² = 1"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 10,
+   "section": "General",
+   "question": "If the line yα= xα+ αα be a tangent to the circle x² + y² = a², then :",
+   "options": {
+    "A": "² α= 1",
+    "B": "² α= 1",
+    "C": "² α= α²",
+    "D": "² α= α² [ 2 ] Paper Code : B-54 / Set-B Entrance Examination - 2020 09016 *Curved Lines**: There are two prominent curved lines that form a semi-circular arc. These lines are drawn in a reddish-brown color. The lines are not perfectly symmetrical, indicating a freehand drawing."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 11,
+   "section": "General",
+   "question": "Let ^-1 y = ^-1 x + ^-1 ( 2x/1-x² ), where |x| < 1/√(3). Then the value of y, is :",
+   "options": {
+    "A": "3x - x³/1 + 3x²",
+    "B": "3x + x²/1 + 3x²",
+    "C": "3x - x³/1 - 3x²",
+    "D": "3x + x³/1 + 3x²"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 12,
+   "section": "General",
+   "question": "The number of values of x in the interval [0, 3π] satisfying the equation x = 3 2² x + 5x - 3 = 0, is (2x - 1)(x + 3) = 0",
+   "options": {
+    "A": "6 2² x + 2x + 3x - 3 = 0",
+    "B": "1 2x = 1/2",
+    "C": "2",
+    "D": "4 π/6, 3π/4, 9π/4, 11π/6"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 13,
+   "section": "General",
+   "question": "Let f be a real valued function satisfying f(x + y) = f(x) f(y) for all x, y ∈R such that f(1) =",
+   "options": {
+    "A": "Then, A. aˣ",
+    "B": "ax",
+    "C": "xᵃ",
+    "D": "None of these"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 14,
+   "section": "General",
+   "question": "The domain of the function f(x) = √(₁₀ ( 2-x/x )), is",
+   "options": {
+    "A": "(0, 1)",
+    "B": "[0, 1]",
+    "C": "(0, 1]",
+    "D": "(0, 2)"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 15,
+   "section": "General",
+   "question": "Range of the function y = f(x) = x² + x + 2/x² + x + 1, x ∈R, is",
+   "options": {
+    "A": "(1, ∞)",
+    "B": "(1, 11/7]",
+    "C": "[1, 7/3]",
+    "D": "(1, 7/5] aʰ - 1/h = a yx² + yx + y - x² - x - 2 = 0 x²(y-1) + x(y-1) + (y-2) = 0 if x ∈R then Discriminant D ≥0 (y-1)² - 4(y-2)(y-1) > 0 3y² - 10y + 7 > 0"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 16,
+   "section": "General",
+   "question": "If α is a repeated root of ax² + bx + c = 0, then ₓ →0 (ax² + bx + c)/(x - a)² is equal to",
+   "options": {
+    "A": "0",
+    "B": "A",
+    "C": "B",
+    "D": "C"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 17,
+   "section": "General",
+   "question": "The function f(x) = x - [x], where [.] denotes the greatest integer function is",
+   "options": {
+    "A": "continuous everywhere",
+    "B": "continuous at integer points only",
+    "C": "nowhere continuous",
+    "D": "continuous at non-integer points only D. continuous at non-integer points only"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 18,
+   "section": "General",
+   "question": "If f(x) = cases ax² - b & , a ≤x < 1 2 & , x = 1 x + 1 & , 1 < x ≤2 cases a x² - b ≤2 a - b = 2 n=1 a = b + 2 Then the value of the pair (a, b) for which f(x) cannot be continuous at x = 1, is",
+   "options": {
+    "A": "(2, 0)",
+    "B": "(-1, 1)",
+    "C": "(4, 2)",
+    "D": "(1, 1)"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 19,
+   "section": "General",
+   "question": "If f is a periodic function, then",
+   "options": {
+    "A": "f' and f'' are also periodic",
+    "B": "f' is periodic but f'' is not periodic",
+    "C": "f'' is periodic but f' is not periodic",
+    "D": "neither f'' is periodic nor f' is periodic"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 20,
+   "section": "General",
+   "question": "If z₁ and z₂ be any two non-zero complex numbers such that |z₁ + z₂| = |z₁| + |z₂|, then (z₁) - (z₂) is equal to :",
+   "options": {
+    "A": "-π",
+    "B": "-π/2",
+    "C": "0",
+    "D": "π/2"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 21,
+   "section": "General",
+   "question": "If x + iy = (1 - i√(3))¹⁰⁰, then (x, y) =",
+   "options": {
+    "A": "(2⁹⁹, 2⁹⁹ √(3))",
+    "B": "(-2⁹⁹, 2⁹⁹ √(3))",
+    "C": "(2⁹⁹, -2⁹⁹ √(3))",
+    "D": "None of these Paper Code : B-54 / Set-B [ 4 ] Entrance Examination - 2020 EXAMINATION- 2020 If α, β are the roots of ax² + bx + c = 0; α+ h, β+ h are the roots of px² + qx + r = 0 and D₁, D₂ the respective discriminants of these equations, then D₁ : D₂ = A. a²/p² B. b²/q² C. c²/r² D. None of these"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 22,
+   "section": "General",
+   "question": "The number of real roots of (6 - x)⁴ + (8 - x)⁴ = 16 is :",
+   "options": {
+    "A": "0",
+    "B": "2",
+    "C": "4",
+    "D": "None of these"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 23,
+   "section": "General",
+   "question": "Suppose all the terms of an arithmetic progression (A.P.) are natural numbers. If the ratio of the sum of the first seven terms to the sum of the first eleven terms is 6 : 11 and the seventh term lies in between 130 and 140, then the common difference of this A.P. is :",
+   "options": {
+    "A": "5 130 < a + 6d < 140 7a + 21d = 6 | ⇒a + 3d",
+    "B": "6 Sₙ² n/2 [2a + (n-1)d]",
+    "C": "8 130 < 15d < 140 a + 5d",
+    "D": "9 7/2 (2a + 6d) > 6/11/2 (2a + 10d) d = 9 7a + 21d = 6a + 30d"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 24,
+   "section": "General",
+   "question": "Let the positive numbers a, b, c, d be in A.P. Then abc, abd, acd, bcd are :",
+   "options": {
+    "A": "Not in A.P./G.P./H.P.",
+    "B": "in A.P.",
+    "C": "in G.P.",
+    "D": "in H.P."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 25,
+   "section": "General",
+   "question": "The coefficient of x⁹ in the expansion of (1 + x)(x + x²)(1 + x³) ....(1 + x¹⁰⁰), is :",
+   "options": {
+    "A": "9",
+    "B": "2",
+    "C": "6",
+    "D": "8 C. 6 D. 8"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 26,
+   "section": "General",
+   "question": "The value of {(√(2)+1)⁵ + (√(2)-1)⁵}, is :",
+   "options": {
+    "A": "58",
+    "B": "58√(2)",
+    "C": "42",
+    "D": "42√(2) *Left-Hand Side (LHS):** - \\((a + b)^2\\): This represents the square of the sum of \\(a\\) and \\(b\\)."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 27,
+   "section": "General",
+   "question": "The sum of the series S = ∑ₙ=1^∞ 1/(n-1)!, is 1/0! + 1/1! + 1/2! + 1/3! + …∞",
+   "options": {
+    "A": "1/e",
+    "B": "e²",
+    "C": "e",
+    "D": "e^-2 Paper Code : B-54 / Set-B *\\( n \\)**: This represents the number of terms in the series."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 28,
+   "section": "General",
+   "question": "The sum of the series 1/2! + 1/4! + 1/6! + .... to ∞, is :",
+   "options": {
+    "A": "e² - 2/2e",
+    "B": "(e - 1)²/2e",
+    "C": "(e² - 1)/2e",
+    "D": "(e² - 1)/2"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 29,
+   "section": "General",
+   "question": "The smallest positive integral value of n for which (1-i/1+i)ⁿ is purely imaginary with positive imaginary part, is",
+   "options": {
+    "A": "1",
+    "B": "5",
+    "C": "3",
+    "D": "None of these"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 30,
+   "section": "General",
+   "question": "If the sums of n terms of two A.P.'s are in the ratio (7n + 1) : (4n + 27), Then the ratio of their nᵗʰ terms is",
+   "options": {
+    "A": "(14n + 6) : (8n - 23)",
+    "B": "7n - 1 : 4n - 27",
+    "C": "(14n - 6) : (8n + 23)",
+    "D": "(8n + 23) : (14n - 6)"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 31,
+   "section": "General",
+   "question": "The number of 5-digit numbers in which no two consecutive digits are identical, is",
+   "options": {
+    "A": "9² ×8³",
+    "B": "9² ×8",
+    "C": "9⁵",
+    "D": "9 ×8⁴ *Line Characteristics**: - **Color**: The line is dark blue. - **Thickness**: The line is of uniform thickness throughout its length. - **Shape**: The line is curved, forming a smooth and continuous shape. - **Endings**: The line starts with a slight curve on the left and ends with a small loo"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 32,
+   "section": "General",
+   "question": "The probability of event A occurring is 0.5 and B occurring is 0.3. If A and B are mutually exclusive events, then the probability neither A nor B occurring is",
+   "options": {
+    "A": "0.6",
+    "B": "0.5",
+    "C": "0.7",
+    "D": "None of these"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 33,
+   "section": "General",
+   "question": "The mean and variance of a random variable X having a binomial distribution are 4 and 2 respectively, then P (X = 1), is",
+   "options": {
+    "A": "1/4",
+    "B": "1/32",
+    "C": "1/16",
+    "D": "1/8"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 34,
+   "section": "General",
+   "question": "If the circumcentre of a triangle lies at the origin and the centroid is the middle point of the line joining the points (a² + 1, a² + 1) and (2a, -2a), then the orthocentre satisfies the equation",
+   "options": {
+    "A": "y = (a² + 1) x",
+    "B": "y = 2ax",
+    "C": "y = x = 0",
+    "D": "(a - 1)² x - (a + 1)² y = 0 Paper Code : B-54 / Set-B [ 6 ] Entrance Examination - 2020"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 35,
+   "section": "General",
+   "question": "The eccentricity of the hyperbola 9x² - 16y² + 72x - 32y - 16 = 0, is",
+   "options": {
+    "A": "5/4",
+    "B": "4/5",
+    "C": "1",
+    "D": "16/9"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 36,
+   "section": "General",
+   "question": "The locus of the centre of a circle which cuts orthogonally x² + y² - 20x + 4 = 0 and which touches x = 2, is",
+   "options": {
+    "A": "y² = 16x + 4",
+    "B": "x² = 16y + 4",
+    "C": "x² = 16y",
+    "D": "y² = 16x"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 37,
+   "section": "General",
+   "question": "If X follows a binomial distribution with parameters n = 8 and p = 1/2, then P (|X - 4| ≤2) equals",
+   "options": {
+    "A": "118/128",
+    "B": "119/128",
+    "C": "117/128",
+    "D": "None of these"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 38,
+   "section": "General",
+   "question": "For two events A and B, if P(A) = P(A / B) = 1/4 and P(B /",
+   "options": {
+    "A": "= 1/2, then A. A and B are independent events",
+    "B": "P(A'/B) = 3/4",
+    "C": "P(B'/A) = 1/2",
+    "D": "All of the above"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 39,
+   "section": "General",
+   "question": "The general solution of the differential equation dy/dx + 2/xy = x², is",
+   "options": {
+    "A": "y = cx² + x³/5",
+    "B": "y = cx^-2 + x³/5",
+    "C": "y = cx² - x³/4",
+    "D": "y = cx^-3 x²/4"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 40,
+   "section": "General",
+   "question": "In a regular hexagon ABCDEF, AB⃗=a⃗, BC⃗=b and CD⃗ = c⃗ . Then A E⃗ =",
+   "options": {
+    "A": "a⃗ + b⃗ + c⃗",
+    "B": "2a⃗ + b⃗ + c⃗",
+    "C": "b⃗ + c⃗",
+    "D": "a⃗ + 2b⃗ + 2c⃗ [ 7 ] Paper Code : B-54 / Set-B Entrance Examination - 2020"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 41,
+   "section": "General",
+   "question": "If a⃗, b⃗, c⃗ are non-coplaner vectors such that b⃗ ×c⃗ = a⃗, c⃗ ×a⃗ = b⃗ and a⃗ ×b⃗ = c⃗, then |a⃗ + b⃗ + c⃗| =",
+   "options": {
+    "A": "1",
+    "B": "3",
+    "C": "2",
+    "D": "√(3)"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 42,
+   "section": "General",
+   "question": "If the vectors a⃗ = î - ĵ + 2k̂, b⃗ = 2î + 4ĵ + k̂ and c⃗ = λî + ĵ + μk̂ are mutually orthogonal, then (λ, μ) =",
+   "options": {
+    "A": "(-2, 3)",
+    "B": "(-3, 2)",
+    "C": "(3, -2)",
+    "D": "(2, -3)"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 43,
+   "section": "General",
+   "question": "The image of the point (1, 3, 4) in the plane 2x - y + z + 3 = 0, is",
+   "options": {
+    "A": "(5, 3, 2)",
+    "B": "(-3, 5, 2)",
+    "C": "(3, -5, 2)",
+    "D": "(3, 5, -2)"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 44,
+   "section": "General",
+   "question": "Find the direction cosines of a vector r⃗ which is equally inclined with OX, OY and OZ are",
+   "options": {
+    "A": "±1/√(3), ±1/√(3), ±1/√(3)",
+    "B": "±1/3, ±1/3, ±1/3",
+    "C": "±1/√(2), ±1/√(2), ±1/√(2)",
+    "D": "None of these"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 45,
+   "section": "General",
+   "question": "If a⃗, b⃗, c⃗ are non-coplanar vectors and λ is a real number, then the vectors a⃗ + 2b⃗ + 3c⃗, λb⃗ + 4c⃗ and (2λ- 1)c⃗ are non-coplanar for",
+   "options": {
+    "A": "no value of λ",
+    "B": "all except one value of λ",
+    "C": "all except two value of λ",
+    "D": "all values of λ"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 46,
+   "section": "General",
+   "question": "In ΔABC, If ² A/2, ² B/2, ² C/2 be in H.P., then a, b, c will be in",
+   "options": {
+    "A": "H.P.",
+    "B": "G.P.",
+    "C": "A.P.",
+    "D": "None of these"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 47,
+   "section": "General",
+   "question": "If a and b are positive real numbers such that ab = 1, then the least value of the expression (1 + a)(1 + b) is",
+   "options": {
+    "A": "2",
+    "B": "3",
+    "C": "4",
+    "D": "None of these 8"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 48,
+   "section": "General",
+   "question": "If A and B are two sets, then (A - B) ∪(B -",
+   "options": {
+    "A": "∪(A ∩B) is equal to A. A ∪B",
+    "B": "A ∩B",
+    "C": "A",
+    "D": "B"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 49,
+   "section": "General",
+   "question": "If the line lx + my + n = 0 is tangent to the parabola x² = y, then",
+   "options": {
+    "A": "l² = 2mn",
+    "B": "l² = 4mn",
+    "C": "l = 4m²n²",
+    "D": "m² = 4/n"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 50,
+   "section": "General",
+   "question": "If the line 2x + y + λ= 0 is normal to the parabola y² = -8x, if λ=",
+   "options": {
+    "A": "12",
+    "B": "-12",
+    "C": "24",
+    "D": "-24"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 51,
+   "section": "General",
+   "question": "If the tangents are drawn to the ellipse x² + 2y² = 2, then the locus of the mid-point of the intercept made by the tangents between the coordinate axes, is :",
+   "options": {
+    "A": "1/2x² + 1/4y² = 1",
+    "B": "1/4x² + 1/2y² = 1",
+    "C": "x²/2 + y²/4 = 1",
+    "D": "x²/4 + y²/2 = 1"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 52,
+   "section": "General",
+   "question": "If |x|-1/|x|-2 ≤0, then x lies in the interval :",
+   "options": {
+    "A": "[-1, 2]",
+    "B": "(-2, 2)",
+    "C": "(-2, -1] ∪[1, 2)",
+    "D": "[-1, 1]"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 53,
+   "section": "General",
+   "question": "The minimum value of the sum of real numbers a^-5, a^-4, 3a^-3, 1, a⁸ and a¹⁰ with a > 0 is",
+   "options": {
+    "A": "6",
+    "B": "7",
+    "C": "8",
+    "D": "9"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 54,
+   "section": "General",
+   "question": "If the numbers of different reflexive relations on a set A is equal to the number of diff symmetric relations on the set A, then the numbers of elements in A is :",
+   "options": {
+    "A": "1",
+    "B": "3",
+    "C": "1 and 3",
+    "D": "3 and 7 [ 9 ] Paper Code : B-54 / Set-B Entrance Examination - 2020 Paper Code : B-54 / Set-B Entrance Examination ·"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 55,
+   "section": "General",
+   "question": "Let f : (-1, 1) →B be a function defined by f(x) = ^-1 2x/1 - x², then f is both one-one and onto when B is the interval :",
+   "options": {
+    "A": "(-π/2, π/2)",
+    "B": "[-π/2, π/2)",
+    "C": "[0, π/2)",
+    "D": "(0, π/2)"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 56,
+   "section": "General",
+   "question": "∼(p ∨q) ∨(∼(p ∧q)) is logically equivalent to :",
+   "options": {
+    "A": "∼p",
+    "B": "p",
+    "C": "∼q",
+    "D": "q"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 57,
+   "section": "General",
+   "question": "If θ= π/2ⁿ + 1, then the value of θ2θ2² θ…2ⁿ-1 θ is",
+   "options": {
+    "A": "1",
+    "B": "1/2ⁿ",
+    "C": "2ⁿ",
+    "D": "No"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 58,
+   "section": "General",
+   "question": "If ∫f(x) dx = f(x), then ∫{f(x)}² dx is equal to",
+   "options": {
+    "A": "1/2{f(x)}²",
+    "B": "{f(x)}³",
+    "C": "{f(x)}²",
+    "D": "{f(x)}³/3"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 59,
+   "section": "General",
+   "question": "If the perimeter of a triangle and the diameter of an ex-circle are equal, then the triangle is :",
+   "options": {
+    "A": "right angled isosceles",
+    "B": "right angled",
+    "C": "Equilateral",
+    "D": "Isosceles ₙ →∞ { n/n² + 1² + n/n² + 2² + …+ n/n² + n² }, is equal to A. 1 B. 0 C. π/4 D. π/2"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 60,
+   "section": "General",
+   "question": "The function f(x) = x/x increase on the interval",
+   "options": {
+    "A": "(0, ∞)",
+    "B": "(e, ∞)",
+    "C": "(0, e)",
+    "D": "None of these"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 61,
+   "section": "General",
+   "question": "If ∫₀¹ xeˣ² dx = α∫₀¹ eˣ² dx, then",
+   "options": {
+    "A": "(-∞, 0)",
+    "B": "(0, ∞)",
+    "C": "(1, 2)",
+    "D": "α∈(0, 1)"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 62,
+   "section": "General",
+   "question": "If f(x) = (x + α)/(x + β), α≠β, then f(x) has",
+   "options": {
+    "A": "maximum at x = 0",
+    "B": "minimum at x = 0",
+    "C": "neither minimum nor maximum",
+    "D": "None of these"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 63,
+   "section": "General",
+   "question": "∫_-2² |[x]| dx =",
+   "options": {
+    "A": "1",
+    "B": "3",
+    "C": "2",
+    "D": "4 10 Paper Code : B-54 / Set-B Paper Code : B-54 / Set-B Entrance Examination - 2020 Entrance Examination - 2"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 64,
+   "section": "General",
+   "question": "The area enclosed between the curves y² = x and y = |x|, is",
+   "options": {
+    "A": "1/6",
+    "B": "1/3",
+    "C": "2/3",
+    "D": "1"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 65,
+   "section": "General",
+   "question": "The order and degree of the differential equation ρ= { 1 + ( dy/dx )² }³/2 / d² y/dx² are respectively",
+   "options": {
+    "A": "2, 2",
+    "B": "2, 3",
+    "C": "1, 3",
+    "D": "2, 1"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 66,
+   "section": "General",
+   "question": "The number of values x in [0, 2π] satisfying the inequation |x - x| ≥√(2), is",
+   "options": {
+    "A": "0",
+    "B": "1",
+    "C": "2",
+    "D": "5"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 67,
+   "section": "General",
+   "question": "The set of points of discontinuity of the greatest integer function [x], is",
+   "options": {
+    "A": "N",
+    "B": "Z",
+    "C": "R",
+    "D": "∅"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 68,
+   "section": "General",
+   "question": "If the rate of change of area of a circle is equal to the rate of change of its diameter, then its radius is equal to",
+   "options": {
+    "A": "2/π units",
+    "B": "1/π units",
+    "C": "π/2 units",
+    "D": "π units"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 69,
+   "section": "General",
+   "question": "If 0 < x < π/2, then",
+   "options": {
+    "A": "x < x < x",
+    "B": "x < x < x",
+    "C": "x < x < x",
+    "D": "None of these"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 70,
+   "section": "General",
+   "question": "For which of the following value of m, is the area of the region bounded by the curve y = x - x² and the line y = mx equals 9/2?",
+   "options": {
+    "A": "-4, 4",
+    "B": "-2, 2",
+    "C": "2, 4",
+    "D": "-2, 3"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 71,
+   "section": "General",
+   "question": "A shepherd had 17 sheep. All but nine died. How many was he left with?",
+   "options": {
+    "A": "Nil",
+    "B": "8",
+    "C": "9",
+    "D": "17"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 72,
+   "section": "General",
+   "question": "College : Dean :: Museum : ?",
+   "options": {
+    "A": "Curator",
+    "B": "Warden",
+    "C": "Custodian",
+    "D": "Supervisor"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 73,
+   "section": "General",
+   "question": "Rahul told Anand, \"Yesterday I defeated the only brother of the daughter of my grandmother.\" Whom did Rahul defeat?",
+   "options": {
+    "A": "Son",
+    "B": "Father",
+    "C": "Brother",
+    "D": "Father-in-law [ 12 ]"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 74,
+   "section": "General",
+   "question": "The age of a father is twice that of the elder son. Ten years hence the age of the father will be three times that of the younger son. If the differences of ages of the two sons is 15 years, the age of the father is :",
+   "options": {
+    "A": "50 years",
+    "B": "55 years",
+    "C": "60 years",
+    "D": "70 years"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 75,
+   "section": "General",
+   "question": "Which of the following is same as Grafting, Budding, Layering?",
+   "options": {
+    "A": "Weeding",
+    "B": "Digging",
+    "C": "Field",
+    "D": "Seed 3F+5(y+10) $y - e = 15$"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 76,
+   "section": "General",
+   "question": "Sulphur is to Vulcanisation as Chlorine is to ............?",
+   "options": {
+    "A": "Extraction",
+    "B": "Bleaching",
+    "C": "Allotropy",
+    "D": "Metallurgy [ 13 ] Paper Code : B-54 / Set-B Entrance Examination - 2020 Paper Code : B-54 / Set-B Entrance Examination - 2020 <no_text>"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 77,
+   "section": "General",
+   "question": "3, 4, 7, 7, 13, 13, 21, 22, 31, 34, ?",
+   "options": {
+    "A": "42",
+    "B": "43",
+    "C": "51",
+    "D": "52 A. nmmn B. mnnm C. nnmm D. nmnm"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 78,
+   "section": "General",
+   "question": "In a certain code PLEADING is written as FMHCQHFB. How is SHOULDER written in that code?",
+   "options": {
+    "A": "KCDQTIPV",
+    "B": "QDCKVPIT",
+    "C": "QDCKTIPV",
+    "D": "TIPVQDCK"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 79,
+   "section": "General",
+   "question": "The position of how many digits in the number 321465987 will remain same when the digits are arranged in ascending order?",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "Three",
+    "D": "Four"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 80,
+   "section": "General",
+   "question": "If the day before yesterday was Saturday, what day will fall on the day after tomorrow?",
+   "options": {
+    "A": "Friday",
+    "B": "Thursday",
+    "C": "Wednesday",
+    "D": "Tuesday"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 81,
+   "section": "General",
+   "question": "If × means -, + means ÷, - means × and ÷ means +, then (36 ×4) - 8 ×4/4 + 8 ×2 + 16 ÷1 = ?",
+   "options": {
+    "A": "0",
+    "B": "8",
+    "C": "12",
+    "D": "16"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 82,
+   "section": "General",
+   "question": "INFRASTRUCTURE",
+   "options": {
+    "A": "RESTRAIN",
+    "B": "FRACTURE",
+    "C": "CHARTER",
+    "D": "NATURE Paper Code : B-54 / Set-B 14 ]"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 83,
+   "section": "General",
+   "question": "Which of the following is true ?",
+   "options": {
+    "A": "All urban people are graduates",
+    "B": "Some clerks are government employees but not urban",
+    "C": "All government employees are clerks",
+    "D": "Some urban people are not graduates."
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 84,
+   "section": "General",
+   "question": "You go North, turn right, then right again and then go to the left. In which direction are you now?",
+   "options": {
+    "A": "North",
+    "B": "South",
+    "C": "East",
+    "D": "West"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 85,
+   "section": "General",
+   "question": "If a clock takes seven seconds to strike seven, how long will it take to strike ten?",
+   "options": {
+    "A": "7 seconds",
+    "B": "9 seconds",
+    "C": "10 seconds",
+    "D": "None of these"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 86,
+   "section": "General",
+   "question": "A total of 324 coins of 20 paise and 25 paise make a sum of Rs. 71. The number of 25 paise coin is",
+   "options": {
+    "A": "120",
+    "B": "124",
+    "C": "144",
+    "D": "200"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 87,
+   "section": "General",
+   "question": "A tailor had a number of shirts pieces to cut from a roll of fabric. He cut each roll of equal length into 10 pieces. He cut at the rate of 45 cuts a minute. How many rolls would be cut in 24 minutes?",
+   "options": {
+    "A": "32 rolls",
+    "B": "54 rolls",
+    "C": "108 rolls",
+    "D": "120 rolls"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 88,
+   "section": "General",
+   "question": "If you write down all the numbers from 1 to 100, then how many times do you write 3?",
+   "options": {
+    "A": "11",
+    "B": "18",
+    "C": "20",
+    "D": "21"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 89,
+   "section": "General",
+   "question": "Two ladies and two men are playing cards and are seating at North, East, South and West of a table. No lady is facing East. Persons sitting opposite to each other are not of the same sex. One man is facing South. Which directions are the ladies facing?",
+   "options": {
+    "A": "East and West",
+    "B": "South and East",
+    "C": "North and East",
+    "D": "North and West 15 ] Entrance Examination - 2020 Paper Code : B-54 / Set-B Entrance Examination - 2020"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 90,
+   "section": "General",
+   "question": "If ZEBRA can be written as 2652181, how can COBRA can be written ?",
+   "options": {
+    "A": "302181",
+    "B": "3152181",
+    "C": "31822151",
+    "D": "1182153"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 91,
+   "section": "General",
+   "question": "A person managing the front office of an organisation should have",
+   "options": {
+    "A": "Leadership",
+    "B": "Personality",
+    "C": "Patience",
+    "D": "Discipline"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 92,
+   "section": "General",
+   "question": "\"No risk no gain.\" You",
+   "options": {
+    "A": "Feel that risk means no gain",
+    "B": "Believe that this slogan is correct",
+    "C": "Feel it is foolish to accept unnecessary risk",
+    "D": "Feel that risk may be taken only after judging C. Feel it is foolish to accept unnecessary D. Feel that risk may be taken only after judging the situation thoroughly"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  },
+  {
+   "id": 93,
+   "section": "General",
+   "question": "Find the number which when added to itself 13 times, gives 112.",
+   "options": {
+    "A": "7",
+    "B": "8",
+    "C": "9",
+    "D": "11"
+   },
+   "correct": "",
+   "marks": {
+    "pos": 0,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Answer key is not printed in the original question paper, so no official answer is given here."
+  }
+ ]
+}
