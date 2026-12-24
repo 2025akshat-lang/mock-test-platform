@@ -97,7 +97,9 @@ const MockPanel = (() => {
   let currentQIdx = 0, overallTime = 1800, timerInterval = null;
   let examActive = false; // Fix #9: exam chal raha hai ya nahi
   let userState = [];
-  let attemptHistory = {};
+  let currentAttempt = null;   // attempt shown on the analysis screen
+  let analysisFrom = 'tests';  // 'tests' or 'reports' — where Back returns
+  let lastTick = 0, msLeft = 0;
   let revealedSolutions = new Set();
   // Fix #2: namespaced key (purani key se fallback)
   let registeredEmail = Store.get('mock:user_email', Store.get('user_email', ''));
@@ -168,6 +170,7 @@ const MockPanel = (() => {
       switchAnalysisTab('analysis');
       return;
     }
+    if (analysisFrom === 'reports') { openAttemptedList(); return; }
     exitToHome();
   }
 
@@ -191,6 +194,8 @@ const MockPanel = (() => {
     const drawer = document.getElementById('question-palette-drawer');
     if(drawer) drawer.style.display = 'none';
 
+    const reports = document.getElementById('reports-screen');
+    if(reports) reports.style.display = 'none';
     const homeDash = document.getElementById('home-dashboard');
     if(homeDash) homeDash.style.display = 'flex';
 
@@ -227,6 +232,7 @@ const MockPanel = (() => {
 
   // Fix #9: Notes par switch karte hi timer pause, wapas aane par resume
   function pauseTimer() {
+    if (timerInterval) tick();
     clearInterval(timerInterval);
     timerInterval = null;
   }
@@ -418,7 +424,8 @@ const MockPanel = (() => {
       console.error(res.error);
       return;
     }
-    currentActiveTest = res.data;
+    // index.json entry is what the test list shows, and it knows the file name
+    currentActiveTest = { ...res.data, id: meta.id, file: meta.file, title: meta.title || res.data.title, timeMins: res.data.timeMins || meta.timeMins };
     const normalized = currentActiveTest.questions.map(normalizeQuestion);
     const sectionOrderMap = new Map();
     normalized.forEach(q => {
@@ -454,11 +461,17 @@ const MockPanel = (() => {
   }
 
   function reattemptTest() {
+    if (!currentActiveTest) return;
+    const reports = document.getElementById('reports-screen');
+    if(reports) reports.style.display = 'none';
     clearInterval(timerInterval);
     timerInterval = null;
     overallTime = currentActiveTest.timeMins * 60;
     currentQIdx = 0;
-    userState = rawQuizData.map(() => ({ selectedOption: null, status: 'not-visited' }));
+    userState = rawQuizData.map(() => ({ selectedOption: null, status: 'not-visited', timeMs: 0 }));
+    currentQIdx = 0;
+    msLeft = overallTime * 1000;
+    setExamName(currentActiveTest.title);
 
     const analysisScreen = document.getElementById('test-analysis-screen');
     if(analysisScreen) analysisScreen.style.display = 'none';
@@ -501,7 +514,15 @@ const MockPanel = (() => {
     if (firstIdx !== -1) loadQuestion(firstIdx);
   }
 
+  function setExamName(title) {
+    ['exam-test-name', 'analysis-test-name', 'sol-test-name'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.textContent = title || '';
+    });
+  }
+
   function loadQuestion(idx) {
+    if (examActive && timerInterval) tick(); // time so far belongs to the previous question
     currentQIdx = idx;
     const q = rawQuizData[idx];
     const state = userState[idx];
@@ -582,19 +603,32 @@ const MockPanel = (() => {
     }
   }
 
+  // Real elapsed time: background tabs slow setInterval down, so don't count ticks
+  function tick() {
+    const now = Date.now();
+    const delta = Math.max(0, Math.min(now - lastTick, msLeft));
+    lastTick = now;
+    msLeft -= delta;
+    if (userState[currentQIdx]) userState[currentQIdx].timeMs += delta;
+    showTime();
+  }
+
+  function showTime() {
+    overallTime = Math.ceil(msLeft / 1000);
+    const m = String(Math.floor(overallTime / 60)).padStart(2, '0');
+    const s = String(overallTime % 60).padStart(2, '0');
+    const timerEl = document.getElementById('overall-timer');
+    if(timerEl) timerEl.innerText = `${m}:${s}`;
+  }
+
   function startTimers() {
-    clearInterval(timerInterval); // double interval na bane
+    clearInterval(timerInterval); // never run two intervals
+    lastTick = Date.now();
+    showTime();
     timerInterval = setInterval(() => {
-      if (overallTime > 0) {
-        overallTime--;
-        const m = String(Math.floor(overallTime / 60)).padStart(2, '0');
-        const s = String(overallTime % 60).padStart(2, '0');
-        const timerEl = document.getElementById('overall-timer');
-        if(timerEl) timerEl.innerText = `${m}:${s}`;
-      } else {
-        submitExam();
-      }
-    }, 1000);
+      tick();
+      if (msLeft <= 0) submitExam();
+    }, 500);
   }
 
   function submitTestModal() {
@@ -607,86 +641,102 @@ const MockPanel = (() => {
   }
 
   function submitExam() {
+    if (!examActive || !currentActiveTest) return;
+    if (timerInterval) tick();
     examActive = false;
     clearInterval(timerInterval);
     timerInterval = null;
-    let score = 0, attempted = 0, correct = 0, incorrect = 0, unattempted = 0;
-    rawQuizData.forEach((q, i) => {
-      const sel = userState[i].selectedOption;
-      if (sel) {
-        attempted++;
-        if (sel === q.correct) { score += q.marks.pos; correct++; }
-        else { score -= q.marks.neg; incorrect++; }
-      } else {
-        unattempted++;
-      }
-    });
-    const maxMarks = rawQuizData.reduce((sum, q) => sum + q.marks.pos, 0);
-    const totalStudents = 1200;
-    const rank = Math.max(1, Math.floor((1 - (score / maxMarks)) * 100) + 12);
-    const percentile = (((totalStudents - rank) / totalStudents) * 100).toFixed(1);
-    const accuracy = attempted ? Math.round((correct / attempted) * 100) : 0;
 
-    if (currentActiveTest) {
-      attemptHistory[currentActiveTest.id] = {
-        testTitle: currentActiveTest.title,
-        score: score.toFixed(2),
-        maxScore: maxMarks,
-        accuracy: `${accuracy}%`,
-        rank: `${rank}/${totalStudents}`,
-        percentile: `${percentile}%`,
-        correct, incorrect, unattempted,
-        userState: JSON.parse(JSON.stringify(userState)),
-        questionsData: rawQuizData,
-        test: currentActiveTest
-      };
-      renderAnalyticsView(currentActiveTest.id);
+    const g = MockStats.group(rawQuizData, userState);
+    const attempt = {
+      id: `a${Date.now()}`,
+      date: Date.now(),
+      subCat: activeSubCat,
+      testId: currentActiveTest.id,
+      file: currentActiveTest.file,
+      testTitle: currentActiveTest.title,
+      timeMins: currentActiveTest.timeMins,
+      score: g.score, maxScore: g.max, accuracy: g.accuracy,
+      attempted: g.attempted, total: g.total, timeMs: g.time,
+      order: rawQuizData.map(q => q.id),
+      userState: JSON.parse(JSON.stringify(userState))
+    };
+    MockStats.save(attempt);
+    showAttempt(attempt, currentActiveTest, rawQuizData, 'tests');
+  }
+
+  function showAttempt(attempt, test, questions, from) {
+    currentAttempt = attempt;
+    currentActiveTest = test;
+    rawQuizData = questions;
+    userState = JSON.parse(JSON.stringify(attempt.userState));
+    analysisFrom = from;
+    renderAnalyticsView();
+  }
+
+  async function openReport(attemptId) {
+    const attempt = MockStats.all().find(a => a.id === attemptId);
+    if (!attempt) return;
+    const res = await DataLoader.getTest(attempt.subCat, attempt.file);
+    if (!res.ok || !res.data || !Array.isArray(res.data.questions)) {
+      alert('The question file for this attempt could not be loaded.');
+      return;
     }
+    const byId = new Map(res.data.questions.map(q => [q.id, normalizeQuestion(q)]));
+    const questions = attempt.order.map(id => byId.get(id));
+    if (questions.some(q => !q)) {
+      alert('This test has changed since your attempt, so the report cannot be opened.');
+      return;
+    }
+    activeSubCat = attempt.subCat;
+    showAttempt(attempt, { ...res.data, id: attempt.testId, file: attempt.file, title: attempt.testTitle, timeMins: attempt.timeMins }, questions, 'reports');
   }
 
   function viewPreviousAttempt(testId) {
-    if (attemptHistory[testId]) {
-      renderAnalyticsView(testId);
-    } else {
-      alert("Attempt this test first to see your results here.");
-    }
+    const attempt = MockStats.all().find(a => a.testId === testId && a.subCat === activeSubCat);
+    if (!attempt) { alert('Attempt this test first to see your results here.'); return; }
+    openReport(attempt.id).then(() => { analysisFrom = 'tests'; });
   }
 
+  // Reports tab: list of every saved attempt
   function openAttemptedList() {
-    const keys = Object.keys(attemptHistory);
-    if (keys.length === 0) {
-      alert("You have not attempted any mock test yet.");
-    } else {
-      viewPreviousAttempt(keys[keys.length - 1]);
-    }
+    document.getElementById('reports-list').innerHTML = MockStats.reportList();
+    ['home-dashboard', 'test-analysis-screen'].forEach(id => { document.getElementById(id).style.display = 'none'; });
+    document.getElementById('reports-screen').style.display = 'flex';
   }
 
-  function renderAnalyticsView(testId) {
-    const data = attemptHistory[testId];
+  function closeReports() {
+    document.getElementById('reports-screen').style.display = 'none';
+    document.getElementById('home-dashboard').style.display = 'flex';
+  }
+
+  function renderAnalyticsView() {
+    const data = currentAttempt;
     if(!data) return;
-    currentActiveTest = data.test;
-    userState = data.userState;
-    rawQuizData = data.questionsData;
     revealedSolutions = new Set();
+    setExamName(data.testTitle);
 
-    document.getElementById('exam-header').style.display = 'none';
-    document.getElementById('section-tabs').style.display = 'none';
-    document.getElementById('exam-viewport').style.display = 'none';
-    const footer = document.getElementById('exam-footer');
-    if(footer) footer.style.display = 'none';
-    const drawer = document.getElementById('question-palette-drawer');
-    if(drawer) drawer.style.display = 'none';
+    ['exam-header', 'section-tabs', 'exam-viewport', 'exam-footer', 'question-palette-drawer', 'home-dashboard', 'reports-screen'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.style.display = 'none';
+    });
 
-    document.getElementById('score-display').innerText = `${data.score} / ${data.maxScore}`;
+    const g = MockStats.group(rawQuizData, userState);
+    document.getElementById('score-display').innerText = g.max ? `${g.score} / ${g.max}` : 'Not scored (no answer key)';
     document.getElementById('status-display').innerText = "Completed";
-    document.getElementById('accuracy-display').innerText = data.accuracy;
-    document.getElementById('sec-all').innerText = rawQuizData.length;
-    document.getElementById('sec-correct').innerText = data.correct;
-    document.getElementById('sec-incorrect').innerText = data.incorrect;
-    document.getElementById('sec-unattempted').innerText = data.unattempted;
+    document.getElementById('accuracy-display').innerText = MockStats.pct(g.accuracy);
+    document.getElementById('sec-all').innerText = g.total;
+    document.getElementById('sec-correct').innerText = g.correct;
+    document.getElementById('sec-incorrect').innerText = g.incorrect;
+    document.getElementById('sec-unattempted').innerText = g.skipped;
+
+    const history = MockStats.all().filter(a => a.testId === data.testId && a.subCat === data.subCat);
+    document.getElementById('stats-dashboard').innerHTML = MockStats.dashboard(data, rawQuizData, history);
 
     renderSolutionsList();
-    document.getElementById('test-analysis-screen').style.display = 'block';
+    const screen = document.getElementById('test-analysis-screen');
+    screen.style.display = 'block';
+    screen.scrollTop = 0;
     switchAnalysisTab('analysis');
   }
 
@@ -714,18 +764,18 @@ const MockPanel = (() => {
     const container = document.getElementById('solutions-list-container');
     if(!container) return;
     container.innerHTML = rawQuizData.map((q, i) => {
-      const state = userState[i];
-      const isCorrect = state.selectedOption === q.correct;
-      const isUnattempted = !state.selectedOption;
+      const result = MockStats.resultOf(q, userState[i]);
+      const colour = { correct: '#22c55e', incorrect: '#ef4444', skipped: '#64748b', unscored: '#64748b' }[result];
+      const text = { correct: 'Correct', incorrect: 'Incorrect', skipped: 'Unattempted', unscored: 'No answer key' }[result];
       return `
         <div class="mock-sol-card" onclick="MockPanel.openSolutionDetail(${i})" style="cursor:pointer; margin-bottom:10px; background:#fff; border:1px solid #e2e8f0; border-radius:10px; padding:12px;">
           <div style="display:flex; justify-content:space-between; font-size:0.8rem; color:#64748b; margin-bottom:5px;">
-            <span>⏱️ Time: ${q.timeAvg}</span>
-            <span style="font-weight:bold; color:${isCorrect ? '#22c55e' : isUnattempted ? '#64748b' : '#ef4444'}">
-              ${isCorrect ? 'Correct' : isUnattempted ? 'Unattempted' : 'Incorrect'}
+            <span>⏱️ Your time: ${Math.round((userState[i].timeMs || 0) / 1000)}s</span>
+            <span style="font-weight:bold; color:${colour}">
+              ${text}
             </span>
           </div>
-          <div style="font-weight:600; font-size:0.95rem;">Q${i + 1}. ${q.question}</div>
+          <div style="font-weight:600; font-size:0.95rem;">Q${i + 1}. ${q.question}${impBadge(q)}</div>
         </div>
       `;
     }).join('');
@@ -746,7 +796,7 @@ const MockPanel = (() => {
     const state = userState[i] || {};
 
     const timeMeta = document.getElementById('sol-time-meta');
-    if(timeMeta) timeMeta.innerHTML = `⏱️ Time: ${q.timeAvg || '00:15'} | 🎯 Section: ${q.section || 'General'}`;
+    if(timeMeta) timeMeta.innerHTML = `⏱️ Your time: ${Math.round((state.timeMs || 0) / 1000)}s | 🎯 Section: ${q.section || 'General'}`;
 
     const qText = document.getElementById('sol-question-text');
     if(qText) qText.innerHTML = `Q${i + 1}. ${q.question}${impBadge(q)}` + yearsRowHtml(q, true);
@@ -765,6 +815,9 @@ const MockPanel = (() => {
           optBg = "#dcfce7";
           optBorder = "#22c55e";
           icon = " ✅ (Correct)";
+        } else if (isUserSelected && !q.correct) {
+          optBorder = "#2563eb";
+          icon = " (Your Answer)";
         } else if (isUserSelected) {
           optBg = "#fee2e2";
           optBorder = "#ef4444";
@@ -786,7 +839,9 @@ const MockPanel = (() => {
     if(btnContainer) btnContainer.style.display = 'block';
 
     const correctText = document.getElementById('sol-correct-text');
-    if(correctText) correctText.innerHTML = `Correct Answer: ${q.correct} - ${(q.options && q.options[q.correct]) || ''}`;
+    if(correctText) correctText.innerHTML = q.correct
+      ? `Correct Answer: ${q.correct} - ${(q.options && q.options[q.correct]) || ''}`
+      : 'No official answer key for this question.';
 
     const expText = document.getElementById('sol-explanation-text');
     if(expText) expText.innerHTML = renderMarkdownLite(q.explanation || 'No explanation available.');
@@ -822,9 +877,12 @@ const MockPanel = (() => {
       const st = userState[i] || {};
       const unattempted = !st.selectedOption;
       const correct = st.selectedOption === q.correct;
+      const unscored = !q.correct;
       let bg = "#e2e8f0";
       let color = "#000";
-      if(!unattempted) {
+      if(!unattempted && unscored) {
+        bg = "#93c5fd";
+      } else if(!unattempted) {
         bg = correct ? "#22c55e" : "#ef4444";
         color = "#fff";
       }
@@ -835,7 +893,7 @@ const MockPanel = (() => {
   return {
     init, openLevel2, openLevel3, startMock, loadQuestion, selectOption,
     saveAndNext, submitExam, goToHome, goBackStep, promptUserEmail, toggleYears, goBack,
-    openAttemptedList, exitToHome, toggleDrawer, clearResponse,
+    openAttemptedList, openReport, closeReports, exitToHome, toggleDrawer, clearResponse,
     markReview, prevQuestion, reattemptTest, switchSection,
     switchAnalysisTab, openSolutionDetail, closeSolutionDetail, submitTestModal,
     revealCurrentSolution, prevSolutionQuestion, nextSolutionQuestion,
