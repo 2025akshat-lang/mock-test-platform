@@ -63,7 +63,12 @@
     /* Title baaki jagah le le, warna 2-item bars (notes/settings) me title daayein khisak jata hai */
     .app-top-bar > h1, .app-top-bar > h2 { flex:1; min-width:0; }
     .app-top-bar .hamburger-btn { flex-shrink:0; }
-    .goal-selector { background:#eff6ff; color:#1d4ed8; }
+        .goal-selector { background:transparent; color:#0f172a; display:flex; align-items:center; gap:10px; flex:1; min-width:0; }
+    .brand-title-wrap { display:flex; flex-direction:column; min-width:0; }
+    .brand-title-wrap h1 { margin:0; font-size:1.05rem; font-weight:800; color:#0f172a; line-height:1.15; letter-spacing:-0.01em; }
+    .brand-sub-pill { display:inline-block; width:fit-content; margin-top:2px; padding:1px 6px; border-radius:4px; background:#f1f5f9; color:#64748b; font-size:0.62rem; font-weight:700; letter-spacing:0.06em; }
+    .header-search-btn { width:36px; height:36px; flex-shrink:0; display:flex; align-items:center; justify-content:center; border:1px solid #cbd5e1; border-radius:10px; background:#fff; color:#0f172a; cursor:pointer; }
+    .header-search-btn:active { background:#f1f5f9; }
     .hamburger-btn { display:flex; flex-direction:column; justify-content:space-between; width:24px; height:18px; cursor:pointer; z-index:1100; }
     .hamburger-btn span { width:100%; height:3px; background-color:#334155; border-radius:2px; transition:all .3s ease; }
     .sidebar-menu { position:fixed; top:0; left:-280px; width:280px; height:100%; background:#0f172ac4; color:#fff; z-index:1050; transition:left .3s cubic-bezier(.4,0,.2,1); padding-top:60px; display:flex; flex-direction:column; gap:5px; }
@@ -151,7 +156,6 @@
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
 
   <!-- Ice cream UI (defer: DOM ready hone ke baad chalein) -->
-  <script defer src="js/icecream-loader.js?v=2"></script>
   <script defer src="js/icecream-bg-animation.js?v=2"></script>
 </head>
 <body>
@@ -195,12 +199,29 @@
           <span></span><span></span><span></span>
         </div>
         <div class="goal-selector">
-          <h1>⚡ Akshat Study Portal</h1>
+          <svg width="30" height="30" viewBox="0 0 36 36" fill="none" aria-hidden="true" style="flex-shrink:0;">
+            <path d="M5 10.5C5 9.4 5.9 8.5 7 8.5H14.5C16.4 8.5 18 10.1 18 12V27.5C18 26.1 16.9 25 15.5 25H7C5.9 25 5 24.1 5 23V10.5Z" stroke="#0f172a" stroke-width="2.2" stroke-linejoin="round"/>
+            <path d="M31 10.5C31 9.4 30.1 8.5 29 8.5H21.5C19.6 8.5 18 10.1 18 12V27.5C18 26.1 19.1 25 20.5 25H29C30.1 25 31 24.1 31 23V10.5Z" stroke="#0f172a" stroke-width="2.2" stroke-linejoin="round"/>
+            <path d="M18 5.5L20.8 11.5L18 16.5L15.2 11.5L18 5.5Z" fill="#2563eb"/>
+            <circle cx="18" cy="11.6" r="1.1" fill="#ffffff"/>
+          </svg>
+          <div class="brand-title-wrap">
+            <h1>Akshat Study</h1>
+            <span class="brand-sub-pill">MOCKS &amp; NOTES</span>
+          </div>
         </div>
-        <div class="user-profile-badge" role="button" tabindex="0" aria-label="Account" onclick="MockPanel.promptUserEmail()">P</div>
+        <button type="button" class="header-search-btn" aria-label="Search tests" onclick="const b=document.getElementById('quick-mock-search'); if(b){b.style.display=b.style.display==='none'?'block':'none'; const i=b.querySelector('input'); if(i && b.style.display==='block') i.focus();}">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+          </svg>
+        </button>
       </header>
 
       <div class="dashboard-body">
+        <div id="quick-mock-search" style="display:none; margin-bottom:12px;">
+          <input type="search" placeholder="Search mock tests or topics..." oninput="const q=this.value.trim().toLowerCase(); document.querySelectorAll('#home-dashboard .dashboard-body [class*=card], #home-dashboard .dashboard-body .menu-btn, #home-dashboard .dashboard-body button').forEach(el=>{ if(el.closest('#quick-mock-search')||el.closest('#nav-header-bar')) return; const t=(el.textContent||'').toLowerCase(); el.style.display=!q||t.includes(q)?'':'none'; });" style="width:100%; box-sizing:border-box; padding:10px 12px; border:1px solid #cbd5e1; border-radius:10px; background:#fff; font-size:0.9rem; color:#0f172a; outline:none;" />
+        </div>
         <div class="nav-header-bar" id="nav-header-bar" style="display:none;">
           <button class="back-btn" onclick="MockPanel.goBackStep()">⬅ Back</button>
           <div class="page-title" id="current-page-title">Category</div>
@@ -221,8 +242,8 @@
           <div data-i18n="nav.reports">Reports</div>
         </div>
         <div class="nav-tab-item" onclick="MockPanel.promptUserEmail()">
-          <div class="nav-tab-icon">👤</div>
-          <div data-i18n="nav.account">Account</div>
+          <div class="nav-tab-icon">🔖</div>
+          <div data-i18n="nav.account">Saved</div>
         </div>
       </div>
     </div>
@@ -401,8 +422,8 @@
         <div data-i18n="nav.notes">Notes</div>
       </div>
       <div class="nav-tab-item" onclick="MockPanel.promptUserEmail()">
-        <div class="nav-tab-icon">👤</div>
-        <div data-i18n="nav.account">Account</div>
+        <div class="nav-tab-icon">🔖</div>
+        <div data-i18n="nav.account">Saved</div>
       </div>
     </div>
   </div>
