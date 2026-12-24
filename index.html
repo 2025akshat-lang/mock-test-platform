@@ -321,6 +321,67 @@
       appearance:none;
       display:none;
     }
+      .app-top-bar {
+      position:sticky !important;
+      top:0 !important;
+      z-index:60 !important;
+      background:#ffffff !important;
+      padding:12px 16px !important;
+      min-height:58px !important;
+      display:flex !important;
+      align-items:center !important;
+      gap:14px !important;
+      border-bottom:1px solid #e2e8f0 !important;
+      box-shadow:0 2px 6px rgba(15,23,42,0.06) !important;
+      width:100% !important;
+      box-sizing:border-box !important;
+    }
+    .app-top-bar .hamburger-btn {
+      width:24px !important;
+      height:18px !important;
+      margin:0 !important;
+      flex-shrink:0 !important;
+      display:flex !important;
+      flex-direction:column !important;
+      justify-content:space-between !important;
+    }
+    #settings-panel,
+    #settings-panel > div,
+    #st-root {
+      width:100% !important;
+      max-width:100% !important;
+      box-sizing:border-box !important;
+    }
+    #st-root {
+      padding:10px 10px 84px !important;
+      margin:0 !important;
+    }
+    #st-root button.active,
+    #st-root button[aria-pressed="true"],
+    #st-root .st-btn.active,
+    #st-root .active {
+      background:#2563eb !important;
+      border-color:#2563eb !important;
+      color:#ffffff !important;
+    }
+    #notes-recursive-back {
+      display:none;
+      align-items:center;
+      gap:6px;
+      margin:0 0 12px;
+      padding:7px 14px;
+      border:1px solid #cbd5e1;
+      border-radius:10px;
+      background:#fff;
+      color:#0f172a;
+      font-size:0.86rem;
+      font-weight:700;
+      cursor:pointer;
+      width:fit-content;
+    }
+    #notes-recursive-back.show {
+      display:inline-flex;
+    }
   </style>
 
   <!-- DOMPurify -->
@@ -1074,6 +1135,95 @@
         toggle: toggle,
         toggleNotesFilter: toggleNotesFilter
       };
+    })();
+  </script>
+  <script>
+    (function () {
+      function isInsideNotesSubject() {
+        return !document.getElementById('catbody-0') && !!document.querySelector('#notes-panel.active #notes-grid');
+      }
+
+      function ensureNotesBackButton() {
+        var container = document.querySelector('#notes-panel .notes-container');
+        if (!container) return;
+        var btn = document.getElementById('notes-recursive-back');
+        if (!btn) {
+          btn = document.createElement('button');
+          btn.id = 'notes-recursive-back';
+          btn.type = 'button';
+          btn.textContent = '← Back';
+          btn.onclick = stepBackInApp;
+          container.insertBefore(btn, container.firstChild);
+        }
+        btn.classList.toggle('show', isInsideNotesSubject());
+      }
+      setInterval(ensureNotesBackButton, 350);
+
+      function stepBackInApp() {
+        // 1. Close open modals/overlays first
+        var savedModal = document.getElementById('saved-local-modal');
+        if (savedModal) { savedModal.remove(); return true; }
+        var solOverlay = document.getElementById('solution-detail-overlay');
+        if (solOverlay && solOverlay.classList.contains('active')) {
+          solOverlay.classList.remove('active');
+          return true;
+        }
+        var instrModal = document.getElementById('instr-modal');
+        if (instrModal && instrModal.style.display === 'flex') {
+          instrModal.style.display = 'none';
+          return true;
+        }
+        // 2. Close any open inline search bar
+        if (window.HeaderSearch) {
+          ['home', 'notes', 'settings'].forEach(function (k) {
+            window.HeaderSearch.close(k, true);
+          });
+        }
+        // 3. Recursive back inside Notes (Subject -> Repository list -> Home)
+        var notesActive = document.getElementById('notes-panel') && document.getElementById('notes-panel').classList.contains('active');
+        if (notesActive) {
+          var qj = document.getElementById('notes-quickjump');
+          if (qj && qj.classList.contains('filter-open') && window.HeaderSearch) {
+            window.HeaderSearch.toggleNotesFilter();
+            return true;
+          }
+          if (isInsideNotesSubject() && window.NotesEngine && typeof window.NotesEngine.renderCategories === 'function') {
+            window.NotesEngine.renderCategories();
+            return true;
+          }
+          if (window.ControlPanel && typeof window.ControlPanel.switchPanel === 'function') {
+            window.ControlPanel.switchPanel('mock-panel');
+            return true;
+          }
+        }
+        // 4. Back from Settings -> Home
+        var settingsActive = document.getElementById('settings-panel') && document.getElementById('settings-panel').classList.contains('active');
+        if (settingsActive && window.ControlPanel && typeof window.ControlPanel.switchPanel === 'function') {
+          window.ControlPanel.switchPanel('mock-panel');
+          return true;
+        }
+        // 5. Back from sub-levels inside Home dashboard
+        var navHeader = document.getElementById('nav-header-bar');
+        if (navHeader && navHeader.style.display !== 'none' && window.MockPanel && typeof window.MockPanel.goBackStep === 'function') {
+          window.MockPanel.goBackStep();
+          return true;
+        }
+        return false;
+      }
+
+      function armHistoryGuard() {
+        try {
+          if (!history.state || !history.state.__akshatGuard) {
+            history.pushState({ __akshatGuard: 1 }, '', location.href);
+          }
+        } catch (_) {}
+      }
+      armHistoryGuard();
+      document.addEventListener('click', armHistoryGuard, { passive: true });
+      window.addEventListener('popstate', function () {
+        stepBackInApp();
+        setTimeout(armHistoryGuard, 20);
+      });
     })();
   </script>
 </body>
