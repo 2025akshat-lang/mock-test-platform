@@ -107,13 +107,14 @@
     if (!state.card) {
       state.card = el('div', 'gk-card');
       state.card.setAttribute('role', 'button');
-      state.card.addEventListener('click', openSheet);
+      state.card.addEventListener('click', function () { if (Date.now() < (state.swallow || 0)) return; openSheet(); });
+      bindSwipe(state.card);
     }
     var c = state.card;
     c.textContent = '';
     c.appendChild(badge(e.icon));
     var box = el('div', 'gk-body');
-    box.appendChild(el('div', 'gk-tag', e.date ? 'Today\'s GK Spark' : 'GK Spark'));
+    box.appendChild(el('div', 'gk-tag', (e.date ? 'Today\'s GK Spark' : 'GK Spark') + ' \u00b7 ' + (state.i + 1) + '/' + state.list.length + (state.list.length > 1 ? ' \u00b7 \u2190 swipe \u2192' : '')));
     box.appendChild(el('div', 'gk-hook', e.hook || e.title));
     box.appendChild(el('div', 'gk-sub', 'Tap karke exam points padho'));
     c.appendChild(box);
@@ -128,6 +129,7 @@
   function canRotate() {
     if (state.list.length < 2) return false;        // ek hi entry: ghumane ki cheez nahi
     if (state.sheet) return false;                  // sheet khuli hai: neeche ka card na badle
+    if (Date.now() < (state.hold || 0)) return false;
     if (document.hidden) return false;               // tab background me hai
     if (state.card && state.card.style.display === 'none') return false; // level 2/3 khula hai
     return true;
@@ -155,6 +157,53 @@
     if (state.timer) { clearInterval(state.timer); state.timer = null; }
     if (state.list.length < 2) return;
     state.timer = setInterval(tick, CFG.rotateMs);
+  }
+
+  /* ---------- swipe: left = next, right = previous ---------- */
+  function slideTo(dir) {
+    var c = state.card, n = state.list.length;
+    if (!c || n < 2) return;
+    state.i = (state.i + dir + n) % n;
+    if (reducedMotion()) { renderCard(); return; }
+    c.style.transition = 'none';
+    c.style.transform = 'translateX(' + (dir * 40) + '%)';
+    c.style.opacity = '0';
+    renderCard();
+    void c.offsetWidth;
+    c.style.transition = 'transform .25s ease, opacity .25s ease';
+    c.style.transform = '';
+    c.style.opacity = '';
+  }
+
+  function bindSwipe(c) {
+    c.style.touchAction = 'pan-y';
+    var x0 = 0, y0 = 0, dx = 0, on = false, moved = false;
+    c.addEventListener('touchstart', function (e) {
+      if (e.touches.length !== 1) return;
+      x0 = e.touches[0].clientX; y0 = e.touches[0].clientY;
+      dx = 0; on = true; moved = false;
+    }, { passive: true });
+    c.addEventListener('touchmove', function (e) {
+      if (!on) return;
+      dx = e.touches[0].clientX - x0;
+      var dy = e.touches[0].clientY - y0;
+      if (Math.abs(dy) > Math.abs(dx)) { on = false; c.style.transform = ''; return; }
+      if (Math.abs(dx) > 8) moved = true;
+      c.style.transition = 'none';
+      c.style.transform = 'translateX(' + dx + 'px)';
+    }, { passive: true });
+    c.addEventListener('touchend', function () {
+      if (!on) return;
+      on = false;
+      c.style.transition = '';
+      if (Math.abs(dx) > 50 && state.list.length > 1) {
+        state.hold = Date.now() + CFG.rotateMs;
+        slideTo(dx < 0 ? 1 : -1);
+      } else {
+        c.style.transform = '';
+      }
+      if (moved) state.swallow = Date.now() + 350;
+    }, { passive: true });
   }
 
   /* ---------- bottom sheet ---------- */
@@ -225,7 +274,15 @@
         state.i = (state.i + 1) % state.list.length;
         renderCard(); fillSheet(); s.box.scrollTop = 0;
       });
-      s.box.appendChild(nx);
+      var row = el('div'); row.style.cssText = 'display:flex;gap:8px;margin-top:18px';
+      var pv = el('button', 'gk-next', '\u2190 Previous');
+      pv.style.cssText = 'flex:1;margin-top:0;width:auto;background:#e2e8f0;color:#111827';
+      pv.addEventListener('click', function () {
+        state.i = (state.i - 1 + state.list.length) % state.list.length;
+        renderCard(); fillSheet(); s.box.scrollTop = 0;
+      });
+      nx.style.cssText = 'flex:1;margin-top:0;width:auto';
+      row.appendChild(pv); row.appendChild(nx); s.box.appendChild(row);
     }).catch(function (err) {
       if (state.sheet !== s) return;
       s.box.textContent = '';
