@@ -42,8 +42,7 @@
    },
    "timeAvg": "00:30",
    "rightPct": "90%",
-   "explanation": "Each column simply advances one letter at a time: P→Q→R→S, A→B→C→D, and Q→R→S→T, together forming 'SDT'.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><rect x='18' y='50' width='40' height='40' rx='4'/><text x='38' y='74' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>pump</text><path d='M58 70h14'/><rect x='72' y='58' width='34' height='26' rx='4'/><text x='89' y='75' font-size='7' text-anchor='middle' fill='#2563eb' stroke='none'>injector</text><path d='M106 70h14'/><rect x='120' y='45' width='16' height='52' rx='3'/><text x='128' y='108' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>column</text><path d='M136 70h16'/><rect x='152' y='55' width='46' height='32' rx='4'/><text x='175' y='75' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>detector</text><path d='M198 70h20'/><path d='M218 70l14 0' stroke='#dc2626'/><path d='M232 82h40'/><path d='M238 82c6-16 10 10 16-6s10 12 16-4' stroke='#dc2626'/></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>HPLC: pump → injector → column → detector → chromatogram</div></div>"
+   "explanation": "Each column simply advances one letter at a time: P→Q→R→S, A→B→C→D, and Q→R→S→T, together forming 'SDT'."
   },
   {
    "id": 3,
@@ -1145,8 +1144,7 @@
    },
    "timeAvg": "00:15",
    "rightPct": "90%",
-   "explanation": "India has no legally declared national sport, but Field Hockey is traditionally treated as such given the country's historic success in the game.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "India has no legally declared national sport, but Field Hockey is traditionally treated as such given the country's historic success in the game."
   },
   {
    "id": 61,

@@ -161,12 +161,14 @@ const MockPanel = (() => {
   }
 
   // ---------- BACK ----------
-  const backStack = [];
-  function pushBack(fn){ if(typeof fn === 'function') backStack.push(fn); }
+  // Back goes one level up: Solutions tab -> Analysis tab -> test list. Home goes to the dashboard.
   function goBack(){
-    const fn = backStack.pop();
-    if(fn){ try { fn(); } catch(e){ console.error('back failed', e); } return; }
-    goToHome();
+    const solutionsTab = document.getElementById('solutions-tab-content');
+    if (solutionsTab && solutionsTab.style.display !== 'none') {
+      switchAnalysisTab('analysis');
+      return;
+    }
+    exitToHome();
   }
 
   function goToHome() {
@@ -528,6 +530,9 @@ const MockPanel = (() => {
       `).join('');
     }
 
+    const marksEl = document.getElementById('display-q-marks');
+    if(marksEl) marksEl.innerText = `Marks: +${q.marks.pos} / -${q.marks.neg}`;
+
     renderMath(document.getElementById('exam-viewport'));
     renderSections();
     renderPalette();
@@ -632,7 +637,8 @@ const MockPanel = (() => {
         percentile: `${percentile}%`,
         correct, incorrect, unattempted,
         userState: JSON.parse(JSON.stringify(userState)),
-        questionsData: rawQuizData
+        questionsData: rawQuizData,
+        test: currentActiveTest
       };
       renderAnalyticsView(currentActiveTest.id);
     }
@@ -642,14 +648,14 @@ const MockPanel = (() => {
     if (attemptHistory[testId]) {
       renderAnalyticsView(testId);
     } else {
-      alert("Pehle yeh test attempt karo, phir results yahan dikhenge!");
+      alert("Attempt this test first to see your results here.");
     }
   }
 
   function openAttemptedList() {
     const keys = Object.keys(attemptHistory);
     if (keys.length === 0) {
-      alert("Abhi tak koi mock test attempt nahi kiya hai!");
+      alert("You have not attempted any mock test yet.");
     } else {
       viewPreviousAttempt(keys[keys.length - 1]);
     }
@@ -658,6 +664,7 @@ const MockPanel = (() => {
   function renderAnalyticsView(testId) {
     const data = attemptHistory[testId];
     if(!data) return;
+    currentActiveTest = data.test;
     userState = data.userState;
     rawQuizData = data.questionsData;
     revealedSolutions = new Set();
@@ -680,12 +687,7 @@ const MockPanel = (() => {
 
     renderSolutionsList();
     document.getElementById('test-analysis-screen').style.display = 'block';
-    // Back button: pehle analysis band, phir home dashboard (nested exit)
-    pushBack(() => {
-      const sc = document.getElementById('test-analysis-screen');
-      if(sc) sc.style.display = 'none';
-      goToHome();
-    });
+    switchAnalysisTab('analysis');
   }
 
   function switchAnalysisTab(tab) {
@@ -736,7 +738,6 @@ const MockPanel = (() => {
     const overlay = document.getElementById('solution-detail-overlay');
     if(overlay) overlay.classList.add('active');
     renderSolutionQuestionView(currentSolutionIndex);
-    pushBack(() => { const ov = document.getElementById('solution-detail-overlay'); if(ov) ov.classList.remove('active'); });
   }
 
   function renderSolutionQuestionView(i) {
@@ -833,7 +834,7 @@ const MockPanel = (() => {
 
   return {
     init, openLevel2, openLevel3, startMock, loadQuestion, selectOption,
-    saveAndNext, submitExam, goToHome, goBackStep, promptUserEmail, toggleYears, goBack, pushBack,
+    saveAndNext, submitExam, goToHome, goBackStep, promptUserEmail, toggleYears, goBack,
     openAttemptedList, exitToHome, toggleDrawer, clearResponse,
     markReview, prevQuestion, reattemptTest, switchSection,
     switchAnalysisTab, openSolutionDetail, closeSolutionDetail, submitTestModal,

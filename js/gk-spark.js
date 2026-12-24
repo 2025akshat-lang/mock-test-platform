@@ -113,7 +113,7 @@
     c.textContent = '';
     c.appendChild(badge(e.icon));
     var box = el('div', 'gk-body');
-    box.appendChild(el('div', 'gk-tag', e.date ? 'Aaj ka GK Spark' : 'GK Spark'));
+    box.appendChild(el('div', 'gk-tag', e.date ? 'Today\'s GK Spark' : 'GK Spark'));
     box.appendChild(el('div', 'gk-hook', e.hook || e.title));
     box.appendChild(el('div', 'gk-sub', 'Tap karke exam points padho'));
     c.appendChild(box);
@@ -220,7 +220,7 @@
         s.box.appendChild(el('div', 'gk-sec', 'Quick practice'));
         d.mcqs.forEach(function (m) { s.box.appendChild(mcq(m)); });
       }
-      var nx = el('button', 'gk-next', 'Ek aur GK Spark \u2192');
+      var nx = el('button', 'gk-next', 'One more GK Spark \u2192');
       nx.addEventListener('click', function () {
         state.i = (state.i + 1) % state.list.length;
         renderCard(); fillSheet(); s.box.scrollTop = 0;
@@ -229,8 +229,8 @@
     }).catch(function (err) {
       if (state.sheet !== s) return;
       s.box.textContent = '';
-      s.box.appendChild(el('div', 'gk-sub', 'Ye card load nahi hua: ' + err.message));
-      var b = el('button', 'gk-next', 'Band karo'); b.addEventListener('click', closeSheet);
+      s.box.appendChild(el('div', 'gk-sub', 'This card could not load: ' + err.message));
+      var b = el('button', 'gk-next', 'Close'); b.addEventListener('click', closeSheet);
       s.box.appendChild(b);
     });
   }
