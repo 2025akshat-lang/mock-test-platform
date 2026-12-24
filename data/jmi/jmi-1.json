@@ -23,8 +23,7 @@
    },
    "timeAvg": "00:30",
    "rightPct": "80%",
-   "explanation": "India's electricity supply began in Darjeeling in 1897 with the Sidrapong Hydroelectric Power Station going into operation. It holds the distinction of being the first hydel project in both India and Asia.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "India's electricity supply began in Darjeeling in 1897 with the Sidrapong Hydroelectric Power Station going into operation. It holds the distinction of being the first hydel project in both India and Asia."
   },
   {
    "id": 2,
@@ -404,8 +403,7 @@
    },
    "timeAvg": "00:30",
    "rightPct": "85%",
-   "explanation": "Ustad Amjad Ali Khan, from the Bangash lineage, is a globally celebrated sarod player in Indian classical music. He received the Padma Vibhushan in 2001 for his musical contributions.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><rect x='20' y='55' width='45' height='35' rx='4'/><text x='42' y='76' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>source</text><path d='M65 72h20'/><path d='M85 62l12 10-12 10z'/><rect x='105' y='55' width='55' height='35' rx='4'/><text x='132' y='76' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>mono-chromator</text><path d='M160 72h18'/><rect x='178' y='52' width='45' height='42' rx='4'/><text x='200' y='76' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>sample</text><path d='M223 72h18'/><rect x='241' y='55' width='50' height='35' rx='4'/><text x='266' y='76' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>detector</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>UV-Vis spectrophotometer ka block diagram</div></div>"
+   "explanation": "Ustad Amjad Ali Khan, from the Bangash lineage, is a globally celebrated sarod player in Indian classical music. He received the Padma Vibhushan in 2001 for his musical contributions."
   },
   {
    "id": 22,
@@ -481,8 +479,7 @@
    },
    "timeAvg": "00:30",
    "rightPct": "70%",
-   "explanation": "Flipkart took over eBay's India operations in 2017 as part of a strategic deal and investment. eBay later exited its Flipkart stake and re-launched eBay.in independently.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "Flipkart took over eBay's India operations in 2017 as part of a strategic deal and investment. eBay later exited its Flipkart stake and re-launched eBay.in independently."
   },
   {
    "id": 26,
@@ -520,8 +517,7 @@
    },
    "timeAvg": "00:30",
    "rightPct": "60%",
-   "explanation": "By mass, carbon monoxide (CO) is often regarded as the leading anthropogenic air pollutant globally, largely a result of incomplete combustion from vehicles and industrial processes.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "By mass, carbon monoxide (CO) is often regarded as the leading anthropogenic air pollutant globally, largely a result of incomplete combustion from vehicles and industrial processes."
   },
   {
    "id": 28,
@@ -578,8 +574,7 @@
    },
    "timeAvg": "00:30",
    "rightPct": "80%",
-   "explanation": "Rouf is a traditional Kashmiri folk dance performed mainly by women during festivities such as Eid and to mark the arrival of spring.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "Rouf is a traditional Kashmiri folk dance performed mainly by women during festivities such as Eid and to mark the arrival of spring."
   },
   {
    "id": 31,
@@ -750,8 +745,7 @@
    },
    "timeAvg": "00:30",
    "rightPct": "80%",
-   "explanation": "Arranged by increasing power of 10: Kilo(10³), Mega(10⁶), Giga(10⁹), Tera(10¹²) — giving the order 2, 1, 4, 3.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "Arranged by increasing power of 10: Kilo(10³), Mega(10⁶), Giga(10⁹), Tera(10¹²) — giving the order 2, 1, 4, 3."
   },
   {
    "id": 40,
@@ -770,8 +764,7 @@
    },
    "timeAvg": "01:30",
    "rightPct": "55%",
-   "explanation": "Total time = (100/20)+(120/80)+(70/140) = 5+1.5+0.5 = 7 hours. Average speed = 290 ÷ 7 ≈ 41.42 kmph.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "Total time = (100/20)+(120/80)+(70/140) = 5+1.5+0.5 = 7 hours. Average speed = 290 ÷ 7 ≈ 41.42 kmph."
   },
   {
    "id": 41,
@@ -809,8 +802,7 @@
    },
    "timeAvg": "01:00",
    "rightPct": "85%",
-   "explanation": "Raj's path covers 80m East, 50m South, 70m West and 50m North, leaving him 10m east of point X (80m − 70m = 10m).",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "Raj's path covers 80m East, 50m South, 70m West and 50m North, leaving him 10m east of point X (80m − 70m = 10m)."
   },
   {
    "id": 43,
@@ -886,8 +878,7 @@
    },
    "timeAvg": "00:30",
    "rightPct": "90%",
-   "explanation": "The overlap between the Circle (Professors) and the Triangle (Surgical Specialists) in the diagram is labelled 'D'.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "The overlap between the Circle (Professors) and the Triangle (Surgical Specialists) in the diagram is labelled 'D'."
   },
   {
    "id": 47,
@@ -944,8 +935,7 @@
    },
    "timeAvg": "00:35",
    "rightPct": "90%",
-   "explanation": "'B' falls inside the Rectangle, in the region not shared with the Circle or Triangle, marking pure Medical Specialists.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "'B' falls inside the Rectangle, in the region not shared with the Circle or Triangle, marking pure Medical Specialists."
   },
   {
    "id": 50,
@@ -964,8 +954,7 @@
    },
    "timeAvg": "00:30",
    "rightPct": "80%",
-   "explanation": "The overlap of Circle (Professors) and Rectangle (Medical Specialists) corresponds to the region marked 'X' (and 'Y' where surgical specialists are also included).",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "The overlap of Circle (Professors) and Rectangle (Medical Specialists) corresponds to the region marked 'X' (and 'Y' where surgical specialists are also included)."
   },
   {
    "id": 51,
@@ -1003,8 +992,7 @@
    },
    "timeAvg": "00:30",
    "rightPct": "85%",
-   "explanation": "Bhupen Hazarika received India's top civilian honour, the Bharat Ratna, posthumously in 2019 — he was a legendary Assamese singer, composer and filmmaker.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "Bhupen Hazarika received India's top civilian honour, the Bharat Ratna, posthumously in 2019 — he was a legendary Assamese singer, composer and filmmaker."
   },
   {
    "id": 53,
@@ -1042,8 +1030,7 @@
    },
    "timeAvg": "00:30",
    "rightPct": "95%",
-   "explanation": "Dr. A.P.J. Abdul Kalam earned the title 'Missile Man of India' for his key role in developing missile programs such as Prithvi and Agni.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "Dr. A.P.J. Abdul Kalam earned the title 'Missile Man of India' for his key role in developing missile programs such as Prithvi and Agni."
   },
   {
    "id": 55,
@@ -1157,8 +1144,7 @@
    },
    "timeAvg": "00:30",
    "rightPct": "40%",
-   "explanation": "Myanmar has faced multiple earthquakes over the years. While major ones struck in April (2016) and March (2011), the date March 2 likely refers to a separate regional event noted in older GK material.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "Myanmar has faced multiple earthquakes over the years. While major ones struck in April (2016) and March (2011), the date March 2 likely refers to a separate regional event noted in older GK material."
   },
   {
    "id": 61,
@@ -1177,8 +1163,7 @@
    },
    "timeAvg": "00:30",
    "rightPct": "85%",
-   "explanation": "A bionic eye is an artificial vision device built to restore useful sight to people who've lost vision due to retinal degeneration or similar conditions.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "A bionic eye is an artificial vision device built to restore useful sight to people who've lost vision due to retinal degeneration or similar conditions."
   },
   {
    "id": 62,
@@ -1330,8 +1315,7 @@
    },
    "timeAvg": "00:30",
    "rightPct": "50%",
-   "explanation": "This refers to the legislative timeline for the Waqf (Amendment) Bill as noted in current-affairs source material.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "This refers to the legislative timeline for the Waqf (Amendment) Bill as noted in current-affairs source material."
   },
   {
    "id": 70,
@@ -1407,8 +1391,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "85%",
-   "explanation": "Each letter shifts forward by 4 positions (B+4=F, D+4=H, etc). Applying the same to NPMO yields R, T, Q, S.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "Each letter shifts forward by 4 positions (B+4=F, D+4=H, etc). Applying the same to NPMO yields R, T, Q, S."
   },
   {
    "id": 74,
@@ -1484,8 +1467,7 @@
    },
    "timeAvg": "00:30",
    "rightPct": "90%",
-   "explanation": "Potassium, iron and sodium are all metals, while chlorine is a non-metal gas.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><rect x='25' y='35' width='270' height='80' rx='8'/><path d='M25 60h270M25 85h270M120 35v80'/><text x='72' y='52' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>deficiency</text><text x='195' y='52' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>disease</text><text x='72' y='77' font-size='8' text-anchor='middle' fill='#334155' stroke='none'>Vit C</text><text x='195' y='77' font-size='8' text-anchor='middle' fill='#334155' stroke='none'>Scurvy</text><text x='72' y='102' font-size='8' text-anchor='middle' fill='#334155' stroke='none'>Vit D / Ca</text><text x='195' y='102' font-size='8' text-anchor='middle' fill='#334155' stroke='none'>Rickets</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Vitamin/mineral deficiency aur unki bimariyan</div></div>"
+   "explanation": "Potassium, iron and sodium are all metals, while chlorine is a non-metal gas."
   },
   {
    "id": 78,
@@ -1561,8 +1543,7 @@
    },
    "timeAvg": "00:40",
    "rightPct": "85%",
-   "explanation": "As per this Venn diagram, the overlap of the Circle (College Professors) and the Triangle (Surgical Specialists) is marked 'D'.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "As per this Venn diagram, the overlap of the Circle (College Professors) and the Triangle (Surgical Specialists) is marked 'D'."
   },
   {
    "id": 82,
