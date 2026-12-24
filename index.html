@@ -267,6 +267,21 @@
     #notes-panel #notes-filter-area:not(:empty).filter-open {
       display:flex !important;
     }
+      #notes-panel #notes-filter-area:empty {
+      display:none !important;
+      padding:0 !important;
+      margin:0 !important;
+      border:0 !important;
+    }
+    #notes-panel #notes-quickjump {
+      display:none !important;
+      width:100%;
+      box-sizing:border-box;
+      margin:0 0 14px !important;
+    }
+    #notes-panel #notes-quickjump.filter-open {
+      display:flex !important;
+    }
   </style>
 
   <!-- DOMPurify -->
@@ -954,11 +969,17 @@
 
       function toggleNotesFilter(ev) {
         if (ev) ev.stopPropagation();
-        var area = document.getElementById('notes-filter-area');
+        relocateQuickJump();
+        var qj = document.getElementById('notes-quickjump');
         var btn = document.getElementById('notes-filter-toggle');
-        if (!area) return;
-        var open = area.classList.toggle('filter-open');
-        if (btn) btn.classList.toggle('active', open);
+        if (!qj) return;
+        var open = !qj.classList.contains('filter-open');
+        qj.classList.toggle('filter-open', open);
+        qj.style.setProperty('display', open ? 'flex' : 'none', 'important');
+        if (btn) {
+          btn.classList.toggle('active', open);
+          btn.setAttribute('aria-pressed', String(open));
+        }
       }
 
       document.addEventListener('click', function (e) {
