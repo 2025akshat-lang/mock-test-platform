@@ -676,10 +676,10 @@
    "section": "Teaching Aptitude",
    "question": "What is the correct perspective on sports, cultural and literary activities within schools?",
    "options": {
-    "A": "These are integral parts of the school curriculum.",
-    "B": "These distract students from academics and are unimportant.",
-    "C": "Sports aid physical development; cultural activities are less useful.",
-    "D": "These should be conducted only outside regular school hours."
+    "A": "These are integral parts of the school curriculum",
+    "B": "These distract students from academics and are unimportant",
+    "C": "Sports aid physical development; cultural activities are less useful",
+    "D": "These should be conducted only outside regular school hours"
    },
    "correct": "A",
    "marks": {
@@ -695,10 +695,10 @@
    "section": "Teaching Aptitude",
    "question": "Which of these does NOT align with the idea behind, 'Education is not preparation for life, education is life itself'?",
    "options": {
-    "A": "Life and education are separate compartments.",
-    "B": "All life experiences are educative.",
-    "C": "Every stage of life has educational value.",
-    "D": "Schooling alone does NOT define education."
+    "A": "Life and education are separate compartments",
+    "B": "All life experiences are educative",
+    "C": "Every stage of life has educational value",
+    "D": "Schooling alone does NOT define education"
    },
    "correct": "A",
    "marks": {
@@ -714,10 +714,10 @@
    "section": "Teaching Aptitude",
    "question": "What idea does the statement 'Education is what remains after one has forgotten what one has learned in school' primarily convey?",
    "options": {
-    "A": "True education fosters intellectual growth beyond rote learning.",
-    "B": "Education is about memorizing and recalling facts.",
-    "C": "Attentive students never forget what they learn.",
-    "D": "Forgetting school learning means one is uneducated."
+    "A": "True education fosters intellectual growth beyond rote learning",
+    "B": "Education is about memorizing and recalling facts",
+    "C": "Attentive students never forget what they learn",
+    "D": "Forgetting school learning means one is uneducated"
    },
    "correct": "A",
    "marks": {
@@ -753,7 +753,7 @@
    "question": "Which is NOT an aim of holding classroom discussions on controversial socio-scientific topics?",
    "options": {
     "A": "Forcing students to agree with each other",
-    "B": "Developing critical-thinking skills.",
+    "B": "Developing critical-thinking skills",
     "C": "Appreciating diverse viewpoints",
     "D": "Developing reasoned argumentation skills"
    },
@@ -1189,10 +1189,10 @@
    "section": "General Awareness",
    "question": "Which of these statements about Jamia Millia Islamia is FALSE?",
    "options": {
-    "A": "It is a central university and a minority institution.",
-    "B": "It was established in 1920 by Sir Syed Ahmad Khan as Anglo Oriental College.",
-    "C": "It began in response to Gandhi's call to boycott British-backed institutions.",
-    "D": "Its name translates to \"National Muslim University\"."
+    "A": "It is a central university and a minority institution",
+    "B": "It was established in 1920 by Sir Syed Ahmad Khan as Anglo Oriental College",
+    "C": "It began in response to Gandhi's call to boycott British-backed institutions",
+    "D": "Its name translates to \"National Muslim University\""
    },
    "correct": "B",
    "marks": {

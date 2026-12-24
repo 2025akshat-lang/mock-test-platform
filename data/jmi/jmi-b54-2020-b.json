@@ -1,7 +1,7 @@
 {
  "id": "jmi-b54-2020-b",
  "subCatId": "jmi",
- "title": "JMI Entrance 2020 (B54, Set B) — Practice Paper",
+ "title": "JMI 2020 · B54 Set B",
  "timeMins": 90,
  "badgeText": "B54 2020",
  "badgeClass": "badge-new",
@@ -77,10 +77,10 @@
    "section": "General",
    "question": "If the system of linear equations x + 4ay + az = 0, x + 3b + bz = 0, c-a[(b-a)(c-b) + (a-b)(b-c)] = (c-a)(a-b)[b-c-c+b] x + 2cy + cz = 0, have a non-trivial solution, then a,b,c are in",
    "options": {
-    "A": "H.P.",
-    "B": "G.P.",
-    "C": "A.P.",
-    "D": "None of these er Code : B-54 / Set-B Entran Entrance Examination - 2020 ⇒1 (3bc - 2bc) - (4ac - 2ac) + 4ab - 3ab = bc - 2ac + ab"
+    "A": "H.P",
+    "B": "G.P",
+    "C": "A.P",
+    "D": "None of these er Code : B-54 / Set-B Entran"
    },
    "correct": "",
    "marks": {
@@ -212,7 +212,7 @@
     "A": "² α= 1",
     "B": "² α= 1",
     "C": "² α= α²",
-    "D": "² α= α² [ 2 ] Paper Code : B-54 / Set-B Entrance Examination - 2020 09016 *Curved Lines**: There are two prominent curved lines that form a semi-circular arc. These lines are drawn in a reddish-brown color. The lines are not perfectly symmetrical, indicating a freehand drawing."
+    "D": "² α= α² [ 2 ]"
    },
    "correct": "",
    "marks": {
@@ -454,7 +454,7 @@
     "A": "(2⁹⁹, 2⁹⁹ √(3))",
     "B": "(-2⁹⁹, 2⁹⁹ √(3))",
     "C": "(2⁹⁹, -2⁹⁹ √(3))",
-    "D": "None of these Paper Code : B-54 / Set-B [ 4 ] Entrance Examination - 2020 EXAMINATION- 2020 If α, β are the roots of ax² + bx + c = 0; α+ h, β+ h are the roots of px² + qx + r = 0 and D₁, D₂ the respective discriminants of these equations, then D₁ : D₂ = A. a²/p² B. b²/q² C. c²/r² D. None of these"
+    "D": "None of these"
    },
    "correct": "",
    "marks": {
@@ -517,10 +517,10 @@
    "section": "General",
    "question": "Let the positive numbers a, b, c, d be in A.P. Then abc, abd, acd, bcd are :",
    "options": {
-    "A": "Not in A.P./G.P./H.P.",
-    "B": "in A.P.",
-    "C": "in G.P.",
-    "D": "in H.P."
+    "A": "Not in A.P./G.P./H.P",
+    "B": "in A.P",
+    "C": "in G.P",
+    "D": "in H.P"
    },
    "correct": "",
    "marks": {
@@ -564,7 +564,7 @@
     "A": "58",
     "B": "58√(2)",
     "C": "42",
-    "D": "42√(2) *Left-Hand Side (LHS):** - \\((a + b)^2\\): This represents the square of the sum of \\(a\\) and \\(b\\)."
+    "D": "42√(2)"
    },
    "correct": "",
    "marks": {
@@ -586,7 +586,7 @@
     "A": "1/e",
     "B": "e²",
     "C": "e",
-    "D": "e^-2 Paper Code : B-54 / Set-B *\\( n \\)**: This represents the number of terms in the series."
+    "D": "e^-2"
    },
    "correct": "",
    "marks": {
@@ -674,7 +674,7 @@
     "A": "9² ×8³",
     "B": "9² ×8",
     "C": "9⁵",
-    "D": "9 ×8⁴ *Line Characteristics**: - **Color**: The line is dark blue. - **Thickness**: The line is of uniform thickness throughout its length. - **Shape**: The line is curved, forming a smooth and continuous shape. - **Endings**: The line starts with a slight curve on the left and ends with a small loo"
+    "D": "9 ×8⁴"
    },
    "correct": "",
    "marks": {
@@ -740,7 +740,7 @@
     "A": "y = (a² + 1) x",
     "B": "y = 2ax",
     "C": "y = x = 0",
-    "D": "(a - 1)² x - (a + 1)² y = 0 Paper Code : B-54 / Set-B [ 6 ] Entrance Examination - 2020"
+    "D": "(a - 1)² x - (a + 1)² y = 0"
    },
    "correct": "",
    "marks": {
@@ -872,7 +872,7 @@
     "A": "a⃗ + b⃗ + c⃗",
     "B": "2a⃗ + b⃗ + c⃗",
     "C": "b⃗ + c⃗",
-    "D": "a⃗ + 2b⃗ + 2c⃗ [ 7 ] Paper Code : B-54 / Set-B Entrance Examination - 2020"
+    "D": "a⃗ + 2b⃗ + 2c⃗ [ 7 ]"
    },
    "correct": "",
    "marks": {
@@ -1001,9 +1001,9 @@
    "section": "General",
    "question": "In ΔABC, If ² A/2, ² B/2, ² C/2 be in H.P., then a, b, c will be in",
    "options": {
-    "A": "H.P.",
-    "B": "G.P.",
-    "C": "A.P.",
+    "A": "H.P",
+    "B": "G.P",
+    "C": "A.P",
     "D": "None of these"
    },
    "correct": "",
@@ -1180,7 +1180,7 @@
     "A": "1",
     "B": "3",
     "C": "1 and 3",
-    "D": "3 and 7 [ 9 ] Paper Code : B-54 / Set-B Entrance Examination - 2020 Paper Code : B-54 / Set-B Entrance Examination ·"
+    "D": "3 and 7 [ 9 ]"
    },
    "correct": "",
    "marks": {
@@ -1378,7 +1378,7 @@
     "A": "1",
     "B": "3",
     "C": "2",
-    "D": "4 10 Paper Code : B-54 / Set-B Paper Code : B-54 / Set-B Entrance Examination - 2020 Entrance Examination - 2"
+    "D": "4 10"
    },
    "correct": "",
    "marks": {
@@ -1664,7 +1664,7 @@
     "A": "Extraction",
     "B": "Bleaching",
     "C": "Allotropy",
-    "D": "Metallurgy [ 13 ] Paper Code : B-54 / Set-B Entrance Examination - 2020 Paper Code : B-54 / Set-B Entrance Examination - 2020 <no_text>"
+    "D": "Metallurgy [ 13 ]"
    },
    "correct": "",
    "marks": {
@@ -1796,7 +1796,7 @@
     "A": "RESTRAIN",
     "B": "FRACTURE",
     "C": "CHARTER",
-    "D": "NATURE Paper Code : B-54 / Set-B 14 ]"
+    "D": "NATURE"
    },
    "correct": "",
    "marks": {
@@ -1818,7 +1818,7 @@
     "A": "All urban people are graduates",
     "B": "Some clerks are government employees but not urban",
     "C": "All government employees are clerks",
-    "D": "Some urban people are not graduates."
+    "D": "Some urban people are not graduates"
    },
    "correct": "",
    "marks": {
@@ -1950,7 +1950,7 @@
     "A": "East and West",
     "B": "South and East",
     "C": "North and East",
-    "D": "North and West 15 ] Entrance Examination - 2020 Paper Code : B-54 / Set-B Entrance Examination - 2020"
+    "D": "North and West 15 ]"
    },
    "correct": "",
    "marks": {
@@ -2062,5 +2062,15 @@
   "The timer cannot be paused. The test is submitted automatically when the time is over.",
   "Use of calculators, mobile phones or any external material is not allowed.",
   "Personal details such as roll number, question booklet number and signature are not required here."
+ ],
+ "instructions_hi": [
+  "यह एक डिजिटल मॉक टेस्ट है; मूल पेपर पेन-पेपर (OMR) मोड में होता है।",
+  "मूल पेपर में 1 अंक के 100 बहुविकल्पीय प्रश्न हैं।",
+  "प्रत्येक गलत उत्तर पर 0.25 अंक की नेगेटिव मार्किंग है।",
+  "सभी प्रश्न अनिवार्य हैं।",
+  "रफ़ कार्य अपनी शीट पर करें; मूल पेपर में शुरू और अंत में जगह दी गई है।",
+  "टाइमर रोका नहीं जा सकता। समय समाप्त होने पर टेस्ट स्वतः जमा हो जाएगा।",
+  "कैलकुलेटर, मोबाइल फोन या किसी भी बाहरी सामग्री का उपयोग वर्जित है।",
+  "रोल नंबर, प्रश्न पुस्तिका संख्या और हस्ताक्षर जैसी व्यक्तिगत जानकारी यहाँ आवश्यक नहीं है।"
  ]
 }

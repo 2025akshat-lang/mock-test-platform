@@ -1,7 +1,7 @@
 {
  "id": "jmi-b39-2020-d",
  "subCatId": "jmi",
- "title": "JMI Entrance 2020 (B39, Set D) — Practice Paper",
+ "title": "JMI 2020 · B39 Set D",
  "timeMins": 90,
  "badgeText": "B39 2020",
  "badgeClass": "badge-new",
@@ -190,7 +190,7 @@
     "A": "BeO",
     "B": "MgO",
     "C": "CaO",
-    "D": "BaO acidity of oxides decreases with increases in electropositive character of central metal atom."
+    "D": "BaO acidity of oxides decreases with increases in electropositive character of central metal atom"
    },
    "correct": "",
    "marks": {
@@ -234,7 +234,7 @@
     "A": "Sigma (σ) bond is stronger than pi (π) bond",
     "B": "Bond energies of sigma (σ) and Pi (π) bonds are of the order of 264 kJmole^-1",
     "C": "Free rotation of atoms around a sigma (σ) bod is allowed but not in case of a pi (π) bond",
-    "D": "Sigma (σ) bond determines the direction between carbon atoms but a pi (π) bond has no primary effect in this regard."
+    "D": "Sigma (σ) bond determines the direction between carbon atoms but a pi (π) bond has no primary effect in this regard"
    },
    "correct": "",
    "marks": {
@@ -364,7 +364,7 @@
    "question": "The equilibrium constant for the reaction 1.57 ×10^-5 α= (3.4 ×10^-9)¹⁰^-9 $N_2(g) + O_2(g) \\rightleftharpoons 2 NO(g)$ At temperature T is 4 ×10^-4. The value of Kc for the reaction (a - 3.4 \\times 10 - 4) $NO (g) \\rightleftharpoons \\frac{1}{2} N_{2}(g) + \\frac{1}{2} O_{2}(g) \\qquad a = 6.8 \\times 10^{-3}$ At the same temperature will be",
    "options": {
     "A": "4 ×10^-4 $$K _ { C } = \\frac {[ N O _ { 2 } ] ^ { 2} }{ [ N _ { 2 } ] [ O _ { 2 } ] } = 4 \\times 1 0 ^ { - 4 } \\quad",
-    "B": "50$$ $$K _ { C } ' = \\frac{[N _ { 2} ] ^ { 1 / 2 } [ O _ { 2} ] ^ { 1 / 2} }{ [ N O ] } = \\frac { 1 } { \\sqrt { 4 \\times 1 0 ^ { - 4 } } } = \\frac { 1 } { 2 }$$ Entrance Examination - 2020 B39 SET - D",
+    "B": "50$$ $$K _ { C } ' = \\frac{[N _ { 2} ] ^ { 1 / 2 } [ O _ { 2} ] ^ { 1 / 2} }{ [ N O ] } = \\frac { 1 } { \\sqrt { 4 \\times 1 0 ^ { - 4 } } } = \\frac { 1 } { 2 }$$",
     "C": "$2.5 \\times 10^{2}$",
     "D": "0.02"
    },
@@ -408,7 +408,7 @@
    "question": "The rate constant for the reaction: $N_{2}O_{5}(g) \\rightarrow 2NO_{2}(g) + \\frac{1}{2}O_{2}(g)$ first order reaction is 2.3 ×10^-2 S^-1 which equation given below describes the change of [N₂O₅] with time? [N₂O₅]₀and [N₂O₅]ₜ corresponds to concentration of N₂O₅ initially and at time t.",
    "options": {
     "A": "$[N₂O₅]ₜ = [N₂O₅]₀ + kt$",
-    "B": "$[N₂O₅]₀ = [N₂O₅]ₜ e^{kt}$ 1st order reaction $[6] A = A₀ e^{-kt}$ 0 order reaction $A = A₀ - kt$ Entrance Examination - 2020 B39 SET - D",
+    "B": "$[N₂O₅]₀ = [N₂O₅]ₜ e^{kt}$ 1st order reaction $[6] A = A₀ e^{-kt}$ 0 order reaction $A = A₀ - kt$",
     "C": "$\\log[N_2O_5]_t = \\log[N_2O_5]_0 + kt$",
     "D": "$log \\frac{[N_2O_5]_0}{[N_2O_5]_t} = kt$"
    },
@@ -451,10 +451,10 @@
    "section": "General",
    "question": "Which of the following statement is not true",
    "options": {
-    "A": "The Ellingham diagram show the plot of ΔG Vs T.",
-    "B": "In froth floatation process depressants are added to enhance the formation of froth.",
+    "A": "The Ellingham diagram show the plot of ΔG Vs T",
+    "B": "In froth floatation process depressants are added to enhance the formation of froth",
     "C": "Extraction of zinc oxide is done by coke. process known redox",
-    "D": "CO is more effective reducing agent below 983 K above 983K 2C + O₂ →CO₂ below 983K CO + O₂ →CO₂ co have -ve ΔG so it is more effective; on above 983k it reversibly."
+    "D": "CO is more effective reducing agent below 983 K above 983K 2C + O₂ →CO₂ below 983K CO + O₂ →CO₂ co have -ve ΔG so it is more effective; on above 983k it reversibly"
    },
    "correct": "",
    "marks": {
@@ -500,5 +500,15 @@
   "The timer cannot be paused. The test is submitted automatically when the time is over.",
   "Use of calculators, mobile phones or any external material is not allowed.",
   "Personal details such as roll number, question booklet number and signature are not required here."
+ ],
+ "instructions_hi": [
+  "यह एक डिजिटल मॉक टेस्ट है; मूल पेपर पेन-पेपर (OMR) मोड में होता है।",
+  "मूल पेपर में 1 अंक के 100 बहुविकल्पीय प्रश्न हैं।",
+  "प्रत्येक गलत उत्तर पर 0.25 अंक की नेगेटिव मार्किंग है।",
+  "सभी प्रश्न अनिवार्य हैं।",
+  "रफ़ कार्य अपनी शीट पर करें; मूल पेपर में शुरू और अंत में जगह दी गई है।",
+  "टाइमर रोका नहीं जा सकता। समय समाप्त होने पर टेस्ट स्वतः जमा हो जाएगा।",
+  "कैलकुलेटर, मोबाइल फोन या किसी भी बाहरी सामग्री का उपयोग वर्जित है।",
+  "रोल नंबर, प्रश्न पुस्तिका संख्या और हस्ताक्षर जैसी व्यक्तिगत जानकारी यहाँ आवश्यक नहीं है।"
  ]
 }

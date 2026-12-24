@@ -130,7 +130,7 @@ const MockStats = (() => {
       <button class="notes-card report-item" onclick="MockPanel.openReport('${esc(a.id)}')">
         <strong>${esc(a.testTitle)}</strong>
         <span>${esc(when(a.date))}</span>
-        <span>${a.maxScore ? `Score ${a.score}/${a.maxScore}` : 'Not scored'} · Accuracy ${pct(a.accuracy)} · ${a.attempted}/${a.total} attempted</span>
+        <span>${a.maxScore ? `Score ${a.score}/${a.maxScore}` : 'Score 0'} · Accuracy ${pct(a.accuracy)} · ${a.attempted}/${a.total} attempted</span>
       </button>`).join('');
   }
 

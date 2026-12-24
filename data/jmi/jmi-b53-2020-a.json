@@ -1,7 +1,7 @@
 {
  "id": "jmi-b53-2020-a",
  "subCatId": "jmi",
- "title": "JMI Entrance 2020 (B-53, Set A) — Practice Paper",
+ "title": "JMI 2020 · B53 Set A",
  "timeMins": 90,
  "badgeText": "B-53 2020",
  "badgeClass": "badge-new",
@@ -14,7 +14,7 @@
     "A": "Electrolytic cell",
     "B": "Galvanic cell",
     "C": "Dry cell",
-    "D": "Fuel cell A small magnet M is allowed to fall through a fixed horizontal conducting ring Let g be the acceleration due to gravity. The acceleration of M will be: *Magnet (M)**: - A rectangular magnet is shown at the top of the image. - The magnet is oriented vertically, with its longer side aligned "
+    "D": "Fuel cell A small magnet M is allowed to fall through a fixed horizontal conducting ring Let g be the acceleration due to gravity. The acceleration of M will be"
    },
    "correct": "",
    "marks": {
@@ -36,7 +36,7 @@
     "A": "I and III",
     "B": "II",
     "C": "II and IV",
-    "D": "III A force F is given by F = at + bt², where t is time. What are the dimension constant a and b? (a) $[a]=[MLT^{3}], [b]=[MLT^{4}]$ *Numerator**: The numerator of the fraction is the letter \"m\"."
+    "D": "III A force F is given by F = at + bt², where t is time. What are the dimension constant a and b? (a) $[a]=[MLT^{3}], [b]=[MLT^{4}]$"
    },
    "correct": "",
    "marks": {
@@ -102,7 +102,7 @@
     "A": "3/2",
     "B": "1/2",
     "C": "2",
-    "D": "2/3 *Circle**: - **Color**: Red - **Shape**: Slightly irregular, hand-drawn - **Position**: Central in the image"
+    "D": "2/3"
    },
    "correct": "",
    "marks": {
@@ -121,7 +121,7 @@
    "section": "General",
    "question": "Two point particles with masses m₁ and m₂ are thrown at angles θ₁ and θ₂ with horizontal with speeds v₁ and v₂ respectively. R, H and T are range, height and total time of flight respectively. Let v₁ θ₁ = v₂ θ₂. Then for both particles, which of the following is true?",
    "options": {
-    "A": "T, H and R are different.",
+    "A": "T, H and R are different",
     "B": "H and R will be the same but T will be different",
     "C": "T and R are same but H will be different",
     "D": "T and H are same but R is different"
@@ -650,7 +650,7 @@
    "question": "The integral f(1+x-1/x)e^(x+1/x)dx is equal to",
    "options": {
     "A": "(x+1)e^(x+1/x)+c",
-    "B": "$-xe^{\\left(x+\\frac{1}{x}\\right)} + c$ P.T.O.",
+    "B": "$-xe^{\\left(x+\\frac{1}{x}\\right)} + c$ P.T.O",
     "C": "(x-1)e^(x+1/x) + c",
     "D": "xe^(x+1/x) + c 2 B-53 (SET-A) (11)"
    },
@@ -718,7 +718,7 @@
     "A": "ΔH > TΔS",
     "B": "TΔS > ΔH",
     "C": "ΔH = TΔS",
-    "D": "none of these *Handwriting Style**: The handwriting is cursive, which is a style of writing where letters are joined together in a flowing manner. This style is often used for faster writing and can be more artistic."
+    "D": "none of these"
    },
    "correct": "",
    "marks": {
@@ -740,7 +740,7 @@
     "A": "CH₄",
     "B": "C₂H₄",
     "C": "C₂H₆",
-    "D": "all same 42 The half-life period of a radioactive nuclide is 3 hours. In 8 hours its activity will be reduced by a factor of (a) 1/9 (b) 1/8 (c) 1/27 (d) 1/6 P.T.C B-53 (SET-A) (12) *Primary Element: Number \"3\"** - The number \"3\" is the focal point of the image. - It is written in a cursive, flowing"
+    "D": "all same 42 The half-life period of a radioactive nuclide is 3 hours. In 8 hours its activity will be reduced by a factor of (a) 1/9 (b) 1/8 (c) 1/27 (d) 1/6 P.T.C B-53 (SET-A) (12)"
    },
    "correct": "",
    "marks": {
@@ -849,7 +849,7 @@
    "options": {
     "A": "40",
     "B": "80",
-    "C": "160.",
+    "C": "160",
     "D": "can't be calculated B-53 (SET-A) (13) (13)"
    },
    "correct": "",
@@ -872,7 +872,7 @@
     "A": "Chemical reaction produces electrical energy",
     "B": "electrical energy produces chemical reaction",
     "C": "Reduction occurs at anode",
-    "D": "Oxidation occurs at cathode *Number \"50\"**: The primary element in the image is the number \"50.\" The \"5\" is written in a cursive style, with the top part of the \"5\" curving slightly to the right. The \"0\" is a closed loop, connected seamlessly to the \"5.\""
+    "D": "Oxidation occurs at cathode"
    },
    "correct": "",
    "marks": {
@@ -914,7 +914,7 @@
    "question": "In the Froth Floatation process, zinc sulphide and lead sulphide can be separated by",
    "options": {
     "A": "using collectors",
-    "B": "Adjusting the proportion of oil to water 58.",
+    "B": "Adjusting the proportion of oil to water 58",
     "C": "Using water",
     "D": "using froth stabilisers"
    },
@@ -982,7 +982,7 @@
     "A": "+3",
     "B": "+5",
     "C": "+1",
-    "D": "-3 P.T. B-53 (SET-A) *Number \"2\"**: - **Style**: The number \"2\" is written in a cursive style, which means it has a flowing, connected appearance. - **Shape**: The top of the \"2\" has a slight curve, and the bottom part has a sharp angle, which is characteristic of cursive writing. - **Color**: The c"
+    "D": "-3 P.T. B-53 (SET-A)"
    },
    "correct": "",
    "marks": {
@@ -1004,7 +1004,7 @@
     "A": "Bi₂O₅",
     "B": "BiF₅",
     "C": "BiCl₅",
-    "D": "Bi₂S₅ Which of the following is isoelectronic pair? (a) ICl₂, ClO₂ (b) BrO₂, BrF₂ (c) ClO₂, BrF (d) CN^-, O₃ Interstitial compounds are formed when small atoms are trapped inside the crystal lattice of metals. Which of the following is not the characteristic property of interstitial compounds ? (a) "
+    "D": "Bi₂S₅ Which of the following is isoelectronic pair? (a) ICl₂, ClO₂ (b) BrO₂, BrF₂ (c) ClO₂, BrF (d) CN^-, O₃ Interstitial compounds are formed when small atoms are trapped inside the crystal lattice of metals. Which of the following is not the characteristic property of interstitial compounds ? (a)"
    },
    "correct": "",
    "marks": {
@@ -1026,7 +1026,7 @@
     "A": "Ce",
     "B": "Eu",
     "C": "Yb",
-    "D": "Both B and C (15) *Letter \"B\"**: - **Style**: The \"B\" is written in a cursive, flowing style. - **Stroke**: It is created with a single, continuous stroke, starting from the top, curving down to form the left side of the \"B,\" then looping back up and around to form the two rounded parts of the \"B.\" "
+    "D": "Both B and C (15)"
    },
    "correct": "",
    "marks": {
@@ -1070,7 +1070,7 @@
     "A": "acetyl salicyclic acid",
     "B": "phenyl salicylate",
     "C": "acetyl salicylate",
-    "D": "salicyclic acid B-53 (SET-A) (16) *Handwritten Number**: The number \"2\" is written in a cursive style, indicating a personal touch."
+    "D": "salicyclic acid B-53 (SET-A) (16)"
    },
    "correct": "",
    "marks": {
@@ -1092,7 +1092,7 @@
     "A": "Cyclohexane is in 'boat' form ✗",
     "B": "Cyclohexane is less dense than water",
     "C": "Cyclohexane is in 'chair' form",
-    "D": "Cyclohexane is in 'crown' form P.T.O B-53 (SET-A) (17) *Primary Shape**: The primary shape in the image is an incomplete circle or oval. This shape is created by a single, continuous line that does not fully close, leaving a small gap."
+    "D": "Cyclohexane is in 'crown' form P.T.O B-53 (SET-A) (17)"
    },
    "correct": "",
    "marks": {
@@ -1136,7 +1136,7 @@
     "A": "p-Dibromobenzene",
     "B": "o-Dibromobenzene",
     "C": "m-Dibromobenzene",
-    "D": "Bromobenzene How many 2⁰ and 3⁰ carbon atoms are present in the given compound respectively? *Ring 1**: This is a six-membered ring. The carbons in this ring are numbered 1, 2, 3, 4, 9, and 10."
+    "D": "Bromobenzene How many 2⁰ and 3⁰ carbon atoms are present in the given compound respectively?"
    },
    "correct": "",
    "marks": {
@@ -1158,7 +1158,7 @@
     "A": "methane",
     "B": "ethane",
     "C": "acetylene 4 3 4 2 Which among the following is most acidic?",
-    "D": "ethylene $CH_{3}COOH$ (b) CF₃COOH (c) CCl₃COOH *Number Identification**: The number in the image is \"75\". This is a two-digit number composed of the digits \"7\" and \"5\"."
+    "D": "ethylene $CH_{3}COOH$ (b) CF₃COOH (c) CCl₃COOH"
    },
    "correct": "",
    "marks": {
@@ -1202,7 +1202,7 @@
     "A": "understanding",
     "B": "approval",
     "C": "admiration",
-    "D": "adulation In the following question choose the word which best expresses the meaning of given word: Meld (a) Soothe (b) Merge (c) Purchase (d) Glisten *Number \"81\"**: - The number \"81\" is written in a cursive, flowing style. - The \"8\" is written first, followed by the \"1\". - The \"8\" has a looped, ro"
+    "D": "adulation In the following question choose the word which best expresses the meaning of given word: Meld (a) Soothe (b) Merge (c) Purchase (d) Glisten"
    },
    "correct": "",
    "marks": {
@@ -1356,7 +1356,7 @@
     "A": "EMR",
     "B": "NMR",
     "C": "ESR",
-    "D": "SSR B-53 (SET-A) *Number \"3\"**: - The number \"3\" is centrally positioned within the circle. - It is drawn with a single, continuous line, starting from the top left, curving to the right, then making a downward curve, and finally completing the bottom curve. - The line is of a consistent red color, "
+    "D": "SSR B-53 (SET-A)"
    },
    "correct": "",
    "marks": {
@@ -1490,5 +1490,15 @@
   "The timer cannot be paused. The test is submitted automatically when the time is over.",
   "Use of calculators, mobile phones or any external material is not allowed.",
   "Personal details such as roll number, question booklet number and signature are not required here."
+ ],
+ "instructions_hi": [
+  "यह एक डिजिटल मॉक टेस्ट है; मूल पेपर पेन-पेपर (OMR) मोड में होता है।",
+  "मूल पेपर में 1 अंक के 100 बहुविकल्पीय प्रश्न हैं।",
+  "प्रत्येक गलत उत्तर पर 0.25 अंक की नेगेटिव मार्किंग है।",
+  "सभी प्रश्न अनिवार्य हैं।",
+  "रफ़ कार्य अपनी शीट पर करें; मूल पेपर में शुरू और अंत में जगह दी गई है।",
+  "टाइमर रोका नहीं जा सकता। समय समाप्त होने पर टेस्ट स्वतः जमा हो जाएगा।",
+  "कैलकुलेटर, मोबाइल फोन या किसी भी बाहरी सामग्री का उपयोग वर्जित है।",
+  "रोल नंबर, प्रश्न पुस्तिका संख्या और हस्ताक्षर जैसी व्यक्तिगत जानकारी यहाँ आवश्यक नहीं है।"
  ]
 }

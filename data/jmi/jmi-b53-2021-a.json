@@ -1,7 +1,7 @@
 {
  "id": "jmi-b53-2021-a",
  "subCatId": "jmi",
- "title": "JMI Entrance 2021-22 (B53, Set A) — Practice Paper",
+ "title": "JMI 2021 · B53 Set A",
  "timeMins": 90,
  "badgeText": "B53 2021",
  "badgeClass": "badge-new",
@@ -967,10 +967,10 @@
    "section": "General",
    "question": "The $P$-$V$ diagram below shows three possible paths for an ideal gas to reach the final state $f$ from an initial state $i$. Which of the following statements is correct?",
    "options": {
-    "A": "The work done is least for path C.",
-    "B": "Minimum change in internal energy occurs along path A.",
-    "C": "The work done is maximum for path A.",
-    "D": "Work done is the same for all the paths."
+    "A": "The work done is least for path C",
+    "B": "Minimum change in internal energy occurs along path A",
+    "C": "The work done is maximum for path A",
+    "D": "Work done is the same for all the paths"
    },
    "correct": "C",
    "marks": {
@@ -1974,5 +1974,15 @@
    ],
    "explanation": "Evaluating the two areas bounded by the parabola and the circle gives $|A_1-A_2|=\\dfrac23$."
   }
+ ],
+ "instructions_hi": [
+  "यह एक डिजिटल मॉक टेस्ट है; मूल पेपर पेन-पेपर (OMR) मोड में होता है।",
+  "मूल पेपर में 1 अंक के 100 बहुविकल्पीय प्रश्न हैं।",
+  "प्रत्येक गलत उत्तर पर 0.25 अंक की नेगेटिव मार्किंग है।",
+  "सभी प्रश्न अनिवार्य हैं।",
+  "रफ़ कार्य अपनी शीट पर करें; मूल पेपर में शुरू और अंत में जगह दी गई है।",
+  "टाइमर रोका नहीं जा सकता। समय समाप्त होने पर टेस्ट स्वतः जमा हो जाएगा।",
+  "कैलकुलेटर, मोबाइल फोन या किसी भी बाहरी सामग्री का उपयोग वर्जित है।",
+  "रोल नंबर, प्रश्न पुस्तिका संख्या और हस्ताक्षर जैसी व्यक्तिगत जानकारी यहाँ आवश्यक नहीं है।"
  ]
 }
