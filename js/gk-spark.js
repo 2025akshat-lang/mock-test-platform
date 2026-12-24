@@ -75,6 +75,7 @@
       '.gk-ov{position:fixed;inset:0;background:rgba(15,23,42,.5);z-index:99998;opacity:0;transition:opacity .2s}' +
       '.gk-ov.on{opacity:1}' +
       '.gk-sheet{position:fixed;left:0;right:0;bottom:0;max-height:82vh;overflow:auto;-webkit-overflow-scrolling:touch;background:#fff;border-radius:20px 20px 0 0;padding:18px 16px 28px;z-index:99999;transform:translateY(100%);transition:transform .25s ease;box-sizing:border-box}' +
+      '.gk-sheet{overscroll-behavior:contain}' +
       '.gk-sheet.on{transform:translateY(0)}' +
       '.gk-h{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}' +
       '.gk-title{font-size:19px;font-weight:800;color:#111827;margin:4px 0 2px}' +
@@ -218,12 +219,35 @@
     state.sheet = null;
   }
 
+  function bindSheetDrag(box) {
+    var y0 = 0, dy = 0, on = false;
+    box.addEventListener('touchstart', function (e) {
+      if (e.touches.length !== 1 || box.scrollTop > 0) { on = false; return; }
+      y0 = e.touches[0].clientY; dy = 0; on = true;
+    }, { passive: true });
+    box.addEventListener('touchmove', function (e) {
+      if (!on) return;
+      dy = e.touches[0].clientY - y0;
+      if (dy <= 0 || box.scrollTop > 0) { dy = 0; box.style.transition = ''; box.style.transform = ''; return; }
+      box.style.transition = 'none';
+      box.style.transform = 'translateY(' + dy + 'px)';
+    }, { passive: true });
+    box.addEventListener('touchend', function () {
+      if (!on) return;
+      on = false;
+      box.style.transition = '';
+      box.style.transform = '';
+      if (dy > 90) closeSheet();
+    }, { passive: true });
+  }
+
   function openSheet() {
     if (state.sheet) return;
     var ov = el('div', 'gk-ov'), box = el('div', 'gk-sheet');
     ov.addEventListener('click', closeSheet);
     document.body.appendChild(ov); document.body.appendChild(box);
     state.sheet = { ov: ov, box: box };
+    bindSheetDrag(box);
     requestAnimationFrame(function () { ov.classList.add('on'); box.classList.add('on'); });
     fillSheet();
   }
