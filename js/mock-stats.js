@@ -32,11 +32,12 @@ const MockStats = (() => {
   const round = n => Math.round((n + Number.EPSILON) * 100) / 100;
 
   function group(questions, states) {
-    const g = { total: 0, correct: 0, incorrect: 0, skipped: 0, unscored: 0, gained: 0, lost: 0, max: 0, time: 0 };
+    const g = { total: 0, correct: 0, incorrect: 0, skipped: 0, notVisited: 0, seenSkipped: 0, unscored: 0, gained: 0, lost: 0, max: 0, time: 0 };
     questions.forEach((q, i) => {
       const r = resultOf(q, states[i]);
       g.total++;
       g[r]++;
+      if (r === 'skipped') g[states[i].status === 'not-visited' ? 'notVisited' : 'seenSkipped']++;
       g.time += states[i].timeMs || 0;
       if (q.correct && q.options && q.options[q.correct] !== undefined) g.max += Number(q.marks.pos) || 0;
       if (r === 'correct') g.gained += Number(q.marks.pos) || 0;
