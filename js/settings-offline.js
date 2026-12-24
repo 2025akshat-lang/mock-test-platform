@@ -112,8 +112,8 @@
       const card = H.card('📡 Low-Data Mode (Offline Math)', 'off.title');
       const on = isOn();
       H.toggle(card, {
-        label: 'Keep math formulas saved on this phone', labelKey: 'off.toggle',
-        desc: 'Saves MathJax / KaTeX files locally so formulas load fast on a weak network. One-time download of about 1–2 MB.',
+        label: 'Save math formulas offline', labelKey: 'off.toggle',
+        desc: 'Saves MathJax / KaTeX locally (about 1–2 MB, one time).',
         descKey: 'off.note',
         on,
         onChange: v => (v ? enable(H) : disable())

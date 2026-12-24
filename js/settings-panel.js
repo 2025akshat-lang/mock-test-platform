@@ -135,7 +135,7 @@ const SettingsPanel = (() => {
       row.appendChild(btn);
     });
     c.appendChild(row);
-    c.appendChild(text('Only the app menus and settings are translated. Test questions stay as written.', 'st-note', 'st.lang.note'));
+    c.appendChild(text('App menus only. Questions stay as written.', 'st-note', 'st.lang.note'));
     root.appendChild(c);
   }
 

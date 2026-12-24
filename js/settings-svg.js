@@ -92,8 +92,8 @@
     renderCard(root, H) {
       const card = H.card('🖼️ Diagram Size', 'svg.title');
       H.toggle(card, {
-        label: 'Auto-scale diagrams to my screen', labelKey: 'svg.toggle',
-        desc: 'Fits diagrams and structures to the screen width so nothing is cut off or needs sideways scrolling.',
+        label: 'Auto-fit diagrams', labelKey: 'svg.toggle',
+        desc: 'Fits diagrams to the screen width.',
         descKey: 'svg.note',
         on: isOn(),
         onChange: v => set(v)

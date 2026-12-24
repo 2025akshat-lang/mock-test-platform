@@ -6,9 +6,9 @@
   if (typeof SettingsCore === 'undefined') return;
 
   const THEMES = {
-    white: { key: 'theme.white', label: 'White (Default)', swatch: '#ffffff' },
-    gray:  { key: 'theme.gray',  label: 'Light Gray',      swatch: '#e5e7eb' },
-    neon:  { key: 'theme.neon',  label: 'Light Neon',      swatch: '#b8ffe9' }
+    white: { key: 'theme.white', label: 'White', swatch: '#ffffff' },
+    gray:  { key: 'theme.gray',  label: 'Gray',      swatch: '#e5e7eb' },
+    neon:  { key: 'theme.neon',  label: 'Neon',      swatch: '#b8ffe9' }
   };
 
   function current() {
