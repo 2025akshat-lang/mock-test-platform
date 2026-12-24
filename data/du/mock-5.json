@@ -24,7 +24,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "k'=(tR−tM)/tM measures retention relative to unretained species."
+   "explanation": "$k'=\\frac{t_R-t_M}{t_M}$ measures retention relative to unretained species."
   },
   {
    "id": 2,
@@ -670,7 +670,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "For five unpaired electrons, μso ≈ √(n(n+2)) = √35 ≈ 5.92 BM."
+   "explanation": "For five unpaired electrons, $\\mu_{so}\\approx\\sqrt{n(n+2)}=\\sqrt{35}$ ≈ 5.92 BM."
   },
   {
    "id": 36,
@@ -727,7 +727,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "An ideal gas obeys PV=nRT, so Z=PV/nRT=1."
+   "explanation": "An ideal gas obeys $PV=nRT$, so $Z=\\frac{PV}{nRT}=1$."
   },
   {
    "section": "Organic Chemistry",
@@ -753,8 +753,8 @@
    "section": "Physical Chemistry",
    "question": "The chemical potential of component i in an ideal solution is related to activity by:",
    "options": {
-    "A": "μi=RT/ai",
-    "B": "μi=ai/RT",
+    "A": "$\\mu_i=\\frac{RT}{a_i}$",
+    "B": "$\\mu_i=\\frac{a_i}{RT}$",
     "C": "μi=μi°+RT ln ai",
     "D": "μi=μi°−RT ln ai"
    },
@@ -1095,10 +1095,10 @@
    "section": "Physical Chemistry",
    "question": "The osmotic pressure of a dilute non-electrolyte solution follows:",
    "options": {
-    "A": "π=C/RT",
+    "A": "$\\pi=\\frac{C}{RT}$",
     "B": "π=CRT",
     "C": "π=C+RT",
-    "D": "π=RT/C"
+    "D": "$\\pi=\\frac{RT}{C}$"
    },
    "correct": "B",
    "marks": {
@@ -1829,7 +1829,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "An ideal gas obeys PV=nRT, so Z=PV/nRT=1."
+   "explanation": "An ideal gas obeys $PV=nRT$, so $Z=\\frac{PV}{nRT}=1$."
   },
   {
    "id": 97,

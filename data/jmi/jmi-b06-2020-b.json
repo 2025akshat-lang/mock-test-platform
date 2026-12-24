@@ -129,7 +129,7 @@
   {
    "id": 6,
    "section": "General",
-   "question": "The potential energy function for a particle executing linear SHM is $V(x)=kx^{2}/2$. A particle of total energy $E$ turns back when it reaches $x=\\pm A$. If $V$ and $K$ are the P.E. and K.E. at $x=+A$, then",
+   "question": "The potential energy function for a particle executing linear SHM is $V(x)=\\frac{kx^{2}}{2}$. A particle of total energy $E$ turns back when it reaches $x=\\pm A$. If $V$ and $K$ are the P.E. and K.E. at $x=+A$, then",
    "options": {
     "A": "$V=0,\\ K=E$",
     "B": "$V=E,\\ K=0$",
@@ -199,7 +199,7 @@
    "options": {
     "A": "$2\\pi R\\alpha\\Delta T$",
     "B": "$\\pi R^{2}\\alpha\\Delta T$",
-    "C": "$4\\pi R^{3}\\alpha\\Delta T/3$",
+    "C": "$\\frac{4\\pi R^{3}\\alpha\\Delta T}{3}$",
     "D": "$4\\pi R^{3}\\alpha\\Delta T$"
    },
    "correct": "D",
@@ -220,9 +220,9 @@
    "question": "Two containers A and B hold identical gases at the same pressure, volume and temperature. Gas A is compressed to half its volume isothermally, while gas B is compressed to half its volume adiabatically. The ratio of the final pressure of gas B to that of gas A is",
    "options": {
     "A": "$2^{\\gamma-1}$",
-    "B": "$1/2^{\\gamma-1}$",
-    "C": "$1/(1-\\gamma)^{2}$",
-    "D": "$1/(1-\\gamma)^{2}$"
+    "B": "$\\frac{1}{2^{\\gamma-1}}$",
+    "C": "$\\frac{1}{(1-\\gamma)^{2}}$",
+    "D": "$\\frac{1}{(1-\\gamma)^{2}}$"
    },
    "correct": "A",
    "marks": {
@@ -265,8 +265,8 @@
    "options": {
     "A": "non-periodic.",
     "B": "periodic but not simple harmonic.",
-    "C": "simple harmonic with period $2\\pi/\\omega$.",
-    "D": "simple harmonic with period $\\pi/\\omega$."
+    "C": "simple harmonic with period $\\frac{2\\pi}{\\omega}$.",
+    "D": "simple harmonic with period $\\frac{\\pi}{\\omega}$."
    },
    "correct": "B",
    "marks": {
@@ -727,7 +727,7 @@
    "options": {
     "A": "$\\lambda$",
     "B": "$2\\lambda$",
-    "C": "$\\lambda/2$",
+    "C": "$\\frac{\\lambda}{2}$",
     "D": "$4\\lambda$"
    },
    "correct": "B",

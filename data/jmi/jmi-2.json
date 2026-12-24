@@ -308,7 +308,7 @@
    },
    "timeAvg": "01:00",
    "rightPct": "70%",
-   "explanation": "Total distance is 120 km, and total time = (60/30)+(60/60) = 2+1 = 3 hours, giving an average speed of 120÷3 = 40 km/h."
+   "explanation": "Total distance is 120 km, and total time = $\\frac{60}{30}+\\frac{60}{60}$ = 2+1 = 3 hours, giving an average speed of 120÷3 = 40 km/h."
   },
   {
    "id": 17,
@@ -1263,7 +1263,7 @@
   {
    "id": 67,
    "section": "Mathematics",
-   "question": "For the system of equations 5x - 15y = 8 and 3x - 9y = 24/5, how many solutions exist?",
+   "question": "For the system of equations 5x - 15y = 8 and $3x - 9y = \\frac{24}{5}$, how many solutions exist?",
    "options": {
     "A": "No solution",
     "B": "Exactly one solution",

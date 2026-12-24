@@ -13,7 +13,8 @@
   --cbt-review: #9333ea;
 }
 
-* { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; user-select: none; }
+/* Maths is excluded: overriding its fonts and spacing breaks hats, fractions and roots */
+*:where(:not(mjx-container, mjx-container *, .katex, .katex *)) { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; user-select: none; }
 
 body {
   background: var(--bg);
@@ -365,3 +366,24 @@ footer {
 .stat-table td:first-child { white-space:normal; min-width:2.5em; }
 .stat-row { cursor:pointer; }
 .stat-tips { padding-left:18px; font-size:.85rem; line-height:1.5; }
+
+/* Readable maths */
+mjx-container { user-select:none; }
+mjx-container:not([display="true"]) { margin:0 .1em; }
+mjx-container[display="true"] { overflow-x:auto; overflow-y:hidden; padding:6px 0; max-width:100%; }
+
+/* Larger text and more breathing room */
+#question-container .q-text-content { font-size:1.1rem; line-height:1.85; }
+#options-container .option-card { font-size:1.02rem; line-height:1.7; padding:13px 12px !important; margin-bottom:10px !important; }
+#sol-question-text { font-size:1.15rem !important; line-height:1.85; }
+#sol-options-container > div { font-size:1.05rem !important; line-height:1.75; margin-bottom:11px !important; gap:8px; }
+#sol-correct-answer-box { font-size:1.05rem !important; line-height:1.75; }
+#sol-explanation-text { font-size:1.08rem !important; line-height:1.85 !important; }
+#sol-explanation-text p { margin-bottom:10px; }
+#sol-explanation-text ul { padding-left:20px; margin-bottom:10px; }
+#sol-explanation-text li { margin-bottom:6px; }
+#sol-time-meta { line-height:1.6; }
+
+/* Soft gold glow behind the main action buttons */
+.btn-primary { box-shadow:0 0 0 1px rgba(250,204,21,.55), 0 2px 10px rgba(250,204,21,.45); }
+.exam-footer-bar .btn { padding:10px 14px !important; }

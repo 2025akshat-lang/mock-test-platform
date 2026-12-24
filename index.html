@@ -119,7 +119,10 @@
   <!-- MathJax config (must come before MathJax script) -->
   <script>
     window.MathJax = {
-      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], processEscapes: true },
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']], processEscapes: true,
+        macros: { frac: ['\\dfrac{#1}{#2}', 2] } // full-size fractions inside text
+      },
       options: { enableMenu: false },
       startup: {
         ready: () => {
