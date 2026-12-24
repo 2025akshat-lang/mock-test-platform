@@ -33,9 +33,9 @@
     renderCard: (root, H) => {
       const c = H.card('🍧 Background Animation', 'st.bg.title');
       H.toggle(c, {
-        label: 'Colorful background animation',
+        label: 'Background animation',
         labelKey: 'st.bg.label',
-        desc: 'Home screen par chalti ice-cream / bhindi animation. Band karne se site halki chalegi.',
+        desc: 'Ice-cream / bhindi animation on the home screen.',
         descKey: 'st.bg.desc',
         on: current() === 'on',
         onChange: (next) => set(next)
