@@ -427,13 +427,29 @@
   <!-- ===== INSTRUCTION MODAL (before test start) ===== -->
   <div id="instr-modal" style="display:none; position:fixed; inset:0; background:rgba(15,23,42,.55); z-index:9999; align-items:center; justify-content:center; padding:16px;">
     <div style="background:#fff; border-radius:14px; max-width:520px; width:100%; max-height:86vh; overflow:auto; padding:18px 18px 14px; box-shadow:0 20px 40px rgba(0,0,0,.25);">
-      <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:10px;">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px; flex-wrap:wrap;">
         <h3 style="margin:0; font-size:1.05rem; color:#0f172a;">Instructions</h3>
         <div style="display:flex; gap:6px;">
           <button id="instr-lang-en" onclick="MockPanel.setInstrLang('en')" style="font-size:12px; font-weight:700; border:1px solid #cbd5e1; background:#2563eb; color:#fff; border-radius:8px; padding:4px 10px; cursor:pointer;">English</button>
           <button id="instr-lang-hi" onclick="MockPanel.setInstrLang('hi')" style="font-size:12px; font-weight:700; border:1px solid #cbd5e1; background:#f1f5f9; color:#0f172a; border-radius:8px; padding:4px 10px; cursor:pointer;">हिंदी</button>
+          <button id="instr-lang-ur" onclick="MockPanel.setInstrLang('ur')" style="font-size:12px; font-weight:700; border:1px solid #cbd5e1; background:#f1f5f9; color:#0f172a; border-radius:8px; padding:4px 10px; cursor:pointer;">اردو</button>
         </div>
       </div>
+      <div id="instr-paper-box" style="display:none; margin:0 0 12px; padding:10px; border:1px solid #cbd5e1; border-radius:10px; background:#f8fafc;">
+        <div id="instr-paper-note" style="font-size:12px; font-weight:700; color:#1e293b; margin-bottom:8px;">Original paper contains instructions (Pen-and-Paper / OMR Mode)</div>
+        <div style="display:flex; align-items:center; justify-content:flex-start; gap:8px; flex-wrap:wrap;">
+          <label for="instr-dummy-roll" style="font-size:12px; font-weight:700; color:#334155;">ROLL NO (Dummy):</label>
+          <input id="instr-dummy-roll" type="text" inputmode="numeric" maxlength="12" placeholder="e.g. 12345" style="width:155px; padding:5px 8px; border:1.5px solid #334155; border-radius:4px; background:#fff; font-family:monospace; font-size:14px; font-weight:700; letter-spacing:4px; color:#0f172a;" />
+        </div>
+        <div id="instr-roll-err" style="display:none; margin-top:6px; font-size:12px; font-weight:700; color:#dc2626;">Enter the dummy roll number first</div>
+      </div>
+      <ol id="instr-list" style="margin:0 0 14px; padding-left:20px; color:#334155; font-size:.9rem; line-height:1.5;"></ol>
+      <div style="display:flex; gap:10px;">
+        <button class="btn btn-secondary" style="flex:1;" onclick="MockPanel.closeInstructions()">Cancel</button>
+        <button class="btn btn-primary" style="flex:1;" onclick="MockPanel.confirmStart()">Start Test</button>
+      </div>
+    </div>
+  </div>
       <ol id="instr-list" style="margin:0 0 14px; padding-left:20px; color:#334155; font-size:.9rem; line-height:1.5;"></ol>
       <div style="display:flex; gap:10px;">
         <button class="btn btn-secondary" style="flex:1;" onclick="MockPanel.closeInstructions()">Cancel</button>
