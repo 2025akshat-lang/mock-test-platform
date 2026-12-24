@@ -410,6 +410,74 @@ const MockPanel = (() => {
     }
   }
 
+  // ---------- INSTRUCTION MODAL (EN / HI) ----------
+  let instrLang = 'en';
+  let pendingStart = null;
+  let pendingTest = null;
+
+  const DEFAULT_INSTR_EN = [
+    "This is a digital mock test of a paper that is actually conducted in pen-and-paper (OMR) mode.",
+    "All questions are compulsory.",
+    "The timer cannot be paused. The test is submitted automatically when the time is over.",
+    "Use of calculators, mobile phones or any external material is not allowed."
+  ];
+  const DEFAULT_INSTR_HI = [
+    "\u092f\u0939 \u090f\u0915 \u0921\u093f\u091c\u093f\u091f\u0932 \u092e\u0949\u0915 \u091f\u0947\u0938\u094d\u091f \u0939\u0948; \u092e\u0942\u0932 \u092a\u0947\u092a\u0930 \u092a\u0947\u0928-\u092a\u0947\u092a\u0930 (OMR) \u092e\u094b\u0921 \u092e\u0947\u0902 \u0939\u094b\u0924\u093e \u0939\u0948\u0964",
+    "\u0938\u092d\u0940 \u092a\u094d\u0930\u0936\u094d\u0928 \u0905\u0928\u093f\u0935\u093e\u0930\u094d\u092f \u0939\u0948\u0902\u0964",
+    "\u091f\u093e\u0907\u092e\u0930 \u0930\u094b\u0915\u093e \u0928\u0939\u0940\u0902 \u091c\u093e \u0938\u0915\u0924\u093e\u0964 \u0938\u092e\u092f \u0938\u092e\u093e\u092a\u094d\u0924 \u0939\u094b\u0928\u0947 \u092a\u0930 \u091f\u0947\u0938\u094d\u091f \u0938\u094d\u0935\u0924\u0903 \u091c\u092e\u093e \u0939\u094b \u091c\u093e\u090f\u0917\u093e\u0964",
+    "\u0915\u0948\u0932\u0915\u0941\u0932\u0947\u091f\u0930, \u092e\u094b\u092c\u093e\u0907\u0932 \u092b\u094b\u0928 \u092f\u093e \u0915\u093f\u0938\u0940 \u092c\u093e\u0939\u0930\u0940 \u0938\u093e\u092e\u0917\u094d\u0930\u0940 \u0915\u093e \u0909\u092a\u092f\u094b\u0917 \u0935\u0930\u094d\u091c\u093f\u0924 \u0939\u0948\u0964"
+  ];
+
+  function instrText(test, lang) {
+    const en = (test && Array.isArray(test.instructions) && test.instructions.length) ? test.instructions : DEFAULT_INSTR_EN;
+    const hi = (test && Array.isArray(test.instructions_hi) && test.instructions_hi.length) ? test.instructions_hi : DEFAULT_INSTR_HI;
+    return lang === 'hi' ? hi : en;
+  }
+
+  function renderInstrList() {
+    const list = document.getElementById('instr-list');
+    if (!list) return;
+    const arr = instrText(pendingTest, instrLang);
+    list.innerHTML = arr.map(x => `<li style="margin-bottom:6px;">${x}</li>`).join('');
+    const en = document.getElementById('instr-lang-en');
+    const hi = document.getElementById('instr-lang-hi');
+    if (en && hi) {
+      en.style.background = instrLang === 'en' ? '#2563eb' : '#f1f5f9';
+      en.style.color = instrLang === 'en' ? '#fff' : '#0f172a';
+      hi.style.background = instrLang === 'hi' ? '#2563eb' : '#f1f5f9';
+      hi.style.color = instrLang === 'hi' ? '#fff' : '#0f172a';
+    }
+  }
+
+  function showInstructions(test, onStart) {
+    pendingTest = test;
+    pendingStart = onStart;
+    const modal = document.getElementById('instr-modal');
+    if (!modal) { if (onStart) onStart(); return; }
+    modal.style.display = 'flex';
+    renderInstrList();
+  }
+
+  function setInstrLang(lang) {
+    instrLang = (lang === 'hi') ? 'hi' : 'en';
+    renderInstrList();
+  }
+
+  function closeInstructions() {
+    const modal = document.getElementById('instr-modal');
+    if (modal) modal.style.display = 'none';
+    pendingStart = null;
+    pendingTest = null;
+  }
+
+  function confirmStart() {
+    const modal = document.getElementById('instr-modal');
+    if (modal) modal.style.display = 'none';
+    const fn = pendingStart;
+    pendingStart = null; pendingTest = null;
+    if (fn) fn();
+  }
+
   async function startMock(testId) {
     const meta = currentSubCatTests.find(m => m.id === testId);
     if (!meta) {
@@ -436,13 +504,15 @@ const MockPanel = (() => {
       return sectionOrderMap.get(a.section) - sectionOrderMap.get(b.section);
     });
 
-    document.getElementById('home-dashboard').style.display = 'none';
-    document.getElementById('exam-header').style.display = 'flex';
-    document.getElementById('section-tabs').style.display = 'flex';
-    document.getElementById('exam-viewport').style.display = 'flex';
-    const footer = document.getElementById('exam-footer');
-    if(footer) footer.style.display = 'flex';
-    reattemptTest();
+    showInstructions(currentActiveTest, function () {
+      document.getElementById('home-dashboard').style.display = 'none';
+      document.getElementById('exam-header').style.display = 'flex';
+      document.getElementById('section-tabs').style.display = 'flex';
+      document.getElementById('exam-viewport').style.display = 'flex';
+      const footer = document.getElementById('exam-footer');
+      if(footer) footer.style.display = 'flex';
+      reattemptTest();
+    });
   }
 
   function exitToHome() {
