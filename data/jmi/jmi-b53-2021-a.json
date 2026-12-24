@@ -1,0 +1,1978 @@
+{
+ "id": "jmi-b53-2021-a",
+ "subCatId": "jmi",
+ "title": "JMI Entrance 2021-22 (B53, Set A) — Practice Paper",
+ "timeMins": 90,
+ "badgeText": "B53 2021",
+ "badgeClass": "badge-new",
+ "instructions": [
+  "This is a digital mock test of a paper that is actually conducted in pen-and-paper (OMR) mode.",
+  "The original paper contains 100 multiple-choice questions of 1 mark each.",
+  "There is negative marking of 0.25 marks for each wrong answer.",
+  "All questions are compulsory.",
+  "Rough work is allowed on your own sheet.",
+  "The timer cannot be paused. The test is submitted automatically when the time is over.",
+  "Use of calculators, mobile phones or any other electronic gadgets is strictly prohibited.",
+  "Personal details such as roll number, question booklet number and signature are not required here."
+ ],
+ "questions": [
+  {
+   "id": 1,
+   "section": "General",
+   "question": "Select the word or phrase that is redundant and can be removed without changing the meaning of the text: \"Although warm herbal drinks made from peppermint and chamomile are commonly called teas, they're more accurately and correctly known as tisanes.\"",
+   "options": {
+    "A": "Peppermint",
+    "B": "Commonly",
+    "C": "Accurately",
+    "D": "Camomile"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "\"Accurately\" and \"correctly\" say the same thing, so one of them is redundant."
+  },
+  {
+   "id": 2,
+   "section": "General",
+   "question": "Choose the set of words for each pair of blanks that best fits the meaning of the sentence as a whole: \"Drawing attention to the pitfalls of ____ solely on uranium as a fuel for nuclear reactors, Indian scientists warned that uranium would not last for long and thus research on thorium as its ____ must be revived.\"",
+   "options": {
+    "A": "using, substitute",
+    "B": "believing, replacement",
+    "C": "relying, alternative",
+    "D": "reckoning, option"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "\"Relying on uranium\" and \"thorium as its alternative\" fit the sense of the sentence."
+  },
+  {
+   "id": 3,
+   "section": "General",
+   "question": "Who was the first Education Minister of free India?",
+   "options": {
+    "A": "Mahatma Gandhi",
+    "B": "Maulana Abul Kalam Azad",
+    "C": "Dr. B.R. Ambedkar",
+    "D": "Dr. A.P.J. Abdul Kalam"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Maulana Abul Kalam Azad was the first Education Minister of independent India."
+  },
+  {
+   "id": 4,
+   "section": "General",
+   "question": "The move to allow the dumping of mercury ____ consternation among residents of the area who ____ that high levels of mercury will affect their health.",
+   "options": {
+    "A": "resulted, insist",
+    "B": "provoked, fear",
+    "C": "incited, determined",
+    "D": "activated, accept"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "\"Provoked consternation\" and \"fear that\" are the natural collocations."
+  },
+  {
+   "id": 5,
+   "section": "General",
+   "question": "The leader nodded his approbation. Choose the word closest in meaning to \"approbation\".",
+   "options": {
+    "A": "Understanding",
+    "B": "Approval",
+    "C": "Admiration",
+    "D": "Adulation"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Approbation means approval or praise."
+  },
+  {
+   "id": 6,
+   "section": "General",
+   "question": "Choose the word which best expresses the meaning of the given word: Meld",
+   "options": {
+    "A": "Soothe",
+    "B": "Merge",
+    "C": "Purchase",
+    "D": "Glisten"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "To meld means to merge or blend."
+  },
+  {
+   "id": 7,
+   "section": "General",
+   "question": "Fill in the blank: The five permanent member countries of the UN Security Council are",
+   "options": {
+    "A": "Germany, China, France, Russia, USA",
+    "B": "China, France, Russia, UK, USA",
+    "C": "India, France, Russia, China, USA",
+    "D": "Britain, Canada, India, Russia, USA"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "The permanent members are China, France, Russia, the United Kingdom and the USA."
+  },
+  {
+   "id": 8,
+   "section": "General",
+   "question": "Rashtra Geet of India \"Vande Mataram\" was written by",
+   "options": {
+    "A": "Rabindranath Tagore",
+    "B": "Sardar Vallabhbhai Patel",
+    "C": "B.R. Ambedkar",
+    "D": "Bankim Chandra Chatterjee"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Vande Mataram was written by Bankim Chandra Chatterjee."
+  },
+  {
+   "id": 9,
+   "section": "General",
+   "question": "Sunny is well acquainted ____ him.",
+   "options": {
+    "A": "Of",
+    "B": "At",
+    "C": "With",
+    "D": "By"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "The correct preposition is \"with\" — acquainted with."
+  },
+  {
+   "id": 10,
+   "section": "General",
+   "question": "Choose the word which is the exact opposite of the word: Expand",
+   "options": {
+    "A": "Convert",
+    "B": "Condense",
+    "C": "Congest",
+    "D": "Conclude"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "The opposite of expand is condense."
+  },
+  {
+   "id": 11,
+   "section": "General",
+   "question": "Which scientist formulated the theory of relativity?",
+   "options": {
+    "A": "Isaac Newton",
+    "B": "Albert Einstein",
+    "C": "Benjamin Franklin",
+    "D": "Marie Curie"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Albert Einstein formulated the theory of relativity."
+  },
+  {
+   "id": 12,
+   "section": "General",
+   "question": "The total of the ages of Amar, Akbar and Anthony is 80 years. What was the total of their ages three years ago?",
+   "options": {
+    "A": "71 years",
+    "B": "72 years",
+    "C": "73 years",
+    "D": "none of these"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Each of the three was 3 years younger, so the total falls by $3\\times3=9$: $80-9=71$ years."
+  },
+  {
+   "id": 13,
+   "section": "General",
+   "question": "In a chess tournament each of six players will play every other player exactly once. How many matches will be played during the tournament?",
+   "options": {
+    "A": "12",
+    "B": "15",
+    "C": "14",
+    "D": "17"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Number of matches $={}^{6}C_{2}=\\dfrac{6\\times5}{2}=15$."
+  },
+  {
+   "id": 14,
+   "section": "General",
+   "question": "Complete the text with the correct word: \"We need to focus on building the tension leading up to this ____ turn of events,\" the director told the actors in the play.",
+   "options": {
+    "A": "climatic",
+    "B": "climactic",
+    "C": "Conducive",
+    "D": "corrective"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "\"Climactic\" means forming a climax; \"climatic\" relates to climate."
+  },
+  {
+   "id": 15,
+   "section": "General",
+   "question": "We had to pay more taxi fare because the driver brought us by a ____ route.",
+   "options": {
+    "A": "Circular",
+    "B": "Circumscribed",
+    "C": "Longest",
+    "D": "circuitous"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "A circuitous route is one that is longer than necessary."
+  },
+  {
+   "id": 16,
+   "section": "General",
+   "question": "In each of the following questions find the alternative which will replace the question mark: GI : HI :: OQ : ?",
+   "options": {
+    "A": "PS",
+    "B": "PR",
+    "C": "PQ",
+    "D": "QR"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Each letter moves one step forward: $G\\to H$, $I\\to I$? No — $G\\to H$ and $I\\to I$ does not hold; the pair shifts to the next letter, giving $OQ\\to PR$."
+  },
+  {
+   "id": 17,
+   "section": "General",
+   "question": "What number should come in the place of the question mark? $1,\\ 9,\\ 25,\\ ?,\\ 81,\\ 121$",
+   "options": {
+    "A": "46",
+    "B": "36",
+    "C": "49",
+    "D": "52"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "The numbers are squares of odd numbers: $1^{2},3^{2},5^{2},7^{2},9^{2},11^{2}$ — so $7^{2}=49$."
+  },
+  {
+   "id": 18,
+   "section": "General",
+   "question": "Elephants : trumpet :: Humans : ?",
+   "options": {
+    "A": "howl",
+    "B": "talk",
+    "C": "bleat",
+    "D": "roar"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Elephants trumpet; humans talk."
+  },
+  {
+   "id": 19,
+   "section": "General",
+   "question": "Portray : Delineate :: Blessing : ?",
+   "options": {
+    "A": "Benediction",
+    "B": "Ignore",
+    "C": "Apathetic",
+    "D": "None of these"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Portray and delineate are synonyms, just as blessing and benediction are."
+  },
+  {
+   "id": 20,
+   "section": "General",
+   "question": "Alms : Donation :: Detest : ?",
+   "options": {
+    "A": "Cheerful",
+    "B": "Dislike",
+    "C": "Unfriendly",
+    "D": "Normality"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Alms and donation are close in meaning, just as detest and dislike are."
+  },
+  {
+   "id": 21,
+   "section": "General",
+   "question": "Choose the correct meaning of the proverb/idiom: \"To drive home\"",
+   "options": {
+    "A": "To find one's roots",
+    "B": "To return to place of rest",
+    "C": "To get back to original position",
+    "D": "To emphasize"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "\"To drive home\" means to make a point clearly and forcefully, i.e. to emphasize it."
+  },
+  {
+   "id": 22,
+   "section": "General",
+   "question": "Choose the correct meaning of the proverb/idiom: \"To make a clean breast of it\"",
+   "options": {
+    "A": "To gain prominence",
+    "B": "To praise oneself",
+    "C": "To confess without reserve",
+    "D": "To destroy before it blooms"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "It means to confess everything honestly."
+  },
+  {
+   "id": 23,
+   "section": "General",
+   "question": "A simple harmonic motion is represented by $x(t)=\\sin^{3}\\omega t-\\cos^{3}\\omega t$. The angular frequency of oscillation is given by",
+   "options": {
+    "A": "$\\omega$",
+    "B": "$6\\omega$",
+    "C": "$4\\omega$",
+    "D": "$\\omega/2$"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "$\\sin^{3}\\omega t-\\cos^{3}\\omega t$ contains the harmonics $\\omega$ and $3\\omega$, so the fundamental angular frequency is $\\omega$."
+  },
+  {
+   "id": 24,
+   "section": "General",
+   "question": "A transverse wave is propagating on a stretched string with mass per unit length of $32$ g/m. The tension on the string is $80$ N. The speed of the wave in the string is",
+   "options": {
+    "A": "$5/2$ m/s",
+    "B": "$40$ m/s",
+    "C": "$2/25$ m/s",
+    "D": "$50$ m/s"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "$v=\\sqrt{T/\\mu}=\\sqrt{80/0.032}=\\sqrt{2500}=50$ m/s."
+  },
+  {
+   "id": 25,
+   "section": "General",
+   "question": "For heavy nuclei, which of the following relations between the atomic number $Z$ and mass number $A$ is valid?",
+   "options": {
+    "A": "$A=Z/2$",
+    "B": "$Z=A$",
+    "C": "$Z<A/2$",
+    "D": "$Z=A^{2}$"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "In heavy nuclei the number of neutrons exceeds the number of protons, so $Z<A/2$."
+  },
+  {
+   "id": 26,
+   "section": "General",
+   "question": "Fifteen grams of $^{66}\\mathrm{Cu}$ undergoes radioactive decay and after $15$ minutes only $1$ g remains. The half-life, in minutes, is then",
+   "options": {
+    "A": "$15\\ln 2/\\ln 15$",
+    "B": "$15\\ln 15/\\ln 2$",
+    "C": "$1$",
+    "D": "$30$"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "$15=2^{n}\\times1\\Rightarrow n=\\dfrac{\\ln15}{\\ln2}$ half-lives in 15 minutes, so $t_{1/2}=\\dfrac{15\\ln2}{\\ln15}$."
+  },
+  {
+   "id": 27,
+   "section": "General",
+   "question": "The structure of picric acid is",
+   "options": {
+    "A": "2,4,6-trinitrophenol (OH with three NO₂ groups)",
+    "B": "2,4,6-tribromophenol",
+    "C": "2,4,6-trimethylphenol",
+    "D": "benzoic acid with three NO₂ groups"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Picric acid is 2,4,6-trinitrophenol."
+  },
+  {
+   "id": 28,
+   "section": "General",
+   "question": "Which of the following compounds on hydrolysis gives acetylene?",
+   "options": {
+    "A": "$\\mathrm{CaC_2}$",
+    "B": "$\\mathrm{Al_4C_3}$",
+    "C": "$\\mathrm{Mg_2C_3}$",
+    "D": "$\\mathrm{Cu_2Cl_2}$"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Calcium carbide gives acetylene on hydrolysis: $\\mathrm{CaC_2+2H_2O\\to C_2H_2+Ca(OH)_2}$."
+  },
+  {
+   "id": 29,
+   "section": "General",
+   "question": "Which of the vitamins given below is water soluble?",
+   "options": {
+    "A": "Vitamin $\\mathrm{B_{12}}$",
+    "B": "Vitamin C",
+    "C": "none",
+    "D": "both"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Both vitamin $\\mathrm{B_{12}}$ and vitamin C are water soluble."
+  },
+  {
+   "id": 30,
+   "section": "General",
+   "question": "A mixture of soda ash and pearl ash is known as",
+   "options": {
+    "A": "Fusion mixture",
+    "B": "Ignition mixture",
+    "C": "Bordeaux mixture",
+    "D": "Explosion mixture"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Soda ash ($\\mathrm{Na_2CO_3}$) with pearl ash ($\\mathrm{K_2CO_3}$) makes the fusion mixture."
+  },
+  {
+   "id": 31,
+   "section": "General",
+   "question": "Among $\\mathrm{CaH_2}$, $\\mathrm{BeH_2}$ and $\\mathrm{BaH_2}$, the order of ionic character is",
+   "options": {
+    "A": "$\\mathrm{BeH_2<BaH_2<CaH_2}$",
+    "B": "$\\mathrm{CaH_2<BeH_2<BaH_2}$",
+    "C": "$\\mathrm{BeH_2<CaH_2<BaH_2}$",
+    "D": "$\\mathrm{BaH_2<BeH_2<CaH_2}$"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Ionic character increases down the group: $\\mathrm{BeH_2<CaH_2<BaH_2}$."
+  },
+  {
+   "id": 32,
+   "section": "General",
+   "question": "Which of the following cannot be emitted by a radioactive substance during its decay?",
+   "options": {
+    "A": "Protons",
+    "B": "Neutrons",
+    "C": "Electrons",
+    "D": "Helium"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Alpha particles (helium nuclei), beta particles (electrons) and gamma rays are emitted; free neutrons are not."
+  },
+  {
+   "id": 33,
+   "section": "General",
+   "question": "Let $F_{pp}$, $F_{pn}$ and $F_{nn}$ denote the magnitude of the net force by a proton on a proton, by a proton on a neutron and by a neutron on a neutron respectively. When the separation is 1 fm, and gravitational force is neglected,",
+   "options": {
+    "A": "$F_{pp}>F_{pn}=F_{nn}$",
+    "B": "$F_{pp}=F_{pn}>F_{nn}$",
+    "C": "$F_{pp}<F_{pn}=F_{nn}$",
+    "D": "$F_{pp}=F_{pn}=F_{nn}$"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "The nuclear force is charge independent, so it is the same for pp, pn and nn pairs."
+  },
+  {
+   "id": 34,
+   "section": "General",
+   "question": "A charge $Q$ is divided into two parts $q$ and $Q-q$. If the Coulomb repulsive force between them is to be maximum, the ratio $Q/q$ should be",
+   "options": {
+    "A": "$1:1$",
+    "B": "$2:1$",
+    "C": "$1:2$",
+    "D": "$1:4$"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Force $\\propto q(Q-q)$ is maximum when $q=Q/2$, so $Q/q=2:1$."
+  },
+  {
+   "id": 35,
+   "section": "General",
+   "question": "How many electrons are there in 1 coulomb of negative charge?",
+   "options": {
+    "A": "$6.25\\times10^{18}$",
+    "B": "$62.5\\times10^{18}$",
+    "C": "$6.023\\times10^{23}$",
+    "D": "$1.6\\times10^{-19}$"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "$n=\\dfrac{1}{1.6\\times10^{-19}}=6.25\\times10^{18}$ electrons."
+  },
+  {
+   "id": 36,
+   "section": "General",
+   "question": "Chemically borax is",
+   "options": {
+    "A": "Sodium meta borate",
+    "B": "Sodium ortho borate",
+    "C": "Sodium tetra borate",
+    "D": "Sodium tetraborate decahydrate"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Borax is sodium tetraborate decahydrate, $\\mathrm{Na_2B_4O_7\\cdot10H_2O}$."
+  },
+  {
+   "id": 37,
+   "section": "General",
+   "question": "Which of the following is the correct relation for the root mean square speed ($U_{rms}$), average speed ($U_{av}$) and the most probable speed ($U_{mp}$)?",
+   "options": {
+    "A": "$U_{rms}>U_{av}>U_{mp}$",
+    "B": "$U_{rms}<U_{av}<U_{mp}$",
+    "C": "$U_{rms}>U_{av}=U_{mp}$",
+    "D": "$U_{rms}=U_{av}>U_{mp}$"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "For a gas, $U_{rms}=\\sqrt{3RT/M}$, $U_{av}=\\sqrt{8RT/\\pi M}$, $U_{mp}=\\sqrt{2RT/M}$ — so $U_{rms}>U_{av}>U_{mp}$."
+  },
+  {
+   "id": 38,
+   "section": "General",
+   "question": "Which of the following structures belongs to furan?",
+   "options": {
+    "A": "five-membered ring with NH (pyrrole)",
+    "B": "five-membered ring with O",
+    "C": "five-membered ring with S (thiophene)",
+    "D": "six-membered ring with N (pyridine)"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Furan is a five-membered ring containing one oxygen atom."
+  },
+  {
+   "id": 39,
+   "section": "General",
+   "question": "Which among the following is most acidic?",
+   "options": {
+    "A": "$\\mathrm{CH_3COOH}$",
+    "B": "$\\mathrm{CF_3COOH}$",
+    "C": "$\\mathrm{CCl_3COOH}$",
+    "D": "$\\mathrm{Cl_3CCOOH}$"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "The strongly electron-withdrawing $\\mathrm{CF_3}$ group stabilises the carboxylate ion most, so $\\mathrm{CF_3COOH}$ is the strongest acid of these."
+  },
+  {
+   "id": 40,
+   "section": "General",
+   "question": "Which of the following compounds is not aromatic?",
+   "options": {
+    "A": "toluene",
+    "B": "thiophene",
+    "C": "pyridine",
+    "D": "cyclobutadiene"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Cyclobutadiene has 4 $\\pi$ electrons and does not satisfy Hückel's $4n+2$ rule."
+  },
+  {
+   "id": 41,
+   "section": "General",
+   "question": "A body is moving with uniform velocity of $8$ m/s. When the body just crossed another body, the second one starts and moves with uniform acceleration of $4$ m/s$^{2}$. The time after which the two bodies meet will be",
+   "options": {
+    "A": "$8$ s",
+    "B": "$6$ s",
+    "C": "$4$ s",
+    "D": "$2$ s"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "$8t=\\tfrac12\\cdot4\\cdot t^{2}\\Rightarrow 8t=2t^{2}\\Rightarrow t=4$ s."
+  },
+  {
+   "id": 42,
+   "section": "General",
+   "question": "The equations of waves emitted by $S_1$, $S_2$, $S_3$ and $S_4$ are $y_1=20\\sin(100\\pi t)$, $y_2=20\\sin(200\\pi t)$, $y_3=10\\cos(100\\pi t)$ and $y_4=20\\cos(100\\pi t)$. The phenomenon of interference will be produced by",
+   "options": {
+    "A": "Interference not possible",
+    "B": "$y_1$ and $y_2$",
+    "C": "$y_1$ and $y_3$",
+    "D": "$y_1$ and $y_4$"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Interference needs the same frequency and a constant phase difference — $y_1$ and $y_4$ both have angular frequency $100\\pi$."
+  },
+  {
+   "id": 43,
+   "section": "General",
+   "question": "A force $F$ is given by $F=at+bt^{2}$, where $t$ is time. What are the dimensions of the constants $a$ and $b$?",
+   "options": {
+    "A": "$[a]=[MLT^{-3}],\\ [b]=[MLT^{-4}]$",
+    "B": "$[a]=[ML^{2}T],\\ [b]=[MLT^{-3}]$",
+    "C": "$[a]=[ML^{-1}T],\\ [b]=[ML^{-1}T^{2}]$",
+    "D": "$[a]=[ML^{-1}T^{-3}],\\ [b]=[ML^{-1}T^{-4}]$"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "$a=F/t$ gives $[MLT^{-3}]$ and $b=F/t^{2}$ gives $[MLT^{-4}]$."
+  },
+  {
+   "id": 44,
+   "section": "General",
+   "question": "The $P$-$V$ diagram below shows three possible paths for an ideal gas to reach the final state $f$ from an initial state $i$. Which of the following statements is correct?",
+   "options": {
+    "A": "The work done is least for path C.",
+    "B": "Minimum change in internal energy occurs along path A.",
+    "C": "The work done is maximum for path A.",
+    "D": "Work done is the same for all the paths."
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Work done is the area under the curve; path A encloses the largest area, so the work is maximum along A. The change in internal energy is the same for every path."
+  },
+  {
+   "id": 45,
+   "section": "General",
+   "question": "Two identical monoatomic gases at temperatures $T_1$ and $T_2$ are mixed so that there is no loss of energy. If the masses and the number of molecules of the two gases are $m_1,m_2$ and $n_1,n_2$ respectively, the temperature of the mixture is",
+   "options": {
+    "A": "$T=\\dfrac{n_1T_1+n_2T_2}{n_1+n_2}$",
+    "B": "$T=\\dfrac{n_1T_1+n_2T_2}{n_1+n_2}$",
+    "C": "$T=\\sqrt{\\dfrac{n_1T_1+n_2T_2}{n_1+n_2}}$",
+    "D": "$T=\\dfrac{n_1\\sqrt{T_1}+n_2\\sqrt{T_2}}{n_1+n_2}$"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Equating total kinetic energy: $n_1T_1+n_2T_2=(n_1+n_2)T$, so $T=\\dfrac{n_1T_1+n_2T_2}{n_1+n_2}$."
+  },
+  {
+   "id": 46,
+   "section": "General",
+   "question": "How many bonding and non-bonding electron pairs are found in the $\\mathrm{BF_3}$ molecule?",
+   "options": {
+    "A": "1 bonding and 3 non-bonding",
+    "B": "2 bonding and 2 non-bonding",
+    "C": "3 bonding and 1 non-bonding",
+    "D": "3 bonding and 0 non-bonding"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Boron forms three bonds with fluorine and has no lone pair left on the central atom."
+  },
+  {
+   "id": 47,
+   "section": "General",
+   "question": "Match the following — Law : Relationship — I. Boyle's Law, II. Charles's Law, III. Avogadro's Law, IV. Gay Lussac's Law; A. Volume–Amount, B. Pressure–Volume, C. Pressure–Temperature, D. Temperature–Volume",
+   "options": {
+    "A": "I-A, II-D, III-C, IV-B",
+    "B": "I-B, II-D, III-A, IV-C",
+    "C": "I-B, II-D, III-A, IV-C",
+    "D": "I-A, II-D, III-C, IV-B"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Boyle: P–V (B); Charles: T–V (D); Avogadro: V–n (A); Gay-Lussac: P–T (C)."
+  },
+  {
+   "id": 48,
+   "section": "General",
+   "question": "The strongest conjugate base among the following is",
+   "options": {
+    "A": "$\\mathrm{NO_3^-}$",
+    "B": "$\\mathrm{Cl^-}$",
+    "C": "$\\mathrm{SO_4^{2-}}$",
+    "D": "$\\mathrm{CH_3COO^-}$"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Acetic acid is the weakest acid of the set, so its conjugate base $\\mathrm{CH_3COO^-}$ is the strongest."
+  },
+  {
+   "id": 49,
+   "section": "General",
+   "question": "Which of the following reactions is called the Clemmensen reduction?",
+   "options": {
+    "A": "Reduction of acyl halide with H₂/Pd/BaSO₄",
+    "B": "Reduction of ester with Na/C₂H₅OH",
+    "C": "Reduction of anhydride with LiAlH₄",
+    "D": "Reduction of carbonyl compounds with Zn-Hg/HCl"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Clemmensen reduction converts a carbonyl group to $\\mathrm{CH_2}$ using zinc amalgam and concentrated HCl."
+  },
+  {
+   "id": 50,
+   "section": "General",
+   "question": "An ideal gas undergoes an isothermal expansion (at temperature $T$) from volume $V_1$ to $V_2$. The entropy change per mole is",
+   "options": {
+    "A": "$-R(V_1/V_2)$",
+    "B": "$-R(V_2/V_1)$",
+    "C": "$R\\ln(V_2/V_1)$",
+    "D": "$-R\\ln(V_1/V_2)$"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "For an isothermal expansion, $\\Delta S=R\\ln\\dfrac{V_2}{V_1}$ per mole."
+  },
+  {
+   "id": 51,
+   "section": "General",
+   "question": "A proton and an $\\alpha$-particle have the same de Broglie wavelength. What is the same for both of them?",
+   "options": {
+    "A": "Energy",
+    "B": "Velocity",
+    "C": "Mass",
+    "D": "Momentum"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "$\\lambda=h/p$, so equal wavelengths mean equal momentum."
+  },
+  {
+   "id": 52,
+   "section": "General",
+   "question": "All photons of the electromagnetic spectrum have the same",
+   "options": {
+    "A": "Velocity",
+    "B": "Frequency",
+    "C": "Wavelength",
+    "D": "Wave number"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Every photon travels at the speed of light; frequency and wavelength differ."
+  },
+  {
+   "id": 53,
+   "section": "General",
+   "question": "Which of the following waves cannot be polarized?",
+   "options": {
+    "A": "Radio waves",
+    "B": "X-rays",
+    "C": "Longitudinal waves in a gas",
+    "D": "gamma rays"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Only transverse waves can be polarized; longitudinal waves cannot."
+  },
+  {
+   "id": 54,
+   "section": "General",
+   "question": "Which of the following will undergo nitration faster?",
+   "options": {
+    "A": "benzene",
+    "B": "isopropylbenzene",
+    "C": "tert-butylbenzene",
+    "D": "ethylbenzene"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "The three methyl groups of the tert-butyl group donate electron density most strongly, making the ring most reactive."
+  },
+  {
+   "id": 55,
+   "section": "General",
+   "question": "Which one of the following ions has the same electron configuration as the $\\mathrm{Al^{3+}}$ cation?",
+   "options": {
+    "A": "$\\mathrm{F^-}$",
+    "B": "$\\mathrm{Cl^-}$",
+    "C": "$\\mathrm{S^{2-}}$",
+    "D": "$\\mathrm{Mg^+}$"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "$\\mathrm{Al^{3+}}$ has 10 electrons like Ne; $\\mathrm{F^-}$ also has 10 electrons."
+  },
+  {
+   "id": 56,
+   "section": "General",
+   "question": "Among the following, the more stable carbocation is",
+   "options": {
+    "A": "cyclopentadienyl cation",
+    "B": "cyclopropyl cation",
+    "C": "cyclohexyl cation",
+    "D": "tropylium cation (cycloheptatrienyl)"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "The tropylium ion is aromatic with 6 $\\pi$ electrons, so it is exceptionally stable."
+  },
+  {
+   "id": 57,
+   "section": "General",
+   "question": "Iron carbonyl, $\\mathrm{Fe(CO)_5}$, is",
+   "options": {
+    "A": "Trinuclear",
+    "B": "Mononuclear",
+    "C": "Tetranuclear",
+    "D": "Dinuclear"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "$\\mathrm{Fe(CO)_5}$ has a single iron atom, so it is a mononuclear carbonyl."
+  },
+  {
+   "id": 58,
+   "section": "General",
+   "question": "Which one of the following substances will form strong hydrogen bonds?",
+   "options": {
+    "A": "$\\mathrm{HCOOH}$",
+    "B": "$\\mathrm{CH_3CN}$",
+    "C": "$\\mathrm{CCl_4}$",
+    "D": "$\\mathrm{SiH_4}$"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Formic acid has an O–H group attached to a strongly electronegative oxygen, so it forms strong hydrogen bonds."
+  },
+  {
+   "id": 59,
+   "section": "General",
+   "question": "Three identical spheres of mass $m$ each are placed at the corners of an equilateral triangle of side $2$ m. Taking one of the corners as the origin, the position vector of the centre of mass is",
+   "options": {
+    "A": "$\\sqrt3(\\hat i+\\hat j)$",
+    "B": "$\\sqrt3(\\hat i-\\hat j)$",
+    "C": "$\\dfrac{\\hat i}{\\sqrt3}+\\hat j$",
+    "D": "$\\hat i+\\dfrac{\\hat j}{\\sqrt3}$"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "With corners at $(0,0)$, $(2,0)$ and $(1,\\sqrt3)$, the centroid is $(1,\\ \\tfrac{1}{\\sqrt3})$."
+  },
+  {
+   "id": 60,
+   "section": "General",
+   "question": "A circular hole of diameter $R$ is cut from a disc of mass $M$ and radius $R$. The moment of inertia of the remaining portion about an axis perpendicular to the disc and passing through its centre is",
+   "options": {
+    "A": "$\\dfrac{15}{32}MR^{2}$",
+    "B": "$\\dfrac{1}{8}MR^{2}$",
+    "C": "$\\dfrac{3}{8}MR^{2}$",
+    "D": "$\\dfrac{13}{32}MR^{2}$"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "$I=\\tfrac12MR^{2}-\\left[\\tfrac12\\cdot\\tfrac{M}{4}\\left(\\tfrac{R}{2}\\right)^{2}+\\tfrac{M}{4}\\left(\\tfrac{R}{2}\\right)^{2}\\right]=\\tfrac{13}{32}MR^{2}$."
+  },
+  {
+   "id": 61,
+   "section": "General",
+   "question": "A spring balance is attached to the ceiling of a lift. A man hangs his bag on the spring and the spring reads $49$ N when the lift is stationary. If the lift moves downward with an acceleration of $5$ m/s$^{2}$, the reading of the spring balance will be",
+   "options": {
+    "A": "$24$ N",
+    "B": "$20$ N",
+    "C": "$34$ N",
+    "D": "$30$ N"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Reading $=m(g-a)=49-\\dfrac{49}{9.8}\\times5=49-25=24$ N."
+  },
+  {
+   "id": 62,
+   "section": "General",
+   "question": "A solid sphere having mass $m$ and radius $r$ rolls down an inclined plane. Then its kinetic energy is",
+   "options": {
+    "A": "$5/7$ rotational and $2/7$ translational",
+    "B": "$2/7$ rotational and $5/7$ translational",
+    "C": "$2/5$ rotational and $3/5$ translational",
+    "D": "$1/2$ rotational and $1/2$ translational"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "For a solid sphere $K_{rot}=\\tfrac15mv^{2}$ and $K_{trans}=\\tfrac12mv^{2}$, giving $2/7$ and $5/7$."
+  },
+  {
+   "id": 63,
+   "section": "General",
+   "question": "A boy playing on the roof of a $10$ m high building throws a ball with a speed of $10$ m/s at an angle of $30^{\\circ}$ with the horizontal. How far from the throwing point will the ball be at the height of $10$ m from the ground? ($g=10$ m/s$^{2}$, $\\sin30^{\\circ}=1/2$, $\\cos30^{\\circ}=\\sqrt3/2$)",
+   "options": {
+    "A": "$5.20$ m",
+    "B": "$4.33$ m",
+    "C": "$8.66$ m",
+    "D": "$2.60$ m"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Range $=\\dfrac{u^{2}\\sin2\\theta}{g}=\\dfrac{100\\times\\sin60^{\\circ}}{10}=8.66$ m."
+  },
+  {
+   "id": 64,
+   "section": "General",
+   "question": "Which of the following oxides is most acidic in nature?",
+   "options": {
+    "A": "$\\mathrm{BaO}$",
+    "B": "$\\mathrm{BeO}$",
+    "C": "$\\mathrm{MnO}$",
+    "D": "$\\mathrm{CaO}$"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "$\\mathrm{BeO}$ is amphoteric and the most acidic of these; the rest are basic oxides."
+  },
+  {
+   "id": 65,
+   "section": "General",
+   "question": "The approximate relationship between the dissociation constant of water ($K$) and the ionic product of water ($K_w$) is",
+   "options": {
+    "A": "$K_w=K$",
+    "B": "$K_w=55.6\\times K$",
+    "C": "$K_w=18\\times K$",
+    "D": "$K_w=14\\times K$"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "$K_w=K\\times[\\mathrm{H_2O}]=K\\times55.6$, since one litre of water has about 55.6 mol."
+  },
+  {
+   "id": 66,
+   "section": "General",
+   "question": "Which of the following is correct for the reaction $\\tfrac12A\\to 2B$?",
+   "options": {
+    "A": "$-\\dfrac{d[A]}{dt}=\\dfrac12\\dfrac{d[B]}{dt}$",
+    "B": "$-\\dfrac{d[A]}{dt}=4\\dfrac{d[B]}{dt}$",
+    "C": "$-\\dfrac{d[A]}{dt}=\\dfrac{1}{2}\\dfrac{d[B]}{dt}$",
+    "D": "$-\\dfrac{d[A]}{dt}=\\dfrac14\\dfrac{d[B]}{dt}$"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Rate $=\\dfrac{-d[A]/dt}{1/2}=\\dfrac{d[B]/dt}{2}$, so $-\\dfrac{d[A]}{dt}=\\dfrac14\\dfrac{d[B]}{dt}$."
+  },
+  {
+   "id": 67,
+   "section": "General",
+   "question": "If $60\\%$ of a first order reaction was completed in $60$ minutes, how much time is required for $50\\%$ completion of the same reaction?",
+   "options": {
+    "A": "$40$ minutes",
+    "B": "$45$ minutes",
+    "C": "$50$ minutes",
+    "D": "$60$ minutes"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "$k=\\dfrac{\\ln(1/0.4)}{60}$; then $t_{1/2}=\\dfrac{0.693}{k}\\approx45$ minutes."
+  },
+  {
+   "id": 68,
+   "section": "General",
+   "question": "An aqueous solution freezes at $-0.093^{\\circ}$C. What is the elevation in boiling point for the same solution? ($K_f=1.86$ K kg mol$^{-1}$, $K_b=0.51$ K kg mol$^{-1}$)",
+   "options": {
+    "A": "$0.186$",
+    "B": "$0.256$",
+    "C": "$0.256/0.186$",
+    "D": "$0.0256$"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "$m=\\dfrac{0.093}{1.86}=0.05$; $\\Delta T_b=K_b m=0.51\\times0.05=0.0255$ K."
+  },
+  {
+   "id": 69,
+   "section": "General",
+   "question": "A four-digit number is formed by the digits $1,2,3,4$ with no repetition. The probability that the number is odd is",
+   "options": {
+    "A": "Zero",
+    "B": "$1/4$",
+    "C": "$1/2$",
+    "D": "$1/3$"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "The last digit must be 1 or 3 — half of all arrangements, so probability $=1/2$."
+  },
+  {
+   "id": 70,
+   "section": "General",
+   "question": "The modulus and amplitude of $\\dfrac{1+2i}{1-(1-i)^{2}}$ are",
+   "options": {
+    "A": "$\\sqrt2$ and $\\dfrac{\\pi}{6}$",
+    "B": "$1$ and $\\dfrac{\\pi}{4}$",
+    "C": "$1$ and $0$",
+    "D": "$1$ and $\\dfrac{\\pi}{3}$"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "$(1-i)^{2}=-2i$, so the denominator is $1+2i$ and the expression equals 1: modulus 1, amplitude 0."
+  },
+  {
+   "id": 71,
+   "section": "General",
+   "question": "If $A$ and $B$ are two matrices of the same order, then $A+B$ is equal to",
+   "options": {
+    "A": "$B+A$",
+    "B": "$BA$",
+    "C": "$(A+B)^{T}$",
+    "D": "$A-B$"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Matrix addition is commutative: $A+B=B+A$."
+  },
+  {
+   "id": 72,
+   "section": "General",
+   "question": "If $A$ and $B$ are two matrices such that $AB=B$ and $BA=A$, then $A^{2}+B^{2}$ is equal to",
+   "options": {
+    "A": "$A+B$",
+    "B": "$2AB$",
+    "C": "$2BA$",
+    "D": "$AB$"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "$A^{2}=A(BA)=(AB)A=BA=A$ and similarly $B^{2}=B$, so $A^{2}+B^{2}=A+B$."
+  },
+  {
+   "id": 73,
+   "section": "General",
+   "question": "How many structural isomers are possible if one hydrogen in diphenylmethane is replaced by bromine?",
+   "options": {
+    "A": "$1$",
+    "B": "$2$",
+    "C": "$4$",
+    "D": "$5$"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "One benzylic isomer plus the ortho, meta and para ring isomers — four in all."
+  },
+  {
+   "id": 74,
+   "section": "General",
+   "question": "The IUPAC name of benzoyl chloride is",
+   "options": {
+    "A": "Phenyl chloro ketone",
+    "B": "benzene carbonyl chloride",
+    "C": "Benzene chloro ketone",
+    "D": "chloro phenyl ketone"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Benzoyl chloride is named as benzene carbonyl chloride."
+  },
+  {
+   "id": 75,
+   "section": "General",
+   "question": "The reaction of $\\mathrm{HCOOH}$ with conc. $\\mathrm{H_2SO_4}$ gives",
+   "options": {
+    "A": "$\\mathrm{CO_2}$",
+    "B": "acetic acid",
+    "C": "$\\mathrm{CO}$",
+    "D": "malic acid"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Formic acid loses water to give carbon monoxide: $\\mathrm{HCOOH\\xrightarrow{conc.\\ H_2SO_4} CO+H_2O}$."
+  },
+  {
+   "id": 76,
+   "section": "General",
+   "question": "The first novel gas compound discovered by Bartlett was",
+   "options": {
+    "A": "$\\mathrm{XeF_2}$",
+    "B": "$\\mathrm{KrF_2}$",
+    "C": "$\\mathrm{XeO_3}$",
+    "D": "$\\mathrm{XePtF_6}$"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Neil Bartlett prepared $\\mathrm{XePtF_6}$ in 1962, the first compound of a noble gas."
+  },
+  {
+   "id": 77,
+   "section": "General",
+   "question": "Which one of the following complexes can exhibit geometrical isomerism?",
+   "options": {
+    "A": "$[\\mathrm{Pt(NH_3)_2Cl_2}]$ (square planar)",
+    "B": "$[\\mathrm{Zn(NH_3)_2Cl_2}]$ (tetrahedral)",
+    "C": "$[\\mathrm{Cu(NH_3)_4}]^{2+}$ (square planar)",
+    "D": "$[\\mathrm{Co(NH_3)_6}]^{3+}$ (octahedral)"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "The square planar $\\mathrm{MA_2B_2}$ complex $[\\mathrm{Pt(NH_3)_2Cl_2}]$ has cis and trans forms."
+  },
+  {
+   "id": 78,
+   "section": "General",
+   "question": "Which of the following statements is correct regarding the photoelectric experiment?",
+   "options": {
+    "A": "The photocurrent increases with wavelength of light",
+    "B": "Stopping potential increases with increase in intensity of incident light",
+    "C": "The photocurrent increases with increase in intensity of incident light",
+    "D": "All of the above"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "The photocurrent is proportional to the intensity of the incident light; stopping potential depends on frequency."
+  },
+  {
+   "id": 79,
+   "section": "General",
+   "question": "Let $a\\in\\mathbb{R}$ and let $f:\\mathbb{R}\\to\\mathbb{R}$ be given by $f(x)=x^{5}-5x+a$. Then",
+   "options": {
+    "A": "$f(x)$ has three real roots if $a>4$",
+    "B": "$f(x)$ has only one real root if $a>4$",
+    "C": "$f(x)$ has three real roots if $a<-4$",
+    "D": "$f(x)$ has three real roots if $-4<a<4$"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "$f'(x)=5(x^{4}-1)$ gives turning points at $x=\\pm1$ with $f(1)=a-4$ and $f(-1)=a+4$; three real roots need $-4<a<4$."
+  },
+  {
+   "id": 80,
+   "section": "General",
+   "question": "The domain of the function $f(x)=\\dfrac{1}{x^{2}-3x+2}$ is",
+   "options": {
+    "A": "$(-\\infty,1)$",
+    "B": "$(-\\infty,1)\\cup(2,\\infty)$",
+    "C": "$(-\\infty,1)\\cup(2,\\infty)$",
+    "D": "$(1,\\infty)$"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "The denominator vanishes at $x=1$ and $x=2$, so the domain is $(-\\infty,1)\\cup(2,\\infty)$."
+  },
+  {
+   "id": 81,
+   "section": "General",
+   "question": "Two coherent monochromatic light beams of intensities $I$ and $4I$ superpose. The maximum and minimum possible intensities in the resulting beam are",
+   "options": {
+    "A": "$8I$ and $I$",
+    "B": "$5I$ and $3I$",
+    "C": "$3I$ and $I$",
+    "D": "$9I$ and $I$"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "$I_{max}=(\\sqrt I+\\sqrt{4I})^{2}=9I$ and $I_{min}=(\\sqrt{4I}-\\sqrt I)^{2}=I$."
+  },
+  {
+   "id": 82,
+   "section": "General",
+   "question": "On dissolving 1 mole of a non-volatile solute 'S' in 2 mol of water, the vapour pressure of the solution relative to that of water is",
+   "options": {
+    "A": "$2/3$",
+    "B": "$1/3$",
+    "C": "$3/2$",
+    "D": "$4/3$"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Relative lowering gives $\\dfrac{p}{p_0}=\\dfrac{n_{water}}{n_{water}+n_{solute}}=\\dfrac{2}{2+1}=\\dfrac23$."
+  },
+  {
+   "id": 83,
+   "section": "General",
+   "question": "The shape of the $\\mathrm{XeO_2F_2}$ molecule is",
+   "options": {
+    "A": "Tetrahedral",
+    "B": "Square planar",
+    "C": "Trigonal bipyramidal",
+    "D": "See-saw"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Xe has 5 electron pairs (4 bonding + 1 lone pair), so the shape is see-saw."
+  },
+  {
+   "id": 84,
+   "section": "General",
+   "question": "What is the correct relation between standard Gibbs energy and the equilibrium constant of the reaction taking place in the cell?",
+   "options": {
+    "A": "$\\Delta_r G^{\\circ}=RT\\ln K$",
+    "B": "$\\Delta_r G^{\\circ}=-RT\\ln K$",
+    "C": "$\\Delta_r G^{\\circ}=(U/RT)\\ln K$",
+    "D": "$\\Delta_r G^{\\circ}=-(U/RT)\\ln K$"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "The standard relation is $\\Delta_r G^{\\circ}=-RT\\ln K$."
+  },
+  {
+   "id": 85,
+   "section": "General",
+   "question": "In which one of the following species does the transition metal ion have a $d^{3}$ electronic configuration?",
+   "options": {
+    "A": "$[\\mathrm{Cr(NH_3)_6}]^{3+}$",
+    "B": "$[\\mathrm{Co(OH_2)_6}]^{2+}$",
+    "C": "$[\\mathrm{CoF_6}]^{3-}$",
+    "D": "$[\\mathrm{Fe(CN)_6}]^{3-}$"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "$\\mathrm{Cr^{3+}}$ is $d^{3}$; the others are $d^{7}$, $d^{6}$ and $d^{5}$."
+  },
+  {
+   "id": 86,
+   "section": "General",
+   "question": "Rhombic sulphur consists of",
+   "options": {
+    "A": "$\\mathrm{S_8}$ rings",
+    "B": "$\\mathrm{S_2}$ molecules",
+    "C": "$\\mathrm{S_4}$ rings",
+    "D": "$\\mathrm{S_6}$ rings"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Rhombic sulphur is made of puckered eight-membered $\\mathrm{S_8}$ rings."
+  },
+  {
+   "id": 87,
+   "section": "General",
+   "question": "The number of $\\mathrm{H^{+}}$ ions given by one molecule of $\\mathrm{H_3PO_2}$ when dissolved in water is",
+   "options": {
+    "A": "$1$",
+    "B": "$2$",
+    "C": "$3$",
+    "D": "Zero"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Hypophosphorous acid has only one ionisable hydrogen, so it is monobasic."
+  },
+  {
+   "id": 88,
+   "section": "General",
+   "question": "$\\displaystyle\\int |x|^{3}\\,dx$ equals",
+   "options": {
+    "A": "$\\dfrac{x^{4}}{4}$",
+    "B": "$-\\dfrac{x^{4}}{4}$",
+    "C": "$\\dfrac{|x|^{4}}{4}$",
+    "D": "none of these"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "For $x<0$ the derivative of $x^{4}/4$ is $x^{3}$, not $|x|^{3}$, so none of the listed forms is correct."
+  },
+  {
+   "id": 89,
+   "section": "General",
+   "question": "The parabola $y^{2}=4x+1$ divides the disc $x^{2}+y^{2}<1$ into two regions with areas $A_1$ and $A_2$. Then $|A_1-A_2|$ equals",
+   "options": {
+    "A": "$\\dfrac13$",
+    "B": "$\\dfrac23$",
+    "C": "$\\dfrac{\\pi}{4}$",
+    "D": "$\\dfrac{\\pi}{3}$"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2021"
+   ],
+   "explanation": "Evaluating the two areas bounded by the parabola and the circle gives $|A_1-A_2|=\\dfrac23$."
+  }
+ ]
+}

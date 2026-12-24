@@ -1,112 +1,132 @@
 [
- {
-  "id": "jmi-1",
-  "file": "jmi-1.json",
-  "title": "JMI Entrance B23 Test 1",
-  "timeMins": 60,
-  "badgeText": "FREE",
-  "badgeClass": "badge-free",
-  "questionCount": 85,
-  "maxMarks": 85
- },
- {
-  "id": "jmi-2",
-  "file": "jmi-2.json",
-  "title": "JMI Entrance B22 Mock Test",
-  "timeMins": 60,
-  "badgeText": "FREE",
-  "badgeClass": "badge-free",
-  "questionCount": 67,
-  "maxMarks": 67
- },
- {
-  "id": "jmi-3",
-  "file": "jmi-3.json",
-  "title": "JMI Entrance B99 Mock Test",
-  "timeMins": 60,
-  "badgeText": "FREE",
-  "badgeClass": "badge-free",
-  "questionCount": 181,
-  "maxMarks": 181
- },
- {
-  "id": "jmi-b54",
-  "file": "jmi-b54.json",
-  "title": "JMI Entrance (2022-23) B54 — Set B Practice",
-  "timeMins": 90,
-  "badgeText": "JMI B54",
-  "badgeClass": "badge-new",
-  "questionCount": 48,
-  "maxMarks": 48.0
- },
- {
-  "id": "jmi-b62-2022-c",
-  "file": "jmi-b62-2022-c.json",
-  "title": "JMI Entrance 2022 (B62, Set C) — Practice Paper",
-  "timeMins": 90,
-  "badgeText": "B62 2022",
-  "badgeClass": "badge-new",
-  "questionCount": 84,
-  "maxMarks": 0.0
- },
- {
-  "id": "jmi-b39-2020-d",
-  "file": "jmi-b39-2020-d.json",
-  "title": "JMI Entrance 2020 (B39, Set D) — Practice Paper",
-  "timeMins": 90,
-  "badgeText": "B39 2020",
-  "badgeClass": "badge-new",
-  "questionCount": 22,
-  "maxMarks": 0.0
- },
- {
-  "id": "jmi-b06-2020-c",
-  "file": "jmi-b06-2020-c.json",
-  "title": "JMI Entrance 2020 (B06, Set C) — Practice Paper",
-  "timeMins": 90,
-  "badgeText": "B06 2020",
-  "badgeClass": "badge-new",
-  "questionCount": 89,
-  "maxMarks": 0.0
- },
- {
-  "id": "jmi-b54-2020-b",
-  "file": "jmi-b54-2020-b.json",
-  "title": "JMI Entrance 2020 (B54, Set B) — Practice Paper",
-  "timeMins": 90,
-  "badgeText": "B54 2020",
-  "badgeClass": "badge-new",
-  "questionCount": 93,
-  "maxMarks": 0.0
- },
- {
-  "id": "jmi-b53-2020-a",
-  "file": "jmi-b53-2020-a.json",
-  "title": "JMI Entrance 2020 (B-53, Set A) — Practice Paper",
-  "timeMins": 90,
-  "badgeText": "B-53 2020",
-  "badgeClass": "badge-new",
-  "questionCount": 67,
-  "maxMarks": 0.0
- },
- {
-  "id": "jmi-d01-2021-a",
-  "file": "jmi-d01-2021-a.json",
-  "title": "JMI Entrance 2021 (D01, Set A) — Practice Paper",
-  "timeMins": 90,
-  "badgeText": "D01 2021",
-  "badgeClass": "badge-new",
-  "questionCount": 88,
-  "maxMarks": 0.0
- },
- {
-  "id": "jmi-b06-2020-b",
-  "file": "jmi-b06-2020-b.json",
-  "title": "JMI Entrance 2020 (B06, Set B) — Practice Paper",
-  "timeMins": 90,
-  "badgeText": "B06 2020",
-  "badgeClass": "badge-new",
-  "questionCount": 65,
-  "maxMarks": 65.0
- }
+  {
+    "id": "jmi-1",
+    "file": "jmi-1.json",
+    "title": "JMI Entrance B23 Test 1",
+    "timeMins": 60,
+    "badgeText": "FREE",
+    "badgeClass": "badge-free",
+    "questionCount": 85,
+    "maxMarks": 85
+  },
+  {
+    "id": "jmi-2",
+    "file": "jmi-2.json",
+    "title": "JMI Entrance B22 Mock Test",
+    "timeMins": 60,
+    "badgeText": "FREE",
+    "badgeClass": "badge-free",
+    "questionCount": 67,
+    "maxMarks": 67
+  },
+  {
+    "id": "jmi-3",
+    "file": "jmi-3.json",
+    "title": "JMI Entrance B99 Mock Test",
+    "timeMins": 60,
+    "badgeText": "FREE",
+    "badgeClass": "badge-free",
+    "questionCount": 199,
+    "maxMarks": 199
+  },
+  {
+    "id": "jmi-b54",
+    "file": "jmi-b54.json",
+    "title": "JMI Entrance (2022-23) B54 — Set B Practice",
+    "timeMins": 90,
+    "badgeText": "JMI B54",
+    "badgeClass": "badge-new",
+    "questionCount": 48,
+    "maxMarks": 48.0
+  },
+  {
+    "id": "jmi-b62-2022-c",
+    "file": "jmi-b62-2022-c.json",
+    "title": "JMI Entrance 2022 (B62, Set C) — Practice Paper",
+    "timeMins": 90,
+    "badgeText": "B62 2022",
+    "badgeClass": "badge-new",
+    "questionCount": 84,
+    "maxMarks": 0.0
+  },
+  {
+    "id": "jmi-b39-2020-d",
+    "file": "jmi-b39-2020-d.json",
+    "title": "JMI Entrance 2020 (B39, Set D) — Practice Paper",
+    "timeMins": 90,
+    "badgeText": "B39 2020",
+    "badgeClass": "badge-new",
+    "questionCount": 22,
+    "maxMarks": 0.0
+  },
+  {
+    "id": "jmi-b06-2020-c",
+    "file": "jmi-b06-2020-c.json",
+    "title": "JMI Entrance 2020 (B06, Set C) — Practice Paper",
+    "timeMins": 90,
+    "badgeText": "B06 2020",
+    "badgeClass": "badge-new",
+    "questionCount": 89,
+    "maxMarks": 0.0
+  },
+  {
+    "id": "jmi-b54-2020-b",
+    "file": "jmi-b54-2020-b.json",
+    "title": "JMI Entrance 2020 (B54, Set B) — Practice Paper",
+    "timeMins": 90,
+    "badgeText": "B54 2020",
+    "badgeClass": "badge-new",
+    "questionCount": 93,
+    "maxMarks": 0.0
+  },
+  {
+    "id": "jmi-b53-2020-a",
+    "file": "jmi-b53-2020-a.json",
+    "title": "JMI Entrance 2020 (B-53, Set A) — Practice Paper",
+    "timeMins": 90,
+    "badgeText": "B-53 2020",
+    "badgeClass": "badge-new",
+    "questionCount": 67,
+    "maxMarks": 0.0
+  },
+  {
+    "id": "jmi-d01-2021-a",
+    "file": "jmi-d01-2021-a.json",
+    "title": "JMI Entrance 2021 (D01, Set A) — Practice Paper",
+    "timeMins": 90,
+    "badgeText": "D01 2021",
+    "badgeClass": "badge-new",
+    "questionCount": 88,
+    "maxMarks": 0.0
+  },
+  {
+    "id": "jmi-b06-2020-b",
+    "file": "jmi-b06-2020-b.json",
+    "title": "JMI Entrance 2020 (B06, Set B) — Practice Paper",
+    "timeMins": 90,
+    "badgeText": "B06 2020",
+    "badgeClass": "badge-new",
+    "questionCount": 97,
+    "maxMarks": 97.0
+  },
+  {
+    "id": "jmi-b53-2021-a",
+    "file": "jmi-b53-2021-a.json",
+    "title": "JMI Entrance 2021-22 (B53, Set A) — Practice Paper",
+    "timeMins": 90,
+    "badgeText": "B53 2021",
+    "badgeClass": "badge-new",
+    "questionCount": 89,
+    "maxMarks": 89.0
+  },
+  {
+    "id": "jmi-b52-2020-d",
+    "file": "jmi-b52-2020-d.json",
+    "title": "JMI Entrance 2020 (B52, Set D) — Practice Paper",
+    "timeMins": 90,
+    "badgeText": "B52 2020",
+    "badgeClass": "badge-new",
+    "questionCount": 95,
+    "maxMarks": 95.0
+  }
 ]

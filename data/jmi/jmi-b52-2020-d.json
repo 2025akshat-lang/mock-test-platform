@@ -1,0 +1,2110 @@
+{
+ "id": "jmi-b52-2020-d",
+ "subCatId": "jmi",
+ "title": "JMI Entrance 2020 (B52, Set D) — Practice Paper",
+ "timeMins": 90,
+ "badgeText": "B52 2020",
+ "badgeClass": "badge-new",
+ "instructions": [
+  "This is a digital mock test of a paper that is actually conducted in pen-and-paper (OMR) mode.",
+  "The original paper contains 100 multiple-choice questions of 1 mark each.",
+  "There is negative marking of 0.25 marks for each wrong answer.",
+  "All questions are compulsory.",
+  "Rough work is allowed on your own sheet.",
+  "The timer cannot be paused. The test is submitted automatically when the time is over.",
+  "Use of calculators, mobile phones or any other electronic gadgets is strictly prohibited.",
+  "Personal details such as roll number, question booklet number and signature are not required here."
+ ],
+ "questions": [
+  {
+   "id": 1,
+   "section": "General",
+   "question": "Most common method of reproduction in sponges is",
+   "options": {
+    "A": "binary fission",
+    "B": "multiple fission",
+    "C": "budding",
+    "D": "sexual reproduction"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Sponges commonly reproduce asexually by budding."
+  },
+  {
+   "id": 2,
+   "section": "General",
+   "question": "The inherent capacity of a cell to regenerate a new whole organism is called",
+   "options": {
+    "A": "Ontogeny",
+    "B": "Totipotency",
+    "C": "Phylogeny",
+    "D": "Differentiation"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Totipotency is the ability of a cell to develop into a complete organism."
+  },
+  {
+   "id": 3,
+   "section": "General",
+   "question": "The largest number of species has been included in the phylum",
+   "options": {
+    "A": "Arthropoda",
+    "B": "Brachiopoda",
+    "C": "Echinodermata",
+    "D": "Mollusca"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Arthropoda is the largest phylum, with the greatest number of species."
+  },
+  {
+   "id": 4,
+   "section": "General",
+   "question": "Which of the following is the site of lipid synthesis?",
+   "options": {
+    "A": "Rough endoplasmic reticulum",
+    "B": "Smooth endoplasmic reticulum",
+    "C": "Golgi bodies",
+    "D": "Ribosome"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Smooth ER carries out the synthesis of lipids."
+  },
+  {
+   "id": 5,
+   "section": "General",
+   "question": "Chromosomes can be counted best at the stage of",
+   "options": {
+    "A": "prophase",
+    "B": "anaphase",
+    "C": "metaphase",
+    "D": "telophase"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Chromosomes are most condensed and clearly visible at metaphase."
+  },
+  {
+   "id": 6,
+   "section": "General",
+   "question": "How many ATP molecules are directly produced during glycolysis?",
+   "options": {
+    "A": "36",
+    "B": "2",
+    "C": "4",
+    "D": "8"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Glycolysis produces 4 ATP by substrate-level phosphorylation (net gain 2)."
+  },
+  {
+   "id": 7,
+   "section": "General",
+   "question": "Cell wall in higher plants is made up of",
+   "options": {
+    "A": "cellulose + lignin",
+    "B": "cellulose + pectin",
+    "C": "cellulose + suberin",
+    "D": "cellulose + lipid"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "The plant cell wall is mainly cellulose with pectin."
+  },
+  {
+   "id": 8,
+   "section": "General",
+   "question": "Desmosomes are concerned with",
+   "options": {
+    "A": "cell division",
+    "B": "cellular excretion",
+    "C": "cytolysis",
+    "D": "cell adherence"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Desmosomes hold neighbouring cells together, i.e. cell adherence."
+  },
+  {
+   "id": 9,
+   "section": "General",
+   "question": "Krebs cycle is",
+   "options": {
+    "A": "aerobic",
+    "B": "anaerobic",
+    "C": "anabolic",
+    "D": "amphibolic"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "The Krebs cycle serves both catabolic and anabolic pathways, so it is amphibolic."
+  },
+  {
+   "id": 10,
+   "section": "General",
+   "question": "Which fractions of the visible spectrum of solar radiations are primarily absorbed by carotenoids of higher plants?",
+   "options": {
+    "A": "violet and blue",
+    "B": "blue and green",
+    "C": "green and red",
+    "D": "red and violet"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Carotenoids absorb mainly violet and blue light."
+  },
+  {
+   "id": 11,
+   "section": "General",
+   "question": "Pineapples can be made to flower in off-season by the application of",
+   "options": {
+    "A": "heat",
+    "B": "zeatin",
+    "C": "ethylene",
+    "D": "florigen"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Ethylene treatment induces flowering in pineapple."
+  },
+  {
+   "id": 12,
+   "section": "General",
+   "question": "Which of the following elements is not essential for plants?",
+   "options": {
+    "A": "Iron",
+    "B": "Zinc",
+    "C": "Potassium",
+    "D": "Iodine"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Iodine is not an essential plant nutrient."
+  },
+  {
+   "id": 13,
+   "section": "General",
+   "question": "Photorespiration is favoured by",
+   "options": {
+    "A": "low light and high O2",
+    "B": "low O2 and high CO2",
+    "C": "low temperature and high O2",
+    "D": "high O2 and low CO2"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Photorespiration rises when O2 is high and CO2 is low."
+  },
+  {
+   "id": 14,
+   "section": "General",
+   "question": "In plants auxin synthesis occurs in",
+   "options": {
+    "A": "cortex",
+    "B": "phloem cells",
+    "C": "root and shoot tips",
+    "D": "xylem cells"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Auxin is synthesised in the shoot and root apices."
+  },
+  {
+   "id": 15,
+   "section": "General",
+   "question": "The deficiency of molybdenum induces",
+   "options": {
+    "A": "citrus die back disease",
+    "B": "pea rosette disease",
+    "C": "cauliflower whip tail disease",
+    "D": "white bud maize"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Mo deficiency causes whiptail disease of cauliflower."
+  },
+  {
+   "id": 16,
+   "section": "General",
+   "question": "Guttation, the release of liquid water from the veins of the leaf margins, is caused by",
+   "options": {
+    "A": "transpiration",
+    "B": "high root pressure",
+    "C": "high leaf pressure",
+    "D": "clogged tracheids"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Guttation is driven by high root pressure."
+  },
+  {
+   "id": 18,
+   "section": "General",
+   "question": "Emulsification of fats is brought about by",
+   "options": {
+    "A": "bile pigments",
+    "B": "bile salts",
+    "C": "pancreatic juice",
+    "D": "HCl"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Bile salts emulsify fats in the small intestine."
+  },
+  {
+   "id": 19,
+   "section": "General",
+   "question": "Chloride shift is essential for the transport of",
+   "options": {
+    "A": "CO2 and O2",
+    "B": "N2",
+    "C": "CO2",
+    "D": "O2"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "The chloride shift helps the blood carry carbon dioxide."
+  },
+  {
+   "id": 21,
+   "section": "General",
+   "question": "Which one of the following cannot respire in the absence of oxygen?",
+   "options": {
+    "A": "Amoeba",
+    "B": "Tape worm",
+    "C": "housefly",
+    "D": "hydra"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "The housefly is aerobic and cannot survive without oxygen."
+  },
+  {
+   "id": 22,
+   "section": "General",
+   "question": "Ascorbic acid is also known as",
+   "options": {
+    "A": "Vitamin B",
+    "B": "Vitamin D",
+    "C": "Vitamin C",
+    "D": "Vitamin E"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Ascorbic acid is vitamin C."
+  },
+  {
+   "id": 23,
+   "section": "General",
+   "question": "Antibodies which mediate an allergic response are",
+   "options": {
+    "A": "IgA",
+    "B": "IgD",
+    "C": "IgE",
+    "D": "IgM"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "IgE antibodies mediate allergic reactions."
+  },
+  {
+   "id": 24,
+   "section": "General",
+   "question": "Ammonia and urea are waste products derived from the metabolic breakdown of",
+   "options": {
+    "A": "lipids",
+    "B": "carbohydrates",
+    "C": "proteins",
+    "D": "sugars"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Ammonia and urea come from the breakdown of proteins."
+  },
+  {
+   "id": 25,
+   "section": "General",
+   "question": "The dormancy of seeds is due to the involvement of",
+   "options": {
+    "A": "gibberellins",
+    "B": "ethylene",
+    "C": "cytokinin",
+    "D": "abscisic acid"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Abscisic acid maintains seed dormancy."
+  },
+  {
+   "id": 26,
+   "section": "General",
+   "question": "The transport of CO2 by blood is primarily dependent on",
+   "options": {
+    "A": "solubility of CO2 in blood",
+    "B": "presence of carbonic anhydrase in RBCs",
+    "C": "ability of Hb to bind and transport CO2",
+    "D": "ability of other blood proteins"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Carbonic anhydrase in red blood cells converts CO2 to bicarbonate for transport."
+  },
+  {
+   "id": 27,
+   "section": "General",
+   "question": "Amylase, rennin and trypsin",
+   "options": {
+    "A": "are proteins",
+    "B": "acts at a pH lower than 7",
+    "C": "are produced in the stomach",
+    "D": "are proteolytic enzymes"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "All three are enzymes, and all enzymes are proteins."
+  },
+  {
+   "id": 28,
+   "section": "General",
+   "question": "Reptiles share which of the following characters with birds and mammals?",
+   "options": {
+    "A": "amnion",
+    "B": "diaphragm",
+    "C": "chorion",
+    "D": "nipple"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "All three groups are amniotes, having an amnion."
+  },
+  {
+   "id": 29,
+   "section": "General",
+   "question": "In a Lac operon, which of the following acts as an inducer?",
+   "options": {
+    "A": "Glucose",
+    "B": "Maltose",
+    "C": "Galactose",
+    "D": "Allolactose"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Allolactose is the inducer of the lac operon."
+  },
+  {
+   "id": 30,
+   "section": "General",
+   "question": "Bt is resistant to",
+   "options": {
+    "A": "virus",
+    "B": "adverse environmental conditions",
+    "C": "bollworm",
+    "D": "herbicide"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Bt cotton is resistant to the bollworm."
+  },
+  {
+   "id": 31,
+   "section": "General",
+   "question": "The study of inter-relationship between living organisms and their environment is called",
+   "options": {
+    "A": "ecosystem",
+    "B": "phytogeography",
+    "C": "ecology",
+    "D": "phytosociology"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Ecology studies the relation of organisms with their environment."
+  },
+  {
+   "id": 32,
+   "section": "General",
+   "question": "BOD or biochemical oxygen demand test is made for measuring",
+   "options": {
+    "A": "air pollution",
+    "B": "water pollution",
+    "C": "noise pollution",
+    "D": "soil pollution"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "BOD measures organic pollution of water."
+  },
+  {
+   "id": 33,
+   "section": "General",
+   "question": "Semi dwarf varieties of rice developed by IRRI was",
+   "options": {
+    "A": "Jaya",
+    "B": "Parmal",
+    "C": "IR-8",
+    "D": "Ratna"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "IR-8 was the semi-dwarf rice variety developed at IRRI."
+  },
+  {
+   "id": 34,
+   "section": "General",
+   "question": "DNA segment cleaved by EcoRI is",
+   "options": {
+    "A": "ATTCGA, TAAGCT",
+    "B": "GAATTC, CTTAAG",
+    "C": "GCTTAA, CGAATT",
+    "D": "GTTCAA, CAAGTT"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "EcoRI recognises the palindromic sequence GAATTC and cuts it."
+  },
+  {
+   "id": 35,
+   "section": "General",
+   "question": "The most abundant element in the plant body is",
+   "options": {
+    "A": "potassium",
+    "B": "nitrogen",
+    "C": "carbon",
+    "D": "hydrogen"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Carbon is the most abundant element in the plant body."
+  },
+  {
+   "id": 36,
+   "section": "General",
+   "question": "Which of the following is a secondary pollutant?",
+   "options": {
+    "A": "SO2",
+    "B": "CO",
+    "C": "O3",
+    "D": "NO2"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Ozone is formed in the atmosphere from primary pollutants, so it is secondary."
+  },
+  {
+   "id": 37,
+   "section": "General",
+   "question": "DNA is",
+   "options": {
+    "A": "acidic",
+    "B": "neutral",
+    "C": "basic",
+    "D": "neither"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "The phosphate groups make DNA acidic."
+  },
+  {
+   "id": 38,
+   "section": "General",
+   "question": "The habitat of a species along with its function is",
+   "options": {
+    "A": "fauna",
+    "B": "territory",
+    "C": "boundary",
+    "D": "niche"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Niche is the functional role of a species in its habitat."
+  },
+  {
+   "id": 39,
+   "section": "General",
+   "question": "Which of the following is a free living nitrogen fixing aerobic bacteria?",
+   "options": {
+    "A": "Clostridium",
+    "B": "Rhizobium",
+    "C": "Azotobacter",
+    "D": "Rhodospirillum"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Azotobacter is a free-living aerobic nitrogen fixer."
+  },
+  {
+   "id": 40,
+   "section": "General",
+   "question": "Limbless amphibian is",
+   "options": {
+    "A": "frog",
+    "B": "tree frog",
+    "C": "Ichthyophis",
+    "D": "bufo"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Ichthyophis is a limbless amphibian."
+  },
+  {
+   "id": 41,
+   "section": "General",
+   "question": "Chemiosmotic theory of ATP synthesis in chloroplasts and mitochondria is based on",
+   "options": {
+    "A": "membrane potential",
+    "B": "accumulation of Na+ ions",
+    "C": "accumulation of K+ ions",
+    "D": "proton gradient"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "ATP synthesis is driven by a proton gradient across the membrane."
+  },
+  {
+   "id": 42,
+   "section": "General",
+   "question": "Four kingdom classification was proposed by",
+   "options": {
+    "A": "Whittaker",
+    "B": "Copeland",
+    "C": "Haeckel",
+    "D": "Linnaeus"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Copeland proposed the four-kingdom classification."
+  },
+  {
+   "id": 43,
+   "section": "General",
+   "question": "Penguins belong to the class",
+   "options": {
+    "A": "Mammalia",
+    "B": "Pisces",
+    "C": "Aves",
+    "D": "Primates"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Penguins are birds, class Aves."
+  },
+  {
+   "id": 44,
+   "section": "General",
+   "question": "Which of the following enzymes is used in genetic engineering?",
+   "options": {
+    "A": "translocase",
+    "B": "topoisomerase",
+    "C": "DNAase",
+    "D": "restriction endonuclease"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Restriction endonucleases cut DNA at specific sites."
+  },
+  {
+   "id": 45,
+   "section": "General",
+   "question": "Which of the following is incorrect for an ideal solution?",
+   "options": {
+    "A": "$\\Delta H_{mix}=0$",
+    "B": "$\\Delta V_{mix}=0$",
+    "C": "$\\Delta P=0$",
+    "D": "$\\Delta G_{mix}=0$"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "For an ideal solution $\\Delta G_{mix}$ is negative, not zero."
+  },
+  {
+   "id": 46,
+   "section": "General",
+   "question": "Which statement is correct for benzoic acid when dissolved in benzene?",
+   "options": {
+    "A": "benzoic acid will undergo dissociation",
+    "B": "benzoic acid will undergo association",
+    "C": "observed molar mass of benzoic acid in benzene will be less than normal molar mass",
+    "D": "observed molar mass of benzoic acid in benzene will be more than normal molar mass"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "In benzene benzoic acid forms dimers, so the observed molar mass is nearly double."
+  },
+  {
+   "id": 47,
+   "section": "General",
+   "question": "The van't Hoff factor (i) accounts for",
+   "options": {
+    "A": "degree of solubilisation of solute",
+    "B": "extent of dissociation of solute",
+    "C": "extent of dissolution of solute",
+    "D": "degree of solubilisation of solution"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "The van't Hoff factor measures the extent of dissociation (or association) of the solute."
+  },
+  {
+   "id": 48,
+   "section": "General",
+   "question": "The molarity of pure water is",
+   "options": {
+    "A": "55.5",
+    "B": "50.5",
+    "C": "18",
+    "D": "60.5"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "1000 g water = 55.5 mol in one litre, so molarity is 55.5 M."
+  },
+  {
+   "id": 49,
+   "section": "General",
+   "question": "What is the mole fraction of solute in 1 M aqueous solution?",
+   "options": {
+    "A": "0.0354",
+    "B": "0.0177",
+    "C": "0.177",
+    "D": "1.770"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "1 M solution has about 55.5 mol water per litre, giving a mole fraction of about 0.0177."
+  },
+  {
+   "id": 50,
+   "section": "General",
+   "question": "Which of the following has been basic to origin of life?",
+   "options": {
+    "A": "carbohydrates",
+    "B": "proteins",
+    "C": "nucleic acids",
+    "D": "nucleoproteins"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Nucleic acids are regarded as basic to the origin of life."
+  },
+  {
+   "id": 51,
+   "section": "General",
+   "question": "Which of the following is Lucas reagent?",
+   "options": {
+    "A": "ZnCl2/conc HCl",
+    "B": "Br2/CCl4",
+    "C": "ammoniacal silver nitrate",
+    "D": "cold alkaline KMnO4"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Lucas reagent is anhydrous ZnCl2 with concentrated HCl."
+  },
+  {
+   "id": 52,
+   "section": "General",
+   "question": "11.2 litres of a gas at STP weighs 14 g. The gas could not be",
+   "options": {
+    "A": "N2",
+    "B": "CO",
+    "C": "C2H4",
+    "D": "N2O"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "11.2 L is 0.5 mol, so the molar mass is 28; N2O has molar mass 44."
+  },
+  {
+   "id": 53,
+   "section": "General",
+   "question": "Manganese achieves its maximum oxidation state in which of these compounds?",
+   "options": {
+    "A": "MnO2",
+    "B": "Mn3O4",
+    "C": "KMnO4",
+    "D": "N2O"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "In KMnO4 manganese is in the +7 state, its maximum."
+  },
+  {
+   "id": 54,
+   "section": "General",
+   "question": "Molecular weight of a gas that diffuses twice as rapidly as the gas with molecular weight 64 is",
+   "options": {
+    "A": "16",
+    "B": "8",
+    "C": "256",
+    "D": "32"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "$\\dfrac{r_1}{r_2}=\\sqrt{\\dfrac{M_2}{M_1}}=2\\Rightarrow M_1=\\dfrac{64}{4}=16$."
+  },
+  {
+   "id": 55,
+   "section": "General",
+   "question": "When phenol is treated with CHCl3 and NaOH, the product formed is",
+   "options": {
+    "A": "salicylic acid",
+    "B": "salicylaldehyde",
+    "C": "benzaldehyde",
+    "D": "benzoic acid"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Phenol with CHCl3 and aqueous NaOH undergoes the Reimer-Tiemann reaction to give salicylaldehyde."
+  },
+  {
+   "id": 57,
+   "section": "General",
+   "question": "Which of the following will change the value of equilibrium constant for the reaction between H2(g) and I2(g)?",
+   "options": {
+    "A": "adding a catalyst",
+    "B": "increasing pressure",
+    "C": "increasing temperature",
+    "D": "increasing concentration of solvent"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "The equilibrium constant depends only on temperature."
+  },
+  {
+   "id": 58,
+   "section": "General",
+   "question": "A well stoppered thermos flask contains some ice cubes. This is an example of a",
+   "options": {
+    "A": "closed system",
+    "B": "open system",
+    "C": "isolated system",
+    "D": "non-thermodynamic system"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "No matter or energy is exchanged, so it is an isolated system."
+  },
+  {
+   "id": 59,
+   "section": "General",
+   "question": "Which of the following functional groups is identified by Baeyer's test?",
+   "options": {
+    "A": ">C=O",
+    "B": "-CHO",
+    "C": "-COOH",
+    "D": ">C=C<"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Baeyer's test detects unsaturation (>C=C<) by decolourising alkaline KMnO4."
+  },
+  {
+   "id": 60,
+   "section": "General",
+   "question": "Which among the following is used to produce artificial rain?",
+   "options": {
+    "A": "copper oxide",
+    "B": "carbon monoxide",
+    "C": "silver iodide",
+    "D": "silver nitrate"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Silver iodide is used for cloud seeding."
+  },
+  {
+   "id": 61,
+   "section": "General",
+   "question": "Due to rusting the weight of iron",
+   "options": {
+    "A": "decreases",
+    "B": "increases",
+    "C": "remains the same",
+    "D": "uncertain"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Rusting adds oxygen, so the weight increases."
+  },
+  {
+   "id": 62,
+   "section": "General",
+   "question": "Which of the following is not an extensive property?",
+   "options": {
+    "A": "enthalpy",
+    "B": "entropy",
+    "C": "specific heat",
+    "D": "volume"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Specific heat is an intensive property."
+  },
+  {
+   "id": 63,
+   "section": "General",
+   "question": "For a reaction to occur spontaneously",
+   "options": {
+    "A": "$\\Delta H-T\\Delta S$ must be negative",
+    "B": "$\\Delta H+T\\Delta S$ must be negative",
+    "C": "$\\Delta H$ must be negative",
+    "D": "$\\Delta S$ must be negative"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Spontaneity needs $\\Delta G=\\Delta H-T\\Delta S<0$."
+  },
+  {
+   "id": 64,
+   "section": "General",
+   "question": "Which of the following is the main ingredient of cement?",
+   "options": {
+    "A": "Limestone",
+    "B": "Silica clay",
+    "C": "Gypsum",
+    "D": "Ash"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Limestone (calcium carbonate) is the main raw material of cement."
+  },
+  {
+   "id": 65,
+   "section": "General",
+   "question": "Which of the following has a stable oxidation state of zero?",
+   "options": {
+    "A": "Na",
+    "B": "N",
+    "C": "Pb",
+    "D": "F"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Nitrogen exists as N2 with zero oxidation state."
+  },
+  {
+   "id": 66,
+   "section": "General",
+   "question": "Which gas is formed when CaC2 is allowed to react with dilute HCl?",
+   "options": {
+    "A": "ethane",
+    "B": "ethene",
+    "C": "ethyne",
+    "D": "methane"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "CaC2 with dilute acid gives ethyne (acetylene)."
+  },
+  {
+   "id": 68,
+   "section": "General",
+   "question": "The study of fossils is called",
+   "options": {
+    "A": "cytology",
+    "B": "palaeontology",
+    "C": "hepatology",
+    "D": "organic evolution"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Palaeontology is the study of fossils."
+  },
+  {
+   "id": 69,
+   "section": "General",
+   "question": "The nature of bonding in graphite is",
+   "options": {
+    "A": "covalent",
+    "B": "ionic",
+    "C": "metallic",
+    "D": "coordinate"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Graphite has a giant covalent network within each layer."
+  },
+  {
+   "id": 70,
+   "section": "General",
+   "question": "Which one of the following is not a planar molecule?",
+   "options": {
+    "A": "H2O",
+    "B": "BF3",
+    "C": "CCl4",
+    "D": "Benzene"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "CCl4 is tetrahedral and hence not planar."
+  },
+  {
+   "id": 71,
+   "section": "General",
+   "question": "The strongest acid among the following is",
+   "options": {
+    "A": "HClO4",
+    "B": "HClO3",
+    "C": "HClO2",
+    "D": "HClO"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Acid strength rises with the number of oxygen atoms; HClO4 is the strongest."
+  },
+  {
+   "id": 72,
+   "section": "General",
+   "question": "Internal energy of an ideal gas is dependent on its",
+   "options": {
+    "A": "temperature only",
+    "B": "temperature and volume",
+    "C": "temperature and pressure",
+    "D": "temperature, pressure and volume"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "The internal energy of an ideal gas depends only on temperature."
+  },
+  {
+   "id": 73,
+   "section": "General",
+   "question": "Compton effect is associated with",
+   "options": {
+    "A": "X-rays",
+    "B": "Beta rays",
+    "C": "Gamma rays",
+    "D": "None of the above"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "The Compton effect was observed with X-rays."
+  },
+  {
+   "id": 74,
+   "section": "General",
+   "question": "In simple harmonic motion, there is always a constant ratio between the displacement of mass and its",
+   "options": {
+    "A": "speed",
+    "B": "acceleration",
+    "C": "time period",
+    "D": "weight"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "In SHM, acceleration is proportional to displacement: $a=-\\omega^{2}x$."
+  },
+  {
+   "id": 75,
+   "section": "General",
+   "question": "How many structural isomers of C5H10 will show geometric isomerism?",
+   "options": {
+    "A": "1",
+    "B": "2",
+    "C": "3",
+    "D": "zero"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Only pent-2-ene among the C5H10 isomers shows cis-trans isomerism."
+  },
+  {
+   "id": 76,
+   "section": "General",
+   "question": "The resistance of a conductor is R. The resistance of another conductor of identical material and equal length with twice the diameter is",
+   "options": {
+    "A": "R/4",
+    "B": "R/2",
+    "C": "2R",
+    "D": "4R"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "$R\\propto 1/A\\propto 1/d^{2}$, so doubling the diameter gives $R/4$."
+  },
+  {
+   "id": 77,
+   "section": "General",
+   "question": "The highest proportion of gas in the sun is that of",
+   "options": {
+    "A": "hydrogen",
+    "B": "helium",
+    "C": "carbon dioxide",
+    "D": "nitrogen"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Hydrogen is the most abundant element in the sun."
+  },
+  {
+   "id": 78,
+   "section": "General",
+   "question": "A radioactive nucleus emits a beta particle. The parent and daughter nuclei are",
+   "options": {
+    "A": "isotopes",
+    "B": "isobars",
+    "C": "isomers",
+    "D": "isotones"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Beta emission changes Z but not A, so the nuclei are isobars."
+  },
+  {
+   "id": 79,
+   "section": "General",
+   "question": "Electrical conductivity of a semiconductor",
+   "options": {
+    "A": "decreases with the rise in temperature",
+    "B": "increases with the rise in temperature",
+    "C": "does not change with the rise in temperature",
+    "D": "first increases and then decreases"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "More charge carriers are produced on heating, so conductivity rises."
+  },
+  {
+   "id": 80,
+   "section": "General",
+   "question": "Mirage is a phenomenon due to",
+   "options": {
+    "A": "refraction of light",
+    "B": "reflection of light",
+    "C": "total internal reflection of light",
+    "D": "diffraction of light"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "A mirage is caused by total internal reflection in layers of hot air."
+  },
+  {
+   "id": 81,
+   "section": "General",
+   "question": "The half-life of a radioactive nucleus is 3 hours. In 9 hours its activity will be reduced to a factor of",
+   "options": {
+    "A": "1/9",
+    "B": "1/27",
+    "C": "1/6",
+    "D": "1/8"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "9 hours is three half-lives, so the activity falls to $(1/2)^{3}=1/8$."
+  },
+  {
+   "id": 82,
+   "section": "General",
+   "question": "When a beta-particle is emitted from a nucleus then its neutron-proton ratio",
+   "options": {
+    "A": "increases",
+    "B": "decreases",
+    "C": "remains unchanged",
+    "D": "increases/decreases depending upon the nucleus"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "In beta-minus decay a neutron turns into a proton, so the neutron-proton ratio decreases."
+  },
+  {
+   "id": 83,
+   "section": "General",
+   "question": "When a ray of light enters from one medium to another, then which of the following does not change?",
+   "options": {
+    "A": "Frequency",
+    "B": "Wavelength",
+    "C": "Speed",
+    "D": "Amplitude"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Frequency is set by the source and does not change on refraction."
+  },
+  {
+   "id": 84,
+   "section": "General",
+   "question": "A metal coin is at the bottom of a beaker filled with a liquid of refractive index 4/3 to height 6 cm. To an observer looking from above the surface of the liquid, the coin will appear at a depth of",
+   "options": {
+    "A": "1.5 cm",
+    "B": "6.75 cm",
+    "C": "4.5 cm",
+    "D": "7.5 cm"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Apparent depth $=\\dfrac{6}{4/3}=4.5$ cm."
+  },
+  {
+   "id": 85,
+   "section": "General",
+   "question": "The primary origin(s) of magnetism lies in",
+   "options": {
+    "A": "polar nature of molecules",
+    "B": "intrinsic spin of electron",
+    "C": "Pauli exclusion principle",
+    "D": "None of these"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Magnetism arises mainly from the intrinsic spin of electrons."
+  },
+  {
+   "id": 86,
+   "section": "General",
+   "question": "The transition of electron from n=4, 5, 6 ... to n=3 corresponds to",
+   "options": {
+    "A": "Lyman series",
+    "B": "Balmer series",
+    "C": "Paschen series",
+    "D": "Brackett series"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Transitions ending at n=3 form the Paschen series."
+  },
+  {
+   "id": 87,
+   "section": "General",
+   "question": "In Bohr's model of an atom, which of the following is an integral multiple of h/2pi?",
+   "options": {
+    "A": "Kinetic energy",
+    "B": "Radius of an atom",
+    "C": "Potential energy",
+    "D": "Angular momentum"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "$mvr=n\\dfrac{h}{2\\pi}$: angular momentum is quantised."
+  },
+  {
+   "id": 88,
+   "section": "General",
+   "question": "The core of any transformer is laminated so as to",
+   "options": {
+    "A": "reduce the energy loss due to eddy currents",
+    "B": "make it light weight",
+    "C": "make it robust and strong",
+    "D": "increase the secondary voltage"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Laminations break the eddy-current paths and reduce loss."
+  },
+  {
+   "id": 89,
+   "section": "General",
+   "question": "An ac circuit has a resistance of 12 ohm and an impedance of 15 ohm. The power factor of the circuit will be",
+   "options": {
+    "A": "0.8",
+    "B": "0.125",
+    "C": "0.4",
+    "D": "1.25"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Power factor $=R/Z=12/15=0.8$."
+  },
+  {
+   "id": 90,
+   "section": "General",
+   "question": "Cell or tissue death within a living body is called",
+   "options": {
+    "A": "Neutrophilia",
+    "B": "Nephrosis",
+    "C": "Necrosis",
+    "D": "Neoplasia"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Necrosis is the death of cells or tissue in a living body."
+  },
+  {
+   "id": 91,
+   "section": "General",
+   "question": "The supersonic jets cause pollution by the thinning of",
+   "options": {
+    "A": "CO2 layer",
+    "B": "SO2 layer",
+    "C": "O2 layer",
+    "D": "O3 layer"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Supersonic jets release gases that thin the ozone layer."
+  },
+  {
+   "id": 92,
+   "section": "General",
+   "question": "The force per unit charge is known as",
+   "options": {
+    "A": "electric flux",
+    "B": "electric field",
+    "C": "electric potential",
+    "D": "electric current"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Electric field $E=F/q$."
+  },
+  {
+   "id": 93,
+   "section": "General",
+   "question": "A convex lens of focal length 20 cm is cut into two equal parts to obtain two plano-convex lenses. The two parts are then put in contact. The focal length of the combination is",
+   "options": {
+    "A": "zero",
+    "B": "5 cm",
+    "C": "10 cm",
+    "D": "20 cm"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Each half has $f=40$ cm; in contact $\\dfrac1F=\\dfrac1{40}+\\dfrac1{40}$, so $F=20$ cm."
+  },
+  {
+   "id": 94,
+   "section": "General",
+   "question": "Resolving power of microscope depends upon",
+   "options": {
+    "A": "wavelength of light used (directly proportional)",
+    "B": "wavelength of light used (inversely proportional)",
+    "C": "frequency of light used",
+    "D": "focal length of objective"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Resolving power $=2\\mu\\sin\\theta/\\lambda$, so it is inversely proportional to wavelength."
+  },
+  {
+   "id": 95,
+   "section": "General",
+   "question": "According to Huygens' principle, light is a form of",
+   "options": {
+    "A": "particle",
+    "B": "rays",
+    "C": "wave",
+    "D": "radiation"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Huygens' principle treats light as a wave."
+  },
+  {
+   "id": 97,
+   "section": "General",
+   "question": "The image formed by a plane mirror is",
+   "options": {
+    "A": "Real and same size as the object",
+    "B": "Virtual, same size as the object",
+    "C": "Real and magnified",
+    "D": "None of these"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "A plane mirror forms a virtual image of the same size."
+  },
+  {
+   "id": 98,
+   "section": "General",
+   "question": "The distance between a point source of light and a screen is doubled. The intensity of light on the screen will be",
+   "options": {
+    "A": "Four times the original value",
+    "B": "Half of the original value",
+    "C": "Two times the original value",
+    "D": "One quarter the original value"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Intensity $\\propto 1/d^{2}$, so doubling the distance makes it one quarter."
+  },
+  {
+   "id": 99,
+   "section": "General",
+   "question": "If there was no atmosphere the average temperature on the surface of the earth would be",
+   "options": {
+    "A": "lower",
+    "B": "higher",
+    "C": "same as now",
+    "D": "0 degree C"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Without the greenhouse effect the earth would be colder."
+  },
+  {
+   "id": 100,
+   "section": "General",
+   "question": "Electromagnetic waves are",
+   "options": {
+    "A": "Longitudinal waves",
+    "B": "Transverse waves",
+    "C": "Neither Longitudinal nor Transverse",
+    "D": "Stationary waves"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0.25
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Electromagnetic waves are transverse."
+  }
+ ]
+}
