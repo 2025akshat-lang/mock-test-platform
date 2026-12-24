@@ -382,6 +382,40 @@
     #notes-recursive-back.show {
       display:inline-flex;
     }
+      #settings-panel,
+    #settings-panel > div,
+    #settings-panel main,
+    #settings-panel section,
+    #st-root,
+    #st-root > div {
+      width:100% !important;
+      max-width:100% !important;
+      margin-left:0 !important;
+      margin-right:0 !important;
+      box-sizing:border-box !important;
+    }
+    #st-root {
+      padding:6px 4px 86px !important;
+    }
+    #st-root > * {
+      width:100% !important;
+      margin-left:0 !important;
+      margin-right:0 !important;
+      border-radius:10px !important;
+      box-sizing:border-box !important;
+    }
+    #st-root button:not(.c6b-btn) {
+      flex:1 1 0 !important;
+      min-width:0 !important;
+      justify-content:center !important;
+      text-align:center !important;
+    }
+    #st-root div:has(> button:not(.c6b-btn)) {
+      display:flex !important;
+      flex-wrap:wrap !important;
+      width:100% !important;
+      gap:8px !important;
+    }
   </style>
 
   <!-- DOMPurify -->
@@ -722,11 +756,32 @@
   <div id="settings-panel" class="app-panel-wrapper">
     <div class="st-wrap notes-container" style="height:100vh !important; height:100dvh !important; overflow-y:auto !important; -webkit-overflow-scrolling:touch; box-sizing:border-box; padding-bottom:90px;">
       <div class="app-top-bar">
-        <div class="hamburger-btn" role="button" tabindex="0" aria-label="Open menu" onclick="ControlPanel.toggleSidebar()">
-          <span></span><span></span><span></span>
-        </div>
-        <h2>⚙️ <span data-i18n="st.title">Settings</span></h2>
+      <div class="hamburger-btn" role="button" tabindex="0" aria-label="Open menu" onclick="ControlPanel.toggleSidebar()">
+        <span></span><span></span><span></span>
       </div>
+      <div class="goal-selector">
+        <svg width="30" height="30" viewBox="0 0 36 36" fill="none" aria-hidden="true" style="flex-shrink:0;">
+          <path d="M5 10.5C5 9.4 5.9 8.5 7 8.5H14.5C16.4 8.5 18 10.1 18 12V27.5C18 26.1 16.9 25 15.5 25H7C5.9 25 5 24.1 5 23V10.5Z" stroke="#0f172a" stroke-width="2.2" stroke-linejoin="round"/>
+          <path d="M31 10.5C31 9.4 30.1 8.5 29 8.5H21.5C19.6 8.5 18 10.1 18 12V27.5C18 26.1 19.1 25 20.5 25H29C30.1 25 31 24.1 31 23V10.5Z" stroke="#0f172a" stroke-width="2.2" stroke-linejoin="round"/>
+          <path d="M18 5.5L20.8 11.5L18 16.5L15.2 11.5L18 5.5Z" fill="#2563eb"/>
+          <circle cx="18" cy="11.6" r="1.1" fill="#ffffff"/>
+        </svg>
+        <div class="brand-title-wrap">
+          <h1>Akshat Settings</h1>
+          <span class="brand-sub-pill">MOCKS &amp; NOTES</span>
+        </div>
+      </div>
+      <div id="quick-settings-search" aria-hidden="true">
+        <input id="settings-search-input" type="search" aria-label="Search settings" placeholder="Search settings..." oninput="window.HeaderSearch && window.HeaderSearch.onInput('settings')" onkeydown="if(event.key==='Escape'){ window.HeaderSearch && window.HeaderSearch.close('settings', true); }" />
+        <button type="button" id="settings-search-clear" class="header-clear-btn" aria-label="Clear settings search" onclick="window.HeaderSearch && window.HeaderSearch.clear('settings')">&times;</button>
+      </div>
+      <button type="button" id="settings-search-toggle" class="header-search-btn" aria-label="Search settings" onclick="window.HeaderSearch && window.HeaderSearch.toggle('settings', event)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+        </svg>
+      </button>
+    </div>
       <div id="st-root">Settings are loading…</div>
     </div>
   </div>
@@ -1187,9 +1242,18 @@
             window.HeaderSearch.toggleNotesFilter();
             return true;
           }
-          if (isInsideNotesSubject() && window.NotesEngine && typeof window.NotesEngine.renderCategories === 'function') {
-            window.NotesEngine.renderCategories();
-            return true;
+          if (isInsideNotesSubject() && window.NotesEngine) {
+            if (typeof window.NotesEngine.renderHome === 'function') {
+              window.NotesEngine.renderHome();
+              return true;
+            }
+            var fallbackFn = ['renderHome', 'renderCategories', 'showHome', 'showCategories', 'renderManifest', 'init'].find(function (fn) {
+              return typeof window.NotesEngine[fn] === 'function';
+            });
+            if (fallbackFn) {
+              window.NotesEngine[fallbackFn]();
+              return true;
+            }
           }
           if (window.ControlPanel && typeof window.ControlPanel.switchPanel === 'function') {
             window.ControlPanel.switchPanel('mock-panel');
