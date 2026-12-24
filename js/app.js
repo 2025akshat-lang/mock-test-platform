@@ -410,43 +410,135 @@ const MockPanel = (() => {
     }
   }
 
-  // ---------- INSTRUCTION MODAL (EN / HI) ----------
+  // ---------- INSTRUCTION MODAL (Default / Custom CBT / Pen-and-Paper OMR) ----------
   let instrLang = 'en';
   let pendingStart = null;
   let pendingTest = null;
+  let loadedDefaultInstr = null;
+
+  fetch('data/default-instructions.json')
+    .then(r => (r.ok ? r.json() : null))
+    .then(d => { if (Array.isArray(d) && d.length) loadedDefaultInstr = d; })
+    .catch(() => {});
 
   const DEFAULT_INSTR_EN = [
-    "This is a digital mock test of a paper that is actually conducted in pen-and-paper (OMR) mode.",
-    "All questions are compulsory.",
-    "The timer cannot be paused. The test is submitted automatically when the time is over.",
-    "Use of calculators, mobile phones or any external material is not allowed."
-  ];
-  const DEFAULT_INSTR_HI = [
-    "\u092f\u0939 \u090f\u0915 \u0921\u093f\u091c\u093f\u091f\u0932 \u092e\u0949\u0915 \u091f\u0947\u0938\u094d\u091f \u0939\u0948; \u092e\u0942\u0932 \u092a\u0947\u092a\u0930 \u092a\u0947\u0928-\u092a\u0947\u092a\u0930 (OMR) \u092e\u094b\u0921 \u092e\u0947\u0902 \u0939\u094b\u0924\u093e \u0939\u0948\u0964",
-    "\u0938\u092d\u0940 \u092a\u094d\u0930\u0936\u094d\u0928 \u0905\u0928\u093f\u0935\u093e\u0930\u094d\u092f \u0939\u0948\u0902\u0964",
-    "\u091f\u093e\u0907\u092e\u0930 \u0930\u094b\u0915\u093e \u0928\u0939\u0940\u0902 \u091c\u093e \u0938\u0915\u0924\u093e\u0964 \u0938\u092e\u092f \u0938\u092e\u093e\u092a\u094d\u0924 \u0939\u094b\u0928\u0947 \u092a\u0930 \u091f\u0947\u0938\u094d\u091f \u0938\u094d\u0935\u0924\u0903 \u091c\u092e\u093e \u0939\u094b \u091c\u093e\u090f\u0917\u093e\u0964",
-    "\u0915\u0948\u0932\u0915\u0941\u0932\u0947\u091f\u0930, \u092e\u094b\u092c\u093e\u0907\u0932 \u092b\u094b\u0928 \u092f\u093e \u0915\u093f\u0938\u0940 \u092c\u093e\u0939\u0930\u0940 \u0938\u093e\u092e\u0917\u094d\u0930\u0940 \u0915\u093e \u0909\u092a\u092f\u094b\u0917 \u0935\u0930\u094d\u091c\u093f\u0924 \u0939\u0948\u0964"
+    "This test carries negative marking exactly as shown for each question — check the marks shown before answering.",
+    "Once the test starts, the timer cannot be paused. The test auto-submits when time runs out.",
+    "Do not refresh or close this page during the test — your progress may be lost.",
+    "Your answer is recorded only after you press 'Save & Next'.",
+    "You can mark a question for review and revisit anytime before submitting using the Question Palette.",
+    "Use of calculators, mobile phones, or any external material is not allowed."
   ];
 
+  const DEFAULT_INSTR_HI = [
+    "इस टेस्ट में प्रत्येक प्रश्न के लिए दिखाए गए अनुसार नेगेटिव मार्किंग है — उत्तर देने से पहले अंक जांच लें।",
+    "टेस्ट शुरू होने के बाद टाइमर रोका नहीं जा सकता। समय समाप्त होने पर टेस्ट अपने-आप सबमिट हो जाएगा।",
+    "टेस्ट के दौरान इस पेज को रिफ्रेश या बंद न करें।",
+    "आपका उत्तर 'Save & Next' दबाने पर ही सुरक्षित होता है।",
+    "आप किसी भी प्रश्न को रिव्यू के लिए मार्क करके सबमिट करने से पहले दोबारा देख सकते हैं।",
+    "कैलकुलेटर, मोबाइल फोन या किसी भी बाहरी सामग्री का उपयोग वर्जित है।"
+  ];
+
+  const DEFAULT_INSTR_UR = [
+    "اس ٹیسٹ میں ہر سوال کے لیے دکھائے گئے اصول کے مطابق منفی مارکنگ ہے۔",
+    "ٹیسٹ شروع ہونے کے بعد ٹائمر روکا نہیں جا سکتا، وقت ختم ہونے پر ٹیسٹ خود بخود جمع ہو جائے گا۔",
+    "ٹیسٹ کے دوران اس صفحے کو ریفریش یا بند نہ کریں۔",
+    "آپ کا جواب صرف 'Save & Next' دبانے کے بعد محفوظ ہوتا ہے۔",
+    "آپ کسی بھی سوال کو ریویو کے لیے نشان زد کر کے جمع کرنے سے پہلے دوبارہ دیکھ سکتے ہیں۔",
+    "کیلکولیٹر، موبائل فون یا کسی بھی بیرونی مواد کا استعمال ممنوع ہے۔"
+  ];
+
+  const OMR_INSTR_EN = [
+    "This is a digitized practice version of an exam conducted in pen-and-paper (OMR) mode. Enter any dummy integer Roll Number above (do not use personal details).",
+    "Do not write your name or any mark of identification anywhere on the OMR Response Sheet in the actual exam.",
+    "Each multiple-choice question carries 1 mark unless shown otherwise on the question screen.",
+    "Space for rough work is provided at the beginning and end of the physical booklet.",
+    "There is negative marking in Multiple Choice Questions: 0.25 mark is deducted for each wrong answer.",
+    "Electronic gadgets such as mobile phones, calculators, or smart devices are strictly prohibited.",
+    "Check the serial order of questions at the beginning of the test.",
+    "In the physical exam, answers are marked on the separate OMR response sheet and handed over to the invigilator.",
+    "Do not fold or wrinkle the physical OMR response sheet.",
+    "Fill only one most appropriate circle completely for each question (A, B, C, or D)."
+  ];
+
+  const OMR_INSTR_HI = [
+    "यह पेन-एंड-पेपर (OMR) मोड में होने वाली परीक्षा का डिजिटल अभ्यास संस्करण है। अभ्यास के लिए ऊपर कोई भी डमी पूर्णांक रोल नंबर भरें (निजी जानकारी न डालें)।",
+    "वास्तविक परीक्षा की OMR शीट पर अपना नाम या कोई पहचान चिह्न न लिखें।",
+    "जब तक स्क्रीन पर अलग न दिखाया जाए, प्रत्येक बहुविकल्पीय प्रश्न 1 अंक का है।",
+    "मूल प्रश्न पुस्तिका के आरंभ और अंत में रफ कार्य के लिए स्थान दिया जाता है।",
+    "बहुविकल्पीय प्रश्नों में नेगेटिव मार्किंग है: प्रत्येक गलत उत्तर के लिए 0.25 अंक काटे जाते हैं।",
+    "मोबाइल फोन, कैलकुलेटर या किसी भी इलेक्ट्रॉनिक उपकरण का उपयोग पूर्णतः वर्जित है।",
+    "परीक्षा शुरू करते समय प्रश्नों का क्रम जांच लें।",
+    "मूल परीक्षा में उत्तर अलग OMR शीट पर भरकर निरीक्षक को जमा करने होते हैं।",
+    "मूल OMR शीट को मोड़ें या सिकोड़ें नहीं।",
+    "प्रत्येक प्रश्न के चार विकल्पों (A, B, C, D) में से केवल एक सही गोला पूरा भरें।"
+  ];
+
+  const OMR_INSTR_UR = [
+    "یہ قلم اور کاغذ (OMR) موڈ میں ہونے والے امتحان کا ڈیجیٹل مشقی نسخہ ہے۔ اوپر کوئی بھی فرضی عددی رول نمبر درج کریں (ذاتی تفصیلات نہ لکھیں)۔",
+    "اصل امتحان میں OMR جوابی شیٹ پر اپنا نام یا شناخت کا کوئی نشان نہ لکھیں۔",
+    "اگر اسکرین پر مختلف نہ دکھایا جائے تو ہر کثیر الانتخابی سوال 1 نمبر کا ہے۔",
+    "اصل سوالنامے کے شروع اور آخر میں رف کام کے لیے جگہ دی جاتی ہے۔",
+    "کثیر الانتخابی سوالات میں منفی مارکنگ ہے: ہر غلط جواب پر 0.25 نمبر کاٹے جاتے ہیں۔",
+    "موبائل فون، کیلکولیٹر یا کسی بھی الیکٹرانک آلے کا استعمال سختی سے ممنوع ہے۔",
+    "امتحان کے آغاز میں سوالات کی ترتیب چیک کر لیں۔",
+    "اصل امتحان میں جوابات علیحدہ OMR شیٹ پر نشان زد کر کے نگران کے حوالے کیے جاتے ہیں۔",
+    "اصل OMR شیٹ کو موڑیں یا شکن نہ ڈالیں۔",
+    "ہر سوال کے چار اختیارات (A, B, C, D) میں سے صرف ایک درست دائرہ مکمل بھریں۔"
+  ];
+
+  function isPaperOmrTest(test) {
+    if (!test) return false;
+    const mode = String(test.mode || test.paperMode || test.examMode || '').toLowerCase();
+    if (mode === 'cbt') return false;
+    if (mode === 'omr' || mode === 'paper' || mode === 'pen-paper' || test.requireDummyRoll === true) return true;
+    const tag = String(test.id || test.file || test.section || '').toLowerCase();
+    return tag.startsWith('jmi') || tag.includes('/jmi/') || tag.includes('jmi-');
+  }
+
   function instrText(test, lang) {
-    const en = (test && Array.isArray(test.instructions) && test.instructions.length) ? test.instructions : DEFAULT_INSTR_EN;
-    const hi = (test && Array.isArray(test.instructions_hi) && test.instructions_hi.length) ? test.instructions_hi : DEFAULT_INSTR_HI;
-    return lang === 'hi' ? hi : en;
+    const omr = isPaperOmrTest(test);
+    const hasEn = test && Array.isArray(test.instructions) && test.instructions.length;
+    const hasHi = test && Array.isArray(test.instructions_hi) && test.instructions_hi.length;
+    const hasUr = test && Array.isArray(test.instructions_ur) && test.instructions_ur.length;
+    const fallbackEn = omr ? OMR_INSTR_EN : (loadedDefaultInstr || DEFAULT_INSTR_EN);
+    const fallbackHi = omr ? OMR_INSTR_HI : DEFAULT_INSTR_HI;
+    const fallbackUr = omr ? OMR_INSTR_UR : DEFAULT_INSTR_UR;
+    if (lang === 'hi') return hasHi ? test.instructions_hi : (hasEn ? test.instructions : fallbackHi);
+    if (lang === 'ur') return hasUr ? test.instructions_ur : (hasEn ? test.instructions : fallbackUr);
+    return hasEn ? test.instructions : fallbackEn;
   }
 
   function renderInstrList() {
     const list = document.getElementById('instr-list');
     if (!list) return;
-    const arr = instrText(pendingTest, instrLang);
-    list.innerHTML = arr.map(x => `<li style="margin-bottom:6px;">${x}</li>`).join('');
-    const en = document.getElementById('instr-lang-en');
-    const hi = document.getElementById('instr-lang-hi');
-    if (en && hi) {
-      en.style.background = instrLang === 'en' ? '#2563eb' : '#f1f5f9';
-      en.style.color = instrLang === 'en' ? '#fff' : '#0f172a';
-      hi.style.background = instrLang === 'hi' ? '#2563eb' : '#f1f5f9';
-      hi.style.color = instrLang === 'hi' ? '#fff' : '#0f172a';
+    const omr = isPaperOmrTest(pendingTest);
+    const paperBox = document.getElementById('instr-paper-box');
+    if (paperBox) paperBox.style.display = omr ? 'block' : 'none';
+    const note = document.getElementById('instr-paper-note');
+    if (note) {
+      note.textContent = instrLang === 'hi'
+        ? 'Original paper contains instructions (पेन-एंड-पेपर / OMR मोड)'
+        : instrLang === 'ur'
+          ? 'Original paper contains instructions (قلم اور کاغذ / OMR موڈ)'
+          : 'Original paper contains instructions (Pen-and-Paper / OMR Mode)';
     }
+    const arr = instrText(pendingTest, instrLang);
+    list.dir = instrLang === 'ur' ? 'rtl' : 'ltr';
+    list.style.paddingLeft = instrLang === 'ur' ? '0' : '20px';
+    list.style.paddingRight = instrLang === 'ur' ? '20px' : '0';
+    list.innerHTML = arr.map(x => `<li style="margin-bottom:6px;">${x}</li>`).join('');
+    const btns = {
+      en: document.getElementById('instr-lang-en'),
+      hi: document.getElementById('instr-lang-hi'),
+      ur: document.getElementById('instr-lang-ur')
+    };
+    Object.keys(btns).forEach(k => {
+      const b = btns[k];
+      if (!b) return;
+      b.style.background = instrLang === k ? '#2563eb' : '#f1f5f9';
+      b.style.color = instrLang === k ? '#fff' : '#0f172a';
+    });
   }
 
   function showInstructions(test, onStart) {
@@ -454,12 +546,16 @@ const MockPanel = (() => {
     pendingStart = onStart;
     const modal = document.getElementById('instr-modal');
     if (!modal) { if (onStart) onStart(); return; }
+    const rollInput = document.getElementById('instr-dummy-roll');
+    const rollErr = document.getElementById('instr-roll-err');
+    if (rollInput) rollInput.value = '';
+    if (rollErr) rollErr.style.display = 'none';
     modal.style.display = 'flex';
     renderInstrList();
   }
 
   function setInstrLang(lang) {
-    instrLang = (lang === 'hi') ? 'hi' : 'en';
+    instrLang = (lang === 'hi' || lang === 'ur') ? lang : 'en';
     renderInstrList();
   }
 
@@ -471,10 +567,29 @@ const MockPanel = (() => {
   }
 
   function confirmStart() {
+    if (isPaperOmrTest(pendingTest)) {
+      const rollInput = document.getElementById('instr-dummy-roll');
+      const rollErr = document.getElementById('instr-roll-err');
+      const val = rollInput ? rollInput.value.trim() : '';
+      if (!/^\d+$/.test(val)) {
+        if (rollErr) {
+          rollErr.textContent = instrLang === 'hi'
+            ? 'पहले डमी रोल नंबर (केवल अंक, जैसे 12345) दर्ज करें'
+            : instrLang === 'ur'
+              ? 'پہلے فرضی رول نمبر (صرف اعداد، مثلاً 12345) درج کریں'
+              : 'Enter the dummy roll number first';
+          rollErr.style.display = 'block';
+        }
+        if (rollInput) rollInput.focus();
+        return;
+      }
+      if (rollErr) rollErr.style.display = 'none';
+    }
     const modal = document.getElementById('instr-modal');
     if (modal) modal.style.display = 'none';
     const fn = pendingStart;
-    pendingStart = null; pendingTest = null;
+    pendingStart = null;
+    pendingTest = null;
     if (fn) fn();
   }
 
