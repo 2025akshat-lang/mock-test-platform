@@ -32,6 +32,10 @@
     {
      "label": "🟤 South Indian Kingdoms",
      "tag": "south-india"
+    },
+    {
+     "label": "🟠 Harsha (Post-Gupta)",
+     "tag": "harsha"
     }
    ],
    "topics": [
@@ -349,6 +353,154 @@
           "title": "Tosali",
           "detail": "Kalinga — Kalinga yuddh ke baad Ashoka ka pachtawa."
          }
+        ],
+        "areas": [
+         {
+          "label": "Maurya empire (Ashoka ke samay, approx.)",
+          "color": "#2563eb",
+          "polygons": [
+           [
+            [
+             1.1,
+             132.1
+            ],
+            [
+             42.1,
+             87.2
+            ],
+            [
+             137.8,
+             66.3
+            ],
+            [
+             192.4,
+             87.2
+            ],
+            [
+             274.4,
+             111.1
+            ],
+            [
+             329.1,
+             147.0
+            ],
+            [
+             397.4,
+             215.8
+            ],
+            [
+             465.7,
+             275.6
+            ],
+            [
+             534.1,
+             320.5
+            ],
+            [
+             602.4,
+             341.4
+            ],
+            [
+             657.0,
+             356.4
+            ],
+            [
+             684.4,
+             383.3
+            ],
+            [
+             725.4,
+             455.1
+            ],
+            [
+             739.0,
+             485.0
+            ],
+            [
+             698.0,
+             520.9
+            ],
+            [
+             616.0,
+             532.9
+            ],
+            [
+             602.4,
+             568.7
+            ],
+            [
+             561.4,
+             595.7
+            ],
+            [
+             534.1,
+             628.6
+            ],
+            [
+             493.1,
+             664.5
+            ],
+            [
+             446.6,
+             703.3
+            ],
+            [
+             424.7,
+             742.2
+            ],
+            [
+             370.1,
+             745.2
+            ],
+            [
+             315.4,
+             754.2
+            ],
+            [
+             277.2,
+             739.2
+            ],
+            [
+             249.8,
+             664.5
+            ],
+            [
+             225.2,
+             592.7
+            ],
+            [
+             225.2,
+             544.8
+            ],
+            [
+             173.3,
+             550.8
+            ],
+            [
+             124.1,
+             508.9
+            ],
+            [
+             110.4,
+             470.0
+            ],
+            [
+             69.4,
+             431.2
+            ],
+            [
+             53.0,
+             413.2
+            ],
+            [
+             1.1,
+             413.2
+            ]
+           ]
+          ],
+          "short": "MAURYA",
+          "show_label": true
+         }
         ]
        }
       },
@@ -362,7 +514,271 @@
        "basic_overview": "Ashoka was a major Mauryan ruler whose reign is especially associated with the Kalinga War, inscriptions and the propagation of Dhamma.",
        "has_extra_info": true,
        "extra_info_btn_color": "#2563eb",
-       "extra_info_content": "Ashokan inscriptions are among the most important sources for Mauryan history. After the Kalinga War, his public policies emphasized Dhamma, welfare and ethical conduct."
+       "extra_info_content": "Ashokan inscriptions are among the most important sources for Mauryan history. After the Kalinga War, his public policies emphasized Dhamma, welfare and ethical conduct.",
+       "map": {
+        "file": "data/maps/india.svg",
+        "vbw": 1000,
+        "vbh": 1000,
+        "caption": "Map: simplemaps.com. Maurya ka rang wala area approximate hai.",
+        "areas": [
+         {
+          "label": "Maurya empire (Ashoka ke samay, approx.)",
+          "color": "#2563eb",
+          "polygons": [
+           [
+            [
+             1.1,
+             132.1
+            ],
+            [
+             42.1,
+             87.2
+            ],
+            [
+             137.8,
+             66.3
+            ],
+            [
+             192.4,
+             87.2
+            ],
+            [
+             274.4,
+             111.1
+            ],
+            [
+             329.1,
+             147.0
+            ],
+            [
+             397.4,
+             215.8
+            ],
+            [
+             465.7,
+             275.6
+            ],
+            [
+             534.1,
+             320.5
+            ],
+            [
+             602.4,
+             341.4
+            ],
+            [
+             657.0,
+             356.4
+            ],
+            [
+             684.4,
+             383.3
+            ],
+            [
+             725.4,
+             455.1
+            ],
+            [
+             739.0,
+             485.0
+            ],
+            [
+             698.0,
+             520.9
+            ],
+            [
+             616.0,
+             532.9
+            ],
+            [
+             602.4,
+             568.7
+            ],
+            [
+             561.4,
+             595.7
+            ],
+            [
+             534.1,
+             628.6
+            ],
+            [
+             493.1,
+             664.5
+            ],
+            [
+             446.6,
+             703.3
+            ],
+            [
+             424.7,
+             742.2
+            ],
+            [
+             370.1,
+             745.2
+            ],
+            [
+             315.4,
+             754.2
+            ],
+            [
+             277.2,
+             739.2
+            ],
+            [
+             249.8,
+             664.5
+            ],
+            [
+             225.2,
+             592.7
+            ],
+            [
+             225.2,
+             544.8
+            ],
+            [
+             173.3,
+             550.8
+            ],
+            [
+             124.1,
+             508.9
+            ],
+            [
+             110.4,
+             470.0
+            ],
+            [
+             69.4,
+             431.2
+            ],
+            [
+             53.0,
+             413.2
+            ],
+            [
+             1.1,
+             413.2
+            ]
+           ]
+          ],
+          "short": "MAURYA",
+          "show_label": true
+         },
+         {
+          "label": "Kalinga (261 BCE me jeeta gaya)",
+          "color": "#dc2626",
+          "polygons": [
+           [
+            [
+             520.4,
+             550.8
+            ],
+            [
+             575.0,
+             532.9
+            ],
+            [
+             616.0,
+             529.9
+            ],
+            [
+             602.4,
+             565.8
+            ],
+            [
+             561.4,
+             598.7
+            ],
+            [
+             520.4,
+             634.5
+            ],
+            [
+             487.6,
+             664.5
+            ],
+            [
+             479.4,
+             619.6
+            ],
+            [
+             501.3,
+             580.7
+            ]
+           ]
+          ],
+          "opacity": 0.5
+         }
+        ],
+        "pins": [
+         {
+          "x": 565.2,
+          "y": 406.9,
+          "label": "Pataliputra",
+          "title": "Pataliputra",
+          "detail": "Maurya rajdhani."
+         },
+         {
+          "x": 164.8,
+          "y": 529.3,
+          "label": "Girnar",
+          "title": "Girnar",
+          "detail": "Gujarat: Ashoka ke 14 Major Rock Edicts."
+         },
+         {
+          "x": 584.3,
+          "y": 569.0,
+          "label": "Dhauli",
+          "title": "Dhauli",
+          "detail": "Odisha (Kalinga): Kalinga yuddh (261 BCE) ke baad ke Separate Kalinga Edicts."
+         },
+         {
+          "x": 34.2,
+          "y": 227.5,
+          "label": "Kandahar",
+          "title": "Kandahar",
+          "detail": "Afghanistan: Greek aur Aramaic me Ashokan lekh."
+         },
+         {
+          "x": 207.5,
+          "y": 150.3,
+          "label": "Shahbazgarhi",
+          "title": "Shahbazgarhi",
+          "detail": "Pakistan: Kharosthi lipi me Major Rock Edicts."
+         },
+         {
+          "x": 228.0,
+          "y": 592.1,
+          "label": "Sopara",
+          "title": "Sopara",
+          "detail": "Maharashtra: Rock Edicts ke tukde, pashchimi bandargah."
+         },
+         {
+          "x": 363.0,
+          "y": 470.6,
+          "label": "Sanchi",
+          "title": "Sanchi",
+          "detail": "MP: Mahastupa aur Ashokan stambh."
+         },
+         {
+          "x": 514.4,
+          "y": 351.3,
+          "label": "Lumbini",
+          "title": "Lumbini",
+          "detail": "Nepal: Rummindei stambh lekh, Buddha ka janm sthal."
+         },
+         {
+          "x": 337.3,
+          "y": 729.7,
+          "label": "Brahmagiri",
+          "title": "Brahmagiri",
+          "detail": "Karnataka: Maurya ki dakshini seema ke Minor Rock Edicts."
+         }
+        ]
+       }
       }
      ]
     },
@@ -414,6 +830,122 @@
           "label": "Prayagraj",
           "title": "Prayagraj",
           "detail": "Samudragupta ka Ashwamedha aur Allahabad prashasti."
+         }
+        ],
+        "areas": [
+         {
+          "label": "Gupta empire (Chandragupta II ke samay, approx.)",
+          "color": "#7c3aed",
+          "polygons": [
+           [
+            [
+             247.1,
+             215.8
+            ],
+            [
+             329.1,
+             221.8
+            ],
+            [
+             397.4,
+             260.7
+            ],
+            [
+             432.9,
+             290.6
+            ],
+            [
+             520.4,
+             341.4
+            ],
+            [
+             602.4,
+             365.4
+            ],
+            [
+             657.0,
+             377.3
+            ],
+            [
+             692.6,
+             401.2
+            ],
+            [
+             725.4,
+             440.1
+            ],
+            [
+             730.8,
+             491.0
+            ],
+            [
+             684.4,
+             520.9
+            ],
+            [
+             621.5,
+             526.9
+            ],
+            [
+             561.4,
+             532.9
+            ],
+            [
+             479.4,
+             535.8
+            ],
+            [
+             424.7,
+             523.9
+            ],
+            [
+             356.4,
+             523.9
+            ],
+            [
+             301.7,
+             520.9
+            ],
+            [
+             247.1,
+             520.9
+            ],
+            [
+             222.5,
+             535.8
+            ],
+            [
+             178.8,
+             547.8
+            ],
+            [
+             137.8,
+             523.9
+            ],
+            [
+             124.1,
+             497.0
+            ],
+            [
+             159.6,
+             473.0
+            ],
+            [
+             184.2,
+             437.1
+            ],
+            [
+             206.1,
+             386.3
+            ],
+            [
+             238.9,
+             317.5
+            ]
+           ]
+          ],
+          "short": "GUPTA",
+          "show_label": true
          }
         ]
        }
@@ -468,6 +1000,337 @@
           "label": "Badami (Chalukya)",
           "title": "Chalukya",
           "detail": "Vatapi — Badami ki gufaen."
+         }
+        ]
+       }
+      },
+      {
+       "id": "h112",
+       "title": "Chola Empire (Rajaraja I and Rajendra I)",
+       "tags": [
+        "south-india",
+        "ancient"
+       ],
+       "basic_overview": "The Imperial Cholas of Thanjavur became a major power under Rajaraja I (985-1014 CE) and Rajendra I (1014-1044 CE). They controlled much of southern India and parts of Sri Lanka and had a strong navy.",
+       "has_extra_info": true,
+       "extra_info_btn_color": "#92400e",
+       "extra_info_content": "Rajaraja I built the Brihadisvara temple at Thanjavur and conquered northern Sri Lanka. Rajendra I led a campaign to the Ganga, took the title Gangaikonda Chola and founded Gangaikondacholapuram. Around 1025 CE his navy raided Srivijaya in Southeast Asia. The Uttaramerur inscriptions describe village assemblies.",
+       "map": {
+        "file": "data/maps/india.svg",
+        "vbw": 1000,
+        "vbh": 1000,
+        "caption": "Map: simplemaps.com. Chola area approximate hai (Rajendra I ke samay).",
+        "areas": [
+         {
+          "label": "Chola (Rajendra I ke samay, approx.)",
+          "color": "#16a34a",
+          "polygons": [
+           [
+            [
+             296.3,
+             799.1
+            ],
+            [
+             326.3,
+             739.2
+            ],
+            [
+             370.1,
+             718.3
+            ],
+            [
+             411.1,
+             694.4
+            ],
+            [
+             452.1,
+             664.5
+            ],
+            [
+             487.6,
+             667.4
+            ],
+            [
+             449.3,
+             700.3
+            ],
+            [
+             430.2,
+             754.2
+            ],
+            [
+             432.9,
+             781.1
+            ],
+            [
+             419.3,
+             817.0
+            ],
+            [
+             420.6,
+             861.9
+            ],
+            [
+             405.6,
+             897.8
+            ],
+            [
+             381.0,
+             909.7
+            ],
+            [
+             357.8,
+             931.3
+            ],
+            [
+             331.8,
+             906.7
+            ],
+            [
+             323.6,
+             876.8
+            ],
+            [
+             309.9,
+             837.9
+            ]
+           ]
+          ],
+          "short": "CHOLA",
+          "show_label": true
+         },
+         {
+          "label": "Sri Lanka ka jeeta hua hissa",
+          "color": "#16a34a",
+          "polygons": [
+           [
+            [
+             419.3,
+             879.8
+            ],
+            [
+             435.7,
+             882.8
+            ],
+            [
+             457.5,
+             915.7
+            ],
+            [
+             473.9,
+             948.6
+            ],
+            [
+             468.5,
+             978.5
+            ],
+            [
+             441.1,
+             995.0
+            ],
+            [
+             424.7,
+             987.5
+            ],
+            [
+             419.3,
+             948.6
+            ],
+            [
+             416.5,
+             909.7
+            ]
+           ]
+          ],
+          "opacity": 0.55
+         }
+        ],
+        "pins": [
+         {
+          "x": 401.2,
+          "y": 850.2,
+          "label": "Thanjavur",
+          "title": "Thanjavur",
+          "detail": "Chola rajdhani; Brihadisvara mandir (Rajaraja I)."
+         },
+         {
+          "x": 409.7,
+          "y": 837.6,
+          "label": "Gangaikondacholapuram",
+          "title": "Gangaikondacholapuram",
+          "detail": "Rajendra I ki nayi rajdhani, Ganga vijay ke baad."
+         },
+         {
+          "x": 435.7,
+          "y": 924.4,
+          "label": "Anuradhapura",
+          "title": "Anuradhapura",
+          "detail": "Sri Lanka: Rajaraja I ne uttari Lanka jeeti."
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "topic_id": "ancient-harsha",
+     "topic_title": "Harshavardhana",
+     "notes_list": [
+      {
+       "id": "h113",
+       "title": "Harshavardhana (c. 606-647 CE)",
+       "tags": [
+        "harsha",
+        "ancient"
+       ],
+       "basic_overview": "Harshavardhana ruled from Thanesar and later Kannauj and controlled much of northern India. He was stopped on the Narmada by the Chalukya ruler Pulakeshin II.",
+       "has_extra_info": true,
+       "extra_info_btn_color": "#ea580c",
+       "extra_info_content": "Banabhatta wrote the Harshacharita and the Chinese traveller Xuanzang visited during his reign. Harsha wrote the plays Ratnavali, Priyadarshika and Nagananda, held a great assembly at Prayag every five years and patronised Nalanda.",
+       "map": {
+        "file": "data/maps/india.svg",
+        "vbw": 1000,
+        "vbh": 1000,
+        "caption": "Map: simplemaps.com. Harsha ka area approximate hai.",
+        "areas": [
+         {
+          "label": "Harsha ka rajya (approx.)",
+          "color": "#ea580c",
+          "polygons": [
+           [
+            [
+             255.3,
+             215.8
+            ],
+            [
+             329.1,
+             215.8
+            ],
+            [
+             411.1,
+             260.7
+            ],
+            [
+             479.4,
+             311.5
+            ],
+            [
+             561.4,
+             356.4
+            ],
+            [
+             643.4,
+             377.3
+            ],
+            [
+             665.2,
+             425.2
+            ],
+            [
+             657.0,
+             470.0
+            ],
+            [
+             643.4,
+             520.9
+            ],
+            [
+             610.6,
+             535.8
+            ],
+            [
+             575.0,
+             577.7
+            ],
+            [
+             558.7,
+             595.7
+            ],
+            [
+             506.7,
+             580.7
+            ],
+            [
+             479.4,
+             544.8
+            ],
+            [
+             411.1,
+             505.9
+            ],
+            [
+             342.7,
+             505.9
+            ],
+            [
+             288.1,
+             514.9
+            ],
+            [
+             244.4,
+             517.9
+            ],
+            [
+             206.1,
+             502.9
+            ],
+            [
+             178.8,
+             473.0
+            ],
+            [
+             192.4,
+             425.2
+            ],
+            [
+             228.0,
+             380.3
+            ],
+            [
+             249.8,
+             320.5
+            ]
+           ]
+          ],
+          "short": "HARSHA",
+          "show_label": true
+         }
+        ],
+        "pins": [
+         {
+          "x": 338.1,
+          "y": 276.5,
+          "label": "Thanesar",
+          "title": "Thanesar",
+          "detail": "Pushyabhuti vansh ki shuruaati rajdhani."
+         },
+         {
+          "x": 422.5,
+          "y": 363.9,
+          "label": "Kannauj",
+          "title": "Kannauj",
+          "detail": "Harsha ki baad ki rajdhani."
+         },
+         {
+          "x": 475.3,
+          "y": 412.3,
+          "label": "Prayagraj",
+          "title": "Prayagraj",
+          "detail": "Har paanch saal me mahamoksha parishad."
+         },
+         {
+          "x": 573.4,
+          "y": 421.0,
+          "label": "Nalanda",
+          "title": "Nalanda",
+          "detail": "Xuanzang yahan padhe; Harsha ka sanrakshan."
+         },
+         {
+          "x": 304.2,
+          "y": 509.5,
+          "label": "Narmada tat",
+          "title": "Narmada tat",
+          "detail": "Pulakeshin II se haar (c. 618-19 CE)."
          }
         ]
        }
@@ -554,6 +1417,170 @@
           "label": "Gwalior",
           "title": "Gwalior",
           "detail": "Khalji-Tughlaq ke daur ka mahatvapurn kila."
+         }
+        ],
+        "areas": [
+         {
+          "label": "Delhi Sultanate ka peak (Muhammad bin Tughlaq, approx.)",
+          "color": "#dc2626",
+          "polygons": [
+           [
+            [
+             192.4,
+             156.0
+            ],
+            [
+             260.8,
+             185.9
+            ],
+            [
+             288.1,
+             206.8
+            ],
+            [
+             356.4,
+             230.8
+            ],
+            [
+             411.1,
+             275.6
+            ],
+            [
+             452.1,
+             305.5
+            ],
+            [
+             534.1,
+             350.4
+            ],
+            [
+             616.0,
+             365.4
+            ],
+            [
+             657.0,
+             395.3
+            ],
+            [
+             698.0,
+             410.2
+            ],
+            [
+             739.0,
+             455.1
+            ],
+            [
+             725.4,
+             500.0
+            ],
+            [
+             670.7,
+             520.9
+            ],
+            [
+             616.0,
+             514.9
+            ],
+            [
+             561.4,
+             529.9
+            ],
+            [
+             506.7,
+             559.8
+            ],
+            [
+             479.4,
+             610.6
+            ],
+            [
+             484.9,
+             667.4
+            ],
+            [
+             449.3,
+             700.3
+            ],
+            [
+             430.2,
+             754.2
+            ],
+            [
+             432.9,
+             781.1
+            ],
+            [
+             419.3,
+             817.0
+            ],
+            [
+             420.6,
+             861.9
+            ],
+            [
+             378.3,
+             906.7
+            ],
+            [
+             356.4,
+             858.9
+            ],
+            [
+             337.3,
+             799.1
+            ],
+            [
+             301.7,
+             754.2
+            ],
+            [
+             249.8,
+             664.5
+            ],
+            [
+             228.0,
+             604.6
+            ],
+            [
+             228.0,
+             550.8
+            ],
+            [
+             173.3,
+             550.8
+            ],
+            [
+             124.1,
+             508.9
+            ],
+            [
+             110.4,
+             470.0
+            ],
+            [
+             69.4,
+             431.2
+            ],
+            [
+             64.0,
+             380.3
+            ],
+            [
+             83.1,
+             305.5
+            ],
+            [
+             137.8,
+             230.8
+            ],
+            [
+             173.3,
+             185.9
+            ]
+           ]
+          ],
+          "short": "DELHI SULTANATE",
+          "show_label": true
          }
         ]
        }
@@ -678,6 +1705,395 @@
        "has_extra_info": true,
        "extra_info_btn_color": "#16a34a",
        "extra_info_content": "His reign involved prolonged Deccan campaigns and increasing administrative and military pressures on the empire."
+      },
+      {
+       "id": "h213",
+       "title": "Extent of the Mughal Empire: Akbar to Aurangzeb",
+       "tags": [
+        "mughal",
+        "medieval"
+       ],
+       "basic_overview": "The Mughal Empire grew under Akbar to include north India, Kabul, Kashmir, Sindh, Gujarat and Bengal. It reached its greatest extent under Aurangzeb after the conquest of Bijapur (1686) and Golconda (1687).",
+       "has_extra_info": true,
+       "extra_info_btn_color": "#16a34a",
+       "extra_info_content": "Kandahar was lost to the Safavids in 1649 and Mughal attempts to retake it failed. Long Deccan wars under Aurangzeb stretched Mughal resources.",
+       "map": {
+        "file": "data/maps/india.svg",
+        "vbw": 1000,
+        "vbh": 1000,
+        "caption": "Map: simplemaps.com. Dono area approximate hain.",
+        "areas": [
+         {
+          "label": "Aurangzeb (c. 1707, sabse bada extent)",
+          "color": "#f97316",
+          "polygons": [
+           [
+            [
+             61.2,
+             419.2
+            ],
+            [
+             61.2,
+             305.5
+            ],
+            [
+             83.1,
+             245.7
+            ],
+            [
+             118.6,
+             200.9
+            ],
+            [
+             124.1,
+             156.0
+            ],
+            [
+             151.4,
+             126.1
+            ],
+            [
+             206.1,
+             108.1
+            ],
+            [
+             288.1,
+             96.2
+            ],
+            [
+             342.7,
+             141.0
+            ],
+            [
+             391.9,
+             203.8
+            ],
+            [
+             424.7,
+             260.7
+            ],
+            [
+             452.1,
+             290.6
+            ],
+            [
+             534.1,
+             350.4
+            ],
+            [
+             643.4,
+             374.3
+            ],
+            [
+             684.4,
+             389.3
+            ],
+            [
+             725.4,
+             389.3
+            ],
+            [
+             760.9,
+             440.1
+            ],
+            [
+             760.9,
+             505.9
+            ],
+            [
+             725.4,
+             508.9
+            ],
+            [
+             670.7,
+             523.9
+            ],
+            [
+             616.0,
+             535.8
+            ],
+            [
+             588.7,
+             580.7
+            ],
+            [
+             547.7,
+             619.6
+            ],
+            [
+             484.9,
+             667.4
+            ],
+            [
+             452.1,
+             700.3
+            ],
+            [
+             430.2,
+             754.2
+            ],
+            [
+             432.9,
+             781.1
+            ],
+            [
+             419.3,
+             820.0
+            ],
+            [
+             389.2,
+             843.9
+            ],
+            [
+             342.7,
+             790.1
+            ],
+            [
+             307.2,
+             739.2
+            ],
+            [
+             274.4,
+             733.2
+            ],
+            [
+             247.1,
+             649.5
+            ],
+            [
+             228.0,
+             589.7
+            ],
+            [
+             225.2,
+             544.8
+            ],
+            [
+             173.3,
+             550.8
+            ],
+            [
+             124.1,
+             508.9
+            ],
+            [
+             110.4,
+             470.0
+            ],
+            [
+             74.9,
+             428.2
+            ]
+           ]
+          ],
+          "dashed": true,
+          "opacity": 0.25
+         },
+         {
+          "label": "Akbar (c. 1605)",
+          "color": "#16a34a",
+          "polygons": [
+           [
+            [
+             14.8,
+             215.8
+            ],
+            [
+             28.4,
+             156.0
+            ],
+            [
+             124.1,
+             132.1
+            ],
+            [
+             178.8,
+             111.1
+            ],
+            [
+             233.4,
+             96.2
+            ],
+            [
+             301.7,
+             111.1
+            ],
+            [
+             342.7,
+             141.0
+            ],
+            [
+             383.7,
+             200.9
+            ],
+            [
+             411.1,
+             260.7
+            ],
+            [
+             452.1,
+             290.6
+            ],
+            [
+             534.1,
+             350.4
+            ],
+            [
+             643.4,
+             374.3
+            ],
+            [
+             684.4,
+             395.3
+            ],
+            [
+             719.9,
+             401.2
+            ],
+            [
+             752.7,
+             440.1
+            ],
+            [
+             739.0,
+             491.0
+            ],
+            [
+             711.7,
+             514.9
+            ],
+            [
+             670.7,
+             523.9
+            ],
+            [
+             616.0,
+             535.8
+            ],
+            [
+             602.4,
+             568.7
+            ],
+            [
+             575.0,
+             586.7
+            ],
+            [
+             534.1,
+             568.7
+            ],
+            [
+             479.4,
+             559.8
+            ],
+            [
+             397.4,
+             580.7
+            ],
+            [
+             315.4,
+             598.7
+            ],
+            [
+             274.4,
+             604.6
+            ],
+            [
+             233.4,
+             589.7
+            ],
+            [
+             228.0,
+             565.8
+            ],
+            [
+             225.2,
+             544.8
+            ],
+            [
+             173.3,
+             550.8
+            ],
+            [
+             124.1,
+             508.9
+            ],
+            [
+             110.4,
+             470.0
+            ],
+            [
+             74.9,
+             428.2
+            ],
+            [
+             64.0,
+             395.3
+            ],
+            [
+             55.8,
+             335.4
+            ],
+            [
+             28.4,
+             290.6
+            ],
+            [
+             1.1,
+             245.7
+            ]
+           ]
+          ],
+          "short": "AKBAR",
+          "show_label": true,
+          "opacity": 0.35
+         }
+        ],
+        "pins": [
+         {
+          "x": 348.5,
+          "y": 317.2,
+          "label": "Delhi",
+          "title": "Delhi",
+          "detail": "Shahjahanabad; Mughal rajdhani."
+         },
+         {
+          "x": 370.6,
+          "y": 360.0,
+          "label": "Agra",
+          "title": "Agra",
+          "detail": "Akbar aur Shah Jahan ki rajdhani."
+         },
+         {
+          "x": 270.0,
+          "y": 229.3,
+          "label": "Lahore",
+          "title": "Lahore",
+          "detail": "Akbar ne kai saal yahan se shasan kiya."
+         },
+         {
+          "x": 128.7,
+          "y": 140.1,
+          "label": "Kabul",
+          "title": "Kabul",
+          "detail": "Babur ka kendra; Akbar ke samay suba."
+         },
+         {
+          "x": 307.8,
+          "y": 669.5,
+          "label": "Bijapur",
+          "title": "Bijapur",
+          "detail": "Aurangzeb ne 1686 me jeeta."
+         },
+         {
+          "x": 381.0,
+          "y": 653.1,
+          "label": "Golconda",
+          "title": "Golconda",
+          "detail": "Aurangzeb ne 1687 me jeeta."
+         }
+        ]
+       }
       }
      ]
     },
@@ -766,6 +2182,94 @@
           "title": "Chandragiri",
           "detail": "Aakhri rajdhani; ab museum."
          }
+        ],
+        "areas": [
+         {
+          "label": "Vijayanagara (Krishnadevaraya ke samay, approx.)",
+          "color": "#ca8a04",
+          "polygons": [
+           [
+            [
+             260.8,
+             709.3
+            ],
+            [
+             301.7,
+             685.4
+            ],
+            [
+             342.7,
+             682.4
+            ],
+            [
+             397.4,
+             676.4
+            ],
+            [
+             452.1,
+             664.5
+            ],
+            [
+             487.6,
+             667.4
+            ],
+            [
+             449.3,
+             700.3
+            ],
+            [
+             430.2,
+             754.2
+            ],
+            [
+             432.9,
+             781.1
+            ],
+            [
+             419.3,
+             817.0
+            ],
+            [
+             420.6,
+             861.9
+            ],
+            [
+             405.6,
+             897.8
+            ],
+            [
+             378.3,
+             909.7
+            ],
+            [
+             357.8,
+             931.3
+            ],
+            [
+             331.8,
+             906.7
+            ],
+            [
+             323.6,
+             876.8
+            ],
+            [
+             309.9,
+             837.9
+            ],
+            [
+             282.6,
+             790.1
+            ],
+            [
+             266.2,
+             739.2
+            ]
+           ]
+          ],
+          "short": "VIJAYANAGARA",
+          "show_label": true
+         }
         ]
        }
       }
@@ -826,6 +2330,255 @@
           "label": "Gwalior",
           "title": "Gwalior",
           "detail": "Mahadji Shinde ke adheen; 1857 me bhi kendra."
+         }
+        ],
+        "areas": [
+         {
+          "label": "Shivaji ka Swaraj (approx., 1680 ke aaspaas)",
+          "color": "#d97706",
+          "polygons": [
+           [
+            [
+             230.7,
+             568.7
+            ],
+            [
+             258.0,
+             562.8
+            ],
+            [
+             288.1,
+             586.7
+            ],
+            [
+             309.9,
+             628.6
+            ],
+            [
+             304.5,
+             679.4
+            ],
+            [
+             290.8,
+             715.3
+            ],
+            [
+             274.4,
+             718.3
+            ],
+            [
+             260.8,
+             712.3
+            ],
+            [
+             252.6,
+             679.4
+            ],
+            [
+             238.9,
+             637.5
+            ],
+            [
+             230.7,
+             604.6
+            ]
+           ]
+          ],
+          "short": "SWARAJ",
+          "show_label": true
+         }
+        ]
+       }
+      },
+      {
+       "id": "h212",
+       "title": "Maratha Confederacy at its Peak (c. 1758-60)",
+       "tags": [
+        "maratha",
+        "medieval"
+       ],
+       "basic_overview": "Under the Peshwas Maratha power spread across much of India and reached Attock in 1758. The Third Battle of Panipat (14 January 1761) against Ahmad Shah Abdali checked this expansion.",
+       "has_extra_info": true,
+       "extra_info_btn_color": "#d97706",
+       "extra_info_content": "The confederacy was led by the Peshwa at Pune with major chiefs: Scindia (Gwalior), Holkar (Indore), Gaekwad (Baroda) and Bhonsle (Nagpur). The Nizam of Hyderabad remained independent.",
+       "map": {
+        "file": "data/maps/india.svg",
+        "vbw": 1000,
+        "vbh": 1000,
+        "caption": "Map: simplemaps.com. Maratha prabhav-kshetra approximate hai.",
+        "areas": [
+         {
+          "label": "Maratha prabhav-kshetra (c. 1758-60, approx.)",
+          "color": "#d97706",
+          "polygons": [
+           [
+            [
+             206.1,
+             159.0
+            ],
+            [
+             274.4,
+             200.9
+            ],
+            [
+             342.7,
+             245.7
+            ],
+            [
+             397.4,
+             299.6
+            ],
+            [
+             446.6,
+             341.4
+            ],
+            [
+             506.7,
+             395.3
+            ],
+            [
+             561.4,
+             440.1
+            ],
+            [
+             616.0,
+             485.0
+            ],
+            [
+             616.0,
+             529.9
+            ],
+            [
+             602.4,
+             559.8
+            ],
+            [
+             575.0,
+             589.7
+            ],
+            [
+             542.3,
+             619.6
+            ],
+            [
+             479.4,
+             589.7
+            ],
+            [
+             424.7,
+             604.6
+            ],
+            [
+             397.4,
+             649.5
+            ],
+            [
+             315.4,
+             709.3
+            ],
+            [
+             293.5,
+             724.3
+            ],
+            [
+             266.2,
+             718.3
+            ],
+            [
+             241.6,
+             649.5
+            ],
+            [
+             228.0,
+             589.7
+            ],
+            [
+             225.2,
+             544.8
+            ],
+            [
+             173.3,
+             544.8
+            ],
+            [
+             124.1,
+             505.9
+            ],
+            [
+             118.6,
+             491.0
+            ],
+            [
+             165.1,
+             461.1
+            ],
+            [
+             178.8,
+             419.2
+            ],
+            [
+             200.6,
+             335.4
+            ],
+            [
+             178.8,
+             245.7
+            ]
+           ]
+          ],
+          "short": "MARATHA",
+          "show_label": true
+         }
+        ],
+        "pins": [
+         {
+          "x": 256.9,
+          "y": 619.0,
+          "label": "Pune",
+          "title": "Pune",
+          "detail": "Peshwa ka kendra."
+         },
+         {
+          "x": 375.0,
+          "y": 388.7,
+          "label": "Gwalior",
+          "title": "Gwalior",
+          "detail": "Scindia."
+         },
+         {
+          "x": 311.6,
+          "y": 493.4,
+          "label": "Indore",
+          "title": "Indore",
+          "detail": "Holkar."
+         },
+         {
+          "x": 238.3,
+          "y": 505.6,
+          "label": "Baroda",
+          "title": "Baroda",
+          "detail": "Gaekwad."
+         },
+         {
+          "x": 399.9,
+          "y": 540.3,
+          "label": "Nagpur",
+          "title": "Nagpur",
+          "detail": "Bhonsle."
+         },
+         {
+          "x": 341.9,
+          "y": 293.9,
+          "label": "Panipat",
+          "title": "Panipat",
+          "detail": "14 Jan 1761: Marathon ki haar."
+         },
+         {
+          "x": 216.2,
+          "y": 162.9,
+          "label": "Attock",
+          "title": "Attock",
+          "detail": "1758 me Marathon ne kabza kiya."
          }
         ]
        }
