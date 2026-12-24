@@ -5,10 +5,22 @@
       "id": "physical-geography",
       "title": "Physical Geography",
       "filters": [
-        { "label": "🟤 Earth Structure", "tag": "earth-structure" },
-        { "label": "🟢 Geomorphology", "tag": "geomorphology" },
-        { "label": "🔵 Landforms", "tag": "landforms" },
-        { "label": "🟣 Earth Movements", "tag": "earth-movements" }
+        {
+          "label": "🟤 Earth Structure",
+          "tag": "earth-structure"
+        },
+        {
+          "label": "🟢 Geomorphology",
+          "tag": "geomorphology"
+        },
+        {
+          "label": "🔵 Landforms",
+          "tag": "landforms"
+        },
+        {
+          "label": "🟣 Earth Movements",
+          "tag": "earth-movements"
+        }
       ],
       "topics": [
         {
@@ -18,7 +30,10 @@
             {
               "id": "g001",
               "title": "Layers of the Earth",
-              "tags": ["earth-structure", "physical-geography"],
+              "tags": [
+                "earth-structure",
+                "physical-geography"
+              ],
               "basic_overview": "The Earth is composed of three major layers: crust, mantle and core. The crust is the outermost layer, the mantle lies beneath it, and the core forms the innermost part.",
               "has_extra_info": true,
               "extra_info_btn_color": "#92400e",
@@ -27,7 +42,10 @@
             {
               "id": "g002",
               "title": "Rocks and Minerals",
-              "tags": ["earth-structure", "physical-geography"],
+              "tags": [
+                "earth-structure",
+                "physical-geography"
+              ],
               "basic_overview": "Rocks are natural aggregates of minerals. They are broadly classified into igneous, sedimentary and metamorphic rocks.",
               "has_extra_info": true,
               "extra_info_btn_color": "#78716c",
@@ -42,7 +60,10 @@
             {
               "id": "g003",
               "title": "Weathering",
-              "tags": ["geomorphology", "physical-geography"],
+              "tags": [
+                "geomorphology",
+                "physical-geography"
+              ],
               "basic_overview": "Weathering is the breakdown or alteration of rocks at or near the Earth's surface without their transportation from the original location.",
               "has_extra_info": true,
               "extra_info_btn_color": "#16a34a",
@@ -51,7 +72,10 @@
             {
               "id": "g004",
               "title": "Erosion and Deposition",
-              "tags": ["geomorphology", "physical-geography"],
+              "tags": [
+                "geomorphology",
+                "physical-geography"
+              ],
               "basic_overview": "Erosion involves the removal and transportation of weathered material by agents such as rivers, wind, glaciers and waves. Deposition occurs when transported material is laid down.",
               "has_extra_info": true,
               "extra_info_btn_color": "#059669",
@@ -66,7 +90,10 @@
             {
               "id": "g005",
               "title": "Mountains",
-              "tags": ["landforms", "physical-geography"],
+              "tags": [
+                "landforms",
+                "physical-geography"
+              ],
               "basic_overview": "Mountains are elevated landforms with steep slopes and significant height relative to surrounding areas. They may form through folding, faulting or volcanic activity.",
               "has_extra_info": true,
               "extra_info_btn_color": "#7c3aed",
@@ -75,7 +102,10 @@
             {
               "id": "g006",
               "title": "Plateaus",
-              "tags": ["landforms", "physical-geography"],
+              "tags": [
+                "landforms",
+                "physical-geography"
+              ],
               "basic_overview": "A plateau is an elevated area of land with a relatively flat or gently undulating surface. Plateaus may be formed by tectonic uplift, volcanic activity or erosion.",
               "has_extra_info": true,
               "extra_info_btn_color": "#8b5cf6",
@@ -84,7 +114,10 @@
             {
               "id": "g007",
               "title": "Plains",
-              "tags": ["landforms", "physical-geography"],
+              "tags": [
+                "landforms",
+                "physical-geography"
+              ],
               "basic_overview": "Plains are broad areas of relatively level land. River deposition, erosion, marine processes and tectonic activity can contribute to their formation.",
               "has_extra_info": true,
               "extra_info_btn_color": "#ca8a04",
@@ -99,7 +132,10 @@
             {
               "id": "g008",
               "title": "Earthquakes",
-              "tags": ["earth-movements", "physical-geography"],
+              "tags": [
+                "earth-movements",
+                "physical-geography"
+              ],
               "basic_overview": "An earthquake is the sudden release of energy within the Earth's crust that produces seismic waves and ground vibrations.",
               "has_extra_info": true,
               "extra_info_btn_color": "#dc2626",
@@ -108,7 +144,10 @@
             {
               "id": "g009",
               "title": "Volcanoes",
-              "tags": ["earth-movements", "physical-geography"],
+              "tags": [
+                "earth-movements",
+                "physical-geography"
+              ],
               "basic_overview": "A volcano is an opening or vent through which magma, gases and volcanic materials reach the Earth's surface.",
               "has_extra_info": true,
               "extra_info_btn_color": "#ea580c",
@@ -122,12 +161,30 @@
       "id": "indian-geography",
       "title": "Indian Geography",
       "filters": [
-        { "label": "🇮🇳 India Physical Features", "tag": "india-physical" },
-        { "label": "🏔️ Himalayas", "tag": "himalayas" },
-        { "label": "🌊 Rivers", "tag": "rivers" },
-        { "label": "🌾 Agriculture", "tag": "agriculture" },
-        { "label": "⛏️ Minerals", "tag": "minerals" },
-        { "label": "🏭 Industries", "tag": "industries" }
+        {
+          "label": "🇮🇳 India Physical Features",
+          "tag": "india-physical"
+        },
+        {
+          "label": "🏔️ Himalayas",
+          "tag": "himalayas"
+        },
+        {
+          "label": "🌊 Rivers",
+          "tag": "rivers"
+        },
+        {
+          "label": "🌾 Agriculture",
+          "tag": "agriculture"
+        },
+        {
+          "label": "⛏️ Minerals",
+          "tag": "minerals"
+        },
+        {
+          "label": "🏭 Industries",
+          "tag": "industries"
+        }
       ],
       "topics": [
         {
@@ -137,20 +194,676 @@
             {
               "id": "g101",
               "title": "Major Physiographic Divisions of India",
-              "tags": ["india-physical", "indian-geography"],
+              "tags": [
+                "india-physical",
+                "indian-geography"
+              ],
               "basic_overview": "India can be divided into major physiographic regions including the Himalayan Mountains, Northern Plains, Peninsular Plateau, Indian Desert, Coastal Plains and Islands.",
               "has_extra_info": true,
               "extra_info_btn_color": "#2563eb",
-              "extra_info_content": "Each physiographic division has distinctive relief, geological structure, climate, soil, vegetation and economic activities."
+              "extra_info_content": "Each physiographic division has distinctive relief, geological structure, climate, soil, vegetation and economic activities.",
+              "map": {
+                "file": "data/maps/india.svg",
+                "vbw": 1000,
+                "vbh": 1000,
+                "caption": "Map: simplemaps.com. Physiographic divisions approximate hain.",
+                "areas": [
+                  {
+                    "label": "Himalaya",
+                    "color": "#6366f1",
+                    "polygons": [
+                      [
+                        [
+                          247.1,
+                          111.1
+                        ],
+                        [
+                          274.4,
+                          81.2
+                        ],
+                        [
+                          329.1,
+                          102.1
+                        ],
+                        [
+                          370.1,
+                          141.0
+                        ],
+                        [
+                          397.4,
+                          191.9
+                        ],
+                        [
+                          452.1,
+                          251.7
+                        ],
+                        [
+                          506.7,
+                          275.6
+                        ],
+                        [
+                          588.7,
+                          329.5
+                        ],
+                        [
+                          670.7,
+                          329.5
+                        ],
+                        [
+                          752.7,
+                          329.5
+                        ],
+                        [
+                          821.0,
+                          293.6
+                        ],
+                        [
+                          897.5,
+                          299.6
+                        ],
+                        [
+                          894.8,
+                          329.5
+                        ],
+                        [
+                          862.0,
+                          341.4
+                        ],
+                        [
+                          807.4,
+                          359.4
+                        ],
+                        [
+                          752.7,
+                          368.3
+                        ],
+                        [
+                          692.6,
+                          374.3
+                        ],
+                        [
+                          648.8,
+                          380.3
+                        ],
+                        [
+                          588.7,
+                          368.3
+                        ],
+                        [
+                          520.4,
+                          353.4
+                        ],
+                        [
+                          452.1,
+                          314.5
+                        ],
+                        [
+                          411.1,
+                          299.6
+                        ],
+                        [
+                          364.6,
+                          263.7
+                        ],
+                        [
+                          315.4,
+                          239.7
+                        ],
+                        [
+                          269.0,
+                          188.9
+                        ]
+                      ]
+                    ],
+                    "short": "HIMALAYA",
+                    "show_label": true
+                  },
+                  {
+                    "label": "Northern Plains",
+                    "color": "#eab308",
+                    "polygons": [
+                      [
+                        [
+                          269.0,
+                          200.9
+                        ],
+                        [
+                          315.4,
+                          251.7
+                        ],
+                        [
+                          364.6,
+                          275.6
+                        ],
+                        [
+                          411.1,
+                          308.5
+                        ],
+                        [
+                          452.1,
+                          326.5
+                        ],
+                        [
+                          520.4,
+                          356.4
+                        ],
+                        [
+                          588.7,
+                          374.3
+                        ],
+                        [
+                          648.8,
+                          386.3
+                        ],
+                        [
+                          692.6,
+                          386.3
+                        ],
+                        [
+                          752.7,
+                          371.3
+                        ],
+                        [
+                          807.4,
+                          365.4
+                        ],
+                        [
+                          845.6,
+                          347.4
+                        ],
+                        [
+                          842.9,
+                          365.4
+                        ],
+                        [
+                          807.4,
+                          395.3
+                        ],
+                        [
+                          766.4,
+                          407.2
+                        ],
+                        [
+                          725.4,
+                          404.2
+                        ],
+                        [
+                          711.7,
+                          455.1
+                        ],
+                        [
+                          730.8,
+                          491.0
+                        ],
+                        [
+                          698.0,
+                          520.9
+                        ],
+                        [
+                          659.8,
+                          526.9
+                        ],
+                        [
+                          616.0,
+                          526.9
+                        ],
+                        [
+                          602.4,
+                          500.0
+                        ],
+                        [
+                          629.7,
+                          470.0
+                        ],
+                        [
+                          637.9,
+                          431.2
+                        ],
+                        [
+                          588.7,
+                          434.1
+                        ],
+                        [
+                          534.1,
+                          440.1
+                        ],
+                        [
+                          479.4,
+                          434.1
+                        ],
+                        [
+                          424.7,
+                          410.2
+                        ],
+                        [
+                          383.7,
+                          386.3
+                        ],
+                        [
+                          356.4,
+                          380.3
+                        ],
+                        [
+                          334.5,
+                          335.4
+                        ],
+                        [
+                          304.5,
+                          308.5
+                        ],
+                        [
+                          282.6,
+                          281.6
+                        ],
+                        [
+                          255.3,
+                          236.7
+                        ]
+                      ]
+                    ],
+                    "short": "N. PLAINS",
+                    "show_label": true
+                  },
+                  {
+                    "label": "Thar (Indian Desert)",
+                    "color": "#f97316",
+                    "polygons": [
+                      [
+                        [
+                          143.2,
+                          371.3
+                        ],
+                        [
+                          165.1,
+                          314.5
+                        ],
+                        [
+                          219.8,
+                          281.6
+                        ],
+                        [
+                          266.2,
+                          287.6
+                        ],
+                        [
+                          299.0,
+                          323.5
+                        ],
+                        [
+                          293.5,
+                          365.4
+                        ],
+                        [
+                          266.2,
+                          395.3
+                        ],
+                        [
+                          238.9,
+                          425.2
+                        ],
+                        [
+                          206.1,
+                          443.1
+                        ],
+                        [
+                          167.8,
+                          446.1
+                        ]
+                      ]
+                    ],
+                    "short": "THAR",
+                    "show_label": true
+                  },
+                  {
+                    "label": "Peninsular Plateau",
+                    "color": "#a16207",
+                    "polygons": [
+                      [
+                        [
+                          228.0,
+                          446.1
+                        ],
+                        [
+                          260.8,
+                          401.2
+                        ],
+                        [
+                          301.7,
+                          350.4
+                        ],
+                        [
+                          342.7,
+                          377.3
+                        ],
+                        [
+                          383.7,
+                          395.3
+                        ],
+                        [
+                          424.7,
+                          410.2
+                        ],
+                        [
+                          479.4,
+                          434.1
+                        ],
+                        [
+                          534.1,
+                          440.1
+                        ],
+                        [
+                          588.7,
+                          434.1
+                        ],
+                        [
+                          635.2,
+                          428.2
+                        ],
+                        [
+                          643.4,
+                          476.0
+                        ],
+                        [
+                          621.5,
+                          514.9
+                        ],
+                        [
+                          575.0,
+                          559.8
+                        ],
+                        [
+                          520.4,
+                          619.6
+                        ],
+                        [
+                          484.9,
+                          664.5
+                        ],
+                        [
+                          424.7,
+                          754.2
+                        ],
+                        [
+                          397.4,
+                          814.0
+                        ],
+                        [
+                          370.1,
+                          879.8
+                        ],
+                        [
+                          348.2,
+                          921.7
+                        ],
+                        [
+                          337.3,
+                          918.7
+                        ],
+                        [
+                          309.9,
+                          829.0
+                        ],
+                        [
+                          282.6,
+                          769.1
+                        ],
+                        [
+                          260.8,
+                          694.4
+                        ],
+                        [
+                          244.4,
+                          619.6
+                        ],
+                        [
+                          238.9,
+                          574.7
+                        ],
+                        [
+                          241.6,
+                          529.9
+                        ],
+                        [
+                          233.4,
+                          485.0
+                        ]
+                      ]
+                    ],
+                    "short": "PLATEAU",
+                    "show_label": true,
+                    "opacity": 0.3
+                  },
+                  {
+                    "label": "Western Coastal Plain",
+                    "color": "#0ea5e9",
+                    "polygons": [
+                      [
+                        [
+                          230.7,
+                          529.9
+                        ],
+                        [
+                          228.0,
+                          604.6
+                        ],
+                        [
+                          241.6,
+                          664.5
+                        ],
+                        [
+                          260.8,
+                          724.3
+                        ],
+                        [
+                          282.6,
+                          790.1
+                        ],
+                        [
+                          312.7,
+                          837.9
+                        ],
+                        [
+                          323.6,
+                          876.8
+                        ],
+                        [
+                          334.5,
+                          906.7
+                        ],
+                        [
+                          348.2,
+                          927.7
+                        ],
+                        [
+                          342.7,
+                          912.7
+                        ],
+                        [
+                          326.3,
+                          879.8
+                        ],
+                        [
+                          309.9,
+                          832.0
+                        ],
+                        [
+                          288.1,
+                          778.1
+                        ],
+                        [
+                          269.0,
+                          709.3
+                        ],
+                        [
+                          249.8,
+                          649.5
+                        ],
+                        [
+                          241.6,
+                          604.6
+                        ],
+                        [
+                          236.2,
+                          559.8
+                        ]
+                      ]
+                    ],
+                    "opacity": 0.6
+                  },
+                  {
+                    "label": "Eastern Coastal Plain",
+                    "color": "#14b8a6",
+                    "polygons": [
+                      [
+                        [
+                          610.6,
+                          532.9
+                        ],
+                        [
+                          586.0,
+                          574.7
+                        ],
+                        [
+                          555.9,
+                          604.6
+                        ],
+                        [
+                          487.6,
+                          667.4
+                        ],
+                        [
+                          449.3,
+                          700.3
+                        ],
+                        [
+                          430.2,
+                          754.2
+                        ],
+                        [
+                          432.9,
+                          781.1
+                        ],
+                        [
+                          419.3,
+                          817.0
+                        ],
+                        [
+                          420.6,
+                          861.9
+                        ],
+                        [
+                          405.6,
+                          897.8
+                        ],
+                        [
+                          378.3,
+                          909.7
+                        ],
+                        [
+                          386.5,
+                          879.8
+                        ],
+                        [
+                          402.9,
+                          829.0
+                        ],
+                        [
+                          408.3,
+                          784.1
+                        ],
+                        [
+                          419.3,
+                          730.3
+                        ],
+                        [
+                          452.1,
+                          685.4
+                        ],
+                        [
+                          495.8,
+                          649.5
+                        ],
+                        [
+                          534.1,
+                          610.6
+                        ],
+                        [
+                          569.6,
+                          580.7
+                        ],
+                        [
+                          586.0,
+                          544.8
+                        ]
+                      ]
+                    ],
+                    "opacity": 0.6
+                  }
+                ],
+                "pins": []
+              }
             },
             {
               "id": "g102",
               "title": "Peninsular Plateau",
-              "tags": ["india-physical", "indian-geography"],
+              "tags": [
+                "india-physical",
+                "indian-geography"
+              ],
               "basic_overview": "The Peninsular Plateau is an ancient landmass composed mainly of crystalline and metamorphic rocks. It includes the Central Highlands and Deccan Plateau.",
               "has_extra_info": true,
               "extra_info_btn_color": "#7c3aed",
-              "extra_info_content": "The plateau is rich in mineral resources and includes important ranges such as the Aravalli, Vindhya, Satpura and Western and Eastern Ghats."
+              "extra_info_content": "The plateau is rich in mineral resources and includes important ranges such as the Aravalli, Vindhya, Satpura and Western and Eastern Ghats.",
+              "map": {
+                "file": "data/maps/india.svg",
+                "vbw": 1000,
+                "vbh": 1000,
+                "caption": "Map: simplemaps.com",
+                "pins": [
+                  {
+                    "x": 227.4,
+                    "y": 435.6,
+                    "label": "Guru Shikhar",
+                    "title": "Guru Shikhar",
+                    "detail": "Aravalli ki sabse unchi choti (Mount Abu, Rajasthan)."
+                  },
+                  {
+                    "x": 381.8,
+                    "y": 500.8,
+                    "label": "Dhupgarh",
+                    "title": "Dhupgarh",
+                    "detail": "Satpura ki sabse unchi choti (Pachmarhi, MP)."
+                  },
+                  {
+                    "x": 472.8,
+                    "y": 494.9,
+                    "label": "Amarkantak",
+                    "title": "Amarkantak",
+                    "detail": "Maikal, Vindhya aur Satpura ka milan; Narmada aur Son ka udgam."
+                  },
+                  {
+                    "x": 544.2,
+                    "y": 605.5,
+                    "label": "Mahendragiri",
+                    "title": "Mahendragiri",
+                    "detail": "Eastern Ghats ki ek unchi choti (Odisha)."
+                  },
+                  {
+                    "x": 335.6,
+                    "y": 832.0,
+                    "label": "Doddabetta",
+                    "title": "Doddabetta",
+                    "detail": "Nilgiri ki sabse unchi choti."
+                  },
+                  {
+                    "x": 344.4,
+                    "y": 868.7,
+                    "label": "Anamudi",
+                    "title": "Anamudi",
+                    "detail": "Western Ghats aur peninsular India ki sabse unchi choti (Kerala)."
+                  }
+                ]
+              }
             }
           ]
         },
@@ -161,16 +874,79 @@
             {
               "id": "g103",
               "title": "Himalayan Ranges",
-              "tags": ["himalayas", "indian-geography"],
+              "tags": [
+                "himalayas",
+                "indian-geography"
+              ],
               "basic_overview": "The Himalayas are young fold mountains extending across the northern part of the Indian subcontinent. They are commonly divided into the Greater Himalaya, Lesser Himalaya and Shiwalik ranges.",
               "has_extra_info": true,
               "extra_info_btn_color": "#0ea5e9",
-              "extra_info_content": "The Greater Himalaya contains some of the highest peaks. The Lesser Himalaya includes ranges such as the Pir Panjal, while the Shiwaliks form the southernmost Himalayan range."
+              "extra_info_content": "The Greater Himalaya contains some of the highest peaks. The Lesser Himalaya includes ranges such as the Pir Panjal, while the Shiwaliks form the southernmost Himalayan range.",
+              "map": {
+                "file": "data/maps/india.svg",
+                "vbw": 1000,
+                "vbh": 1000,
+                "caption": "Map: simplemaps.com",
+                "pins": [
+                  {
+                    "x": 647.5,
+                    "y": 344.4,
+                    "label": "Kanchenjunga",
+                    "title": "Kanchenjunga",
+                    "detail": "India ki sabse unchi choti (Sikkim-Nepal seema)."
+                  },
+                  {
+                    "x": 423.9,
+                    "y": 264.3,
+                    "label": "Nanda Devi",
+                    "title": "Nanda Devi",
+                    "detail": "Poori tarah India me sthit sabse unchi choti (Uttarakhand)."
+                  },
+                  {
+                    "x": 413.5,
+                    "y": 248.1,
+                    "label": "Kamet",
+                    "title": "Kamet",
+                    "detail": "Uttarakhand, Zaskar range."
+                  },
+                  {
+                    "x": 300.9,
+                    "y": 147.6,
+                    "label": "Zoji La",
+                    "title": "Zoji La",
+                    "detail": "Kashmir ghati ko Ladakh se jodne wala darra."
+                  },
+                  {
+                    "x": 349.6,
+                    "y": 204.7,
+                    "label": "Rohtang La",
+                    "title": "Rohtang La",
+                    "detail": "Pir Panjal range, Himachal."
+                  },
+                  {
+                    "x": 390.0,
+                    "y": 220.9,
+                    "label": "Shipki La",
+                    "title": "Shipki La",
+                    "detail": "Himachal-Tibet seema ka darra (Sutlej yahin se aata hai)."
+                  },
+                  {
+                    "x": 666.1,
+                    "y": 353.7,
+                    "label": "Nathu La",
+                    "title": "Nathu La",
+                    "detail": "Sikkim-Tibet darra."
+                  }
+                ]
+              }
             },
             {
               "id": "g104",
               "title": "Importance of the Himalayas",
-              "tags": ["himalayas", "indian-geography"],
+              "tags": [
+                "himalayas",
+                "indian-geography"
+              ],
               "basic_overview": "The Himalayas influence India's climate, provide water resources through glaciers and rivers, support biodiversity and act as a major physical barrier.",
               "has_extra_info": true,
               "extra_info_btn_color": "#16a34a",
@@ -185,20 +961,126 @@
             {
               "id": "g105",
               "title": "Himalayan Rivers",
-              "tags": ["rivers", "indian-geography"],
+              "tags": [
+                "rivers",
+                "indian-geography"
+              ],
               "basic_overview": "Major Himalayan river systems include the Indus, Ganga and Brahmaputra. These rivers are generally perennial because they receive water from rainfall as well as snow and glacier melt.",
               "has_extra_info": true,
               "extra_info_btn_color": "#0284c7",
-              "extra_info_content": "The Ganga system includes important tributaries such as the Yamuna, Ghaghara, Gandak and Kosi. The Brahmaputra enters India through Arunachal Pradesh and flows through Assam."
+              "extra_info_content": "The Ganga system includes important tributaries such as the Yamuna, Ghaghara, Gandak and Kosi. The Brahmaputra enters India through Arunachal Pradesh and flows through Assam.",
+              "map": {
+                "file": "data/maps/india.svg",
+                "vbw": 1000,
+                "vbh": 1000,
+                "caption": "Map: simplemaps.com",
+                "pins": [
+                  {
+                    "x": 395.8,
+                    "y": 246.0,
+                    "label": "Gangotri",
+                    "title": "Gangotri",
+                    "detail": "Bhagirathi ka udgam (Gangotri glacier)."
+                  },
+                  {
+                    "x": 386.5,
+                    "y": 271.4,
+                    "label": "Devprayag",
+                    "title": "Devprayag",
+                    "detail": "Alaknanda aur Bhagirathi milkar Ganga banati hain."
+                  },
+                  {
+                    "x": 475.3,
+                    "y": 412.3,
+                    "label": "Prayagraj",
+                    "title": "Prayagraj",
+                    "detail": "Ganga-Yamuna sangam."
+                  },
+                  {
+                    "x": 668.0,
+                    "y": 516.4,
+                    "label": "Sundarbans",
+                    "title": "Sundarbans",
+                    "detail": "Ganga-Brahmaputra delta; Bay of Bengal me milan."
+                  },
+                  {
+                    "x": 358.6,
+                    "y": 151.2,
+                    "label": "Leh",
+                    "title": "Leh",
+                    "detail": "Indus Ladakh se hokar bahti hai."
+                  },
+                  {
+                    "x": 843.7,
+                    "y": 333.4,
+                    "label": "Pasighat",
+                    "title": "Pasighat",
+                    "detail": "Siang (Tsangpo) yahan Arunachal me Bharat me aati hai; aage Brahmaputra."
+                  }
+                ]
+              }
             },
             {
               "id": "g106",
               "title": "Peninsular Rivers",
-              "tags": ["rivers", "indian-geography"],
+              "tags": [
+                "rivers",
+                "indian-geography"
+              ],
               "basic_overview": "Important Peninsular rivers include the Mahanadi, Godavari, Krishna, Kaveri, Narmada and Tapi. Their courses are closely related to the plateau's geological structure and slope.",
               "has_extra_info": true,
               "extra_info_btn_color": "#0891b2",
-              "extra_info_content": "Most major Peninsular rivers flow eastward into the Bay of Bengal, while Narmada and Tapi flow westward through rift valleys into the Arabian Sea."
+              "extra_info_content": "Most major Peninsular rivers flow eastward into the Bay of Bengal, while Narmada and Tapi flow westward through rift valleys into the Arabian Sea.",
+              "map": {
+                "file": "data/maps/india.svg",
+                "vbw": 1000,
+                "vbh": 1000,
+                "caption": "Map: simplemaps.com",
+                "pins": [
+                  {
+                    "x": 247.9,
+                    "y": 576.8,
+                    "label": "Trimbak (Nashik)",
+                    "title": "Trimbak (Nashik)",
+                    "detail": "Godavari ka udgam."
+                  },
+                  {
+                    "x": 251.5,
+                    "y": 636.9,
+                    "label": "Mahabaleshwar",
+                    "title": "Mahabaleshwar",
+                    "detail": "Krishna ka udgam."
+                  },
+                  {
+                    "x": 472.8,
+                    "y": 494.9,
+                    "label": "Amarkantak",
+                    "title": "Amarkantak",
+                    "detail": "Narmada ka udgam."
+                  },
+                  {
+                    "x": 376.9,
+                    "y": 521.8,
+                    "label": "Multai",
+                    "title": "Multai",
+                    "detail": "Tapi ka udgam (Betul, MP)."
+                  },
+                  {
+                    "x": 478.6,
+                    "y": 565.5,
+                    "label": "Sihawa",
+                    "title": "Sihawa",
+                    "detail": "Mahanadi ka udgam (Chhattisgarh)."
+                  },
+                  {
+                    "x": 301.5,
+                    "y": 802.6,
+                    "label": "Talakaveri",
+                    "title": "Talakaveri",
+                    "detail": "Kaveri ka udgam (Brahmagiri, Kodagu)."
+                  }
+                ]
+              }
             }
           ]
         },
@@ -209,7 +1091,10 @@
             {
               "id": "g107",
               "title": "Types of Farming",
-              "tags": ["agriculture", "indian-geography"],
+              "tags": [
+                "agriculture",
+                "indian-geography"
+              ],
               "basic_overview": "Indian agriculture includes subsistence farming, commercial farming, intensive farming, plantation agriculture and mixed farming.",
               "has_extra_info": true,
               "extra_info_btn_color": "#65a30d",
@@ -218,7 +1103,10 @@
             {
               "id": "g108",
               "title": "Major Crops of India",
-              "tags": ["agriculture", "indian-geography"],
+              "tags": [
+                "agriculture",
+                "indian-geography"
+              ],
               "basic_overview": "Major Indian crops include rice, wheat, maize, millets, pulses, sugarcane, cotton, jute, tea, coffee and oilseeds.",
               "has_extra_info": true,
               "extra_info_btn_color": "#16a34a",
@@ -227,7 +1115,10 @@
             {
               "id": "g109",
               "title": "Cropping Seasons",
-              "tags": ["agriculture", "indian-geography"],
+              "tags": [
+                "agriculture",
+                "indian-geography"
+              ],
               "basic_overview": "The major agricultural seasons in India are Kharif, Rabi and Zaid. They are associated with different sowing and harvesting periods and climatic conditions.",
               "has_extra_info": true,
               "extra_info_btn_color": "#84cc16",
@@ -242,16 +1133,100 @@
             {
               "id": "g110",
               "title": "Metallic Minerals",
-              "tags": ["minerals", "indian-geography"],
+              "tags": [
+                "minerals",
+                "indian-geography"
+              ],
               "basic_overview": "Metallic minerals include iron ore, manganese, copper, bauxite and chromite. They are important raw materials for industries.",
               "has_extra_info": true,
               "extra_info_btn_color": "#b45309",
-              "extra_info_content": "Iron ore is a major raw material for the iron and steel industry. Bauxite is the principal ore used for aluminium production."
+              "extra_info_content": "Iron ore is a major raw material for the iron and steel industry. Bauxite is the principal ore used for aluminium production.",
+              "map": {
+                "file": "data/maps/india.svg",
+                "vbw": 1000,
+                "vbh": 1000,
+                "caption": "Map: simplemaps.com",
+                "pins": [
+                  {
+                    "x": 575.0,
+                    "y": 510.1,
+                    "label": "Iron: Noamundi",
+                    "title": "Iron: Noamundi",
+                    "detail": "Jharkhand (Singhbhum) ka lauh-ayask kshetra."
+                  },
+                  {
+                    "x": 458.9,
+                    "y": 615.1,
+                    "label": "Iron: Bailadila",
+                    "title": "Iron: Bailadila",
+                    "detail": "Chhattisgarh; uchch gunvatta ka lauh-ayask."
+                  },
+                  {
+                    "x": 326.1,
+                    "y": 716.2,
+                    "label": "Iron: Hospet-Bellary",
+                    "title": "Iron: Hospet-Bellary",
+                    "detail": "Karnataka ka lauh-ayask kshetra."
+                  },
+                  {
+                    "x": 498.5,
+                    "y": 610.6,
+                    "label": "Bauxite: Koraput",
+                    "title": "Bauxite: Koraput",
+                    "detail": "Odisha ka pramukh bauxite kshetra."
+                  },
+                  {
+                    "x": 309.9,
+                    "y": 335.4,
+                    "label": "Copper: Khetri",
+                    "title": "Copper: Khetri",
+                    "detail": "Rajasthan ka tamba kshetra."
+                  },
+                  {
+                    "x": 443.9,
+                    "y": 514.9,
+                    "label": "Copper: Malanjkhand",
+                    "title": "Copper: Malanjkhand",
+                    "detail": "MP (Balaghat) ki tamba khan."
+                  },
+                  {
+                    "x": 430.2,
+                    "y": 520.9,
+                    "label": "Manganese: Balaghat",
+                    "title": "Manganese: Balaghat",
+                    "detail": "MP ka pramukh manganese kshetra."
+                  },
+                  {
+                    "x": 577.5,
+                    "y": 441.0,
+                    "label": "Mica: Koderma",
+                    "title": "Mica: Koderma",
+                    "detail": "Jharkhand; mica ka mukhya kshetra."
+                  },
+                  {
+                    "x": 373.6,
+                    "y": 780.2,
+                    "label": "Gold: Kolar",
+                    "title": "Gold: Kolar",
+                    "detail": "Karnataka ki purani sone ki khan."
+                  },
+                  {
+                    "x": 333.2,
+                    "y": 688.4,
+                    "label": "Gold: Hutti",
+                    "title": "Gold: Hutti",
+                    "detail": "Karnataka ki chalu sone ki khan."
+                  }
+                ]
+              }
             },
             {
               "id": "g111",
               "title": "Non-Metallic Minerals",
-              "tags": ["minerals", "indian-geography"],
+              "tags": [
+                "minerals",
+                "indian-geography"
+              ],
               "basic_overview": "Important non-metallic minerals include limestone, mica, gypsum and salt. They are used in construction, manufacturing and chemical industries.",
               "has_extra_info": true,
               "extra_info_btn_color": "#64748b",
@@ -260,11 +1235,106 @@
             {
               "id": "g112",
               "title": "Energy Resources",
-              "tags": ["minerals", "indian-geography"],
+              "tags": [
+                "minerals",
+                "indian-geography"
+              ],
               "basic_overview": "India uses conventional energy resources such as coal, petroleum and natural gas as well as renewable resources such as solar, wind, hydro and biomass energy.",
               "has_extra_info": true,
               "extra_info_btn_color": "#f59e0b",
-              "extra_info_content": "Coal remains an important source for electricity generation and industry. Renewable energy resources are increasingly important for diversifying the energy system."
+              "extra_info_content": "Coal remains an important source for electricity generation and industry. Renewable energy resources are increasingly important for diversifying the energy system.",
+              "map": {
+                "file": "data/maps/india.svg",
+                "vbw": 1000,
+                "vbh": 1000,
+                "caption": "Map: simplemaps.com",
+                "pins": [
+                  {
+                    "x": 600.2,
+                    "y": 462.6,
+                    "label": "Coal: Jharia",
+                    "title": "Coal: Jharia",
+                    "detail": "Jharkhand; coking coal ka sabse bada kshetra."
+                  },
+                  {
+                    "x": 619.6,
+                    "y": 466.5,
+                    "label": "Coal: Raniganj",
+                    "title": "Coal: Raniganj",
+                    "detail": "West Bengal; bharat ki sabse purani koyle ki khan."
+                  },
+                  {
+                    "x": 497.7,
+                    "y": 449.1,
+                    "label": "Coal: Singrauli",
+                    "title": "Coal: Singrauli",
+                    "detail": "MP-UP seema; bijli ghar aur koyla."
+                  },
+                  {
+                    "x": 498.0,
+                    "y": 504.4,
+                    "label": "Coal: Korba",
+                    "title": "Coal: Korba",
+                    "detail": "Chhattisgarh."
+                  },
+                  {
+                    "x": 567.4,
+                    "y": 546.3,
+                    "label": "Coal: Talcher",
+                    "title": "Coal: Talcher",
+                    "detail": "Odisha."
+                  },
+                  {
+                    "x": 410.5,
+                    "y": 827.5,
+                    "label": "Lignite: Neyveli",
+                    "title": "Lignite: Neyveli",
+                    "detail": "Tamil Nadu; bhura koyla (lignite)."
+                  },
+                  {
+                    "x": 851.6,
+                    "y": 353.7,
+                    "label": "Oil: Digboi",
+                    "title": "Oil: Digboi",
+                    "detail": "Assam; bharat ka sabse purana tel kshetra."
+                  },
+                  {
+                    "x": 187.0,
+                    "y": 592.7,
+                    "label": "Oil: Mumbai High",
+                    "title": "Oil: Mumbai High",
+                    "detail": "Arabian Sea; offshore tel kshetra."
+                  },
+                  {
+                    "x": 224.1,
+                    "y": 579.8,
+                    "label": "Nuclear: Tarapur",
+                    "title": "Nuclear: Tarapur",
+                    "detail": "Maharashtra; bharat ka pehla parmanu bijli ghar."
+                  },
+                  {
+                    "x": 362.1,
+                    "y": 928.6,
+                    "label": "Nuclear: Kudankulam",
+                    "title": "Nuclear: Kudankulam",
+                    "detail": "Tamil Nadu."
+                  },
+                  {
+                    "x": 327.2,
+                    "y": 233.5,
+                    "label": "Hydro: Bhakra",
+                    "title": "Hydro: Bhakra",
+                    "detail": "Satluj par Bhakra-Nangal."
+                  },
+                  {
+                    "x": 215.9,
+                    "y": 349.2,
+                    "label": "Solar: Bhadla",
+                    "title": "Solar: Bhadla",
+                    "detail": "Rajasthan; bada solar park."
+                  }
+                ]
+              }
             }
           ]
         },
@@ -275,20 +1345,154 @@
             {
               "id": "g113",
               "title": "Iron and Steel Industry",
-              "tags": ["industries", "indian-geography"],
+              "tags": [
+                "industries",
+                "indian-geography"
+              ],
               "basic_overview": "The iron and steel industry is a basic industry because its products are used as raw materials in many other industries, construction and infrastructure.",
               "has_extra_info": true,
               "extra_info_btn_color": "#475569",
-              "extra_info_content": "Important steel-producing centres developed near sources of iron ore, coal, limestone, water, transport and markets."
+              "extra_info_content": "Important steel-producing centres developed near sources of iron ore, coal, limestone, water, transport and markets.",
+              "map": {
+                "file": "data/maps/india.svg",
+                "vbw": 1000,
+                "vbh": 1000,
+                "caption": "Map: simplemaps.com",
+                "pins": [
+                  {
+                    "x": 462.4,
+                    "y": 538.5,
+                    "label": "Bhilai",
+                    "title": "Bhilai",
+                    "detail": "Chhattisgarh; SAIL."
+                  },
+                  {
+                    "x": 592.8,
+                    "y": 465.0,
+                    "label": "Bokaro",
+                    "title": "Bokaro",
+                    "detail": "Jharkhand; SAIL."
+                  },
+                  {
+                    "x": 594.2,
+                    "y": 491.0,
+                    "label": "Jamshedpur",
+                    "title": "Jamshedpur",
+                    "detail": "Jharkhand; Tata Steel."
+                  },
+                  {
+                    "x": 557.3,
+                    "y": 507.1,
+                    "label": "Rourkela",
+                    "title": "Rourkela",
+                    "detail": "Odisha; SAIL."
+                  },
+                  {
+                    "x": 624.5,
+                    "y": 469.4,
+                    "label": "Durgapur",
+                    "title": "Durgapur",
+                    "detail": "West Bengal; SAIL."
+                  },
+                  {
+                    "x": 614.7,
+                    "y": 464.7,
+                    "label": "Burnpur (IISCO)",
+                    "title": "Burnpur (IISCO)",
+                    "detail": "West Bengal; SAIL ki IISCO ikai."
+                  },
+                  {
+                    "x": 512.7,
+                    "y": 643.8,
+                    "label": "Visakhapatnam",
+                    "title": "Visakhapatnam",
+                    "detail": "Andhra Pradesh; RINL, bandargah par sthit."
+                  },
+                  {
+                    "x": 333.2,
+                    "y": 719.2,
+                    "label": "Vijayanagar",
+                    "title": "Vijayanagar",
+                    "detail": "Karnataka (Toranagallu); JSW."
+                  },
+                  {
+                    "x": 307.2,
+                    "y": 759.0,
+                    "label": "Bhadravati",
+                    "title": "Bhadravati",
+                    "detail": "Karnataka; VISL."
+                  },
+                  {
+                    "x": 374.2,
+                    "y": 824.2,
+                    "label": "Salem",
+                    "title": "Salem",
+                    "detail": "Tamil Nadu; SAIL."
+                  }
+                ]
+              }
             },
             {
               "id": "g114",
               "title": "Cotton Textile Industry",
-              "tags": ["industries", "indian-geography"],
+              "tags": [
+                "industries",
+                "indian-geography"
+              ],
               "basic_overview": "The cotton textile industry is one of India's important traditional industries. Its development is influenced by raw materials, labour, markets, transport and power.",
               "has_extra_info": true,
               "extra_info_btn_color": "#9333ea",
-              "extra_info_content": "Major cotton textile centres include Mumbai, Ahmedabad, Surat, Coimbatore and Kanpur. The industry includes spinning, weaving, processing and garment production."
+              "extra_info_content": "Major cotton textile centres include Mumbai, Ahmedabad, Surat, Coimbatore and Kanpur. The industry includes spinning, weaving, processing and garment production.",
+              "map": {
+                "file": "data/maps/india.svg",
+                "vbw": 1000,
+                "vbh": 1000,
+                "caption": "Map: simplemaps.com",
+                "pins": [
+                  {
+                    "x": 230.1,
+                    "y": 602.2,
+                    "label": "Mumbai",
+                    "title": "Mumbai",
+                    "detail": "Pehle sabse bada kendra; 'Cottonopolis of India'."
+                  },
+                  {
+                    "x": 221.7,
+                    "y": 484.4,
+                    "label": "Ahmedabad",
+                    "title": "Ahmedabad",
+                    "detail": "Gujarat; 'Manchester of India'."
+                  },
+                  {
+                    "x": 228.8,
+                    "y": 539.7,
+                    "label": "Surat",
+                    "title": "Surat",
+                    "detail": "Gujarat; kapda aur synthetic."
+                  },
+                  {
+                    "x": 341.7,
+                    "y": 843.3,
+                    "label": "Coimbatore",
+                    "title": "Coimbatore",
+                    "detail": "Tamil Nadu; 'Manchester of South India'."
+                  },
+                  {
+                    "x": 434.3,
+                    "y": 381.8,
+                    "label": "Kanpur",
+                    "title": "Kanpur",
+                    "detail": "Uttar Pradesh; purana kapda kendra."
+                  },
+                  {
+                    "x": 373.4,
+                    "y": 876.2,
+                    "label": "Madurai",
+                    "title": "Madurai",
+                    "detail": "Tamil Nadu."
+                  }
+                ]
+              }
             }
           ]
         }
@@ -298,12 +1502,30 @@
       "id": "climatology",
       "title": "Climatology",
       "filters": [
-        { "label": "☀️ Atmosphere", "tag": "atmosphere" },
-        { "label": "🌡️ Temperature", "tag": "temperature" },
-        { "label": "💨 Pressure & Winds", "tag": "pressure-winds" },
-        { "label": "🌧️ Rainfall", "tag": "rainfall" },
-        { "label": "🌪️ Cyclones", "tag": "cyclones" },
-        { "label": "🌏 Climate Change", "tag": "climate-change" }
+        {
+          "label": "☀️ Atmosphere",
+          "tag": "atmosphere"
+        },
+        {
+          "label": "🌡️ Temperature",
+          "tag": "temperature"
+        },
+        {
+          "label": "💨 Pressure & Winds",
+          "tag": "pressure-winds"
+        },
+        {
+          "label": "🌧️ Rainfall",
+          "tag": "rainfall"
+        },
+        {
+          "label": "🌪️ Cyclones",
+          "tag": "cyclones"
+        },
+        {
+          "label": "🌏 Climate Change",
+          "tag": "climate-change"
+        }
       ],
       "topics": [
         {
@@ -313,7 +1535,10 @@
             {
               "id": "g201",
               "title": "Composition of Atmosphere",
-              "tags": ["atmosphere", "climatology"],
+              "tags": [
+                "atmosphere",
+                "climatology"
+              ],
               "basic_overview": "The atmosphere is a mixture of gases surrounding Earth. Nitrogen and oxygen form the largest proportions, while smaller quantities of argon, carbon dioxide, water vapour and other gases are also present.",
               "has_extra_info": true,
               "extra_info_btn_color": "#2563eb",
@@ -322,7 +1547,10 @@
             {
               "id": "g202",
               "title": "Layers of Atmosphere",
-              "tags": ["atmosphere", "climatology"],
+              "tags": [
+                "atmosphere",
+                "climatology"
+              ],
               "basic_overview": "The atmosphere is divided into the troposphere, stratosphere, mesosphere, thermosphere and exosphere based on temperature and other characteristics.",
               "has_extra_info": true,
               "extra_info_btn_color": "#7c3aed",
@@ -337,7 +1565,10 @@
             {
               "id": "g203",
               "title": "Factors Affecting Temperature",
-              "tags": ["temperature", "climatology"],
+              "tags": [
+                "temperature",
+                "climatology"
+              ],
               "basic_overview": "Temperature varies with latitude, altitude, distance from the sea, ocean currents, prevailing winds, slope and cloud cover.",
               "has_extra_info": true,
               "extra_info_btn_color": "#dc2626",
@@ -352,7 +1583,10 @@
             {
               "id": "g204",
               "title": "Atmospheric Pressure",
-              "tags": ["pressure-winds", "climatology"],
+              "tags": [
+                "pressure-winds",
+                "climatology"
+              ],
               "basic_overview": "Atmospheric pressure is the force exerted by the weight of air on a unit area of Earth's surface. It varies with altitude and temperature.",
               "has_extra_info": true,
               "extra_info_btn_color": "#0891b2",
@@ -361,7 +1595,10 @@
             {
               "id": "g205",
               "title": "Planetary Winds",
-              "tags": ["pressure-winds", "climatology"],
+              "tags": [
+                "pressure-winds",
+                "climatology"
+              ],
               "basic_overview": "Planetary wind systems are large-scale atmospheric circulation patterns including trade winds, westerlies and polar easterlies.",
               "has_extra_info": true,
               "extra_info_btn_color": "#0ea5e9",
@@ -376,7 +1613,10 @@
             {
               "id": "g206",
               "title": "Types of Rainfall",
-              "tags": ["rainfall", "climatology"],
+              "tags": [
+                "rainfall",
+                "climatology"
+              ],
               "basic_overview": "Rainfall can be classified into convectional, orographic and cyclonic or frontal rainfall based on the mechanism responsible for rising air and condensation.",
               "has_extra_info": true,
               "extra_info_btn_color": "#0284c7",
@@ -385,7 +1625,10 @@
             {
               "id": "g207",
               "title": "Indian Monsoon",
-              "tags": ["rainfall", "climatology"],
+              "tags": [
+                "rainfall",
+                "climatology"
+              ],
               "basic_overview": "The Indian monsoon is a seasonal reversal of wind patterns associated with differential heating of land and sea and influenced by several atmospheric and oceanic factors.",
               "has_extra_info": true,
               "extra_info_btn_color": "#2563eb",
@@ -400,7 +1643,10 @@
             {
               "id": "g208",
               "title": "Tropical Cyclones",
-              "tags": ["cyclones", "climatology"],
+              "tags": [
+                "cyclones",
+                "climatology"
+              ],
               "basic_overview": "Tropical cyclones are intense low-pressure systems that develop over sufficiently warm tropical or subtropical oceans and are associated with strong winds and heavy rainfall.",
               "has_extra_info": true,
               "extra_info_btn_color": "#7c3aed",
@@ -415,7 +1661,10 @@
             {
               "id": "g209",
               "title": "Greenhouse Effect",
-              "tags": ["climate-change", "climatology"],
+              "tags": [
+                "climate-change",
+                "climatology"
+              ],
               "basic_overview": "The greenhouse effect is the warming of Earth's lower atmosphere and surface caused by the absorption and re-emission of infrared radiation by greenhouse gases.",
               "has_extra_info": true,
               "extra_info_btn_color": "#16a34a",
@@ -424,7 +1673,10 @@
             {
               "id": "g210",
               "title": "Global Warming",
-              "tags": ["climate-change", "climatology"],
+              "tags": [
+                "climate-change",
+                "climatology"
+              ],
               "basic_overview": "Global warming refers to the long-term increase in Earth's average surface temperature, primarily associated with increasing concentrations of human-produced greenhouse gases.",
               "has_extra_info": true,
               "extra_info_btn_color": "#dc2626",
@@ -438,11 +1690,26 @@
       "id": "economic-geography",
       "title": "Economic Geography",
       "filters": [
-        { "label": "🌾 Agriculture", "tag": "economic-agriculture" },
-        { "label": "⛏️ Resources", "tag": "economic-resources" },
-        { "label": "🏭 Industries", "tag": "economic-industries" },
-        { "label": "🚆 Transport", "tag": "transport" },
-        { "label": "🌐 Trade", "tag": "trade" }
+        {
+          "label": "🌾 Agriculture",
+          "tag": "economic-agriculture"
+        },
+        {
+          "label": "⛏️ Resources",
+          "tag": "economic-resources"
+        },
+        {
+          "label": "🏭 Industries",
+          "tag": "economic-industries"
+        },
+        {
+          "label": "🚆 Transport",
+          "tag": "transport"
+        },
+        {
+          "label": "🌐 Trade",
+          "tag": "trade"
+        }
       ],
       "topics": [
         {
@@ -452,7 +1719,10 @@
             {
               "id": "g301",
               "title": "Factors Affecting Agriculture",
-              "tags": ["economic-agriculture", "economic-geography"],
+              "tags": [
+                "economic-agriculture",
+                "economic-geography"
+              ],
               "basic_overview": "Agricultural activities depend on physical factors such as climate, soil, relief and water as well as human factors such as labour, technology, capital, markets and government policies.",
               "has_extra_info": true,
               "extra_info_btn_color": "#65a30d",
@@ -461,7 +1731,10 @@
             {
               "id": "g302",
               "title": "Commercial Agriculture",
-              "tags": ["economic-agriculture", "economic-geography"],
+              "tags": [
+                "economic-agriculture",
+                "economic-geography"
+              ],
               "basic_overview": "Commercial agriculture is production primarily intended for sale in markets. It may involve mechanisation, specialised crops, irrigation, improved seeds and modern inputs.",
               "has_extra_info": true,
               "extra_info_btn_color": "#16a34a",
@@ -476,7 +1749,10 @@
             {
               "id": "g303",
               "title": "Renewable Resources",
-              "tags": ["economic-resources", "economic-geography"],
+              "tags": [
+                "economic-resources",
+                "economic-geography"
+              ],
               "basic_overview": "Renewable resources are resources that can naturally replenish over time, although their availability can be reduced when consumption exceeds the rate of renewal.",
               "has_extra_info": true,
               "extra_info_btn_color": "#16a34a",
@@ -485,7 +1761,10 @@
             {
               "id": "g304",
               "title": "Non-Renewable Resources",
-              "tags": ["economic-resources", "economic-geography"],
+              "tags": [
+                "economic-resources",
+                "economic-geography"
+              ],
               "basic_overview": "Non-renewable resources occur in finite quantities or are replenished extremely slowly on human timescales. Fossil fuels and many mineral resources are examples.",
               "has_extra_info": true,
               "extra_info_btn_color": "#78716c",
@@ -500,7 +1779,10 @@
             {
               "id": "g305",
               "title": "Factors of Industrial Location",
-              "tags": ["economic-industries", "economic-geography"],
+              "tags": [
+                "economic-industries",
+                "economic-geography"
+              ],
               "basic_overview": "Industries consider factors such as raw materials, power, labour, capital, transport, water, markets and government policies when selecting locations.",
               "has_extra_info": true,
               "extra_info_btn_color": "#f97316",
@@ -515,7 +1797,10 @@
             {
               "id": "g306",
               "title": "Modes of Transport",
-              "tags": ["transport", "economic-geography"],
+              "tags": [
+                "transport",
+                "economic-geography"
+              ],
               "basic_overview": "The major modes of transport are roadways, railways, waterways, airways and pipelines. Each mode has different advantages depending on distance, terrain, cost and type of goods.",
               "has_extra_info": true,
               "extra_info_btn_color": "#2563eb",
@@ -530,7 +1815,10 @@
             {
               "id": "g307",
               "title": "International Trade",
-              "tags": ["trade", "economic-geography"],
+              "tags": [
+                "trade",
+                "economic-geography"
+              ],
               "basic_overview": "International trade involves the exchange of goods and services between countries. It is influenced by resources, production costs, demand, technology, transport and trade policies.",
               "has_extra_info": true,
               "extra_info_btn_color": "#7c3aed",
@@ -544,12 +1832,30 @@
       "id": "environmental-geography",
       "title": "Environmental Geography",
       "filters": [
-        { "label": "🌳 Ecosystems", "tag": "ecosystems" },
-        { "label": "🐅 Biodiversity", "tag": "biodiversity" },
-        { "label": "💧 Water Resources", "tag": "water-resources" },
-        { "label": "🌱 Soil", "tag": "soil" },
-        { "label": "🏭 Pollution", "tag": "pollution" },
-        { "label": "♻️ Conservation", "tag": "conservation" }
+        {
+          "label": "🌳 Ecosystems",
+          "tag": "ecosystems"
+        },
+        {
+          "label": "🐅 Biodiversity",
+          "tag": "biodiversity"
+        },
+        {
+          "label": "💧 Water Resources",
+          "tag": "water-resources"
+        },
+        {
+          "label": "🌱 Soil",
+          "tag": "soil"
+        },
+        {
+          "label": "🏭 Pollution",
+          "tag": "pollution"
+        },
+        {
+          "label": "♻️ Conservation",
+          "tag": "conservation"
+        }
       ],
       "topics": [
         {
@@ -559,7 +1865,10 @@
             {
               "id": "g401",
               "title": "Ecosystem",
-              "tags": ["ecosystems", "environmental-geography"],
+              "tags": [
+                "ecosystems",
+                "environmental-geography"
+              ],
               "basic_overview": "An ecosystem is a functional unit in which living organisms interact with one another and with the physical environment.",
               "has_extra_info": true,
               "extra_info_btn_color": "#16a34a",
@@ -568,7 +1877,10 @@
             {
               "id": "g402",
               "title": "Food Chain and Food Web",
-              "tags": ["ecosystems", "environmental-geography"],
+              "tags": [
+                "ecosystems",
+                "environmental-geography"
+              ],
               "basic_overview": "A food chain represents the transfer of energy and nutrients through feeding relationships, while a food web shows interconnected food chains within an ecosystem.",
               "has_extra_info": true,
               "extra_info_btn_color": "#65a30d",
@@ -583,7 +1895,10 @@
             {
               "id": "g403",
               "title": "Biodiversity",
-              "tags": ["biodiversity", "environmental-geography"],
+              "tags": [
+                "biodiversity",
+                "environmental-geography"
+              ],
               "basic_overview": "Biodiversity refers to the variety of life at genetic, species and ecosystem levels.",
               "has_extra_info": true,
               "extra_info_btn_color": "#15803d",
@@ -592,11 +1907,284 @@
             {
               "id": "g404",
               "title": "Biodiversity Hotspots",
-              "tags": ["biodiversity", "environmental-geography"],
+              "tags": [
+                "biodiversity",
+                "environmental-geography"
+              ],
               "basic_overview": "Biodiversity hotspots are regions with exceptionally high levels of endemic species that also face significant habitat loss and other threats.",
               "has_extra_info": true,
               "extra_info_btn_color": "#9333ea",
-              "extra_info_content": "Parts of India fall within biodiversity hotspot regions including the Himalaya, Indo-Burma and Western Ghats-Sri Lanka regions."
+              "extra_info_content": "Parts of India fall within biodiversity hotspot regions including the Himalaya, Indo-Burma and Western Ghats-Sri Lanka regions.",
+              "map": {
+                "file": "data/maps/india.svg",
+                "vbw": 1000,
+                "vbh": 1000,
+                "caption": "Map: simplemaps.com. Bharat me 4 hotspots hain; chautha Sundaland (Nicobar dweep) is map par nahi dikhta.",
+                "areas": [
+                  {
+                    "label": "Himalaya",
+                    "color": "#6366f1",
+                    "polygons": [
+                      [
+                        [
+                          247.1,
+                          111.1
+                        ],
+                        [
+                          274.4,
+                          81.2
+                        ],
+                        [
+                          329.1,
+                          102.1
+                        ],
+                        [
+                          370.1,
+                          141.0
+                        ],
+                        [
+                          397.4,
+                          191.9
+                        ],
+                        [
+                          452.1,
+                          251.7
+                        ],
+                        [
+                          506.7,
+                          275.6
+                        ],
+                        [
+                          588.7,
+                          329.5
+                        ],
+                        [
+                          670.7,
+                          329.5
+                        ],
+                        [
+                          752.7,
+                          329.5
+                        ],
+                        [
+                          821.0,
+                          293.6
+                        ],
+                        [
+                          897.5,
+                          299.6
+                        ],
+                        [
+                          894.8,
+                          329.5
+                        ],
+                        [
+                          862.0,
+                          341.4
+                        ],
+                        [
+                          807.4,
+                          359.4
+                        ],
+                        [
+                          752.7,
+                          368.3
+                        ],
+                        [
+                          692.6,
+                          374.3
+                        ],
+                        [
+                          648.8,
+                          380.3
+                        ],
+                        [
+                          588.7,
+                          368.3
+                        ],
+                        [
+                          520.4,
+                          353.4
+                        ],
+                        [
+                          452.1,
+                          314.5
+                        ],
+                        [
+                          411.1,
+                          299.6
+                        ],
+                        [
+                          364.6,
+                          263.7
+                        ],
+                        [
+                          315.4,
+                          239.7
+                        ],
+                        [
+                          269.0,
+                          188.9
+                        ]
+                      ]
+                    ],
+                    "short": "HIMALAYA",
+                    "show_label": true
+                  },
+                  {
+                    "label": "Indo-Burma (Uttar-Purvi Bharat)",
+                    "color": "#16a34a",
+                    "polygons": [
+                      [
+                        [
+                          752.7,
+                          419.2
+                        ],
+                        [
+                          793.7,
+                          371.3
+                        ],
+                        [
+                          848.3,
+                          338.4
+                        ],
+                        [
+                          894.8,
+                          329.5
+                        ],
+                        [
+                          897.5,
+                          395.3
+                        ],
+                        [
+                          862.0,
+                          455.1
+                        ],
+                        [
+                          821.0,
+                          500.0
+                        ],
+                        [
+                          780.0,
+                          491.0
+                        ],
+                        [
+                          758.2,
+                          461.1
+                        ]
+                      ]
+                    ],
+                    "short": "INDO-BURMA",
+                    "show_label": true
+                  },
+                  {
+                    "label": "Western Ghats & Sri Lanka",
+                    "color": "#dc2626",
+                    "polygons": [
+                      [
+                        [
+                          238.9,
+                          550.8
+                        ],
+                        [
+                          236.2,
+                          634.5
+                        ],
+                        [
+                          255.3,
+                          709.3
+                        ],
+                        [
+                          277.2,
+                          778.1
+                        ],
+                        [
+                          299.0,
+                          829.0
+                        ],
+                        [
+                          318.1,
+                          879.8
+                        ],
+                        [
+                          337.3,
+                          918.7
+                        ],
+                        [
+                          353.7,
+                          924.7
+                        ],
+                        [
+                          364.6,
+                          888.8
+                        ],
+                        [
+                          353.7,
+                          829.0
+                        ],
+                        [
+                          326.3,
+                          778.1
+                        ],
+                        [
+                          307.2,
+                          709.3
+                        ],
+                        [
+                          282.6,
+                          634.5
+                        ],
+                        [
+                          260.8,
+                          550.8
+                        ]
+                      ],
+                      [
+                        [
+                          419.3,
+                          879.8
+                        ],
+                        [
+                          435.7,
+                          882.8
+                        ],
+                        [
+                          457.5,
+                          915.7
+                        ],
+                        [
+                          473.9,
+                          948.6
+                        ],
+                        [
+                          468.5,
+                          978.5
+                        ],
+                        [
+                          441.1,
+                          995.0
+                        ],
+                        [
+                          424.7,
+                          987.5
+                        ],
+                        [
+                          419.3,
+                          948.6
+                        ],
+                        [
+                          416.5,
+                          909.7
+                        ]
+                      ]
+                    ],
+                    "short": "W. GHATS",
+                    "show_label": true,
+                    "opacity": 0.5
+                  }
+                ],
+                "pins": []
+              }
             }
           ]
         },
@@ -607,7 +2195,10 @@
             {
               "id": "g405",
               "title": "Water Resources",
-              "tags": ["water-resources", "environmental-geography"],
+              "tags": [
+                "water-resources",
+                "environmental-geography"
+              ],
               "basic_overview": "Water resources include surface water from rivers, lakes and reservoirs and groundwater stored beneath the Earth's surface.",
               "has_extra_info": true,
               "extra_info_btn_color": "#0284c7",
@@ -616,7 +2207,10 @@
             {
               "id": "g406",
               "title": "Rainwater Harvesting",
-              "tags": ["water-resources", "environmental-geography"],
+              "tags": [
+                "water-resources",
+                "environmental-geography"
+              ],
               "basic_overview": "Rainwater harvesting involves collecting and storing rainwater or allowing it to infiltrate into the ground for later use or groundwater recharge.",
               "has_extra_info": true,
               "extra_info_btn_color": "#0ea5e9",
@@ -631,7 +2225,10 @@
             {
               "id": "g407",
               "title": "Soil Formation",
-              "tags": ["soil", "environmental-geography"],
+              "tags": [
+                "soil",
+                "environmental-geography"
+              ],
               "basic_overview": "Soil develops through the interaction of parent material, climate, organisms, relief and time. Soil formation involves weathering and the accumulation and transformation of organic and mineral matter.",
               "has_extra_info": true,
               "extra_info_btn_color": "#92400e",
@@ -640,11 +2237,568 @@
             {
               "id": "g408",
               "title": "Soil Erosion",
-              "tags": ["soil", "environmental-geography"],
+              "tags": [
+                "soil",
+                "environmental-geography"
+              ],
               "basic_overview": "Soil erosion is the removal of topsoil by agents such as running water and wind. It can reduce soil fertility and agricultural productivity.",
               "has_extra_info": true,
               "extra_info_btn_color": "#b45309",
               "extra_info_content": "Contour ploughing, terracing, strip cropping, shelterbelts, afforestation and maintaining vegetation cover can help reduce soil erosion."
+            },
+            {
+              "id": "g413",
+              "title": "Major Soil Types of India",
+              "tags": [
+                "soil",
+                "environmental-geography"
+              ],
+              "basic_overview": "The main soil types of India are alluvial, black (regur), red and yellow, laterite and desert soils. Their distribution depends mainly on parent rock, climate and relief.",
+              "has_extra_info": true,
+              "extra_info_btn_color": "#92400e",
+              "extra_info_content": "Alluvial soil is the most widespread and is found in the Northern Plains and coastal deltas; it suits rice, wheat and sugarcane. Black soil forms from basalt in the Deccan, retains moisture and suits cotton. Red soil owes its colour to iron oxide and is poor in nitrogen and humus. Laterite forms by leaching under heavy rainfall and suits tea, coffee and cashew. Desert soil is sandy with low organic matter.",
+              "map": {
+                "file": "data/maps/india.svg",
+                "vbw": 1000,
+                "vbh": 1000,
+                "caption": "Map: simplemaps.com. Mittiyon ke area approximate hain.",
+                "areas": [
+                  {
+                    "label": "Alluvial",
+                    "color": "#eab308",
+                    "polygons": [
+                      [
+                        [
+                          269.0,
+                          200.9
+                        ],
+                        [
+                          315.4,
+                          251.7
+                        ],
+                        [
+                          364.6,
+                          275.6
+                        ],
+                        [
+                          411.1,
+                          308.5
+                        ],
+                        [
+                          452.1,
+                          326.5
+                        ],
+                        [
+                          520.4,
+                          356.4
+                        ],
+                        [
+                          588.7,
+                          374.3
+                        ],
+                        [
+                          648.8,
+                          386.3
+                        ],
+                        [
+                          692.6,
+                          386.3
+                        ],
+                        [
+                          752.7,
+                          371.3
+                        ],
+                        [
+                          807.4,
+                          365.4
+                        ],
+                        [
+                          845.6,
+                          347.4
+                        ],
+                        [
+                          842.9,
+                          365.4
+                        ],
+                        [
+                          807.4,
+                          395.3
+                        ],
+                        [
+                          766.4,
+                          407.2
+                        ],
+                        [
+                          725.4,
+                          404.2
+                        ],
+                        [
+                          711.7,
+                          455.1
+                        ],
+                        [
+                          730.8,
+                          491.0
+                        ],
+                        [
+                          698.0,
+                          520.9
+                        ],
+                        [
+                          659.8,
+                          526.9
+                        ],
+                        [
+                          616.0,
+                          526.9
+                        ],
+                        [
+                          602.4,
+                          500.0
+                        ],
+                        [
+                          629.7,
+                          470.0
+                        ],
+                        [
+                          637.9,
+                          431.2
+                        ],
+                        [
+                          588.7,
+                          434.1
+                        ],
+                        [
+                          534.1,
+                          440.1
+                        ],
+                        [
+                          479.4,
+                          434.1
+                        ],
+                        [
+                          424.7,
+                          410.2
+                        ],
+                        [
+                          383.7,
+                          386.3
+                        ],
+                        [
+                          356.4,
+                          380.3
+                        ],
+                        [
+                          334.5,
+                          335.4
+                        ],
+                        [
+                          304.5,
+                          308.5
+                        ],
+                        [
+                          282.6,
+                          281.6
+                        ],
+                        [
+                          255.3,
+                          236.7
+                        ]
+                      ],
+                      [
+                        [
+                          610.6,
+                          532.9
+                        ],
+                        [
+                          586.0,
+                          574.7
+                        ],
+                        [
+                          555.9,
+                          604.6
+                        ],
+                        [
+                          487.6,
+                          667.4
+                        ],
+                        [
+                          449.3,
+                          700.3
+                        ],
+                        [
+                          430.2,
+                          754.2
+                        ],
+                        [
+                          432.9,
+                          781.1
+                        ],
+                        [
+                          419.3,
+                          817.0
+                        ],
+                        [
+                          420.6,
+                          861.9
+                        ],
+                        [
+                          405.6,
+                          897.8
+                        ],
+                        [
+                          378.3,
+                          909.7
+                        ],
+                        [
+                          386.5,
+                          879.8
+                        ],
+                        [
+                          402.9,
+                          829.0
+                        ],
+                        [
+                          408.3,
+                          784.1
+                        ],
+                        [
+                          419.3,
+                          730.3
+                        ],
+                        [
+                          452.1,
+                          685.4
+                        ],
+                        [
+                          495.8,
+                          649.5
+                        ],
+                        [
+                          534.1,
+                          610.6
+                        ],
+                        [
+                          569.6,
+                          580.7
+                        ],
+                        [
+                          586.0,
+                          544.8
+                        ]
+                      ]
+                    ],
+                    "short": "ALLUVIAL",
+                    "show_label": true
+                  },
+                  {
+                    "label": "Black (Regur)",
+                    "color": "#111827",
+                    "polygons": [
+                      [
+                        [
+                          165.1,
+                          514.9
+                        ],
+                        [
+                          219.8,
+                          485.0
+                        ],
+                        [
+                          288.1,
+                          455.1
+                        ],
+                        [
+                          342.7,
+                          470.0
+                        ],
+                        [
+                          411.1,
+                          500.0
+                        ],
+                        [
+                          438.4,
+                          544.8
+                        ],
+                        [
+                          424.7,
+                          589.7
+                        ],
+                        [
+                          397.4,
+                          634.5
+                        ],
+                        [
+                          370.1,
+                          679.4
+                        ],
+                        [
+                          356.4,
+                          718.3
+                        ],
+                        [
+                          315.4,
+                          748.2
+                        ],
+                        [
+                          288.1,
+                          739.2
+                        ],
+                        [
+                          266.2,
+                          694.4
+                        ],
+                        [
+                          247.1,
+                          634.5
+                        ],
+                        [
+                          233.4,
+                          574.7
+                        ],
+                        [
+                          228.0,
+                          535.8
+                        ],
+                        [
+                          178.8,
+                          544.8
+                        ],
+                        [
+                          151.4,
+                          529.9
+                        ]
+                      ]
+                    ],
+                    "short": "BLACK",
+                    "show_label": true,
+                    "opacity": 0.4
+                  },
+                  {
+                    "label": "Red and Yellow",
+                    "color": "#dc2626",
+                    "polygons": [
+                      [
+                        [
+                          506.7,
+                          455.1
+                        ],
+                        [
+                          575.0,
+                          455.1
+                        ],
+                        [
+                          629.7,
+                          470.0
+                        ],
+                        [
+                          616.0,
+                          514.9
+                        ],
+                        [
+                          588.7,
+                          559.8
+                        ],
+                        [
+                          547.7,
+                          604.6
+                        ],
+                        [
+                          493.1,
+                          649.5
+                        ],
+                        [
+                          438.4,
+                          679.4
+                        ],
+                        [
+                          424.7,
+                          754.2
+                        ],
+                        [
+                          419.3,
+                          814.0
+                        ],
+                        [
+                          397.4,
+                          858.9
+                        ],
+                        [
+                          370.1,
+                          897.8
+                        ],
+                        [
+                          356.4,
+                          858.9
+                        ],
+                        [
+                          342.7,
+                          829.0
+                        ],
+                        [
+                          329.1,
+                          799.1
+                        ],
+                        [
+                          356.4,
+                          754.2
+                        ],
+                        [
+                          397.4,
+                          694.4
+                        ],
+                        [
+                          446.6,
+                          604.6
+                        ],
+                        [
+                          465.7,
+                          529.9
+                        ],
+                        [
+                          506.7,
+                          500.0
+                        ]
+                      ]
+                    ],
+                    "opacity": 0.4
+                  },
+                  {
+                    "label": "Laterite",
+                    "color": "#c2410c",
+                    "polygons": [
+                      [
+                        [
+                          238.9,
+                          550.8
+                        ],
+                        [
+                          236.2,
+                          634.5
+                        ],
+                        [
+                          255.3,
+                          709.3
+                        ],
+                        [
+                          277.2,
+                          778.1
+                        ],
+                        [
+                          299.0,
+                          829.0
+                        ],
+                        [
+                          318.1,
+                          879.8
+                        ],
+                        [
+                          337.3,
+                          918.7
+                        ],
+                        [
+                          353.7,
+                          924.7
+                        ],
+                        [
+                          364.6,
+                          888.8
+                        ],
+                        [
+                          353.7,
+                          829.0
+                        ],
+                        [
+                          326.3,
+                          778.1
+                        ],
+                        [
+                          307.2,
+                          709.3
+                        ],
+                        [
+                          282.6,
+                          634.5
+                        ],
+                        [
+                          260.8,
+                          550.8
+                        ]
+                      ],
+                      [
+                        [
+                          703.5,
+                          401.2
+                        ],
+                        [
+                          774.6,
+                          401.2
+                        ],
+                        [
+                          774.6,
+                          419.2
+                        ],
+                        [
+                          703.5,
+                          419.2
+                        ]
+                      ]
+                    ],
+                    "opacity": 0.5
+                  },
+                  {
+                    "label": "Desert",
+                    "color": "#f59e0b",
+                    "polygons": [
+                      [
+                        [
+                          143.2,
+                          371.3
+                        ],
+                        [
+                          165.1,
+                          314.5
+                        ],
+                        [
+                          219.8,
+                          281.6
+                        ],
+                        [
+                          266.2,
+                          287.6
+                        ],
+                        [
+                          299.0,
+                          323.5
+                        ],
+                        [
+                          293.5,
+                          365.4
+                        ],
+                        [
+                          266.2,
+                          395.3
+                        ],
+                        [
+                          238.9,
+                          425.2
+                        ],
+                        [
+                          206.1,
+                          443.1
+                        ],
+                        [
+                          167.8,
+                          446.1
+                        ]
+                      ]
+                    ],
+                    "short": "DESERT",
+                    "show_label": true
+                  }
+                ],
+                "pins": []
+              }
             }
           ]
         },
@@ -655,7 +2809,10 @@
             {
               "id": "g409",
               "title": "Air Pollution",
-              "tags": ["pollution", "environmental-geography"],
+              "tags": [
+                "pollution",
+                "environmental-geography"
+              ],
               "basic_overview": "Air pollution occurs when harmful substances such as particulate matter, gases or biological materials enter the atmosphere at concentrations that can cause adverse effects.",
               "has_extra_info": true,
               "extra_info_btn_color": "#dc2626",
@@ -664,7 +2821,10 @@
             {
               "id": "g410",
               "title": "Water Pollution",
-              "tags": ["pollution", "environmental-geography"],
+              "tags": [
+                "pollution",
+                "environmental-geography"
+              ],
               "basic_overview": "Water pollution occurs when physical, chemical or biological contaminants degrade the quality of water bodies and make them less suitable for intended uses.",
               "has_extra_info": true,
               "extra_info_btn_color": "#2563eb",
@@ -679,16 +2839,93 @@
             {
               "id": "g411",
               "title": "Forest Conservation",
-              "tags": ["conservation", "environmental-geography"],
+              "tags": [
+                "conservation",
+                "environmental-geography"
+              ],
               "basic_overview": "Forest conservation involves protecting forests, maintaining ecological functions and using forest resources sustainably.",
               "has_extra_info": true,
               "extra_info_btn_color": "#15803d",
-              "extra_info_content": "Forests regulate water cycles, store carbon, protect soils, provide habitat and support livelihoods. Protected areas, afforestation and sustainable forest management are important conservation approaches."
+              "extra_info_content": "Forests regulate water cycles, store carbon, protect soils, provide habitat and support livelihoods. Protected areas, afforestation and sustainable forest management are important conservation approaches.",
+              "map": {
+                "file": "data/maps/india.svg",
+                "vbw": 1000,
+                "vbh": 1000,
+                "caption": "Map: simplemaps.com",
+                "pins": [
+                  {
+                    "x": 391.1,
+                    "y": 289.7,
+                    "label": "Jim Corbett",
+                    "title": "Jim Corbett",
+                    "detail": "Uttarakhand; Bharat ka sabse purana National Park (1936)."
+                  },
+                  {
+                    "x": 784.7,
+                    "y": 377.9,
+                    "label": "Kaziranga",
+                    "title": "Kaziranga",
+                    "detail": "Assam; ek-sinhga gainda."
+                  },
+                  {
+                    "x": 329.1,
+                    "y": 394.7,
+                    "label": "Ranthambore",
+                    "title": "Ranthambore",
+                    "detail": "Rajasthan; bagh."
+                  },
+                  {
+                    "x": 173.3,
+                    "y": 540.9,
+                    "label": "Gir",
+                    "title": "Gir",
+                    "detail": "Gujarat; Asiatic sher."
+                  },
+                  {
+                    "x": 668.0,
+                    "y": 516.4,
+                    "label": "Sundarbans",
+                    "title": "Sundarbans",
+                    "detail": "West Bengal; mangrove aur Royal Bengal Tiger."
+                  },
+                  {
+                    "x": 442.0,
+                    "y": 505.0,
+                    "label": "Kanha",
+                    "title": "Kanha",
+                    "detail": "MP; bagh aur barasingha."
+                  },
+                  {
+                    "x": 357.0,
+                    "y": 360.6,
+                    "label": "Keoladeo",
+                    "title": "Keoladeo",
+                    "detail": "Rajasthan (Bharatpur); pakshi vihar."
+                  },
+                  {
+                    "x": 289.5,
+                    "y": 152.1,
+                    "label": "Dachigam",
+                    "title": "Dachigam",
+                    "detail": "J&K; hangul (Kashmir stag)."
+                  },
+                  {
+                    "x": 349.0,
+                    "y": 890.0,
+                    "label": "Periyar",
+                    "title": "Periyar",
+                    "detail": "Kerala; hathi aur bagh."
+                  }
+                ]
+              }
             },
             {
               "id": "g412",
               "title": "Sustainable Development",
-              "tags": ["conservation", "environmental-geography"],
+              "tags": [
+                "conservation",
+                "environmental-geography"
+              ],
               "basic_overview": "Sustainable development seeks to meet present needs while maintaining environmental, social and economic conditions for future generations.",
               "has_extra_info": true,
               "extra_info_btn_color": "#059669",
@@ -702,12 +2939,30 @@
       "id": "world-geography",
       "title": "World Geography",
       "filters": [
-        { "label": "🌍 Continents", "tag": "continents" },
-        { "label": "🌊 Oceans", "tag": "oceans" },
-        { "label": "🏔️ Major Mountains", "tag": "world-mountains" },
-        { "label": "🌊 Major Rivers", "tag": "world-rivers" },
-        { "label": "🏜️ Deserts", "tag": "deserts" },
-        { "label": "🌴 Natural Vegetation", "tag": "natural-vegetation" }
+        {
+          "label": "🌍 Continents",
+          "tag": "continents"
+        },
+        {
+          "label": "🌊 Oceans",
+          "tag": "oceans"
+        },
+        {
+          "label": "🏔️ Major Mountains",
+          "tag": "world-mountains"
+        },
+        {
+          "label": "🌊 Major Rivers",
+          "tag": "world-rivers"
+        },
+        {
+          "label": "🏜️ Deserts",
+          "tag": "deserts"
+        },
+        {
+          "label": "🌴 Natural Vegetation",
+          "tag": "natural-vegetation"
+        }
       ],
       "topics": [
         {
@@ -717,7 +2972,10 @@
             {
               "id": "g501",
               "title": "Seven Continents",
-              "tags": ["continents", "world-geography"],
+              "tags": [
+                "continents",
+                "world-geography"
+              ],
               "basic_overview": "The commonly recognised seven-continent model divides Earth's major landmasses into Asia, Africa, North America, South America, Antarctica, Europe and Australia.",
               "has_extra_info": true,
               "extra_info_btn_color": "#2563eb",
@@ -732,7 +2990,10 @@
             {
               "id": "g502",
               "title": "Major Oceans",
-              "tags": ["oceans", "world-geography"],
+              "tags": [
+                "oceans",
+                "world-geography"
+              ],
               "basic_overview": "The five commonly recognised oceans are the Pacific, Atlantic, Indian, Southern and Arctic Oceans.",
               "has_extra_info": true,
               "extra_info_btn_color": "#0284c7",
@@ -747,7 +3008,10 @@
             {
               "id": "g503",
               "title": "Major Mountain Ranges",
-              "tags": ["world-mountains", "world-geography"],
+              "tags": [
+                "world-mountains",
+                "world-geography"
+              ],
               "basic_overview": "Important mountain systems include the Himalayas, Andes, Rockies, Alps, Atlas Mountains and Great Dividing Range.",
               "has_extra_info": true,
               "extra_info_btn_color": "#7c3aed",
@@ -762,7 +3026,10 @@
             {
               "id": "g504",
               "title": "Major River Systems",
-              "tags": ["world-rivers", "world-geography"],
+              "tags": [
+                "world-rivers",
+                "world-geography"
+              ],
               "basic_overview": "Important river systems of the world include the Nile, Amazon, Mississippi-Missouri, Yangtze, Ganga-Brahmaputra and Congo.",
               "has_extra_info": true,
               "extra_info_btn_color": "#0891b2",
@@ -777,7 +3044,10 @@
             {
               "id": "g505",
               "title": "World Deserts",
-              "tags": ["deserts", "world-geography"],
+              "tags": [
+                "deserts",
+                "world-geography"
+              ],
               "basic_overview": "Major deserts include the Sahara, Arabian, Gobi, Kalahari, Atacama, Great Victoria and Great Basin deserts.",
               "has_extra_info": true,
               "extra_info_btn_color": "#d97706",
@@ -792,7 +3062,10 @@
             {
               "id": "g506",
               "title": "Major Vegetation Zones",
-              "tags": ["natural-vegetation", "world-geography"],
+              "tags": [
+                "natural-vegetation",
+                "world-geography"
+              ],
               "basic_overview": "Major vegetation zones include tropical rainforests, tropical grasslands, deserts, temperate forests, coniferous forests and tundra vegetation.",
               "has_extra_info": true,
               "extra_info_btn_color": "#16a34a",
@@ -806,12 +3079,30 @@
       "id": "mapping-geography",
       "title": "Maps and Geographical Techniques",
       "filters": [
-        { "label": "🗺️ Maps", "tag": "maps" },
-        { "label": "📍 Coordinates", "tag": "coordinates" },
-        { "label": "🧭 Directions", "tag": "directions" },
-        { "label": "📏 Scale", "tag": "scale" },
-        { "label": "⛰️ Contours", "tag": "contours" },
-        { "label": "🛰️ GIS & Remote Sensing", "tag": "gis" }
+        {
+          "label": "🗺️ Maps",
+          "tag": "maps"
+        },
+        {
+          "label": "📍 Coordinates",
+          "tag": "coordinates"
+        },
+        {
+          "label": "🧭 Directions",
+          "tag": "directions"
+        },
+        {
+          "label": "📏 Scale",
+          "tag": "scale"
+        },
+        {
+          "label": "⛰️ Contours",
+          "tag": "contours"
+        },
+        {
+          "label": "🛰️ GIS & Remote Sensing",
+          "tag": "gis"
+        }
       ],
       "topics": [
         {
@@ -821,7 +3112,10 @@
             {
               "id": "g601",
               "title": "Types of Maps",
-              "tags": ["maps", "mapping-geography"],
+              "tags": [
+                "maps",
+                "mapping-geography"
+              ],
               "basic_overview": "Maps are representations of Earth's surface or particular geographical information. Common types include physical, political, thematic and topographic maps.",
               "has_extra_info": true,
               "extra_info_btn_color": "#2563eb",
@@ -836,20 +3130,129 @@
             {
               "id": "g602",
               "title": "Latitude",
-              "tags": ["coordinates", "mapping-geography"],
+              "tags": [
+                "coordinates",
+                "mapping-geography"
+              ],
               "basic_overview": "Latitude measures angular distance north or south of the Equator and ranges from 0° at the Equator to 90° at the poles.",
               "has_extra_info": true,
               "extra_info_btn_color": "#0891b2",
-              "extra_info_content": "Important parallels include the Equator, Tropic of Cancer, Tropic of Capricorn, Arctic Circle and Antarctic Circle."
+              "extra_info_content": "Important parallels include the Equator, Tropic of Cancer, Tropic of Capricorn, Arctic Circle and Antarctic Circle.",
+              "map": {
+                "file": "data/maps/india.svg",
+                "vbw": 1000,
+                "vbh": 1000,
+                "caption": "Map: simplemaps.com. Kark rekha 8 rajyon se guzarti hai.",
+                "lines": [
+                  {
+                    "x1": 14.8,
+                    "y1": 471.9,
+                    "x2": 944.0,
+                    "y2": 471.9,
+                    "label": "Tropic of Cancer (23½°N)",
+                    "color": "#dc2626",
+                    "lx": 614.0,
+                    "ly": 461.9
+                  }
+                ],
+                "pins": [
+                  {
+                    "x": 197.9,
+                    "y": 471.9,
+                    "label": "Gujarat",
+                    "title": "Gujarat",
+                    "detail": "Kark rekha yahan se Bharat me pravesh karti hai."
+                  },
+                  {
+                    "x": 271.7,
+                    "y": 471.9,
+                    "label": "Rajasthan",
+                    "title": "Rajasthan",
+                    "detail": "Banswara ke aaspaas."
+                  },
+                  {
+                    "x": 361.9,
+                    "y": 471.9,
+                    "label": "Madhya Pradesh",
+                    "title": "Madhya Pradesh",
+                    "detail": "Sanchi ke paas."
+                  },
+                  {
+                    "x": 506.7,
+                    "y": 471.9,
+                    "label": "Chhattisgarh",
+                    "title": "Chhattisgarh",
+                    "detail": "Surguja kshetra."
+                  },
+                  {
+                    "x": 569.6,
+                    "y": 471.9,
+                    "label": "Jharkhand",
+                    "title": "Jharkhand",
+                    "detail": "Ranchi ke paas."
+                  },
+                  {
+                    "x": 654.3,
+                    "y": 471.9,
+                    "label": "West Bengal",
+                    "title": "West Bengal",
+                    "detail": "Krishnanagar ke aaspaas."
+                  },
+                  {
+                    "x": 739.0,
+                    "y": 471.9,
+                    "label": "Tripura",
+                    "title": "Tripura",
+                    "detail": "Tripura se guzarti hai."
+                  },
+                  {
+                    "x": 771.8,
+                    "y": 471.9,
+                    "label": "Mizoram",
+                    "title": "Mizoram",
+                    "detail": "Rekha Mizoram se Bharat chhodti hai."
+                  }
+                ]
+              }
             },
             {
               "id": "g603",
               "title": "Longitude",
-              "tags": ["coordinates", "mapping-geography"],
+              "tags": [
+                "coordinates",
+                "mapping-geography"
+              ],
               "basic_overview": "Longitude measures angular distance east or west of the Prime Meridian and ranges up to 180° in either direction.",
               "has_extra_info": true,
               "extra_info_btn_color": "#7c3aed",
-              "extra_info_content": "The Prime Meridian passes through Greenwich. Longitude is important for calculating local time differences and determining east-west position."
+              "extra_info_content": "The Prime Meridian passes through Greenwich. Longitude is important for calculating local time differences and determining east-west position.",
+              "map": {
+                "file": "data/maps/india.svg",
+                "vbw": 1000,
+                "vbh": 1000,
+                "caption": "Map: simplemaps.com",
+                "lines": [
+                  {
+                    "x1": 493.1,
+                    "y1": 81.2,
+                    "x2": 493.1,
+                    "y2": 963.6,
+                    "label": "82°30′E (IST)",
+                    "color": "#2563eb",
+                    "lx": 501.1,
+                    "ly": 101.2
+                  }
+                ],
+                "pins": [
+                  {
+                    "x": 495.2,
+                    "y": 420.7,
+                    "label": "Mirzapur",
+                    "title": "Mirzapur",
+                    "detail": "Is ke paas se 82°30′E guzarta hai; yahin se Bharatiya Manak Samay (IST) liya jata hai."
+                  }
+                ]
+              }
             }
           ]
         },
@@ -860,7 +3263,10 @@
             {
               "id": "g604",
               "title": "Cardinal Directions",
-              "tags": ["directions", "mapping-geography"],
+              "tags": [
+                "directions",
+                "mapping-geography"
+              ],
               "basic_overview": "The four cardinal directions are north, south, east and west. Intermediate directions include northeast, northwest, southeast and southwest.",
               "has_extra_info": true,
               "extra_info_btn_color": "#f59e0b",
@@ -875,7 +3281,10 @@
             {
               "id": "g605",
               "title": "Scale of a Map",
-              "tags": ["scale", "mapping-geography"],
+              "tags": [
+                "scale",
+                "mapping-geography"
+              ],
               "basic_overview": "Map scale expresses the relationship between distance on a map and corresponding distance on the ground.",
               "has_extra_info": true,
               "extra_info_btn_color": "#16a34a",
@@ -890,7 +3299,10 @@
             {
               "id": "g606",
               "title": "Contour Lines",
-              "tags": ["contours", "mapping-geography"],
+              "tags": [
+                "contours",
+                "mapping-geography"
+              ],
               "basic_overview": "Contour lines join points of equal elevation above a reference level. They are used to represent relief on topographic maps.",
               "has_extra_info": true,
               "extra_info_btn_color": "#92400e",
@@ -905,7 +3317,10 @@
             {
               "id": "g607",
               "title": "Geographic Information System",
-              "tags": ["gis", "mapping-geography"],
+              "tags": [
+                "gis",
+                "mapping-geography"
+              ],
               "basic_overview": "A Geographic Information System, or GIS, is a system used to capture, store, manage, analyse and display geographically referenced data.",
               "has_extra_info": true,
               "extra_info_btn_color": "#7c3aed",
@@ -914,7 +3329,10 @@
             {
               "id": "g608",
               "title": "Remote Sensing",
-              "tags": ["gis", "mapping-geography"],
+              "tags": [
+                "gis",
+                "mapping-geography"
+              ],
               "basic_overview": "Remote sensing is the collection of information about Earth's surface without direct physical contact, commonly using sensors mounted on satellites or aircraft.",
               "has_extra_info": true,
               "extra_info_btn_color": "#0284c7",
