@@ -395,3 +395,16 @@ main {
   min-height: 0;
   width: 100%;
 }
+
+/* Days & Themes card and GK Spark card: full screen width */
+#home-dashboard .dashboard-body > #daily-highlight-panel,
+#home-dashboard .dashboard-body > .gk-card {
+  width: calc(100% + 24px) !important;
+  max-width: none !important;
+  margin-left: -12px !important;
+  margin-right: -12px !important;
+  border-radius: 0 !important;
+  border-left: 0 !important;
+  border-right: 0 !important;
+  box-sizing: border-box;
+}
