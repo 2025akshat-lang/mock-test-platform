@@ -129,7 +129,7 @@
   {
    "id": 6,
    "section": "General",
-   "question": "The potential energy function for a particle executing linear SHM is $V(x)=\\frac{kx^{2}}{2}$. A particle of total energy $E$ turns back when it reaches $x=\\pm A$. If $V$ and $K$ are the P.E. and K.E. at $x=+A$, then",
+   "question": "The potential energy function for a particle executing linear SHM is $V(x)=kx^{2}/2$. A particle of total energy $E$ turns back when it reaches $x=\\pm A$. If $V$ and $K$ are the P.E. and K.E. at $x=+A$, then",
    "options": {
     "A": "$V=0,\\ K=E$",
     "B": "$V=E,\\ K=0$",
@@ -199,7 +199,7 @@
    "options": {
     "A": "$2\\pi R\\alpha\\Delta T$",
     "B": "$\\pi R^{2}\\alpha\\Delta T$",
-    "C": "$\\frac{4\\pi R^{3}\\alpha\\Delta T}{3}$",
+    "C": "$4\\pi R^{3}\\alpha\\Delta T/3$",
     "D": "$4\\pi R^{3}\\alpha\\Delta T$"
    },
    "correct": "D",
@@ -220,9 +220,9 @@
    "question": "Two containers A and B hold identical gases at the same pressure, volume and temperature. Gas A is compressed to half its volume isothermally, while gas B is compressed to half its volume adiabatically. The ratio of the final pressure of gas B to that of gas A is",
    "options": {
     "A": "$2^{\\gamma-1}$",
-    "B": "$\\frac{1}{2^{\\gamma-1}}$",
-    "C": "$\\frac{1}{(1-\\gamma)^{2}}$",
-    "D": "$\\frac{1}{(1-\\gamma)^{2}}$"
+    "B": "$1/2^{\\gamma-1}$",
+    "C": "$1/(1-\\gamma)^{2}$",
+    "D": "$1/(1-\\gamma)^{2}$"
    },
    "correct": "A",
    "marks": {
@@ -265,8 +265,8 @@
    "options": {
     "A": "non-periodic.",
     "B": "periodic but not simple harmonic.",
-    "C": "simple harmonic with period $\\frac{2\\pi}{\\omega}$.",
-    "D": "simple harmonic with period $\\frac{\\pi}{\\omega}$."
+    "C": "simple harmonic with period $2\\pi/\\omega$.",
+    "D": "simple harmonic with period $\\pi/\\omega$."
    },
    "correct": "B",
    "marks": {
@@ -727,7 +727,7 @@
    "options": {
     "A": "$\\lambda$",
     "B": "$2\\lambda$",
-    "C": "$\\frac{\\lambda}{2}$",
+    "C": "$\\lambda/2$",
     "D": "$4\\lambda$"
    },
    "correct": "B",
@@ -1445,6 +1445,710 @@
     "2020"
    ],
    "explanation": "With $\\alpha=\\dfrac{x-2}{3}$ and $\\beta=y$: $\\left(\\dfrac{x-2}{3}\\right)^{2}+y^{2}=1$, which is an ellipse."
+  },
+  {
+   "id": 66,
+   "section": "General",
+   "question": "If $A=\\begin{bmatrix}\\cos\\theta & \\sin\\theta\\\\-\\sin\\theta & \\cos\\theta\\end{bmatrix}$, then $A^{2}=I$ is true when",
+   "options": {
+    "A": "$\\theta=0$",
+    "B": "$\\theta=\\dfrac{\\pi}{4}$",
+    "C": "$\\theta=\\dfrac{\\pi}{2}$",
+    "D": "none of these"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "$A$ is a rotation through $\\theta$, so $A^{2}$ is a rotation through $2\\theta$; it equals $I$ when $\\theta=0$."
+  },
+  {
+   "id": 67,
+   "section": "General",
+   "question": "If $A=\\begin{bmatrix}\\alpha&0&0\\\\0&\\alpha&0\\\\0&0&\\alpha\\end{bmatrix}$, then the value of $|\\operatorname{adj}A|$ is",
+   "options": {
+    "A": "$\\alpha^{7}$",
+    "B": "$\\alpha^{9}$",
+    "C": "$\\alpha^{6}$",
+    "D": "$\\alpha^{2}$"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "For a $3\\times3$ matrix $|\\operatorname{adj}A|=|A|^{2}=(\\alpha^{3})^{2}=\\alpha^{6}$."
+  },
+  {
+   "id": 68,
+   "section": "General",
+   "question": "If $f(x)=\\dfrac{\\cos 3x-\\cos x}{x^{2}}$ for $x\\neq0$ and $f(0)=\\lambda$, and $f$ is continuous at $x=0$, then $\\lambda$ is equal to",
+   "options": {
+    "A": "$-1$",
+    "B": "$-2$",
+    "C": "$-3$",
+    "D": "$-4$"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "$\\cos3x-\\cos x\\approx(1-\\tfrac{9x^{2}}{2})-(1-\\tfrac{x^{2}}{2})=-4x^{2}$, so the limit is $-4$."
+  },
+  {
+   "id": 69,
+   "section": "General",
+   "question": "If $f(x)=|x-2|$ and $g(x)=f(f(x))$, then for $x>20$, $g'(x)$ equals",
+   "options": {
+    "A": "$-1$",
+    "B": "$1$",
+    "C": "$0$",
+    "D": "none of these"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "For $x>20$, $f(x)=x-2>0$, so $g(x)=|(x-2)-2|=x-4$ and $g'(x)=1$."
+  },
+  {
+   "id": 70,
+   "section": "General",
+   "question": "The integrating factor of $(1-x^{2})\\dfrac{dy}{dx}-xy=1$ is",
+   "options": {
+    "A": "$-x$",
+    "B": "$\\dfrac{x}{1+x^{2}}$",
+    "C": "$\\sqrt{1-x^{2}}$",
+    "D": "$\\dfrac{1}{2}\\log(1-x^{2})$"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "IF $=e^{\\int -\\frac{x}{1-x^{2}}dx}=e^{\\frac{1}{2}\\ln(1-x^{2})}=\\sqrt{1-x^{2}}$."
+  },
+  {
+   "id": 71,
+   "section": "General",
+   "question": "If $\\sin x$ is an integrating factor of $\\dfrac{dy}{dx}+Py=Q$, then $P$ can be",
+   "options": {
+    "A": "$\\log\\sin x$",
+    "B": "$\\cot x$",
+    "C": "$\\sin x$",
+    "D": "$\\log\\cos x$"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "IF $=e^{\\int P\\,dx}=\\sin x\\Rightarrow \\int P\\,dx=\\ln(\\sin x)\\Rightarrow P=\\cot x$."
+  },
+  {
+   "id": 72,
+   "section": "General",
+   "question": "If $\\vec{a},\\vec{b}$ are the position vectors of $A,B$ and $C$ is a point on $AB$ produced such that $AC=3AB$, then the position vector of $C$ is",
+   "options": {
+    "A": "$3\\vec{a}-2\\vec{b}$",
+    "B": "$3\\vec{b}-2\\vec{a}$",
+    "C": "$3\\vec{b}+2\\vec{a}$",
+    "D": "$2\\vec{a}-3\\vec{b}$"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "$\\vec{OC}=\\vec{a}+3(\\vec{b}-\\vec{a})=3\\vec{b}-2\\vec{a}$."
+  },
+  {
+   "id": 73,
+   "section": "General",
+   "question": "The position vectors of the points $A$, $B$, $C$ are $2\\hat{i}-\\hat{j}+\\hat{k}$, $3\\hat{i}-2\\hat{j}+\\hat{k}$ and $\\hat{i}+4\\hat{j}-3\\hat{k}$. These points",
+   "options": {
+    "A": "form an isosceles triangle",
+    "B": "form a right triangle",
+    "C": "are collinear",
+    "D": "form a scalene triangle"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "$AB=\\sqrt2$, $AC=\\sqrt{42}$, $BC=\\sqrt{56}$ — all sides differ, so the triangle is scalene."
+  },
+  {
+   "id": 74,
+   "section": "General",
+   "question": "If $\\vec{a}$ and $\\vec{b}$ are unit vectors such that $\\vec{a}\\cdot\\vec{b}=\\cos\\theta$, then the value of $|\\vec{a}+\\vec{b}|$ is",
+   "options": {
+    "A": "$2\\sin\\dfrac{\\theta}{2}$",
+    "B": "$2\\sin\\theta$",
+    "C": "$2\\cos\\dfrac{\\theta}{2}$",
+    "D": "$2\\cos\\theta$"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "$|\\vec{a}+\\vec{b}|^{2}=1+1+2\\cos\\theta=4\\cos^{2}\\frac{\\theta}{2}$, so $|\\vec{a}+\\vec{b}|=2\\cos\\frac{\\theta}{2}$."
+  },
+  {
+   "id": 75,
+   "section": "General",
+   "question": "If $\\vec{a}=2\\hat{i}-3\\hat{j}-\\hat{k}$ and $\\vec{b}=\\hat{i}+4\\hat{j}-2\\hat{k}$, then $\\vec{a}\\times\\vec{b}$ is",
+   "options": {
+    "A": "$10\\hat{i}+2\\hat{j}+11\\hat{k}$",
+    "B": "$10\\hat{i}-2\\hat{j}+11\\hat{k}$",
+    "C": "$10\\hat{i}-3\\hat{j}+11\\hat{k}$",
+    "D": "$10\\hat{i}+3\\hat{j}+11\\hat{k}$"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "$\\vec a\\times\\vec b=\\hat i(6+4)-\\hat j(-4+1)+\\hat k(8+3)=10\\hat i+3\\hat j+11\\hat k$."
+  },
+  {
+   "id": 76,
+   "section": "General",
+   "question": "If $\\sin\\theta+\\operatorname{cosec}\\theta=2$, then $\\sin^{10}\\theta+\\operatorname{cosec}^{10}\\theta$ is",
+   "options": {
+    "A": "$2$",
+    "B": "$2^{4}$",
+    "C": "$2^{8}$",
+    "D": "none of these"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "The equation holds only for $\\sin\\theta=1$, giving $1+1=2$."
+  },
+  {
+   "id": 77,
+   "section": "General",
+   "question": "The value of $\\dfrac{(\\sin\\frac{\\pi}{8}+i\\cos\\frac{\\pi}{8})^{8}}{(\\sin\\frac{\\pi}{8}-i\\cos\\frac{\\pi}{8})^{8}}$ is",
+   "options": {
+    "A": "$2$",
+    "B": "$2^{4}$",
+    "C": "$2^{8}$",
+    "D": "none of these"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Each bracket equals $\\pm i e^{\\mp i\\pi/8}$; raising to the 8th power gives $-1$ in both, so the ratio is $1$."
+  },
+  {
+   "id": 78,
+   "section": "General",
+   "question": "The probability that an event $A$ happens in one trial is $0.4$. Three independent trials are made. The probability that $A$ happens at least once is",
+   "options": {
+    "A": "$0.936$",
+    "B": "$0.784$",
+    "C": "$0.904$",
+    "D": "none of these"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "$P(\\text{at least once})=1-(0.6)^{3}=1-0.216=0.784$."
+  },
+  {
+   "id": 79,
+   "section": "General",
+   "question": "A die is tossed $5$ times. Getting an odd number is a success. The variance of the number of successes is",
+   "options": {
+    "A": "$8/3$",
+    "B": "$3/8$",
+    "C": "$4/5$",
+    "D": "$5/4$"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "$p=\\tfrac12$, $n=5$: variance $=npq=5\\times\\tfrac12\\times\\tfrac12=\\tfrac54$."
+  },
+  {
+   "id": 80,
+   "section": "General",
+   "question": "$\\displaystyle\\int \\frac{e^{3\\log x}}{(x^{4}+1)}\\,dx$ is equal to",
+   "options": {
+    "A": "$\\log(x^{4}+1)+C$",
+    "B": "$\\frac{1}{4}\\log(x^{4}+1)+C$",
+    "C": "$-\\log(x^{4}+1)+C$",
+    "D": "none of these"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "$e^{3\\log x}=x^{3}$, so the integral is $\\tfrac14\\ln(x^{4}+1)+C$."
+  },
+  {
+   "id": 81,
+   "section": "General",
+   "question": "If $\\displaystyle\\int_0^{a}\\frac{dx}{1+4x^{2}}=\\frac{\\pi}{8}$, then $a$ equals",
+   "options": {
+    "A": "$\\dfrac{\\pi}{2}$",
+    "B": "$\\dfrac{\\pi}{4}$",
+    "C": "$1$",
+    "D": "$\\dfrac{1}{2}$"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "$\\tfrac12\\arctan(2a)=\\tfrac{\\pi}{8}\\Rightarrow\\arctan 2a=\\tfrac{\\pi}{4}\\Rightarrow a=\\tfrac12$."
+  },
+  {
+   "id": 82,
+   "section": "General",
+   "question": "Which of the following is a network solid?",
+   "options": {
+    "A": "$\\mathrm{SO_2}$ solid",
+    "B": "$\\mathrm{I_2}$",
+    "C": "Diamond",
+    "D": "Ice"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Diamond is a giant covalent network; the rest are molecular solids."
+  },
+  {
+   "id": 83,
+   "section": "General",
+   "question": "The lattice site in a pure crystal cannot be occupied by",
+   "options": {
+    "A": "molecule",
+    "B": "ion",
+    "C": "atom",
+    "D": "electron"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Lattice points are occupied by atoms, ions or molecules — never by a free electron."
+  },
+  {
+   "id": 84,
+   "section": "General",
+   "question": "Most basic species among the following is",
+   "options": {
+    "A": "$\\mathrm{NH_3}$",
+    "B": "$\\mathrm{CH_3NH_2}$",
+    "C": "$\\mathrm{C_6H_5NH_2}$",
+    "D": "$\\mathrm{H_2O}$"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "The methyl group donates electron density, so methylamine is more basic than ammonia, aniline or water."
+  },
+  {
+   "id": 85,
+   "section": "General",
+   "question": "Considering the formation, breaking and strength of hydrogen bonds, which of the following mixtures will show a positive deviation from Raoult's law?",
+   "options": {
+    "A": "Methanol and acetone",
+    "B": "Chloroform and acetone",
+    "C": "Nitric acid and water",
+    "D": "Phenol and aniline"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Methanol–acetone mixing breaks the hydrogen bonds of methanol, so the vapour pressure rises above the ideal value."
+  },
+  {
+   "id": 86,
+   "section": "General",
+   "question": "The reaction in which a cyclohexanone and a cyclopentanone give a spiro ketone in the presence of $\\mathrm{H^{+}}$ is an example of",
+   "options": {
+    "A": "Pinacol-pinacolone rearrangement",
+    "B": "Aldol condensation",
+    "C": "Wittig reaction",
+    "D": "Curtius rearrangement"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Two ketones combine with loss of water in the presence of acid — an aldol condensation."
+  },
+  {
+   "id": 87,
+   "section": "General",
+   "question": "Electrolytic refining is used to purify which of the following metals?",
+   "options": {
+    "A": "Cu and Zn",
+    "B": "Ge and Si",
+    "C": "Zr and Ti",
+    "D": "Zn and Hg"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Electrolytic refining is used for metals such as copper and zinc."
+  },
+  {
+   "id": 88,
+   "section": "General",
+   "question": "$\\alpha$-D-Glucose and $\\beta$-D-Glucose are related as",
+   "options": {
+    "A": "Anomers",
+    "B": "Epimers",
+    "C": "Enantiomers",
+    "D": "Structural isomers"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "They differ only at the anomeric carbon C-1, so they are anomers."
+  },
+  {
+   "id": 89,
+   "section": "General",
+   "question": "Most acidic species among the following is",
+   "options": {
+    "A": "$\\mathrm{H_2O}$",
+    "B": "$\\mathrm{C_2H_2}$",
+    "C": "$\\mathrm{CH_4}$",
+    "D": "$\\mathrm{C_6H_6}$"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "The $sp$ hybridised carbon of acetylene holds its hydrogen most loosely, so $\\mathrm{C_2H_2}$ is the most acidic."
+  },
+  {
+   "id": 90,
+   "section": "General",
+   "question": "The magnetic nature of elements depends on the presence of unpaired electrons. Identify the configuration of transition element which shows highest magnetic moment.",
+   "options": {
+    "A": "$3d^{7}$",
+    "B": "$3d^{5}$",
+    "C": "$3d^{9}$",
+    "D": "$3d^{6}$"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "$3d^{5}$ has five unpaired electrons, giving the largest magnetic moment."
+  },
+  {
+   "id": 91,
+   "section": "General",
+   "question": "Nonplanar species among the following is",
+   "options": {
+    "A": "$\\mathrm{XeF_4}$",
+    "B": "$\\mathrm{XeF_6}$",
+    "C": "$\\mathrm{BF_3}$",
+    "D": "$\\mathrm{AlCl_3}$"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "$\\mathrm{XeF_6}$ is a distorted octahedron and is nonplanar; the others are planar."
+  },
+  {
+   "id": 92,
+   "section": "General",
+   "question": "Among the following the diamagnetic molecule is",
+   "options": {
+    "A": "$\\mathrm{C_2}$",
+    "B": "$\\mathrm{O_2}$",
+    "C": "$\\mathrm{B_2}$",
+    "D": "$\\mathrm{NO}$"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "$\\mathrm{C_2}$ has all its electrons paired, so it is diamagnetic."
+  },
+  {
+   "id": 93,
+   "section": "General",
+   "question": "Hinsberg reagent is",
+   "options": {
+    "A": "$\\mathrm{AlCl_3}$",
+    "B": "Benzenesulphonyl chloride",
+    "C": "Anhydrous $\\mathrm{AlCl_3}$",
+    "D": "Anhydrous $\\mathrm{ZnCl_2}$"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Benzenesulphonyl chloride is the Hinsberg reagent, used to distinguish primary, secondary and tertiary amines."
+  },
+  {
+   "id": 94,
+   "section": "General",
+   "question": "Among $\\mathrm{F^{-}}$, $\\mathrm{O^{2-}}$, $\\mathrm{Na^{+}}$ and $\\mathrm{Mg^{2+}}$, the ions with the highest and lowest ionic radii are respectively",
+   "options": {
+    "A": "$\\mathrm{F^{-}}$ and $\\mathrm{O^{2-}}$",
+    "B": "$\\mathrm{O^{2-}}$ and $\\mathrm{Mg^{2+}}$",
+    "C": "$\\mathrm{F^{-}}$ and $\\mathrm{Mg^{2+}}$",
+    "D": "$\\mathrm{Na^{+}}$ and $\\mathrm{Mg^{2+}}$"
+   },
+   "correct": "B",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "$\\mathrm{O^{2-}}$ is the largest and $\\mathrm{Mg^{2+}}$ the smallest of the four."
+  },
+  {
+   "id": 95,
+   "section": "General",
+   "question": "The number of radial nodes for the $3p$ orbital is",
+   "options": {
+    "A": "$3$",
+    "B": "$2$",
+    "C": "$4$",
+    "D": "$1$"
+   },
+   "correct": "D",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Radial nodes $=n-l-1=3-1-1=1$."
+  },
+  {
+   "id": 96,
+   "section": "General",
+   "question": "Orbital angular momentum depends upon",
+   "options": {
+    "A": "$l$",
+    "B": "$l$ and $m$",
+    "C": "$m$ and $n$",
+    "D": "$l$ and $n$"
+   },
+   "correct": "A",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "Orbital angular momentum $=\\sqrt{l(l+1)}\\,\\dfrac{h}{2\\pi}$ — it depends only on $l$."
+  },
+  {
+   "id": 97,
+   "section": "General",
+   "question": "Let $f(\\theta)=\\sin\\theta(\\sin\\theta+\\sin 3\\theta)$. Then $f(\\theta)$ is",
+   "options": {
+    "A": "$\\ge 0$ only when $\\theta\\ge0$",
+    "B": "$\\le 0$ for all real $\\theta$",
+    "C": "$\\ge 0$ for all real $\\theta$",
+    "D": "$\\ge 0$ only when $\\theta\\le0$"
+   },
+   "correct": "C",
+   "marks": {
+    "pos": 1,
+    "neg": 0
+   },
+   "timeAvg": "01:00",
+   "rightPct": "—",
+   "years": [
+    "2020"
+   ],
+   "explanation": "$\\sin\\theta(\\sin\\theta+\\sin3\\theta)=2\\sin\\theta\\cos\\theta\\sin2\\theta=\\sin^{2}2\\theta\\ge0$ for every real $\\theta$."
   }
  ]
 }
