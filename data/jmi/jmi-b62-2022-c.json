@@ -1,7 +1,7 @@
 {
  "id": "jmi-b62-2022-c",
  "subCatId": "jmi",
- "title": "JMI Entrance 2022 (B62, Set C) — Practice Paper",
+ "title": "JMI 2022 · B62 Set C",
  "timeMins": 90,
  "badgeText": "B62 2022",
  "badgeClass": "badge-new",
@@ -58,7 +58,7 @@
     "A": "K₃Hgl₄",
     "B": "KHgl₃.H₂O",
     "C": "Cu₂Hgl₄",
-    "D": "K₂Hgl₄ *Text and Numbers**: - At the top left, there is the text \"3d\" followed by a circled number \"5\". - Below this, there is a checkmark."
+    "D": "K₂Hgl₄"
    },
    "correct": "",
    "marks": {
@@ -79,7 +79,7 @@
    "options": {
     "A": "Cobalt(III)pentaamminecarbonato chloride",
     "B": "Carbonatopentaammineccobalt(III) chloride",
-    "C": "Pentaamminecarbonatocobalt(III) chloride 1 ##",
+    "C": "Pentaamminecarbonatocobalt(III) chloride 1",
     "D": "Carbonatopentaammineccobalt(II) chloride"
    },
    "correct": "",
@@ -124,7 +124,7 @@
     "A": "Octahedral and tetrahedral respectively",
     "B": "Tetrahedral and octahedral respectively",
     "C": "Both tetrahedral",
-    "D": "Both octahedral *Nodes and Edges**: The graph has 4 nodes and 3 directed edges."
+    "D": "Both octahedral"
    },
    "correct": "",
    "marks": {
@@ -146,7 +146,7 @@
     "A": "Neutral",
     "B": "Alkaline",
     "C": "Acidic",
-    "D": "Amphoteric *First Circle (Left)** - **Content**: The letter \"P\" - **Position**: The letter \"P\" is centered within the circle. - **Style**: The letter \"P\" is written in a casual, freehand style."
+    "D": "Amphoteric"
    },
    "correct": "",
    "marks": {
@@ -410,7 +410,7 @@
     "A": "HCl and Cl₂O",
     "B": "HCl and HClO₃",
     "C": "HClO₂ and HClO₄",
-    "D": "HClO₃ and Cl₂O *Overexposure**: The image is heavily overexposed, which means it has too much light, causing the details to be washed out. This results in a lack of contrast and makes it challenging to discern specific elements."
+    "D": "HClO₃ and Cl₂O"
    },
    "correct": "",
    "marks": {
@@ -520,7 +520,7 @@
     "A": "NO and freons",
     "B": "SO₂ and NO",
     "C": "CO and SO₂",
-    "D": "CO₂ and CO *\\( C \\)**: This is a constant or a matrix, depending on the context."
+    "D": "CO₂ and CO *\\( C \\)**: This is a constant or a matrix, depending on the context"
    },
    "correct": "",
    "marks": {
@@ -542,7 +542,7 @@
     "A": "2",
     "B": "0",
     "C": "3",
-    "D": "4 *Ring Structure**: The main feature of the structure is a ring, which is a closed loop of atoms. The ring appears to be a heterocyclic compound, meaning it contains at least one atom other than carbon in the ring."
+    "D": "4 *Ring Structure**: The main feature of the structure is a ring, which is a closed loop of atoms. The ring appears to be a heterocyclic compound, meaning it contains at least one atom other than carbon in the ring"
    },
    "correct": "",
    "marks": {
@@ -564,7 +564,7 @@
     "A": "Phosphorus",
     "B": "Carbon",
     "C": "Sulphur",
-    "D": "Nitrogen *Material and Texture**: - The material looks like it could be paper or a thin fabric. - The surface is uneven with multiple creases and folds, indicating it has been crumpled or manipulated. - The texture is rough, with visible lines and ridges."
+    "D": "Nitrogen"
    },
    "correct": "",
    "marks": {
@@ -586,7 +586,7 @@
     "A": "Dow Process",
     "B": "Hinsberg Process",
     "C": "Kilyani Process",
-    "D": "Ruff Degradation Process *Character Identification**: The primary character in the image is the number \"3\". This is identified based on its distinctive shape, which includes two curves connected by a diagonal line."
+    "D": "Ruff Degradation Process"
    },
    "correct": "",
    "marks": {
@@ -718,7 +718,7 @@
     "A": "aromatic oxime",
     "B": "aromatic hydrocarbon",
     "C": "aromatic primary amine",
-    "D": "aromatic amide *Reactant:** - Five-membered ring with one nitrogen atom (likely pyrrolidine) **Reaction Arrow:** - Points to the right **Reagent/Condition:** - Pc1hcy ``` ### Analysis and Description:"
+    "D": "aromatic amide"
    },
    "correct": "",
    "marks": {
@@ -762,7 +762,7 @@
     "A": "Nylon 6",
     "B": "Nylon6,6",
     "C": "Nylon6,4",
-    "D": "Melamine *Background**: The background is primarily white, which makes the dark shapes stand out."
+    "D": "Melamine"
    },
    "correct": "",
    "marks": {
@@ -957,9 +957,9 @@
    "section": "General",
    "question": "Which of the following statements is not true about glucose?",
    "options": {
-    "A": "On heating with HI, it forms n-hexane.",
-    "B": "It is present in furanose form.",
-    "C": "It is an aldohexose.",
+    "A": "On heating with HI, it forms n-hexane",
+    "B": "It is present in furanose form",
+    "C": "It is an aldohexose",
     "D": "It does not give 2,4-DNP test. 57 An example of disproportionation reaction is: A) Cannizaro reaction B) Aldol reaction C) Rosemond Reaction D) Carbyl amine reaction"
    },
    "correct": "",
@@ -1004,7 +1004,7 @@
     "A": "1,3-pentadiene",
     "B": "1,3,5-hexatriene",
     "C": "Benzene",
-    "D": "1,2-pentadiene *Head**: The head is represented by a circular shape, which is slightly tilted to one side. This gives the figure a sense of motion or imbalance."
+    "D": "1,2-pentadiene"
    },
    "correct": "",
    "marks": {
@@ -1026,7 +1026,7 @@
     "A": "Inductive effect",
     "B": "Electromeric effect",
     "C": "Mesomeric effect",
-    "D": "Hyperconjugative effect *A Polygonal Shape**: - The shape appears to be a rough, irregular polygon. - It has five sides, making it a pentagon, though the sides are not straight and the angles are not uniform. - Inside the polygon, there is a small circle. - Above the circle, there is a small dot, wh"
+    "D": "Hyperconjugative effect"
    },
    "correct": "",
    "marks": {
@@ -1158,7 +1158,7 @@
     "A": "Temperature is decreased",
     "B": "Solution constant is increased",
     "C": "The number of solute molecules is increased",
-    "D": "The volume of the solution is increased *Lines and Curves**: The image is composed of several curved lines that intersect and overlap. The lines are not uniform in thickness, suggesting they were drawn by hand."
+    "D": "The volume of the solution is increased"
    },
    "correct": "",
    "marks": {
@@ -1309,10 +1309,10 @@
    "section": "General",
    "question": "When Kc >> 1 for a chemical reaction:",
    "options": {
-    "A": "the equilibrium would be achieved rapidly.",
+    "A": "the equilibrium would be achieved rapidly",
     "B": "the equilibrium would be achieved slowly. u _ { 1 } = \\frac {[ P ] } { [ R ] } > > 1",
-    "C": "product concentrations would be much greater than reactant concentrations at equilibrium.",
-    "D": "reactant concentrations would be much greater than product concentrations at equilibrium."
+    "C": "product concentrations would be much greater than reactant concentrations at equilibrium",
+    "D": "reactant concentrations would be much greater than product concentrations at equilibrium"
    },
    "correct": "",
    "marks": {
@@ -1463,10 +1463,10 @@
    "section": "General",
    "question": "What is the meaning of a heterogeneous catalyst?",
    "options": {
-    "A": "A catalyst which stays the same throughout the reaction.",
-    "B": "A catalyst which changes throughout the reaction.",
-    "C": "A catalyst in the same state as the reactants.",
-    "D": "A catalyst in a different state to the reactants."
+    "A": "A catalyst which stays the same throughout the reaction",
+    "B": "A catalyst which changes throughout the reaction",
+    "C": "A catalyst in the same state as the reactants",
+    "D": "A catalyst in a different state to the reactants"
    },
    "correct": "",
    "marks": {
@@ -1507,10 +1507,10 @@
    "section": "General",
    "question": "Which does not describe a reaction at equilibrium?",
    "options": {
-    "A": "Forward and backward reactions occur at equal rate.",
-    "B": "The system must be closed.",
-    "C": "Kc increases as the reaction progresses.",
-    "D": "Concentrations of reactants and products are constant."
+    "A": "Forward and backward reactions occur at equal rate",
+    "B": "The system must be closed",
+    "C": "Kc increases as the reaction progresses",
+    "D": "Concentrations of reactants and products are constant"
    },
    "correct": "",
    "marks": {
@@ -1751,7 +1751,7 @@
    "options": {
     "A": "Reciprocal of specific resistance",
     "B": "Reciprocal of resistance",
-    "C": "Reciprocal of current 21 ##",
+    "C": "Reciprocal of current 21",
     "D": "Reciprocal of concentration"
    },
    "correct": "",
@@ -1840,7 +1840,7 @@
     "A": "Trigonalbipyramidaland see-saw",
     "B": "Linear and trigonalbipyramidal",
     "C": "Linear and see-saw",
-    "D": "See-saw and tetrahedral *Nodes and Edges**: - There are three circular nodes, each containing a simple face with two dots for eyes and a curved line for a mouth. - The nodes are connected by lines, forming a triangular shape. - Each node is labeled with a letter: \"f\", \"e\", and \"a\". - The connections"
+    "D": "See-saw and tetrahedral"
    },
    "correct": "",
    "marks": {
@@ -1864,5 +1864,15 @@
   "The timer cannot be paused. The test is submitted automatically when the time is over.",
   "Use of calculators, mobile phones or any external material is not allowed.",
   "Personal details such as roll number, question booklet number and signature are not required here."
+ ],
+ "instructions_hi": [
+  "यह एक डिजिटल मॉक टेस्ट है; मूल पेपर पेन-पेपर (OMR) मोड में होता है।",
+  "मूल पेपर में 1 अंक के 100 बहुविकल्पीय प्रश्न हैं।",
+  "प्रत्येक गलत उत्तर पर 0.25 अंक की नेगेटिव मार्किंग है।",
+  "सभी प्रश्न अनिवार्य हैं।",
+  "रफ़ कार्य अपनी शीट पर करें; मूल पेपर में शुरू और अंत में जगह दी गई है।",
+  "टाइमर रोका नहीं जा सकता। समय समाप्त होने पर टेस्ट स्वतः जमा हो जाएगा।",
+  "कैलकुलेटर, मोबाइल फोन या किसी भी बाहरी सामग्री का उपयोग वर्जित है।",
+  "रोल नंबर, प्रश्न पुस्तिका संख्या और हस्ताक्षर जैसी व्यक्तिगत जानकारी यहाँ आवश्यक नहीं है।"
  ]
 }

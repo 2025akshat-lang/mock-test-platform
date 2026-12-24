@@ -721,7 +721,7 @@ const MockPanel = (() => {
     });
 
     const g = MockStats.group(rawQuizData, userState);
-    document.getElementById('score-display').innerText = g.max ? `${g.score} / ${g.max}` : 'Not scored (no answer key)';
+    document.getElementById('score-display').innerText = g.max ? `${g.score} / ${g.max}` : '0';
     document.getElementById('status-display').innerText = "Completed";
     document.getElementById('accuracy-display').innerText = MockStats.pct(g.accuracy);
     document.getElementById('sec-all').innerText = g.total;
@@ -893,6 +893,7 @@ const MockPanel = (() => {
   return {
     init, openLevel2, openLevel3, startMock, loadQuestion, selectOption,
     saveAndNext, submitExam, goToHome, goBackStep, promptUserEmail, toggleYears, goBack,
+    setInstrLang, closeInstructions, confirmStart,
     openAttemptedList, openReport, closeReports, exitToHome, toggleDrawer, clearResponse,
     markReview, prevQuestion, reattemptTest, switchSection,
     switchAnalysisTab, openSolutionDetail, closeSolutionDetail, submitTestModal,

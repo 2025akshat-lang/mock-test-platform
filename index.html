@@ -423,6 +423,25 @@
   </div>
   </main>
 
+
+  <!-- ===== INSTRUCTION MODAL (before test start) ===== -->
+  <div id="instr-modal" style="display:none; position:fixed; inset:0; background:rgba(15,23,42,.55); z-index:9999; align-items:center; justify-content:center; padding:16px;">
+    <div style="background:#fff; border-radius:14px; max-width:520px; width:100%; max-height:86vh; overflow:auto; padding:18px 18px 14px; box-shadow:0 20px 40px rgba(0,0,0,.25);">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:10px;">
+        <h3 style="margin:0; font-size:1.05rem; color:#0f172a;">Instructions</h3>
+        <div style="display:flex; gap:6px;">
+          <button id="instr-lang-en" onclick="MockPanel.setInstrLang('en')" style="font-size:12px; font-weight:700; border:1px solid #cbd5e1; background:#2563eb; color:#fff; border-radius:8px; padding:4px 10px; cursor:pointer;">English</button>
+          <button id="instr-lang-hi" onclick="MockPanel.setInstrLang('hi')" style="font-size:12px; font-weight:700; border:1px solid #cbd5e1; background:#f1f5f9; color:#0f172a; border-radius:8px; padding:4px 10px; cursor:pointer;">हिंदी</button>
+        </div>
+      </div>
+      <ol id="instr-list" style="margin:0 0 14px; padding-left:20px; color:#334155; font-size:.9rem; line-height:1.5;"></ol>
+      <div style="display:flex; gap:10px;">
+        <button class="btn btn-secondary" style="flex:1;" onclick="MockPanel.closeInstructions()">Cancel</button>
+        <button class="btn btn-primary" style="flex:1;" onclick="MockPanel.confirmStart()">Start Test</button>
+      </div>
+    </div>
+  </div>
+
   <!-- ===== Scripts (order matters) ===== -->
   <script src="js/data-loader.js"></script>
   <script src="js/notes-loader.js"></script>
