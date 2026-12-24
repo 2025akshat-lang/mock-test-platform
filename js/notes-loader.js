@@ -214,11 +214,11 @@ const NotesEngine = {
     if (!d || typeof d !== 'object' || !d.svg) return '';
 
     try {
-      if (typeof d.svg !== 'string') throw new Error('svg text nahi hai');
-      if (typeof DOMPurify === 'undefined') throw new Error('DOMPurify load nahi hua');
+      if (typeof d.svg !== 'string') throw new Error('SVG text is missing');
+      if (typeof DOMPurify === 'undefined') throw new Error('DOMPurify did not load');
 
       const clean = DOMPurify.sanitize(d.svg, { USE_PROFILES: { svg: true, svgFilters: true } }).trim();
-      if (!clean.startsWith('<svg')) throw new Error('SVG valid nahi hai');
+      if (!clean.startsWith('<svg')) throw new Error('SVG is not valid');
 
       const caption = d.caption
         ? `<div style="font-size:0.78rem;color:#64748b;margin-top:6px;text-align:center;">${this._safe(d.caption)}</div>`
@@ -232,7 +232,7 @@ const NotesEngine = {
         </div>`;
     } catch (err) {
       console.error('Diagram failed:', note && note.id, err);
-      return `<div style="margin-top:10px;padding:8px 10px;background:#fef2f2;border:1px solid #fecaca;border-radius:6px;color:#b91c1c;font-size:0.78rem;">⚠️ Diagram load nahi hua (${this._safe(err.message)}) · ${this._safe((note && note.id) || '')}</div>`;
+      return `<div style="margin-top:10px;padding:8px 10px;background:#fef2f2;border:1px solid #fecaca;border-radius:6px;color:#b91c1c;font-size:0.78rem;">⚠️ Diagram could not load (${this._safe(err.message)}) · ${this._safe((note && note.id) || '')}</div>`;
     }
   },
 
@@ -299,7 +299,7 @@ const NotesEngine = {
     body.innerHTML = `<div style="padding:6px;color:#64748b;font-size:0.85rem;">Loading…</div>`;
     const all = await this._fetchTopicFile(file);
     if (all === null) {
-      body.innerHTML = `<div style="padding:8px;background:#fef2f2;color:#b91c1c;font-size:0.8rem;border-radius:6px;">⚠️ Topic file load nahi hui: ${this._safe(file)}</div>`;
+      body.innerHTML = `<div style="padding:8px;background:#fef2f2;color:#b91c1c;font-size:0.8rem;border-radius:6px;">⚠️ Topic file could not load: ${this._safe(file)}</div>`;
       return;
     }
     try {
@@ -312,7 +312,7 @@ const NotesEngine = {
       if (window.typesetMath) window.typesetMath(body);
     } catch (err) {
       console.error('Topic render failed:', file, err);
-      body.innerHTML = `<div style="padding:8px;background:#fef2f2;color:#b91c1c;font-size:0.8rem;border-radius:6px;">⚠️ Topic render nahi ho paya: ${this._safe(file)}</div>`;
+      body.innerHTML = `<div style="padding:8px;background:#fef2f2;color:#b91c1c;font-size:0.8rem;border-radius:6px;">⚠️ Topic could not be displayed: ${this._safe(file)}</div>`;
     }
   },
 
@@ -353,7 +353,7 @@ const NotesEngine = {
         `;
       } catch (err) {
         console.error('Note render failed:', note && note.id, err);
-        out += `<div style="padding:8px;background:#fef2f2;color:#b91c1c;font-size:0.8rem;border-radius:6px;">⚠️ Note "${(note && note.id) || idx}" render nahi ho paya.</div>`;
+        out += `<div style="padding:8px;background:#fef2f2;color:#b91c1c;font-size:0.8rem;border-radius:6px;">⚠️ Note "${(note && note.id) || idx}" could not be displayed.</div>`;
       }
     });
     return out;
@@ -619,7 +619,7 @@ const NotesEngine = {
       body.innerHTML = `<div style="padding:10px;color:#64748b;font-size:0.85rem;">Loading…</div>`;
       try {
         const res = await fetch(file);
-        if (!res.ok) throw new Error('HTTP ' + res.status + ' (file nahi mili)');
+        if (!res.ok) throw new Error('HTTP ' + res.status + ' (file not found)');
         this.chapterCache[chapterId] = await res.json();
       } catch (err) {
         console.error('Failed to load chapter:', file, err);
@@ -691,7 +691,7 @@ const NotesEngine = {
           `;
         } catch (err) {
           console.error('Section render failed:', section && section.id, err);
-          html += `<div style="padding:8px;background:#fef2f2;color:#b91c1c;font-size:0.8rem;border-radius:6px;margin-bottom:8px;">⚠️ Section "${(section && (section.title || section.id)) || '?'}" load nahi ho paya.</div>`;
+          html += `<div style="padding:8px;background:#fef2f2;color:#b91c1c;font-size:0.8rem;border-radius:6px;margin-bottom:8px;">⚠️ Section "${(section && (section.title || section.id)) || '?'}" could not load.</div>`;
         }
       });
     } else {
@@ -855,7 +855,7 @@ const NotesEngine = {
         if (autoExpand) this.openTopics.add(topicKey);
       } catch (err) {
         console.error('Topic render failed:', topic && (topic.topic_id || topic.id), err);
-        html += `<div style="padding:8px;background:#fef2f2;color:#b91c1c;font-size:0.8rem;border-radius:6px;">⚠️ Topic "${(topic && (topic.topic_title || topic.title || topic.topic_id)) || '?'}" load nahi ho paya.</div>`;
+        html += `<div style="padding:8px;background:#fef2f2;color:#b91c1c;font-size:0.8rem;border-radius:6px;">⚠️ Topic "${(topic && (topic.topic_title || topic.title || topic.topic_id)) || '?'}" could not load.</div>`;
       }
     });
 
