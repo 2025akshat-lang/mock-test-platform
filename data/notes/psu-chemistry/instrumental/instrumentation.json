@@ -20,10 +20,10 @@
               "id": "chem_inst_001",
               "title": "Electronic Transitions & Beer-Lambert Law",
               "tags": ["theory", "uv-vis"],
-              "basic_overview": "UV spectroscopy deals with electronic transitions ($\sigma \rightarrow \sigma^*, \pi \rightarrow \pi^*, n \rightarrow \pi^*$). Beer-Lambert Law states $A = \epsilon c l$.",
+              "basic_overview": "UV spectroscopy deals with electronic transitions ($\\sigma \rightarrow \\sigma^*, \\pi \rightarrow \\pi^*, n \rightarrow \\pi^*$). Beer-Lambert Law states $A = \\epsilon c l$.",
               "has_extra_info": true,
               "extra_info_btn_color": "#10b981",
-              "extra_info_content": "🧮 Extra Data Parameters:\n- $\epsilon$ is the molar absorptivity coefficient.\n- Auxochromes shift absorption towards longer wavelengths (Bathochromic / Red shift).\n- Absorption maximum is designated as $\lambda_{max}$."
+              "extra_info_content": "🧮 Extra Data Parameters:\n- $\\epsilon$ is the molar absorptivity coefficient.\n- Auxochromes shift absorption towards longer wavelengths (Bathochromic / Red shift).\n- Absorption maximum is designated as $\\lambda_{max}$."
             }
           ]
         },
