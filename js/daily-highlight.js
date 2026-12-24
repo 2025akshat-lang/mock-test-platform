@@ -146,7 +146,7 @@ const DailyHighlight = {
     });
 
     panel.innerHTML = `
-      <div id="dh-track" style="display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;">${cardsHtml}</div>
+      <div id="dh-track" style="display:flex;overflow-x:auto;scroll-snap-type:x proximity; overscroll-behavior-x:contain; touch-action:pan-x pan-y;-webkit-overflow-scrolling:touch;">${cardsHtml}</div>
       <div style="display:flex;justify-content:space-between;align-items:center;padding:0 14px 12px 14px;">
         <button id="dh-prev" style="background:#f1f5f9;border:none;width:28px;height:28px;border-radius:50%;font-weight:800;color:#334155;cursor:pointer;flex-shrink:0;">‹</button>
         <div id="dh-dots" style="display:flex;gap:5px;align-items:center;">${dotsHtml}</div>
