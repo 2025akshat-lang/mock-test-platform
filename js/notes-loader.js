@@ -372,6 +372,30 @@ const NotesEngine = {
       const vbh = Number(m.vbh) || 1000;
       const key = 'mp-' + String(note.id || Math.random().toString(36).slice(2));
       const pins = Array.isArray(m.pins) ? m.pins : [];
+      const colOk = c => (/^#[0-9a-fA-F]{3,8}$/.test(String(c || '')) ? c : '#2563eb');
+      let shapes = '';
+      let legend = '';
+      (Array.isArray(m.areas) ? m.areas : []).forEach(a => {
+        const col = colOk(a.color);
+        const op = Number(a.opacity) > 0 ? Number(a.opacity) : 0.38;
+        const polys = Array.isArray(a.polygons) ? a.polygons : [];
+        polys.forEach(poly => {
+          const pts = (poly || []).map(p => Number(p[0]).toFixed(1) + ',' + Number(p[1]).toFixed(1)).join(' ');
+          shapes += `<polygon points="${pts}" fill="${col}" fill-opacity="${op}" stroke="${col}" stroke-width="2.5" stroke-linejoin="round"${a.dashed ? ' stroke-dasharray="8 6"' : ''}/>`;
+        });
+        if (a.show_label && polys[0] && polys[0].length) {
+          const c = polys[0].reduce((t, p) => [t[0] + Number(p[0]), t[1] + Number(p[1])], [0, 0]);
+          shapes += `<text x="${(c[0] / polys[0].length).toFixed(1)}" y="${(c[1] / polys[0].length).toFixed(1)}" text-anchor="middle" font-size="21" font-weight="800" fill="#0f172a" stroke="#fff" stroke-width="4" paint-order="stroke" style="font-family:sans-serif">${this._safe(a.short || a.label || '')}</text>`;
+        }
+        if (a.label) legend += `<span style="display:inline-flex;align-items:center;gap:5px;font-size:0.74rem;font-weight:700;color:#334155;margin:5px 12px 0 0;"><span style="width:13px;height:13px;border-radius:3px;background:${col};opacity:.75;border:1px solid ${col};flex-shrink:0;"></span>${this._safe(a.label)}</span>`;
+      });
+      (Array.isArray(m.lines) ? m.lines : []).forEach(l => {
+        const col = colOk(l.color || '#dc2626');
+        shapes += `<line x1="${Number(l.x1)}" y1="${Number(l.y1)}" x2="${Number(l.x2)}" y2="${Number(l.y2)}" stroke="${col}" stroke-width="3" stroke-dasharray="10 7"/>`;
+        if (l.label) shapes += `<text x="${Number(l.lx)}" y="${Number(l.ly)}" font-size="21" font-weight="800" fill="${col}" stroke="#fff" stroke-width="4" paint-order="stroke" style="font-family:sans-serif">${this._safe(l.label)}</text>`;
+      });
+      const overlay = shapes ? `<svg viewBox="0 0 ${vbw} ${vbh}" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:1;" aria-hidden="true">${shapes}</svg>` : '';
+      if (legend) legend = `<div style="margin-top:4px;">${legend}</div>`;
       let pinHtml = '';
       let cardHtml = '';
       pins.forEach((pin, i) => {
@@ -384,10 +408,10 @@ const NotesEngine = {
         <div class="pz-map-block" style="margin:8px 0 14px;">
           <div class="pz-map-hold" style="position:relative;border:1px solid #e2e8f0;border-radius:12px;background:#fff;overflow:hidden;">
             <img src="${this._esc(m.file)}" alt="${this._esc(m.caption || 'Map')}" style="display:block;width:100%;height:auto;">
-            ${pinHtml}
+            ${overlay}${pinHtml}
           </div>
           ${m.caption ? `<div style="font-size:0.72rem;color:#64748b;margin-top:5px;">${this._safe(m.caption)}</div>` : ''}
-          <div class="pz-pin-cards">${cardHtml}</div>
+          ${legend}<div class="pz-pin-cards">${cardHtml}</div>
         </div>`;
     } catch (e) { console.error('Map block failed:', e); return ''; }
   },
