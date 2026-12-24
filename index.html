@@ -170,6 +170,100 @@
       flex-shrink:0 !important;
     }
       #sol-explanation-text svg, #sol-question-text svg { max-width:100% !important; height:auto !important; display:block; margin:10px auto; }
+      #quick-mock-search,
+    #quick-notes-search {
+      position:absolute;
+      top:8px;
+      bottom:8px;
+      left:52px;
+      right:58px;
+      display:flex;
+      align-items:center;
+      background:#fff;
+      opacity:0;
+      transform:translateX(18px) scaleX(0.92);
+      transform-origin:right center;
+      pointer-events:none;
+      transition:opacity .24s cubic-bezier(.22,1,.36,1), transform .28s cubic-bezier(.22,1,.36,1);
+      z-index:5;
+    }
+    #notes-panel #quick-notes-search {
+      right:100px;
+    }
+    #quick-mock-search.open,
+    #quick-notes-search.open {
+      opacity:1;
+      transform:translateX(0) scaleX(1);
+      pointer-events:auto;
+    }
+    #quick-mock-search input,
+    #quick-notes-search input {
+      width:100%;
+      height:38px;
+      box-sizing:border-box;
+      padding:0 36px 0 12px;
+      border:1.5px solid #2563eb;
+      border-radius:10px;
+      background:#f8fafc;
+      font-size:0.9rem;
+      color:#0f172a;
+      outline:none;
+      box-shadow:0 4px 12px rgba(37,99,235,0.10);
+    }
+    #quick-mock-search input::-webkit-search-cancel-button,
+    #quick-notes-search input::-webkit-search-cancel-button {
+      -webkit-appearance:none;
+      appearance:none;
+      display:none;
+    }
+    .header-clear-btn {
+      position:absolute;
+      right:7px;
+      top:50%;
+      transform:translateY(-50%);
+      width:24px;
+      height:24px;
+      border:0;
+      border-radius:999px;
+      background:#e2e8f0;
+      color:#334155;
+      font-size:15px;
+      font-weight:700;
+      line-height:1;
+      display:none;
+      align-items:center;
+      justify-content:center;
+      cursor:pointer;
+      padding:0;
+    }
+    .header-clear-btn.visible {
+      display:flex;
+    }
+    .header-filter-btn {
+      width:36px;
+      height:36px;
+      flex-shrink:0;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      border:1px solid #cbd5e1;
+      border-radius:10px;
+      background:#fff;
+      color:#0f172a;
+      cursor:pointer;
+      margin-right:-6px;
+    }
+    .header-filter-btn.active {
+      border-color:#2563eb;
+      background:#eff6ff;
+      color:#2563eb;
+    }
+    #notes-panel #notes-filter-area {
+      display:none !important;
+    }
+    #notes-panel #notes-filter-area.filter-open {
+      display:flex !important;
+    }
   </style>
 
   <!-- DOMPurify -->
@@ -264,10 +358,11 @@
             <span class="brand-sub-pill">MOCKS &amp; NOTES</span>
           </div>
         </div>
-                <div id="quick-mock-search" aria-hidden="true">
-          <input type="search" placeholder="Search mock tests or topics..." oninput="const q=this.value.trim().toLowerCase(); document.querySelectorAll('#home-dashboard .dashboard-body [class*=card], #home-dashboard .dashboard-body .menu-btn, #home-dashboard .dashboard-body button').forEach(el=>{ if(el.closest('#nav-header-bar')) return; const t=(el.textContent||'').toLowerCase(); el.style.display=!q||t.includes(q)?'':'none'; });" onkeydown="if(event.key==='Escape'){ const b=document.getElementById('quick-mock-search'); b.classList.remove('open'); b.setAttribute('aria-hidden','true'); this.value=''; this.dispatchEvent(new Event('input')); }" />
+                        <div id="quick-mock-search" aria-hidden="true">
+          <input id="home-search-input" type="search" placeholder="Search mock tests or topics..." oninput="window.HeaderSearch && window.HeaderSearch.onInput('home')" onkeydown="if(event.key==='Escape'){ window.HeaderSearch && window.HeaderSearch.close('home', true); }" />
+          <button type="button" id="home-search-clear" class="header-clear-btn" aria-label="Clear search" onclick="window.HeaderSearch && window.HeaderSearch.clear('home')">&times;</button>
         </div>
-        <button type="button" class="header-search-btn" aria-label="Search tests" onclick="const b=document.getElementById('quick-mock-search'); if(b){const open=b.classList.toggle('open'); b.setAttribute('aria-hidden', String(!open)); const i=b.querySelector('input'); if(open && i){ setTimeout(()=>i.focus(), 60); } else if(i && i.value){ i.value=''; i.dispatchEvent(new Event('input')); }}">
+        <button type="button" id="home-search-toggle" class="header-search-btn" aria-label="Search tests" onclick="window.HeaderSearch && window.HeaderSearch.toggle('home', event)">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="11" cy="11" r="7"></circle>
             <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
@@ -456,22 +551,34 @@
         <span></span><span></span><span></span>
       </div>
       <div class="goal-selector">
-        <svg width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true" style="flex-shrink:0;">
+        <svg width="30" height="30" viewBox="0 0 36 36" fill="none" aria-hidden="true" style="flex-shrink:0;">
           <path d="M5 10.5C5 9.4 5.9 8.5 7 8.5H14.5C16.4 8.5 18 10.1 18 12V27.5C18 26.1 16.9 25 15.5 25H7C5.9 25 5 24.1 5 23V10.5Z" stroke="#0f172a" stroke-width="2.2" stroke-linejoin="round"/>
           <path d="M31 10.5C31 9.4 30.1 8.5 29 8.5H21.5C19.6 8.5 18 10.1 18 12V27.5C18 26.1 19.1 25 20.5 25H29C30.1 25 31 24.1 31 23V10.5Z" stroke="#0f172a" stroke-width="2.2" stroke-linejoin="round"/>
           <path d="M18 5.5L20.8 11.5L18 16.5L15.2 11.5L18 5.5Z" fill="#2563eb"/>
           <circle cx="18" cy="11.6" r="1.1" fill="#ffffff"/>
         </svg>
         <div class="brand-title-wrap">
-          <h1>Study Notes</h1>
-          <span class="brand-sub-pill">AKSHAT STUDY</span>
+          <h1>Akshat Notes</h1>
+          <span class="brand-sub-pill">MOCKS &amp; NOTES</span>
         </div>
       </div>
+      <div id="quick-notes-search" aria-hidden="true">
+        <input id="note-search" type="search" aria-label="Search notes" placeholder="Search notes or formulas..." oninput="window.HeaderSearch && window.HeaderSearch.onInput('notes')" onkeydown="if(event.key==='Escape'){ window.HeaderSearch && window.HeaderSearch.close('notes', true); }" />
+        <button type="button" id="notes-search-clear" class="header-clear-btn" aria-label="Clear notes search" onclick="window.HeaderSearch && window.HeaderSearch.clear('notes')">&times;</button>
+      </div>
+      <button type="button" id="notes-filter-toggle" class="header-filter-btn" aria-label="Toggle notes filters" onclick="window.HeaderSearch && window.HeaderSearch.toggleNotesFilter(event)">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon>
+        </svg>
+      </button>
+      <button type="button" id="notes-search-toggle" class="header-search-btn" aria-label="Search notes" onclick="window.HeaderSearch && window.HeaderSearch.toggle('notes', event)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+        </svg>
+      </button>
     </div>
     <div class="notes-container">
-      <div style="margin-bottom:10px;">
-        <input type="search" id="note-search" aria-label="Search notes" placeholder="Search topics, keywords, or formulas..." style="width:100%; padding:11px 14px; border:1.5px solid #cbd5e1; border-radius:10px; font-size:0.92rem; background:#fff; color:#0f172a; box-sizing:border-box;">
-      </div>
 
       <div id="notes-filter-area" style="display:none; gap:8px; margin-bottom:20px; flex-wrap:wrap; align-items:center; background:#f8fafc; padding:10px; border-radius:8px; border:1px dashed #cbd5e1;"></div>
 
@@ -757,5 +864,115 @@
     })();
   </script>
   <script src="js/auto-repair-guard.js?v=1"></script>
+  <script>
+    (function () {
+      var cfg = {
+        home: {
+          wrap: 'quick-mock-search',
+          input: 'home-search-input',
+          clear: 'home-search-clear',
+          btn: 'home-search-toggle'
+        },
+        notes: {
+          wrap: 'quick-notes-search',
+          input: 'note-search',
+          clear: 'notes-search-clear',
+          btn: 'notes-search-toggle'
+        }
+      };
+
+      function filterHome(q) {
+        var needle = String(q || '').trim().toLowerCase();
+        document.querySelectorAll('#home-dashboard .dashboard-body [class*=card], #home-dashboard .dashboard-body .menu-btn, #home-dashboard .dashboard-body button').forEach(function (el) {
+          if (el.closest('#nav-header-bar')) return;
+          var t = (el.textContent || '').toLowerCase();
+          el.style.display = !needle || t.includes(needle) ? '' : 'none';
+        });
+      }
+
+      function syncClear(which) {
+        var c = cfg[which];
+        var inp = document.getElementById(c.input);
+        var clr = document.getElementById(c.clear);
+        if (inp && clr) {
+          clr.classList.toggle('visible', inp.value.length > 0);
+        }
+      }
+
+      function onInput(which) {
+        var c = cfg[which];
+        var inp = document.getElementById(c.input);
+        syncClear(which);
+        if (which === 'home' && inp) {
+          filterHome(inp.value);
+        }
+      }
+
+      function clear(which) {
+        var c = cfg[which];
+        var inp = document.getElementById(c.input);
+        if (!inp) return;
+        inp.value = '';
+        syncClear(which);
+        inp.dispatchEvent(new Event('input', { bubbles: true }));
+        inp.focus();
+      }
+
+      function close(which, resetText) {
+        var c = cfg[which];
+        var wrap = document.getElementById(c.wrap);
+        var inp = document.getElementById(c.input);
+        if (!wrap || !wrap.classList.contains('open')) return;
+        wrap.classList.remove('open');
+        wrap.setAttribute('aria-hidden', 'true');
+        if (resetText && inp && inp.value) {
+          inp.value = '';
+          syncClear(which);
+          inp.dispatchEvent(new Event('input', { bubbles: true }));
+        }
+      }
+
+      function toggle(which, ev) {
+        if (ev) ev.stopPropagation();
+        var c = cfg[which];
+        var wrap = document.getElementById(c.wrap);
+        var inp = document.getElementById(c.input);
+        if (!wrap) return;
+        if (wrap.classList.contains('open')) {
+          close(which, true);
+          return;
+        }
+        Object.keys(cfg).forEach(function (k) {
+          if (k !== which) close(k, false);
+        });
+        wrap.classList.add('open');
+        wrap.setAttribute('aria-hidden', 'false');
+        syncClear(which);
+        if (inp) setTimeout(function () { inp.focus(); }, 60);
+      }
+
+      function toggleNotesFilter(ev) {
+        if (ev) ev.stopPropagation();
+        var area = document.getElementById('notes-filter-area');
+        var btn = document.getElementById('notes-filter-toggle');
+        if (!area) return;
+        var open = area.classList.toggle('filter-open');
+        if (btn) btn.classList.toggle('active', open);
+      }
+
+      document.addEventListener('click', function (e) {
+        Object.keys(cfg).forEach(function (which) {
+          var c = cfg[which];
+          var wrap = document.getElementById(c.wrap);
+          var btn = document.getElementById(c.btn);
+          if (!wrap || !wrap.classList.contains('open')) return;
+          if (wrap.contains(e.target) || (btn && btn.contains(e.target))) return;
+          close(which, false);
+        });
+      }, true);
+
+      window.HeaderSearch = { onInput: onInput, clear: clear, close: close, toggle: toggle, toggleNotesFilter: toggleNotesFilter };
+    })();
+  </script>
 </body>
 </html>
