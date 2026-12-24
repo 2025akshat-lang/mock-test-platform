@@ -23,8 +23,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "70%",
-   "explanation": "A magnetic moment of 3.87 BM corresponds to 3 unpaired electrons per the spin-only formula √[n(n+2)]. In an octahedral field, a d3 ion always has 3 unpaired electrons occupying the t2g orbitals.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "A magnetic moment of 3.87 BM corresponds to 3 unpaired electrons per the spin-only formula √[n(n+2)]. In an octahedral field, a d3 ion always has 3 unpaired electrons occupying the t2g orbitals.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g lower, eg higher (Δo)</div></div>"
   },
   {
    "id": 2,
@@ -81,8 +80,7 @@
    },
    "timeAvg": "00:50",
    "rightPct": "60%",
-   "explanation": "Metallic character rises down a group and falls across a period. Rubidium, an alkali metal, is most metallic; germanium, a metalloid, is least.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h240M40 120V30'/><path d='M40 100C120 100 180 70 270 40' stroke='#2563eb' stroke-width='2'/><path d='M270 40l-10-2 4 10z' fill='#2563eb' stroke='none'/><text x='150' y='60' font-size='9' fill='#2563eb' stroke='none'>electronegativity / IE badhti hai →</text><text x='60' y='140' font-size='9' fill='#334155' stroke='none'>period me baayein se daayein</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Period me baayein se daayein: IE aur electronegativity badhti hai</div></div>"
+   "explanation": "Metallic character rises down a group and falls across a period. Rubidium, an alkali metal, is most metallic; germanium, a metalloid, is least.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h240M40 120V30'/><path d='M40 100C120 100 180 70 270 40' stroke='#2563eb' stroke-width='2'/><path d='M270 40l-10-2 4 10z' fill='#2563eb' stroke='none'/><text x='150' y='60' font-size='9' fill='#2563eb' stroke='none'>electronegativity / IE increases →</text><text x='60' y='140' font-size='9' fill='#334155' stroke='none'>left to right across a period</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Across a period, IE and electronegativity increase</div></div>"
   },
   {
    "id": 5,
@@ -139,8 +137,7 @@
    },
    "timeAvg": "01:00",
    "rightPct": "40%",
-   "explanation": "For heavy atoms such as xenon, relativistic contraction stabilizes the 5s/5p orbitals, raising the effective ionization energy above what simple shell models predict.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h240M40 120V30'/><path d='M50 45C120 60 190 78 265 88' stroke='#2563eb' stroke-width='2'/><text x='90' y='40' font-size='9' fill='#2563eb' stroke='none'>atomic radius ghatta hai</text><text x='150' y='140' font-size='9' fill='#334155' stroke='none'>La → Lu (f-block)</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Lanthanide contraction: f-orbital shielding kam, size ghatta hai</div></div>"
+   "explanation": "For heavy atoms such as xenon, relativistic contraction stabilizes the 5s/5p orbitals, raising the effective ionization energy above what simple shell models predict."
   },
   {
    "id": 8,
@@ -178,8 +175,7 @@
    },
    "timeAvg": "00:40",
    "rightPct": "80%",
-   "explanation": "4f electrons shield the nuclear charge poorly, so as protons increase across the series, outer electrons get pulled in more tightly, steadily shrinking atomic size.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h240M40 120V30'/><path d='M50 45C120 60 190 78 265 88' stroke='#2563eb' stroke-width='2'/><text x='90' y='40' font-size='9' fill='#2563eb' stroke='none'>atomic radius ghatta hai</text><text x='150' y='140' font-size='9' fill='#334155' stroke='none'>La → Lu (f-block)</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Lanthanide contraction: f-orbital shielding kam, size ghatta hai</div></div>"
+   "explanation": "4f electrons shield the nuclear charge poorly, so as protons increase across the series, outer electrons get pulled in more tightly, steadily shrinking atomic size.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h240M40 120V30'/><path d='M50 45C120 60 190 78 265 88' stroke='#2563eb' stroke-width='2'/><text x='90' y='40' font-size='9' fill='#2563eb' stroke='none'>atomic radius decreases</text><text x='150' y='140' font-size='9' fill='#334155' stroke='none'>La → Lu (f-block)</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Lanthanide contraction: poor f-orbital shielding, so size decreases</div></div>"
   },
   {
    "id": 10,
@@ -198,8 +194,7 @@
    },
    "timeAvg": "00:50",
    "rightPct": "75%",
-   "explanation": "Since λ = h/√(2mK), quadrupling K increases the denominator by √4 = 2, so the wavelength drops to half its original value.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M30 75h260'/><path d='M45 75c15-30 30 30 45 0s30 30 45 0' stroke='#2563eb'/><path d='M180 75c8-18 16 18 24 0s16 18 24 0' stroke='#dc2626'/><text x='90' y='30' font-size='9' fill='#2563eb' stroke='none'>kam momentum → badi λ</text><text x='205' y='30' font-size='9' fill='#dc2626' stroke='none'>zyada p → chhoti λ</text><text x='150' y='135' font-size='10' text-anchor='middle' fill='#334155' stroke='none'>λ = h / p</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>de Broglie: momentum badhne par wavelength ghatti hai</div></div>"
+   "explanation": "Since λ = h/√(2mK), quadrupling K increases the denominator by √4 = 2, so the wavelength drops to half its original value.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M30 75h260'/><path d='M45 75c15-30 30 30 45 0s30 30 45 0' stroke='#2563eb'/><path d='M180 75c8-18 16 18 24 0s16 18 24 0' stroke='#dc2626'/><text x='90' y='30' font-size='9' fill='#2563eb' stroke='none'>low momentum → long λ</text><text x='205' y='30' font-size='9' fill='#dc2626' stroke='none'>high p → short λ</text><text x='150' y='135' font-size='10' text-anchor='middle' fill='#334155' stroke='none'>λ = h / p</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>de Broglie: wavelength decreases as momentum increases</div></div>"
   },
   {
    "id": 11,
@@ -218,8 +213,7 @@
    },
    "timeAvg": "00:15",
    "rightPct": "90%",
-   "explanation": "Nuclear charge grows while electrons still occupy the same shell across a period, pulling electrons in tighter and shrinking atomic radius.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h240M40 120V30'/><path d='M40 100C120 100 180 70 270 40' stroke='#2563eb' stroke-width='2'/><path d='M270 40l-10-2 4 10z' fill='#2563eb' stroke='none'/><text x='150' y='60' font-size='9' fill='#2563eb' stroke='none'>electronegativity / IE badhti hai →</text><text x='60' y='140' font-size='9' fill='#334155' stroke='none'>period me baayein se daayein</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Period me baayein se daayein: IE aur electronegativity badhti hai</div></div>"
+   "explanation": "Nuclear charge grows while electrons still occupy the same shell across a period, pulling electrons in tighter and shrinking atomic radius.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h240M40 120V30'/><path d='M40 100C120 100 180 70 270 40' stroke='#2563eb' stroke-width='2'/><path d='M270 40l-10-2 4 10z' fill='#2563eb' stroke='none'/><text x='150' y='60' font-size='9' fill='#2563eb' stroke='none'>electronegativity / IE increases →</text><text x='60' y='140' font-size='9' fill='#334155' stroke='none'>left to right across a period</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Across a period, IE and electronegativity increase</div></div>"
   },
   {
    "id": 12,
@@ -257,8 +251,7 @@
    },
    "timeAvg": "00:50",
    "rightPct": "65%",
-   "explanation": "The metal's oxidation state and resulting ionic radius strongly affect metal-ligand bond strength and the activation energy needed for substitution.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "The metal's oxidation state and resulting ionic radius strongly affect metal-ligand bond strength and the activation energy needed for substitution."
   },
   {
    "id": 14,
@@ -353,8 +346,7 @@
    },
    "timeAvg": "00:55",
    "rightPct": "60%",
-   "explanation": "The identity of the ligands sets the crystal field splitting (Δo), which in turn determines absorption wavelength and orbital-mixing-driven transition intensity.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "The identity of the ligands sets the crystal field splitting (Δo), which in turn determines absorption wavelength and orbital-mixing-driven transition intensity.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g lower, eg higher (Δo)</div></div>"
   },
   {
    "id": 19,
@@ -373,8 +365,7 @@
    },
    "timeAvg": "01:15",
    "rightPct": "50%",
-   "explanation": "The combined σ-donor/π-acceptor (synergistic) bonding lowers the t2g orbital energies relative to eg*, producing a large Δo and favoring a low-spin state.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "The combined σ-donor/π-acceptor (synergistic) bonding lowers the t2g orbital energies relative to eg*, producing a large Δo and favoring a low-spin state."
   },
   {
    "id": 20,
@@ -393,8 +384,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "75%",
-   "explanation": "Ligand ranking reflects splitting ability: strong π-acceptors like CO give the largest Δ, while π-donors like I⁻ give the smallest.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "Ligand ranking reflects splitting ability: strong π-acceptors like CO give the largest Δ, while π-donors like I⁻ give the smallest.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g lower, eg higher (Δo)</div></div>"
   },
   {
    "id": 21,
@@ -1344,8 +1334,7 @@
    },
    "timeAvg": "00:40",
    "rightPct": "70%",
-   "explanation": "n → π* excites an electron from a non-bonding to an antibonding π orbital, needing less energy and hence occurring at longer wavelength.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h240' stroke-dasharray='4 4' stroke-opacity='.5'/><path d='M80 120V50'/><text x='80' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>σ</text><path d='M130 120V65'/><text x='130' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>n</text><path d='M190 120V80'/><text x='190' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>π</text><path d='M245 120V98'/><text x='245' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>π*</text><path d='M80 50L190 98' stroke='#dc2626'/><text x='120' y='60' font-size='9' fill='#dc2626' stroke='none'>σ→π*</text><path d='M130 65L245 98' stroke='#16a34a'/><text x='170' y='72' font-size='9' fill='#16a34a' stroke='none'>n→π*</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>UV-Vis transitions: σ→σ* (sabse zyada energy), n→π* kam energy</div></div>"
+   "explanation": "n → π* excites an electron from a non-bonding to an antibonding π orbital, needing less energy and hence occurring at longer wavelength.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h240' stroke-dasharray='4 4' stroke-opacity='.5'/><path d='M80 120V50'/><text x='80' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>σ</text><path d='M130 120V65'/><text x='130' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>n</text><path d='M190 120V80'/><text x='190' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>π</text><path d='M245 120V98'/><text x='245' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>π*</text><path d='M80 50L190 98' stroke='#dc2626'/><text x='120' y='60' font-size='9' fill='#dc2626' stroke='none'>σ→π*</text><path d='M130 65L245 98' stroke='#16a34a'/><text x='170' y='72' font-size='9' fill='#16a34a' stroke='none'>n→π*</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>UV-Vis transitions: σ→σ* needs the most energy, n→π* needs less</div></div>"
   },
   {
    "id": 71,
@@ -1516,8 +1505,7 @@
    },
    "timeAvg": "00:35",
    "rightPct": "80%",
-   "explanation": "Gas viscosity rises with temperature due to increased molecular momentum transfer, while liquid viscosity falls as thermal energy overcomes intermolecular attraction.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M30 75h260'/><path d='M45 75c15-30 30 30 45 0s30 30 45 0' stroke='#2563eb'/><path d='M180 75c8-18 16 18 24 0s16 18 24 0' stroke='#dc2626'/><text x='90' y='30' font-size='9' fill='#2563eb' stroke='none'>kam momentum → badi λ</text><text x='205' y='30' font-size='9' fill='#dc2626' stroke='none'>zyada p → chhoti λ</text><text x='150' y='135' font-size='10' text-anchor='middle' fill='#334155' stroke='none'>λ = h / p</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>de Broglie: momentum badhne par wavelength ghatti hai</div></div>"
+   "explanation": "Gas viscosity rises with temperature due to increased molecular momentum transfer, while liquid viscosity falls as thermal energy overcomes intermolecular attraction."
   },
   {
    "id": 80,
@@ -1745,8 +1733,7 @@
    },
    "timeAvg": "00:35",
    "rightPct": "80%",
-   "explanation": "Being Laporte-allowed, π→π* transitions in conjugated systems show much higher molar absorptivity than n→π* transitions.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h240' stroke-dasharray='4 4' stroke-opacity='.5'/><path d='M80 120V50'/><text x='80' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>σ</text><path d='M130 120V65'/><text x='130' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>n</text><path d='M190 120V80'/><text x='190' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>π</text><path d='M245 120V98'/><text x='245' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>π*</text><path d='M80 50L190 98' stroke='#dc2626'/><text x='120' y='60' font-size='9' fill='#dc2626' stroke='none'>σ→π*</text><path d='M130 65L245 98' stroke='#16a34a'/><text x='170' y='72' font-size='9' fill='#16a34a' stroke='none'>n→π*</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>UV-Vis transitions: σ→σ* (sabse zyada energy), n→π* kam energy</div></div>"
+   "explanation": "Being Laporte-allowed, π→π* transitions in conjugated systems show much higher molar absorptivity than n→π* transitions.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h240' stroke-dasharray='4 4' stroke-opacity='.5'/><path d='M80 120V50'/><text x='80' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>σ</text><path d='M130 120V65'/><text x='130' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>n</text><path d='M190 120V80'/><text x='190' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>π</text><path d='M245 120V98'/><text x='245' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>π*</text><path d='M80 50L190 98' stroke='#dc2626'/><text x='120' y='60' font-size='9' fill='#dc2626' stroke='none'>σ→π*</text><path d='M130 65L245 98' stroke='#16a34a'/><text x='170' y='72' font-size='9' fill='#16a34a' stroke='none'>n→π*</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>UV-Vis transitions: σ→σ* needs the most energy, n→π* needs less</div></div>"
   },
   {
    "id": 92,
@@ -1822,8 +1809,7 @@
    },
    "timeAvg": "00:15",
    "rightPct": "95%",
-   "explanation": "Beer-Lambert's law states absorbance A equals the product of molar absorptivity ε, concentration c, and path length l.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h230M40 120V30'/><path d='M40 120L240 45' stroke='#2563eb' stroke-width='2.4'/><circle cx='100' cy='98' r='3' fill='#dc2626' stroke='none'/><circle cx='160' cy='75' r='3' fill='#dc2626' stroke='none'/><circle cx='215' cy='54' r='3' fill='#dc2626' stroke='none'/><text x='250' y='40' font-size='9' fill='#2563eb' stroke='none'>A = εbc</text><text x='140' y='140' font-size='9' fill='#334155' stroke='none'>concentration →</text><text x='6' y='80' font-size='9' fill='#334155' stroke='none' transform='rotate(-90 12 80)'>absorbance</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Beer-Lambert law: absorbance seedha concentration ke proportional</div></div>"
+   "explanation": "Beer-Lambert's law states absorbance A equals the product of molar absorptivity ε, concentration c, and path length l.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h230M40 120V30'/><path d='M40 120L240 45' stroke='#2563eb' stroke-width='2.4'/><circle cx='100' cy='98' r='3' fill='#dc2626' stroke='none'/><circle cx='160' cy='75' r='3' fill='#dc2626' stroke='none'/><circle cx='215' cy='54' r='3' fill='#dc2626' stroke='none'/><text x='250' y='40' font-size='9' fill='#2563eb' stroke='none'>A = εbc</text><text x='140' y='140' font-size='9' fill='#334155' stroke='none'>concentration →</text><text x='6' y='80' font-size='9' fill='#334155' stroke='none' transform='rotate(-90 12 80)'>absorbance</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Beer-Lambert law: absorbance is directly proportional to concentration</div></div>"
   },
   {
    "id": 96,
@@ -2298,8 +2284,7 @@
    },
    "timeAvg": "00:30",
    "rightPct": "82%",
-   "explanation": "In an associative mechanism, the incoming ligand binds before the original one departs, generating a higher-coordinate (7-coordinate) intermediate.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "In an associative mechanism, the incoming ligand binds before the original one departs, generating a higher-coordinate (7-coordinate) intermediate."
   }
  ]
 }

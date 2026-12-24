@@ -49,7 +49,7 @@
 
   <!-- Outer Protective Housing / Box Boundary -->
   <rect x="50" y="80" width="650" height="340" fill="none" stroke="#3B82F6" stroke-width="2" stroke-dasharray="6,4" rx="8"/>
-  <text x="65" y="105" class="label" fill="#3B82F6">Monochromator Box</text>
+  <text x="350" y="105" class="label" text-anchor="middle" fill="#3B82F6">Monochromator Box</text>
 
   <!-- ================= 1. ENTRANCE SLIT (Slit 1) ================= -->
   <g id="entrance-slit">

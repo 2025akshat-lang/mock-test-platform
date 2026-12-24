@@ -43,8 +43,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "Tetrahedral ligand directions produce less direct d-orbital repulsion.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "Tetrahedral ligand directions produce less direct d-orbital repulsion.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g lower, eg higher (Δo)</div></div>"
   },
   {
    "id": 3,
@@ -177,8 +176,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "Extended conjugation lowers the energy gap and causes a bathochromic shift.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h240' stroke-dasharray='4 4' stroke-opacity='.5'/><path d='M80 120V50'/><text x='80' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>σ</text><path d='M130 120V65'/><text x='130' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>n</text><path d='M190 120V80'/><text x='190' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>π</text><path d='M245 120V98'/><text x='245' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>π*</text><path d='M80 50L190 98' stroke='#dc2626'/><text x='120' y='60' font-size='9' fill='#dc2626' stroke='none'>σ→π*</text><path d='M130 65L245 98' stroke='#16a34a'/><text x='170' y='72' font-size='9' fill='#16a34a' stroke='none'>n→π*</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>UV-Vis transitions: σ→σ* (sabse zyada energy), n→π* kam energy</div></div>"
+   "explanation": "Extended conjugation lowers the energy gap and causes a bathochromic shift."
   },
   {
    "id": 10,
@@ -216,8 +214,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "Benzene contains a cyclic conjugated six-π-electron system.",
-   "diagram": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg'><polygon points='150,25 210,60 210,120 150,145 90,120 90,60' fill='none' stroke='#111827' stroke-width='3'/><circle cx='150' cy='85' r='38' fill='none' stroke='#2563eb' stroke-width='3'/><text x='150' y='15' text-anchor='middle' font-size='12'>aromatic π system</text></svg>"
+   "explanation": "Benzene contains a cyclic conjugated six-π-electron system.<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg'><polygon points='150,25 210,60 210,120 150,145 90,120 90,60' fill='none' stroke='#111827' stroke-width='3'/><circle cx='150' cy='85' r='38' fill='none' stroke='#2563eb' stroke-width='3'/><text x='150' y='15' text-anchor='middle' font-size='12'>aromatic π system</text></svg>"
   },
   {
    "id": 12,
@@ -236,8 +233,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "FID is highly sensitive to many combustible organic compounds.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><rect x='20' y='55' width='45' height='35' rx='4'/><text x='42' y='76' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>source</text><path d='M65 72h20'/><path d='M85 62l12 10-12 10z'/><rect x='105' y='55' width='55' height='35' rx='4'/><text x='132' y='76' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>mono-chromator</text><path d='M160 72h18'/><rect x='178' y='52' width='45' height='42' rx='4'/><text x='200' y='76' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>sample</text><path d='M223 72h18'/><rect x='241' y='55' width='50' height='35' rx='4'/><text x='266' y='76' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>detector</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>UV-Vis spectrophotometer ka block diagram</div></div>"
+   "explanation": "FID is highly sensitive to many combustible organic compounds."
   },
   {
    "id": 13,
@@ -427,8 +423,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "A strong-field d6 octahedral ion gives t2g6eg0, a low-spin configuration.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "A strong-field d6 octahedral ion gives t2g6eg0, a low-spin configuration.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g lower, eg higher (Δo)</div></div>"
   },
   {
    "id": 23,
@@ -580,8 +575,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "The high-spin arrangement is t2g3eg1, giving four unpaired electrons.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "The high-spin arrangement is t2g3eg1, giving four unpaired electrons.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g lower, eg higher (Δo)</div></div>"
   },
   {
    "id": 31,
@@ -657,8 +651,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "4f electrons are poor at shielding increasing nuclear charge.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h240M40 120V30'/><path d='M50 45C120 60 190 78 265 88' stroke='#2563eb' stroke-width='2'/><text x='90' y='40' font-size='9' fill='#2563eb' stroke='none'>atomic radius ghatta hai</text><text x='150' y='140' font-size='9' fill='#334155' stroke='none'>La → Lu (f-block)</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Lanthanide contraction: f-orbital shielding kam, size ghatta hai</div></div>"
+   "explanation": "4f electrons are poor at shielding increasing nuclear charge.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h240M40 120V30'/><path d='M50 45C120 60 190 78 265 88' stroke='#2563eb' stroke-width='2'/><text x='90' y='40' font-size='9' fill='#2563eb' stroke='none'>atomic radius decreases</text><text x='150' y='140' font-size='9' fill='#334155' stroke='none'>La → Lu (f-block)</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Lanthanide contraction: poor f-orbital shielding, so size decreases</div></div>"
   },
   {
    "id": 35,
@@ -715,8 +708,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "Boiling-point elevation depends on the number of dissolved particles.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 125h230M40 125V25'/><path d='M45 60h90c10 0 14 30 40 45' stroke='#2563eb' stroke-width='2'/><path d='M45 70h100c10 0 16 26 40 40' stroke='#dc2626' stroke-width='2' stroke-dasharray='5 4'/><text x='150' y='55' font-size='8' fill='#2563eb' stroke='none'>pure solvent</text><text x='150' y='80' font-size='8' fill='#dc2626' stroke='none'>+ solute (BP badha)</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Colligative: solute milane par boiling point badhta hai</div></div>"
+   "explanation": "Boiling-point elevation depends on the number of dissolved particles.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 125h230M40 125V25'/><path d='M45 60h90c10 0 14 30 40 45' stroke='#2563eb' stroke-width='2'/><path d='M45 70h100c10 0 16 26 40 40' stroke='#dc2626' stroke-width='2' stroke-dasharray='5 4'/><text x='150' y='55' font-size='8' fill='#2563eb' stroke='none'>pure solvent</text><text x='150' y='80' font-size='8' fill='#dc2626' stroke='none'>+ solute (BP raised)</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Colligative property: adding a solute raises the boiling point</div></div>"
   },
   {
    "id": 38,
@@ -773,8 +765,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "Bathochromic or red shift means a shift to longer wavelength.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M30 75h260'/><path d='M45 75c15-30 30 30 45 0s30 30 45 0' stroke='#2563eb'/><path d='M180 75c8-18 16 18 24 0s16 18 24 0' stroke='#dc2626'/><text x='90' y='30' font-size='9' fill='#2563eb' stroke='none'>kam momentum → badi λ</text><text x='205' y='30' font-size='9' fill='#dc2626' stroke='none'>zyada p → chhoti λ</text><text x='150' y='135' font-size='10' text-anchor='middle' fill='#334155' stroke='none'>λ = h / p</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>de Broglie: momentum badhne par wavelength ghatti hai</div></div>"
+   "explanation": "Bathochromic or red shift means a shift to longer wavelength."
   },
   {
    "id": 41,
@@ -812,8 +803,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "Ag+ is a soft acid and I− is a soft base.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><rect x='30' y='40' width='110' height='70' rx='8'/><rect x='170' y='40' width='110' height='70' rx='8'/><text x='85' y='60' font-size='10' text-anchor='middle' fill='#2563eb' stroke='none'>HARD</text><text x='85' y='78' font-size='8' text-anchor='middle' fill='#334155' stroke='none'>F-, OH-, Al3+</text><text x='85' y='94' font-size='8' text-anchor='middle' fill='#334155' stroke='none'>chhota, high charge</text><text x='225' y='60' font-size='10' text-anchor='middle' fill='#dc2626' stroke='none'>SOFT</text><text x='225' y='78' font-size='8' text-anchor='middle' fill='#334155' stroke='none'>I-, S2-, Hg2+</text><text x='225' y='94' font-size='8' text-anchor='middle' fill='#334155' stroke='none'>bada, polarizable</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>HSAB: hard-hard aur soft-soft jodi sabse stable hoti hai</div></div>"
+   "explanation": "Ag+ is a soft acid and I− is a soft base.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><rect x='30' y='40' width='110' height='70' rx='8'/><rect x='170' y='40' width='110' height='70' rx='8'/><text x='85' y='60' font-size='10' text-anchor='middle' fill='#2563eb' stroke='none'>HARD</text><text x='85' y='78' font-size='8' text-anchor='middle' fill='#334155' stroke='none'>F-, OH-, Al3+</text><text x='85' y='94' font-size='8' text-anchor='middle' fill='#334155' stroke='none'>small, high charge</text><text x='225' y='60' font-size='10' text-anchor='middle' fill='#dc2626' stroke='none'>SOFT</text><text x='225' y='78' font-size='8' text-anchor='middle' fill='#334155' stroke='none'>I-, S2-, Hg2+</text><text x='225' y='94' font-size='8' text-anchor='middle' fill='#334155' stroke='none'>large, polarizable</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>HSAB: hard-hard and soft-soft pairs are the most stable</div></div>"
   },
   {
    "id": 43,
@@ -851,8 +841,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "Rf = distance traveled by solute divided by distance traveled by solvent front.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><rect x='110' y='20' width='70' height='105' rx='3'/><path d='M110 105h70' stroke='#2563eb'/><circle cx='135' cy='70' r='4' fill='#dc2626' stroke='none'/><circle cx='158' cy='45' r='4' fill='#16a34a' stroke='none'/><path d='M190 105h40' stroke-dasharray='3 3'/><text x='210' y='118' font-size='8' text-anchor='middle' fill='#334155' stroke='none'>solvent front</text><path d='M195 105V45'/><text x='200' y='75' font-size='8' fill='#2563eb' stroke='none'>Rf</text><path d='M190 20h40' stroke-dasharray='3 3'/><text x='210' y='16' font-size='8' text-anchor='middle' fill='#334155' stroke='none'>origin</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>TLC: Rf = spot ki doori / solvent front ki doori</div></div>"
+   "explanation": "Rf = distance traveled by solute divided by distance traveled by solvent front.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><rect x='110' y='20' width='70' height='105' rx='3'/><path d='M110 105h70' stroke='#2563eb'/><circle cx='135' cy='70' r='4' fill='#dc2626' stroke='none'/><circle cx='158' cy='45' r='4' fill='#16a34a' stroke='none'/><path d='M190 105h40' stroke-dasharray='3 3'/><text x='210' y='118' font-size='8' text-anchor='middle' fill='#334155' stroke='none'>solvent front</text><path d='M195 105V45'/><text x='200' y='75' font-size='8' fill='#2563eb' stroke='none'>Rf</text><path d='M190 20h40' stroke-dasharray='3 3'/><text x='210' y='16' font-size='8' text-anchor='middle' fill='#334155' stroke='none'>origin</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>TLC: Rf = distance moved by the spot / distance moved by the solvent front</div></div>"
   },
   {
    "id": 45,
@@ -1004,8 +993,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "A=εbc=(1.5×10^4)(1)(2×10⁻5)=0.30.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h230M40 120V30'/><path d='M40 120L240 45' stroke='#2563eb' stroke-width='2.4'/><circle cx='100' cy='98' r='3' fill='#dc2626' stroke='none'/><circle cx='160' cy='75' r='3' fill='#dc2626' stroke='none'/><circle cx='215' cy='54' r='3' fill='#dc2626' stroke='none'/><text x='250' y='40' font-size='9' fill='#2563eb' stroke='none'>A = εbc</text><text x='140' y='140' font-size='9' fill='#334155' stroke='none'>concentration →</text><text x='6' y='80' font-size='9' fill='#334155' stroke='none' transform='rotate(-90 12 80)'>absorbance</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Beer-Lambert law: absorbance seedha concentration ke proportional</div></div>"
+   "explanation": "A=εbc=(1.5×10^4)(1)(2×10⁻5)=0.30.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h230M40 120V30'/><path d='M40 120L240 45' stroke='#2563eb' stroke-width='2.4'/><circle cx='100' cy='98' r='3' fill='#dc2626' stroke='none'/><circle cx='160' cy='75' r='3' fill='#dc2626' stroke='none'/><circle cx='215' cy='54' r='3' fill='#dc2626' stroke='none'/><text x='250' y='40' font-size='9' fill='#2563eb' stroke='none'>A = εbc</text><text x='140' y='140' font-size='9' fill='#334155' stroke='none'>concentration →</text><text x='6' y='80' font-size='9' fill='#334155' stroke='none' transform='rotate(-90 12 80)'>absorbance</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Beer-Lambert law: absorbance is directly proportional to concentration</div></div>"
   },
   {
    "id": 53,
@@ -1043,8 +1031,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "CN− is a strong-field ligand in the spectrochemical series.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "CN− is a strong-field ligand in the spectrochemical series.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g lower, eg higher (Δo)</div></div>"
   },
   {
    "id": 55,
@@ -1082,8 +1069,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "Common RP-HPLC uses nonpolar bonded phases such as C18.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><rect x='18' y='50' width='40' height='40' rx='4'/><text x='38' y='74' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>pump</text><path d='M58 70h14'/><rect x='72' y='58' width='34' height='26' rx='4'/><text x='89' y='75' font-size='7' text-anchor='middle' fill='#2563eb' stroke='none'>injector</text><path d='M106 70h14'/><rect x='120' y='45' width='16' height='52' rx='3'/><text x='128' y='108' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>column</text><path d='M136 70h16'/><rect x='152' y='55' width='46' height='32' rx='4'/><text x='175' y='75' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>detector</text><path d='M198 70h20'/><path d='M218 70l14 0' stroke='#dc2626'/><path d='M232 82h40'/><path d='M238 82c6-16 10 10 16-6s10 12 16-4' stroke='#dc2626'/></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>HPLC: pump → injector → column → detector → chromatogram</div></div>"
+   "explanation": "Common RP-HPLC uses nonpolar bonded phases such as C18.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><rect x='18' y='50' width='40' height='40' rx='4'/><text x='38' y='74' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>pump</text><path d='M58 70h14'/><rect x='72' y='58' width='34' height='26' rx='4'/><text x='89' y='75' font-size='7' text-anchor='middle' fill='#2563eb' stroke='none'>injector</text><path d='M106 70h14'/><rect x='120' y='45' width='16' height='52' rx='3'/><text x='128' y='108' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>column</text><path d='M136 70h16'/><rect x='152' y='55' width='46' height='32' rx='4'/><text x='175' y='75' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>detector</text><path d='M198 70h20'/><path d='M218 70l14 0' stroke='#dc2626'/><path d='M232 82h40'/><path d='M238 82c6-16 10 10 16-6s10 12 16-4' stroke='#dc2626'/></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>HPLC: pump → injector → column → detector → chromatogram</div></div>"
   },
   {
    "id": 57,
@@ -1140,8 +1126,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "SN2 proceeds by backside attack and gives Walden inversion.",
-   "diagram": "<svg viewBox='0 0 320 150' xmlns='http://www.w3.org/2000/svg'><text x='25' y='82' font-size='16'>Nu⁻</text><line x1='65' y1='75' x2='120' y2='75' stroke='#111827' stroke-width='3'/><polygon points='120,75 108,68 108,82' fill='#111827'/><text x='125' y='45' font-size='14'>backside attack</text><text x='155' y='82' font-size='16'>C—LG</text><line x1='215' y1='75' x2='270' y2='75' stroke='#dc2626' stroke-width='3'/><polygon points='270,75 258,68 258,82' fill='#dc2626'/><text x='175' y='125' font-size='13'>one-step substitution</text></svg>"
+   "explanation": "SN2 proceeds by backside attack and gives Walden inversion.<svg viewBox='0 0 320 150' xmlns='http://www.w3.org/2000/svg'><text x='25' y='82' font-size='16'>Nu⁻</text><line x1='65' y1='75' x2='120' y2='75' stroke='#111827' stroke-width='3'/><polygon points='120,75 108,68 108,82' fill='#111827'/><text x='125' y='45' font-size='14'>backside attack</text><text x='155' y='82' font-size='16'>C—LG</text><line x1='215' y1='75' x2='270' y2='75' stroke='#dc2626' stroke-width='3'/><polygon points='270,75 258,68 258,82' fill='#dc2626'/><text x='175' y='125' font-size='13'>one-step substitution</text></svg>"
   },
   {
    "id": 60,
@@ -1160,8 +1145,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "Many metal–EDTA complexes have a 1:1 metal:EDTA ratio.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 125h230M40 125V25'/><path d='M40 115h70c25 0 30-60 60-70 25-8 40 0 80 0' stroke='#2563eb' stroke-width='2.2'/><circle cx='145' cy='52' r='4' fill='#dc2626' stroke='none'/><text x='152' y='46' font-size='8' fill='#dc2626' stroke='none'>equivalence</text><text x='150' y='140' font-size='9' fill='#334155' stroke='none'>volume of titrant →</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Titration curve: equivalence point par tez jump</div></div>"
+   "explanation": "Many metal–EDTA complexes have a 1:1 metal:EDTA ratio.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 125h230M40 125V25'/><path d='M40 115h70c25 0 30-60 60-70 25-8 40 0 80 0' stroke='#2563eb' stroke-width='2.2'/><circle cx='145' cy='52' r='4' fill='#dc2626' stroke='none'/><text x='152' y='46' font-size='8' fill='#dc2626' stroke='none'>equivalence</text><text x='150' y='140' font-size='9' fill='#334155' stroke='none'>volume of titrant →</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Titration curve: sharp jump at the equivalence point</div></div>"
   },
   {
    "id": 61,
@@ -1199,8 +1183,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "d9 octahedral systems have an uneven eg occupancy and commonly distort.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "d9 octahedral systems have an uneven eg occupancy and commonly distort.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g lower, eg higher (Δo)</div></div>"
   },
   {
    "id": 63,
@@ -1238,8 +1221,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "Characteristic fragment ions provide structural clues.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h240M40 120V30'/><path d='M70 120V85M110 120V60M150 120V40M190 120V95M230 120V75' stroke='#2563eb' stroke-width='3'/><text x='150' y='34' font-size='8' fill='#dc2626' stroke='none'>M+ (molecular ion)</text><text x='150' y='140' font-size='9' fill='#334155' stroke='none'>m/z →</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Mass spectrum: sabse daayan bada peak M+ molecular mass deta hai</div></div>"
+   "explanation": "Characteristic fragment ions provide structural clues.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h240M40 120V30'/><path d='M70 120V85M110 120V60M150 120V40M190 120V95M230 120V75' stroke='#2563eb' stroke-width='3'/><text x='150' y='34' font-size='8' fill='#dc2626' stroke='none'>M+ (molecular ion)</text><text x='150' y='140' font-size='9' fill='#334155' stroke='none'>m/z →</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Mass spectrum: the M+ peak gives the molecular mass</div></div>"
   },
   {
    "id": 65,
@@ -1315,8 +1297,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "A stronger organic mobile phase generally reduces retention of hydrophobic analytes.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><rect x='18' y='50' width='40' height='40' rx='4'/><text x='38' y='74' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>pump</text><path d='M58 70h14'/><rect x='72' y='58' width='34' height='26' rx='4'/><text x='89' y='75' font-size='7' text-anchor='middle' fill='#2563eb' stroke='none'>injector</text><path d='M106 70h14'/><rect x='120' y='45' width='16' height='52' rx='3'/><text x='128' y='108' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>column</text><path d='M136 70h16'/><rect x='152' y='55' width='46' height='32' rx='4'/><text x='175' y='75' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>detector</text><path d='M198 70h20'/><path d='M218 70l14 0' stroke='#dc2626'/><path d='M232 82h40'/><path d='M238 82c6-16 10 10 16-6s10 12 16-4' stroke='#dc2626'/></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>HPLC: pump → injector → column → detector → chromatogram</div></div>"
+   "explanation": "A stronger organic mobile phase generally reduces retention of hydrophobic analytes.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><rect x='18' y='50' width='40' height='40' rx='4'/><text x='38' y='74' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>pump</text><path d='M58 70h14'/><rect x='72' y='58' width='34' height='26' rx='4'/><text x='89' y='75' font-size='7' text-anchor='middle' fill='#2563eb' stroke='none'>injector</text><path d='M106 70h14'/><rect x='120' y='45' width='16' height='52' rx='3'/><text x='128' y='108' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>column</text><path d='M136 70h16'/><rect x='152' y='55' width='46' height='32' rx='4'/><text x='175' y='75' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>detector</text><path d='M198 70h20'/><path d='M218 70l14 0' stroke='#dc2626'/><path d='M232 82h40'/><path d='M238 82c6-16 10 10 16-6s10 12 16-4' stroke='#dc2626'/></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>HPLC: pump → injector → column → detector → chromatogram</div></div>"
   },
   {
    "id": 69,
@@ -1392,8 +1373,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "The molecular ion, when observed, is associated with the molecular mass-to-charge ratio.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h240M40 120V30'/><path d='M70 120V85M110 120V60M150 120V40M190 120V95M230 120V75' stroke='#2563eb' stroke-width='3'/><text x='150' y='34' font-size='8' fill='#dc2626' stroke='none'>M+ (molecular ion)</text><text x='150' y='140' font-size='9' fill='#334155' stroke='none'>m/z →</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Mass spectrum: sabse daayan bada peak M+ molecular mass deta hai</div></div>"
+   "explanation": "The molecular ion, when observed, is associated with the molecular mass-to-charge ratio.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h240M40 120V30'/><path d='M70 120V85M110 120V60M150 120V40M190 120V95M230 120V75' stroke='#2563eb' stroke-width='3'/><text x='150' y='34' font-size='8' fill='#dc2626' stroke='none'>M+ (molecular ion)</text><text x='150' y='140' font-size='9' fill='#334155' stroke='none'>m/z →</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Mass spectrum: the M+ peak gives the molecular mass</div></div>"
   },
   {
    "id": 73,
@@ -1735,8 +1715,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "Electronic transitions within d levels or charge-transfer transitions absorb visible light.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h240' stroke-dasharray='4 4' stroke-opacity='.5'/><path d='M80 120V50'/><text x='80' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>σ</text><path d='M130 120V65'/><text x='130' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>n</text><path d='M190 120V80'/><text x='190' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>π</text><path d='M245 120V98'/><text x='245' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>π*</text><path d='M80 50L190 98' stroke='#dc2626'/><text x='120' y='60' font-size='9' fill='#dc2626' stroke='none'>σ→π*</text><path d='M130 65L245 98' stroke='#16a34a'/><text x='170' y='72' font-size='9' fill='#16a34a' stroke='none'>n→π*</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>UV-Vis transitions: σ→σ* (sabse zyada energy), n→π* kam energy</div></div>"
+   "explanation": "Electronic transitions within d levels or charge-transfer transitions absorb visible light."
   },
   {
    "id": 91,
@@ -1774,8 +1753,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "Higher theoretical plate number generally indicates greater column efficiency.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><rect x='18' y='50' width='40' height='40' rx='4'/><text x='38' y='74' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>pump</text><path d='M58 70h14'/><rect x='72' y='58' width='34' height='26' rx='4'/><text x='89' y='75' font-size='7' text-anchor='middle' fill='#2563eb' stroke='none'>injector</text><path d='M106 70h14'/><rect x='120' y='45' width='16' height='52' rx='3'/><text x='128' y='108' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>column</text><path d='M136 70h16'/><rect x='152' y='55' width='46' height='32' rx='4'/><text x='175' y='75' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>detector</text><path d='M198 70h20'/><path d='M218 70l14 0' stroke='#dc2626'/><path d='M232 82h40'/><path d='M238 82c6-16 10 10 16-6s10 12 16-4' stroke='#dc2626'/></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>HPLC: pump → injector → column → detector → chromatogram</div></div>"
+   "explanation": "Higher theoretical plate number generally indicates greater column efficiency.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><rect x='18' y='50' width='40' height='40' rx='4'/><text x='38' y='74' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>pump</text><path d='M58 70h14'/><rect x='72' y='58' width='34' height='26' rx='4'/><text x='89' y='75' font-size='7' text-anchor='middle' fill='#2563eb' stroke='none'>injector</text><path d='M106 70h14'/><rect x='120' y='45' width='16' height='52' rx='3'/><text x='128' y='108' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>column</text><path d='M136 70h16'/><rect x='152' y='55' width='46' height='32' rx='4'/><text x='175' y='75' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>detector</text><path d='M198 70h20'/><path d='M218 70l14 0' stroke='#dc2626'/><path d='M232 82h40'/><path d='M238 82c6-16 10 10 16-6s10 12 16-4' stroke='#dc2626'/></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>HPLC: pump → injector → column → detector → chromatogram</div></div>"
   },
   {
    "id": 93,
@@ -1870,8 +1848,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "A=εbc=(2.0×10^4)(1)(2.0×10⁻5)=0.40.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h230M40 120V30'/><path d='M40 120L240 45' stroke='#2563eb' stroke-width='2.4'/><circle cx='100' cy='98' r='3' fill='#dc2626' stroke='none'/><circle cx='160' cy='75' r='3' fill='#dc2626' stroke='none'/><circle cx='215' cy='54' r='3' fill='#dc2626' stroke='none'/><text x='250' y='40' font-size='9' fill='#2563eb' stroke='none'>A = εbc</text><text x='140' y='140' font-size='9' fill='#334155' stroke='none'>concentration →</text><text x='6' y='80' font-size='9' fill='#334155' stroke='none' transform='rotate(-90 12 80)'>absorbance</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Beer-Lambert law: absorbance seedha concentration ke proportional</div></div>"
+   "explanation": "A=εbc=(2.0×10^4)(1)(2.0×10⁻5)=0.40.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h230M40 120V30'/><path d='M40 120L240 45' stroke='#2563eb' stroke-width='2.4'/><circle cx='100' cy='98' r='3' fill='#dc2626' stroke='none'/><circle cx='160' cy='75' r='3' fill='#dc2626' stroke='none'/><circle cx='215' cy='54' r='3' fill='#dc2626' stroke='none'/><text x='250' y='40' font-size='9' fill='#2563eb' stroke='none'>A = εbc</text><text x='140' y='140' font-size='9' fill='#334155' stroke='none'>concentration →</text><text x='6' y='80' font-size='9' fill='#334155' stroke='none' transform='rotate(-90 12 80)'>absorbance</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Beer-Lambert law: absorbance is directly proportional to concentration</div></div>"
   },
   {
    "id": 98,
@@ -1928,8 +1905,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "Separation occurs in the chromatographic column containing the stationary phase.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><rect x='18' y='50' width='40' height='40' rx='4'/><text x='38' y='74' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>pump</text><path d='M58 70h14'/><rect x='72' y='58' width='34' height='26' rx='4'/><text x='89' y='75' font-size='7' text-anchor='middle' fill='#2563eb' stroke='none'>injector</text><path d='M106 70h14'/><rect x='120' y='45' width='16' height='52' rx='3'/><text x='128' y='108' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>column</text><path d='M136 70h16'/><rect x='152' y='55' width='46' height='32' rx='4'/><text x='175' y='75' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>detector</text><path d='M198 70h20'/><path d='M218 70l14 0' stroke='#dc2626'/><path d='M232 82h40'/><path d='M238 82c6-16 10 10 16-6s10 12 16-4' stroke='#dc2626'/></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>HPLC: pump → injector → column → detector → chromatogram</div></div>"
+   "explanation": "Separation occurs in the chromatographic column containing the stationary phase.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><rect x='18' y='50' width='40' height='40' rx='4'/><text x='38' y='74' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>pump</text><path d='M58 70h14'/><rect x='72' y='58' width='34' height='26' rx='4'/><text x='89' y='75' font-size='7' text-anchor='middle' fill='#2563eb' stroke='none'>injector</text><path d='M106 70h14'/><rect x='120' y='45' width='16' height='52' rx='3'/><text x='128' y='108' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>column</text><path d='M136 70h16'/><rect x='152' y='55' width='46' height='32' rx='4'/><text x='175' y='75' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>detector</text><path d='M198 70h20'/><path d='M218 70l14 0' stroke='#dc2626'/><path d='M232 82h40'/><path d='M238 82c6-16 10 10 16-6s10 12 16-4' stroke='#dc2626'/></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>HPLC: pump → injector → column → detector → chromatogram</div></div>"
   }
  ]
 }
