@@ -1,0 +1,1703 @@
+diff --git a/data/gk-spark/index.json b/data/gk-spark/index.json
+index 0d49d31..f6b13dc 100644
+--- a/data/gk-spark/index.json
++++ b/data/gk-spark/index.json
+@@ -2,1006 +2,1410 @@
+  "entries": [
+   {
+    "file": "world-food-day.json",
+-   "date": "10-16"
++   "date": "10-16",
++   "cat": null,
++   "title": "World Food Day",
++   "hook": "16 October ko World Food Day kyun manaya jata hai?"
+   },
+   {
+    "file": "indus-valley-civilization.json",
+-   "date": null
++   "date": null,
++   "cat": null,
++   "title": "Indus Valley Civilization",
++   "hook": "Harappa ki khoj kisne ki aur kab?"
+   },
+   {
+    "file": "battle-of-plassey.json",
+-   "date": null
++   "date": null,
++   "cat": null,
++   "title": "Battle of Plassey",
++   "hook": "Plassey ki ladai ne India ka itihas kaise badla?"
+   },
+   {
+    "file": "sudas.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Sudas",
++   "hook": "Sudas: Dasarajna yuddh ka vijeta"
+   },
+   {
+    "file": "porus.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Porus (Raja Puru)",
++   "hook": "Porus (Raja Puru): Sikandar se Hydaspes ka yuddh"
+   },
+   {
+    "file": "ambhi.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Ambhi (Omphis)",
++   "hook": "Ambhi (Omphis): Sikandar ka sahyogi"
+   },
+   {
+    "file": "prasenajit.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Prasenajit",
++   "hook": "Prasenajit: Buddha ka samkalin Kosala raja"
+   },
+   {
+    "file": "udayana.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Udayana",
++   "hook": "Udayana: Vasavadatta ke saath prem katha"
+   },
+   {
+    "file": "pradyota.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Pradyota (Chanda Pradyota Mahasena)",
++   "hook": "Pradyota (Chanda Pradyota Mahasena): Avanti ka shaktishali raja"
+   },
+   {
+    "file": "brahmadatta.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Brahmadatta",
++   "hook": "Brahmadatta: Bimbisara dwara parajit Anga raja"
+   },
+   {
+    "file": "chetaka.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Chetaka",
++   "hook": "Chetaka: Vajji ganasangh ka pramukh"
+   },
+   {
+    "file": "bimbisara.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Bimbisara",
++   "hook": "Bimbisara: Magadh samrajya ka sansthapak"
+   },
+   {
+    "file": "ajatashatru.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Ajatashatru (Kunika)",
++   "hook": "Ajatashatru (Kunika): Pehli Bauddh Sangiti ke samay ke raja"
+   },
+   {
+    "file": "udayin.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Udayin (Udayabhadra)",
++   "hook": "Udayin (Udayabhadra): Pataliputra ka sansthapak"
+   },
+   {
+    "file": "nagadasaka.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Nagadasaka (Darshaka)",
++   "hook": "Nagadasaka (Darshaka): Antim Haryanka raja"
+   },
+   {
+    "file": "shishunaga.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Shishunaga",
++   "hook": "Shishunaga: Haryanka vansh ko hatane wala"
+   },
+   {
+    "file": "kalashoka.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Kalashoka (Kakavarna)",
++   "hook": "Kalashoka (Kakavarna): Doosri Bauddh Sangiti"
+   },
+   {
+    "file": "mahapadma.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Mahapadma Nanda",
++   "hook": "Mahapadma Nanda: 'Ekarat' aur 'Sarva-kshatrantaka'"
+   },
+   {
+    "file": "dhananand.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Dhana Nanda",
++   "hook": "Dhana Nanda: Antim Nanda raja"
+   },
+   {
+    "file": "chandragupta-maurya.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Chandragupta Maurya",
++   "hook": "Chandragupta Maurya: Maurya samrajya ka sansthapak"
+   },
+   {
+    "file": "bindusara.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Bindusara",
++   "hook": "Bindusara: 'Amitraghata' (shatru-vinashak)"
+   },
+   {
+    "file": "ashoka.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Ashoka",
++   "hook": "Ashoka: Dhamma ka pracharak samrat"
+   },
+   {
+    "file": "dasharatha.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Dasharatha Maurya",
++   "hook": "Dasharatha Maurya: Nagarjuni gufaon ke daata"
+   },
+   {
+    "file": "samprati.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Samprati",
++   "hook": "Samprati: Jain dharm ka sanrakshak"
+   },
+   {
+    "file": "brihadratha.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Brihadratha",
++   "hook": "Brihadratha: Antim Maurya raja"
+   },
+   {
+    "file": "pushyamitra.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Pushyamitra Shunga",
++   "hook": "Pushyamitra Shunga: Shunga vansh ka sansthapak"
+   },
+   {
+    "file": "agnimitra.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Agnimitra",
++   "hook": "Agnimitra: Malavikagnimitram ka nayak"
+   },
+   {
+    "file": "vasumitra-shunga.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Vasumitra",
++   "hook": "Vasumitra: Sindhu ke kinare Yavanon ko haraya"
+   },
+   {
+    "file": "bhagabhadra.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Bhagabhadra",
++   "hook": "Bhagabhadra: Heliodorus stambh ke samay ka raja"
+   },
+   {
+    "file": "devabhuti.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Devabhuti",
++   "hook": "Devabhuti: Antim Shunga raja"
+   },
+   {
+    "file": "vasudeva-kanva.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Vasudeva Kanva",
++   "hook": "Vasudeva Kanva: Kanva vansh ka sansthapak"
+   },
+   {
+    "file": "demetrius.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Demetrius I",
++   "hook": "Demetrius I: Bharat par aakraman karne wala Greek raja"
+   },
+   {
+    "file": "menander.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Menander (Milinda)",
++   "hook": "Menander (Milinda): Bauddh Nagasena se prashnottar"
+   },
+   {
+    "file": "antialcidas.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Antialcidas",
++   "hook": "Antialcidas: Heliodorus ko Besnagar bhejne wala"
+   },
+   {
+    "file": "maues.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Maues (Moga)",
++   "hook": "Maues (Moga): Bharat mein pehla Shaka raja"
+   },
+   {
+    "file": "nahapana.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Nahapana",
++   "hook": "Nahapana: Satavahana Gautamiputra ka shatru"
+   },
+   {
+    "file": "chashtana.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Chashtana",
++   "hook": "Chashtana: Ptolemy ka 'Tiastenes'"
+   },
+   {
+    "file": "rudradaman.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Rudradaman I",
++   "hook": "Rudradaman I: Junagadh abhilekh ka nirmata"
+   },
+   {
+    "file": "gondophernes.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Gondophernes",
++   "hook": "Gondophernes: St. Thomas ki parampara se juda raja"
+   },
+   {
+    "file": "kujula.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Kujula Kadphises",
++   "hook": "Kujula Kadphises: Kushana shakti ka ekikaran"
+   },
+   {
+    "file": "vima.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Vima Kadphises",
++   "hook": "Vima Kadphises: Bade paimane par sone ke sikke"
+   },
+   {
+    "file": "kanishka.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Kanishka I",
++   "hook": "Kanishka I: Shaka Samvat (78 CE) aur chautha Bauddh sammelan"
+   },
+   {
+    "file": "huvishka.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Huvishka",
++   "hook": "Huvishka: Kanishka ka uttaradhikari"
+   },
+   {
+    "file": "vasudeva-kushana.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Vasudeva I",
++   "hook": "Vasudeva I: Bharatiya naam wala Kushana raja"
+   },
+   {
+    "file": "sri-gupta.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Sri Gupta",
++   "hook": "Sri Gupta: Gupta vansh ka pehla jaana raja"
+   },
+   {
+    "file": "ghatotkacha.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Ghatotkacha",
++   "hook": "Ghatotkacha: Sri Gupta ke putra"
+   },
+   {
+    "file": "chandragupta-1.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Chandragupta I",
++   "hook": "Chandragupta I: Gupta Samvat (319-320 CE)"
+   },
+   {
+    "file": "samudragupta.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Samudragupta",
++   "hook": "Samudragupta: 'Bharat ka Napoleon' (V.A. Smith)"
+   },
+   {
+    "file": "ramagupta.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Ramagupta",
++   "hook": "Ramagupta: Devichandraguptam ka charitra"
+   },
+   {
+    "file": "chandragupta-2.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Chandragupta II (Vikramaditya)",
++   "hook": "Chandragupta II (Vikramaditya): Gupta Swarna Yug ke shikhar"
+   },
+   {
+    "file": "kumaragupta-1.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Kumaragupta I",
++   "hook": "Kumaragupta I: Nalanda ke sansthapak"
+   },
+   {
+    "file": "skandagupta.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Skandagupta",
++   "hook": "Skandagupta: Hunon ko haraane wala"
+   },
+   {
+    "file": "budhagupta.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Budhagupta",
++   "hook": "Budhagupta: Eran stambh abhilekh"
+   },
+   {
+    "file": "bhanugupta.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Bhanugupta",
++   "hook": "Bhanugupta: Eran abhilekh aur sati ka praman"
+   },
+   {
+    "file": "narasimhagupta.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Narasimhagupta Baladitya",
++   "hook": "Narasimhagupta Baladitya: Mihirakula ko haraane wala"
+   },
+   {
+    "file": "toramana.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Toramana",
++   "hook": "Toramana: Eran Varaha abhilekh"
+   },
+   {
+    "file": "mihirakula.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Mihirakula",
++   "hook": "Mihirakula: Krur Huna shasak"
+   },
+   {
+    "file": "yashodharman.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Yashodharman",
++   "hook": "Yashodharman: Mandasor stambh abhilekh"
+   },
+   {
+    "file": "ishanavarman.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Ishanavarman",
++   "hook": "Ishanavarman: Haraha abhilekh (554 CE)"
+   },
+   {
+    "file": "adityasena.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Adityasena",
++   "hook": "Adityasena: Aphsad abhilekh"
+   },
+   {
+    "file": "prabhakarvardhana.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Prabhakarvardhana",
++   "hook": "Prabhakarvardhana: 'Huna-harina-kesari'"
+   },
+   {
+    "file": "rajyavardhana.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Rajyavardhana",
++   "hook": "Rajyavardhana: Shashanka dwara hatya"
+   },
+   {
+    "file": "harshavardhana.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Harshavardhana",
++   "hook": "Harshavardhana: Antim bade Hindu samrat (V.A. Smith)"
+   },
+   {
+    "file": "shashanka.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Shashanka",
++   "hook": "Shashanka: Bodhi vriksh kaatne ka ullekh"
+   },
+   {
+    "file": "grahavarman.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Grahavarman",
++   "hook": "Grahavarman: Rajyashri ke pati"
+   },
+   {
+    "file": "bhaskaravarman.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Bhaskaravarman",
++   "hook": "Bhaskaravarman: Harsha ka sahyogi"
+   },
+   {
+    "file": "dahir.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Dahir",
++   "hook": "Dahir: Muhammad bin Qasim se haar"
+   },
+   {
+    "file": "lalitaditya.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Lalitaditya Muktapida",
++   "hook": "Lalitaditya Muktapida: Martand Sun Temple ke nirmata"
+   },
+   {
+    "file": "avantivarman.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Avantivarman",
++   "hook": "Avantivarman: Jhelum ka jal-niyantran"
+   },
+   {
+    "file": "didda.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Rani Didda",
++   "hook": "Rani Didda: Kashmir ki shaktishali rani"
+   },
+   {
+    "file": "yashovarman-kannauj.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Yashovarman",
++   "hook": "Yashovarman: Bhavabhuti ke sanrakshak"
+   },
+   {
+    "file": "bappa-rawal.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Bappa Rawal",
++   "hook": "Bappa Rawal: Mewar ke Guhila vansh ke sansthapak (parampara)"
+   },
+   {
+    "file": "gopala.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Gopala",
++   "hook": "Gopala: Pala vansh ka sansthapak"
+   },
+   {
+    "file": "dharmapala.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Dharmapala",
++   "hook": "Dharmapala: Vikramashila ke sansthapak"
+   },
+   {
+    "file": "devapala.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Devapala",
++   "hook": "Devapala: Nalanda ke sanrakshak"
+   },
+   {
+    "file": "mahipala-pala.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Mahipala I",
++   "hook": "Mahipala I: Pala shakti ka punarudaya"
+   },
+   {
+    "file": "ramapala.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Ramapala",
++   "hook": "Ramapala: Ramacharita ke nayak"
+   },
+   {
+    "file": "vijayasena.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Vijayasena",
++   "hook": "Vijayasena: Sena vansh ka sansthapak (rajya-vistarak)"
+   },
+   {
+    "file": "ballalasena.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Ballalasena",
++   "hook": "Ballalasena: Danasagara aur Adbhutasagara ke rachayita"
+   },
+   {
+    "file": "lakshmanasena.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Lakshmanasena",
++   "hook": "Lakshmanasena: Jayadeva ke sanrakshak"
+   },
+   {
+    "file": "nagabhata-1.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Nagabhata I",
++   "hook": "Nagabhata I: Arab aakramano ko rokne wala"
+   },
+   {
+    "file": "vatsaraja.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Vatsaraja",
++   "hook": "Vatsaraja: Tripaksheeya sangharsh"
+   },
+   {
+    "file": "nagabhata-2.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Nagabhata II",
++   "hook": "Nagabhata II: Kannauj par adhikar"
+   },
+   {
+    "file": "mihira-bhoja.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Mihira Bhoja",
++   "hook": "Mihira Bhoja: Pratihara vansh ka sabse mahan raja"
+   },
+   {
+    "file": "mahendrapala-1.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Mahendrapala I",
++   "hook": "Mahendrapala I: Rajashekhara ke sanrakshak"
+   },
+   {
+    "file": "mahipala-pratihara.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Mahipala I (Pratihara)",
++   "hook": "Mahipala I (Pratihara): Al-Masudi ka samkalin"
+   },
+   {
+    "file": "rajyapala.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Rajyapala",
++   "hook": "Rajyapala: Mahmud Ghaznavi ke samne Kannauj chhoda"
+   },
+   {
+    "file": "ajayaraja.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Ajayaraja II",
++   "hook": "Ajayaraja II: Ajmer ke sansthapak (parampara)"
+   },
+   {
+    "file": "arnoraja.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Arnoraja",
++   "hook": "Arnoraja: Anasagar jheel ke nirmata"
+   },
+   {
+    "file": "vigraharaja-4.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Vigraharaja IV (Visaladeva)",
++   "hook": "Vigraharaja IV (Visaladeva): Harikeli natak ke rachayita"
+   },
+   {
+    "file": "prithviraj-3.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Prithviraj Chauhan III",
++   "hook": "Prithviraj Chauhan III: Tarain ke yuddh"
+   },
+   {
+    "file": "munja.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Munja (Vakpati II)",
++   "hook": "Munja (Vakpati II): Munjasagar ke nirmata"
+   },
+   {
+    "file": "bhoja-paramara.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Bhoja",
++   "hook": "Bhoja: Vidwan raja"
+   },
+   {
+    "file": "mularaja.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Mularaja I",
++   "hook": "Mularaja I: Chaulukya vansh ka sansthapak"
+   },
+   {
+    "file": "bhima-1.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Bhima I",
++   "hook": "Bhima I: Somnath par Mahmud ka aakraman"
+   },
+   {
+    "file": "siddharaja.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Siddharaja Jayasimha",
++   "hook": "Siddharaja Jayasimha: Hemachandra ke sanrakshak"
+   },
+   {
+    "file": "kumarapala.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Kumarapala",
++   "hook": "Kumarapala: Jain dharm ka sanrakshak"
+   },
+   {
+    "file": "yashovarman-chandela.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Yashovarman",
++   "hook": "Yashovarman: Lakshmana mandir ke nirmata"
+   },
+   {
+    "file": "dhanga.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Dhanga",
++   "hook": "Dhanga: Vishwanath mandir ke nirmata"
+   },
+   {
+    "file": "vidyadhara.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Vidyadhara",
++   "hook": "Vidyadhara: Kandariya Mahadeva mandir"
+   },
+   {
+    "file": "kirtivarman.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Kirtivarman",
++   "hook": "Kirtivarman: Prabodhachandrodaya ka manchan"
+   },
+   {
+    "file": "paramardi.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Paramardi (Parmal)",
++   "hook": "Paramardi (Parmal): Alha-Udal ki kahani"
+   },
+   {
+    "file": "chandradeva.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Chandradeva",
++   "hook": "Chandradeva: Gahadavala vansh ka sansthapak"
+   },
+   {
+    "file": "govindachandra.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Govindachandra",
++   "hook": "Govindachandra: Kritya-kalpataru ke sanrakshak"
+   },
+   {
+    "file": "jaichandra.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Jaichandra",
++   "hook": "Jaichandra: Chandawar ka yuddh"
+   },
+   {
+    "file": "anangapala.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Anangapala Tomara",
++   "hook": "Anangapala Tomara: Dilli ki neev (parampara)"
+   },
+   {
+    "file": "kallar.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Kallar (Lalliya)",
++   "hook": "Kallar (Lalliya): Hindu Shahi vansh ka sansthapak"
+   },
+   {
+    "file": "jayapala.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Jayapala",
++   "hook": "Jayapala: Ghaznavi ke pehle bade virodhi"
+   },
+   {
+    "file": "anandapala.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Anandapala",
++   "hook": "Anandapala: Waihind ka yuddh (1008)"
+   },
+   {
+    "file": "dyn-mahajanapadas.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "16 Mahajanapada",
++   "hook": "16 Mahajanapada: Anga (Champa), Magadha (Rajagriha), Kashi (Varanasi), Kosala (Shravasti), Vajji (Vaisha..."
+   },
+   {
+    "file": "dyn-magadh-rise.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Magadh ke uday ke karan",
++   "hook": "Magadh ke uday ke karan: Lohe ki khanein (Rajagriha ke paas) aur upjau Ganga-Son ka maidan."
+   },
+   {
+    "file": "dyn-haryanka.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Haryanka Vansh",
++   "hook": "Haryanka Vansh: Pramukh raja: Bimbisara, Ajatashatru, Udayin."
+   },
+   {
+    "file": "dyn-shishunaga.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Shishunaga Vansh",
++   "hook": "Shishunaga Vansh: Pradyota vansh (Avanti) ko samapt kar Avanti ko Magadh mein milaya."
+   },
+   {
+    "file": "dyn-nanda.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Nanda Vansh",
++   "hook": "Nanda Vansh: Vishal sena aur dhan; Magadh ki shakti Sikandar ke samay prasiddh."
+   },
+   {
+    "file": "dyn-maurya.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Maurya Samrajya",
++   "hook": "Maurya Samrajya: Prant: Uttarapatha (Taxila), Avantirata (Ujjain), Prachyapatha (Tosali), Dakshinapatha ..."
+   },
+   {
+    "file": "dyn-shunga.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Shunga Vansh",
++   "hook": "Shunga Vansh: Pramukh raja: Pushyamitra, Agnimitra, Vasumitra, Bhagabhadra."
+   },
+   {
+    "file": "dyn-kanva.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Kanva Vansh",
++   "hook": "Kanva Vansh: Brahman vansh; Shunga ke antim raja Devabhuti ko hataya."
+   },
+   {
+    "file": "dyn-indo-greek.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Indo-Greek (Yavana)",
++   "hook": "Indo-Greek (Yavana): Hellenistic kala ka Gandhara par prabhav."
+   },
+   {
+    "file": "dyn-shaka.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Shaka (Scythian)",
++   "hook": "Shaka (Scythian): Shaka Samvat Bharat ka rashtriya panchang (1957 se) hai."
+   },
+   {
+    "file": "dyn-indo-parthian.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Indo-Parthian (Pahlava)",
++   "hook": "Indo-Parthian (Pahlava): St. Thomas ki Bharat yatra ki parampara Gondophernes se judi hai."
+   },
+   {
+    "file": "dyn-kushana.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Kushana Samrajya",
++   "hook": "Kushana Samrajya: Silk Route par niyantran; Roman vyapar se sone ka aagman."
+   },
+   {
+    "file": "dyn-western-kshatrapa.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Western Kshatrapa",
++   "hook": "Western Kshatrapa: Junagadh shilalekh (150 CE) Rudradaman ka."
+   },
+   {
+    "file": "dyn-gupta.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Gupta Vansh",
++   "hook": "Gupta Vansh: Prashasanik ikai: Bhukti (Uparika), Vishaya (Vishayapati), Gram (Gramika)."
+   },
+   {
+    "file": "dyn-huna.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Huna",
++   "hook": "Huna: Skandagupta ne pehla Huna aakraman roka (Bhitari)."
+   },
+   {
+    "file": "dyn-maukhari.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Maukhari Vansh",
++   "hook": "Maukhari Vansh: Grahavarman ka vivah Harsha ki behen Rajyashri se."
+   },
+   {
+    "file": "dyn-pushyabhuti.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Pushyabhuti (Vardhana) Vansh",
++   "hook": "Pushyabhuti (Vardhana) Vansh: Harsha ne rajdhani Kannauj sthanantarit ki."
+   },
+   {
+    "file": "dyn-karkota.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Karkota Vansh (Kashmir)",
++   "hook": "Karkota Vansh (Kashmir): Xuanzang Durlabhavardhana ke samay Kashmir aaya (parampara)."
+   },
+   {
+    "file": "dyn-pala.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Pala Vansh",
++   "hook": "Pala Vansh: Dharmapala: Vikramashila, Somapura Mahavihar; Devapala: Nalanda ko sanrakshan."
+   },
+   {
+    "file": "dyn-sena.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Sena Vansh",
++   "hook": "Sena Vansh: Nadia (Navadvipa) rajdhani; Bakhtiyar Khilji ka aakraman c. 1203-04."
+   },
+   {
+    "file": "dyn-pratihara.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Gurjara-Pratihara",
++   "hook": "Gurjara-Pratihara: Arab aakramano ko rokne mein pramukh bhumika."
+   },
+   {
+    "file": "dyn-tripartite.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Tripaksheeya Sangharsh (Kannauj)",
++   "hook": "Tripaksheeya Sangharsh (Kannauj): Dharmapala ne Chakrayudha ko Kannauj ka raja banaya; Nagabhata II ne use hataya."
+   },
+   {
+    "file": "dyn-chahamana.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Chahamana (Chauhan)",
++   "hook": "Chahamana (Chauhan): Vigraharaja IV ne Delhi liya."
+   },
+   {
+    "file": "dyn-paramara.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Paramara Vansh",
++   "hook": "Paramara Vansh: Bhoja vidwan raja; Sanskrit vidyalaya Bhojshala."
+   },
+   {
+    "file": "dyn-chandela.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Chandela Vansh",
++   "hook": "Chandela Vansh: Kandariya Mahadeva, Lakshmana, Vishwanath mandir."
+   },
+   {
+    "file": "dyn-gahadavala.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Gahadavala Vansh",
++   "hook": "Gahadavala Vansh: Turushkadanda kar; Kritya-kalpataru (Lakshmidhara)."
+   },
+   {
+    "file": "dyn-chaulukya.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Chaulukya (Solanki), Gujarat",
++   "hook": "Chaulukya (Solanki), Gujarat: Bhima I ke samay Somnath par Mahmud ka aakraman (1025-26)."
+   },
+   {
+    "file": "dyn-hindu-shahi.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Hindu Shahi",
++   "hook": "Hindu Shahi: Jayapala, Anandapala ne Ghaznavi ka virodh kiya."
+   },
+   {
+    "file": "dyn-tomara.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Tomara Vansh (Delhi)",
++   "hook": "Tomara Vansh (Delhi): Anangapala ke naam se Delhi ki sthapna ki parampara."
+   },
+   {
+    "file": "src-arthashastra.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Arthashastra",
++   "hook": "Arthashastra: Paramparik roop se 15 adhikarana, 180 prakarana mane jate hain."
+   },
+   {
+    "file": "src-indica.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Indica (Megasthenes)",
++   "hook": "Indica (Megasthenes): Pataliputra aur Maurya prashasan ka vivaran."
+   },
+   {
+    "file": "src-mudrarakshasa.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Mudrarakshasa aur Devichandraguptam",
++   "hook": "Mudrarakshasa aur Devichandraguptam: Mudrarakshasa Nanda vansh ke patan aur Chanakya ki kootneeti par."
+   },
+   {
+    "file": "src-rajatarangini.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Rajatarangini",
++   "hook": "Rajatarangini: Kashmir ke rajaon ka itihas; 8 taranga."
+   },
+   {
+    "file": "src-harshacharita.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Harshacharita aur Kadambari",
++   "hook": "Harshacharita aur Kadambari: Harshacharita mein 8 ucchvasa; Harsha ke jeevan ka srot."
+   },
+   {
+    "file": "src-milindapanha.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Milindapanha",
++   "hook": "Milindapanha: Indo-Greek raja Menander ka Bauddh dharm se sambandh batata hai."
+   },
+   {
+    "file": "src-fahien.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Fa-Hien (Faxian)",
++   "hook": "Fa-Hien (Faxian): Chandragupta II ke samay aaya; Madhya-desh ki shanti aur samriddhi ka varnan."
+   },
+   {
+    "file": "src-xuanzang.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Xuanzang (Hiuen Tsang)",
++   "hook": "Xuanzang (Hiuen Tsang): Harsha ke samay aaya; Nalanda mein Shilabhadra se padha."
+   },
+   {
+    "file": "src-itsing.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "I-tsing (Yijing)",
++   "hook": "I-tsing (Yijing): Nalanda mein padha; Sri Gupta ke mandir ka ullekh."
+   },
+   {
+    "file": "src-alberuni.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Al-Biruni",
++   "hook": "Al-Biruni: Bharatiya vigyan, dharm aur samaj ka varnan."
+   },
+   {
+    "file": "src-arab-travellers.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Arab yatri: Sulaiman aur Al-Masudi",
++   "hook": "Arab yatri: Sulaiman aur Al-Masudi: Pratihara rajya ki shakti aur sena ki prashansa ki."
+   },
+   {
+    "file": "src-prayag-prashasti.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Prayag Prashasti",
++   "hook": "Prayag Prashasti: Samudragupta ke vijay: Aryavarta (9 raja), Dakshinapatha (12 raja)."
+   },
+   {
+    "file": "src-sudarshana.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Sudarshana Jheel (Junagadh)",
++   "hook": "Sudarshana Jheel (Junagadh): Pushyagupta (Chandragupta ka rajyapal) ne banwayi."
+   },
+   {
+    "file": "src-ashokan-edicts.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Ashoka ke abhilekh",
++   "hook": "Ashoka ke abhilekh: 14 mukhya shilalekh, 7 stambh lekh; shuruaat 'Devanampiya Piyadasi'."
+   },
+   {
+    "file": "src-lumbini.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Rummindei (Lumbini) Stambh",
++   "hook": "Rummindei (Lumbini) Stambh: Ashoka ne rajyabhishek ke 20ve varsh yatra ki; Lumbini gram ko kar mein chhoot di (bali..."
+   },
+   {
+    "file": "src-heliodorus.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Heliodorus Stambh (Besnagar)",
++   "hook": "Heliodorus Stambh (Besnagar): Bhagabhadra (Shunga) ke samay; Bhagavata dharm ke praman."
+   },
+   {
+    "file": "src-mehrauli.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Mehrauli Lauh Stambh",
++   "hook": "Mehrauli Lauh Stambh: Aksar Chandragupta II se jodte hain; Gupta kaal ki dhatu-kala ka namuna."
+   },
+   {
+    "file": "src-gupta-inscriptions.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Gupta abhilekh (quick list)",
++   "hook": "Gupta abhilekh (quick list): Junagadh (Skandagupta) mein Sudarshana jheel ki marammat."
+   },
+   {
+    "file": "src-aihole.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Aihole abhilekh",
++   "hook": "Aihole abhilekh: Narmada par Harsha ki haar ka ullekh; kaal 634 CE."
+   },
+   {
+    "file": "src-nalanda.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Nalanda Mahavihar",
++   "hook": "Nalanda Mahavihar: Xuanzang aur I-tsing ne yahan padha."
+   },
+   {
+    "file": "src-vikramashila.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Vikramashila aur Odantapuri",
++   "hook": "Vikramashila aur Odantapuri: Bakhtiyar Khilji ke aakramano mein dono nasht hue."
+   },
+   {
+    "file": "src-takshashila.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Takshashila (Taxila)",
++   "hook": "Takshashila (Taxila): Parampara se Panini, Chanakya, Charaka aur Jivaka yahan ke vidyarthi mane jate hain."
+   },
+   {
+    "file": "src-sanchi.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Sanchi Stupa",
++   "hook": "Sanchi Stupa: Shunga kaal mein pathar ka avaran; Satavahana kaal mein torana dwar."
+   },
+   {
+    "file": "src-sarnath.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Sarnath",
++   "hook": "Sarnath: Ashoka ka Singh-stambh Bharat ka rashtriya chinh (Ashoka Chakra ke saath)."
+   },
+   {
+    "file": "src-bharhut.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Bharhut Stupa",
++   "hook": "Bharhut Stupa: Jataka kathaon ke dikhne wale panel; avaran Indian Museum, Kolkata mein."
+   },
+   {
+    "file": "src-bodhgaya.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Bodh Gaya (Mahabodhi)",
++   "hook": "Bodh Gaya (Mahabodhi): Ashoka ne pehla mandir banwaya (parampara); vartaman mandir Gupta kaal ka."
+   },
+   {
+    "file": "src-khajuraho.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Khajuraho mandir",
++   "hook": "Khajuraho mandir: Nagara shaili; Kandariya Mahadeva sabse bada."
+   },
+   {
+    "file": "src-prithviraj-raso.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Prithviraj Raso aur Prithviraj Vijaya",
++   "hook": "Prithviraj Raso aur Prithviraj Vijaya: Raso ki aitihasikta par vivad; Vijaya adhik vishwasniya mana jata hai."
+   },
+   {
+    "file": "src-gita-govinda.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Gita Govinda",
++   "hook": "Gita Govinda: Sanskrit geeti-kavya."
+   },
+   {
+    "file": "src-kavyamimamsa.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Kavyamimamsa (Rajashekhara)",
++   "hook": "Kavyamimamsa (Rajashekhara): Kavyashastra (sahitya-shastra) ka granth."
+   },
+   {
+    "file": "src-ramacharita.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Ramacharita",
++   "hook": "Ramacharita: Kaivarta vidroh ka srot."
+   },
+   {
+    "file": "src-kalidasa.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Kalidasa ki rachnayein",
++   "hook": "Kalidasa ki rachnayein: Gupta kaal ke mahan kavi (Chandragupta II ke darbari, parampara)."
+   },
+   {
+    "file": "src-panini.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Panini ki Ashtadhyayi",
++   "hook": "Panini ki Ashtadhyayi: Sanskrit vyakaran ka aadhar granth."
+   },
+   {
+    "file": "src-patanjali.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Patanjali aur Mahabhashya",
++   "hook": "Patanjali aur Mahabhashya: Pushyamitra ke Ashvamedha mein purohit (parampara)."
+   },
+   {
+    "file": "src-ayurveda.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Charaka aur Sushruta Samhita",
++   "hook": "Charaka aur Sushruta Samhita: Sushruta ko 'Surgery ka janak' kaha jata hai."
+   },
+   {
+    "file": "src-aryabhata.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Aryabhata",
++   "hook": "Aryabhata: Pehla Bharatiya upgrah 'Aryabhata' (1975) unke naam par."
+   },
+   {
+    "file": "src-varahamihira.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Varahamihira",
++   "hook": "Varahamihira: Jyotish aur khagol ke vidwan."
+   },
+   {
+    "file": "src-brahmagupta.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Brahmagupta",
++   "hook": "Brahmagupta: Ganit mein shunya aur rin sankhya ke niyam diye."
+   },
+   {
+    "file": "src-mrichchhakatika.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Mrichchhakatika (Shudraka)",
++   "hook": "Mrichchhakatika (Shudraka): Sanskrit ka prasiddh prakaran (samajik) natak."
+   },
+   {
+    "file": "src-chachnama.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Chachnama",
++   "hook": "Chachnama: Dahir aur Muhammad bin Qasim ka srot."
+   },
+   {
+    "file": "top-alexander.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Sikandar ka Bharat aakraman",
++   "hook": "Sikandar ka Bharat aakraman: Taxila ke Ambhi ne saath diya; Porus ne virodh kiya."
+   },
+   {
+    "file": "top-buddhist-councils.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Chaar Bauddh Sangitiyan",
++   "hook": "Chaar Bauddh Sangitiyan: Pehli: Sutta aur Vinaya sankalan."
+   },
+   {
+    "file": "top-eras.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Prachin Bharat ke Samvat",
++   "hook": "Prachin Bharat ke Samvat: Shaka Samvat 1957 se Bharat ka rashtriya panchang (1 Chaitra = 22 March)."
+   },
+   {
+    "file": "top-coins.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Prachin Bharat ke sikke",
++   "hook": "Prachin Bharat ke sikke: Gupta sikkon par Samudragupta ke Veena-vadak aur Ashvamedha prakar."
+   },
+   {
+    "file": "top-mauryan-admin.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Maurya prashasan",
++   "hook": "Maurya prashasan: Chaar prant: Taxila, Ujjain, Tosali, Suvarnagiri."
+   },
+   {
+    "file": "top-mauryan-art.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Maurya kala",
++   "hook": "Maurya kala: Ashoka ke stambh (Sarnath, Lauriya-Nandangarh, Rampurva)."
+   },
+   {
+    "file": "top-art-schools.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Gandhara aur Mathura kala shaili",
++   "hook": "Gandhara aur Mathura kala shaili: Mathura ne yaksh, tirthankar aur Buddha ki murtiyan banayin."
+   },
+   {
+    "file": "top-gupta-art.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Gupta kaal ki kala aur sthapatya",
++   "hook": "Gupta kaal ki kala aur sthapatya: Nagara shaili ke shuruaati roop; garbhagriha aur chhoti shikhar."
+   },
+   {
+    "file": "top-gupta-admin.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Gupta prashasan aur arthvyavastha",
++   "hook": "Gupta prashasan aur arthvyavastha: Brahmanon ko bhumi-dan (agrahara); Vishti begar ke roop mein."
+   },
+   {
+    "file": "top-harsha-admin.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Harsha ka prashasan aur dharm",
++   "hook": "Harsha ka prashasan aur dharm: Harsha Shaiv se Mahayana ki or jhuke."
+   },
+   {
+    "file": "top-pala-buddhism.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Pala kaal mein Bauddh dharm",
++   "hook": "Pala kaal mein Bauddh dharm: Pala kala mein Dhiman aur Vitpala jaise shilpkar prasiddh."
+   },
+   {
+    "file": "top-rajput-temples.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Rajput kaal ke mandir",
++   "hook": "Rajput kaal ke mandir: Nagara shaili; Kandariya Mahadeva Khajuraho ka sabse bada mandir."
+   },
+   {
+    "file": "per-buddha.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Gautama Buddha",
++   "hook": "Gautama Buddha: Pita Suddhodhana, mata Mahamaya, patni Yashodhara, putra Rahula."
+   },
+   {
+    "file": "per-mahavira.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Vardhamana Mahavira",
++   "hook": "Vardhamana Mahavira: Pita Siddhartha (Jnatrika kul), mata Trishala (Lichchhavi)."
+   },
+   {
+    "file": "per-chanakya.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Chanakya (Kautilya / Vishnugupta)",
++   "hook": "Chanakya (Kautilya / Vishnugupta): Nanda vansh ke patan aur Maurya samrajya ki sthapna mein pramukh bhumika."
+   },
+   {
+    "file": "per-jivaka.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Jivaka",
++   "hook": "Jivaka: Pali granthon mein Buddha ke chikitsak ke roop mein bhi ullekh."
+   },
+   {
+    "file": "per-naikidevi.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Naikidevi",
++   "hook": "Naikidevi: Parampara/itihas ke anusaar bal-raja Mularaja II ki mata Naikidevi ne Ghori ko haraya."
+   },
+   {
+    "file": "top-vedic-polity.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Early aur Later Vedic rajya-vyavastha",
++   "hook": "Early aur Later Vedic rajya-vyavastha: Early Vedic mein raja 'gopati janasya'; Samiti sabse mahatvapurn sabha."
+   },
+   {
+    "file": "top-republics.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Ganasangh (Gantantra)",
++   "hook": "Ganasangh (Gantantra): Gantantron mein sabhasad chunke jate the; faisle sabha mein."
+   },
+   {
+    "file": "top-dhamma.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Ashoka ka Dhamma",
++   "hook": "Ashoka ka Dhamma: Dhamma koi nayi dharm-sampradaya nahi, naitik achar-sanhita tha."
+   },
+   {
+    "file": "top-turk-invasions.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Turk aakraman: Ghaznavi se Ghori",
++   "hook": "Turk aakraman: Ghaznavi se Ghori: Pehla Tarain (1191) Prithviraj ki jeet; doosra (1192) Ghori ki jeet."
+   },
+   {
+    "file": "top-mauryan-economy.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Maurya arthvyavastha",
++   "hook": "Maurya arthvyavastha: Arthashastra mein kar, shilp aur vyapar par raajya ka niyantran."
+   },
+   {
+    "file": "top-silk-route.json",
+    "date": null,
+-   "cat": "ancient-north"
++   "cat": "ancient-north",
++   "title": "Kushana aur Silk Route vyapar",
++   "hook": "Kushana aur Silk Route vyapar: Roman Empire se vyapar se Bharat mein sone ka aagman."
+   }
+  ]
+-}
+-
++}
+\ No newline at end of file
+diff --git a/js/gk-spark.js b/js/gk-spark.js
+index ae569a1..06aadfb 100644
+--- a/js/gk-spark.js
++++ b/js/gk-spark.js
+@@ -13,10 +13,12 @@
+   var CFG = {
+     base: 'data/gk-spark/',
+     retries: 12,
+-    retryMs: 500
++    retryMs: 500,
++    rotateMs: 5000,   // har 5s me agla card (Day & Themes jaisa)
++    fadeMs: 350
+   };
+ 
+-  var state = { list: [], i: 0, card: null, sheet: null, observer: null };
++  var state = { list: [], i: 0, card: null, sheet: null, observer: null, timer: null };
+ 
+   function $(s) { try { return document.querySelector(s); } catch (e) { return null; } }
+ 
+@@ -58,8 +60,10 @@
+   function injectStyle() {
+     if ($('#gk-style')) return;
+     var css =
+-      '.gk-card{display:flex;align-items:center;gap:12px;margin:12px 16px;padding:12px 14px;background:#fff;border:1px solid #e5e9f2;border-radius:16px;cursor:pointer;-webkit-tap-highlight-color:transparent;box-sizing:border-box}' +
++      '.gk-card{display:flex;align-items:center;gap:12px;margin:12px 16px;padding:12px 14px;background:#fff;border:1px solid #e5e9f2;border-radius:16px;cursor:pointer;-webkit-tap-highlight-color:transparent;box-sizing:border-box;transition:opacity .35s ease}' +
+       '.gk-card:active{transform:scale(.98)}' +
++      '.gk-card.gk-out{opacity:0}' +
++      '@media (prefers-reduced-motion:reduce){.gk-card{transition:none}}' +
+       '.gk-ico{flex:0 0 44px;width:44px;height:44px}' +
+       '.gk-ray{transform-origin:22px 22px;animation:gkPulse 2.2s ease-in-out infinite}' +
+       '.gk-ray.r2{animation-delay:.4s}' +
+@@ -120,6 +124,44 @@
+     c.appendChild(box);
+   }
+ 
++  /* ---------- auto-rotate (fade in place) ---------- */
++  function reducedMotion() {
++    try { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; }
++  }
++
++  // Rotate only jab card sach me user ke saamne ho.
++  function canRotate() {
++    if (state.list.length < 2) return false;        // ek hi entry: ghumane ki cheez nahi
++    if (state.sheet) return false;                  // sheet khuli hai: neeche ka card na badle
++    if (document.hidden) return false;               // tab background me hai
++    if (state.card && state.card.style.display === 'none') return false; // level 2/3 khula hai
++    return true;
++  }
++
++  function nextCard() {
++    state.i = (state.i + 1) % state.list.length;
++    renderCard();
++  }
++
++  function tick() {
++    if (!canRotate() || !state.card) return;
++    if (reducedMotion()) { nextCard(); return; }
++    var c = state.card;
++    c.classList.add('gk-out');
++    setTimeout(function () {
++      if (!state.card) return;
++      nextCard();
++      void state.card.offsetWidth;   // reflow, warna fade-in nahi chalega
++      state.card.classList.remove('gk-out');
++    }, CFG.fadeMs);
++  }
++
++  function startAuto() {
++    if (state.timer) { clearInterval(state.timer); state.timer = null; }
++    if (state.list.length < 2) return;
++    state.timer = setInterval(tick, CFG.rotateMs);
++  }
++
+   /* ---------- bottom sheet ---------- */
+   function closeSheet() {
+     if (!state.sheet) return;
+@@ -263,6 +305,7 @@
+         if (!state.list.length) return;
+         renderCard();
+         mount(CFG.retries);
++        startAuto();
+       }).catch(function () { /* silent: module just stays hidden */ });
+     } catch (e) { /* never break the host page */ }
+   }
