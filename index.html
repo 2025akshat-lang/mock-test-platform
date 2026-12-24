@@ -282,6 +282,45 @@
     #notes-panel #notes-quickjump.filter-open {
       display:flex !important;
     }
+      #quick-settings-search {
+      position:absolute;
+      top:8px;
+      bottom:8px;
+      left:52px;
+      right:58px;
+      display:flex;
+      align-items:center;
+      background:#fff;
+      opacity:0;
+      transform:translateX(18px) scaleX(0.92);
+      transform-origin:right center;
+      pointer-events:none;
+      transition:opacity .24s cubic-bezier(.22,1,.36,1), transform .28s cubic-bezier(.22,1,.36,1);
+      z-index:5;
+    }
+    #quick-settings-search.open {
+      opacity:1;
+      transform:translateX(0) scaleX(1);
+      pointer-events:auto;
+    }
+    #quick-settings-search input {
+      width:100%;
+      height:38px;
+      box-sizing:border-box;
+      padding:0 36px 0 12px;
+      border:1.5px solid #2563eb;
+      border-radius:10px;
+      background:#f8fafc;
+      font-size:0.9rem;
+      color:#0f172a;
+      outline:none;
+      box-shadow:0 4px 12px rgba(37,99,235,0.10);
+    }
+    #quick-settings-search input::-webkit-search-cancel-button {
+      -webkit-appearance:none;
+      appearance:none;
+      display:none;
+    }
   </style>
 
   <!-- DOMPurify -->
@@ -894,6 +933,12 @@
           input: 'note-search',
           clear: 'notes-search-clear',
           btn: 'notes-search-toggle'
+        },
+        settings: {
+          wrap: 'quick-settings-search',
+          input: 'settings-search-input',
+          clear: 'settings-search-clear',
+          btn: 'settings-search-toggle'
         }
       };
 
@@ -906,22 +951,29 @@
         });
       }
 
+      function filterSettings(q) {
+        var needle = String(q || '').trim().toLowerCase();
+        var root = document.getElementById('st-root');
+        if (!root) return;
+        Array.prototype.forEach.call(root.children, function (card) {
+          var t = (card.textContent || '').toLowerCase();
+          card.style.display = !needle || t.includes(needle) ? '' : 'none';
+        });
+      }
+
       function syncClear(which) {
         var c = cfg[which];
         var inp = document.getElementById(c.input);
         var clr = document.getElementById(c.clear);
-        if (inp && clr) {
-          clr.classList.toggle('visible', inp.value.length > 0);
-        }
+        if (inp && clr) clr.classList.toggle('visible', inp.value.length > 0);
       }
 
       function onInput(which) {
         var c = cfg[which];
         var inp = document.getElementById(c.input);
         syncClear(which);
-        if (which === 'home' && inp) {
-          filterHome(inp.value);
-        }
+        if (which === 'home' && inp) filterHome(inp.value);
+        if (which === 'settings' && inp) filterSettings(inp.value);
       }
 
       function clear(which) {
@@ -967,10 +1019,27 @@
         if (inp) setTimeout(function () { inp.focus(); }, 60);
       }
 
-      function toggleNotesFilter(ev) {
-        if (ev) ev.stopPropagation();
-        relocateQuickJump();
+      function ensureQuickJumpMounted() {
+        var container = document.querySelector('#notes-panel .notes-container');
+        if (!container) return null;
         var qj = document.getElementById('notes-quickjump');
+        if (qj && container.firstElementChild !== qj) {
+          container.insertBefore(qj, container.firstElementChild);
+        }
+        return qj;
+      }
+
+      var lastFilterToggleMs = 0;
+      function toggleNotesFilter(ev) {
+        if (ev) {
+          ev.preventDefault();
+          ev.stopPropagation();
+        }
+        var now = Date.now();
+        if (now - lastFilterToggleMs < 180) return;
+        lastFilterToggleMs = now;
+
+        var qj = ensureQuickJumpMounted();
         var btn = document.getElementById('notes-filter-toggle');
         if (!qj) return;
         var open = !qj.classList.contains('filter-open');
@@ -983,6 +1052,11 @@
       }
 
       document.addEventListener('click', function (e) {
+        var fbtn = e.target.closest && e.target.closest('#notes-filter-toggle');
+        if (fbtn) {
+          toggleNotesFilter(e);
+          return;
+        }
         Object.keys(cfg).forEach(function (which) {
           var c = cfg[which];
           var wrap = document.getElementById(c.wrap);
@@ -993,7 +1067,13 @@
         });
       }, true);
 
-      window.HeaderSearch = { onInput: onInput, clear: clear, close: close, toggle: toggle, toggleNotesFilter: toggleNotesFilter };
+      window.HeaderSearch = {
+        onInput: onInput,
+        clear: clear,
+        close: close,
+        toggle: toggle,
+        toggleNotesFilter: toggleNotesFilter
+      };
     })();
   </script>
 </body>
