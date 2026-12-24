@@ -442,7 +442,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "t1/2 = ln2/k for a first-order reaction."
+   "explanation": "$t_{1/2}=\\frac{\\ln 2}{k}$ for a first-order reaction."
   },
   {
    "id": 24,
@@ -480,7 +480,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "An ideal gas obeys PV=nRT, so Z=PV/nRT=1."
+   "explanation": "An ideal gas obeys $PV=nRT$, so $Z=\\frac{PV}{nRT}=1$."
   },
   {
    "id": 26,
@@ -793,8 +793,8 @@
    "options": {
     "A": "pi=xi pi°",
     "B": "pi=pi°/xi",
-    "C": "pi=xi/RT",
-    "D": "pi=RT/xi"
+    "C": "$\\pi=\\frac{x_i}{RT}$",
+    "D": "$\\pi=\\frac{RT}{x_i}$"
    },
    "correct": "A",
    "marks": {
@@ -917,7 +917,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "For five unpaired electrons, μso ≈ √(n(n+2)) = √35 ≈ 5.92 BM."
+   "explanation": "For five unpaired electrons, $\\mu_{so}\\approx\\sqrt{n(n+2)}=\\sqrt{35}$ ≈ 5.92 BM."
   },
   {
    "id": 49,
@@ -926,8 +926,8 @@
    "options": {
     "A": "μi=μi°−RT ln ai",
     "B": "μi=μi°+RT ln ai",
-    "C": "μi=RT/ai",
-    "D": "μi=ai/RT"
+    "C": "$\\mu_i=\\frac{RT}{a_i}$",
+    "D": "$\\mu_i=\\frac{a_i}{RT}$"
    },
    "correct": "B",
    "marks": {
@@ -1202,7 +1202,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "k'=(tR−tM)/tM measures retention relative to unretained species."
+   "explanation": "$k'=\\frac{t_R-t_M}{t_M}$ measures retention relative to unretained species."
   },
   {
    "id": 64,
@@ -1568,7 +1568,7 @@
   {
    "id": 83,
    "section": "Physical Chemistry",
-   "question": "A reaction obeys −d[A]/dt = k[A]^2. The unit of k is:",
+   "question": "A reaction obeys $-\\frac{d[A]}{dt}=k[A]^2$. The unit of k is:",
    "options": {
     "A": "s⁻¹",
     "B": "L mol⁻¹ s⁻¹",
@@ -1722,10 +1722,10 @@
    "section": "Inorganic Chemistry",
    "question": "The effective magnetic moment from the spin-only formula is:",
    "options": {
-    "A": "μ=√[n(n+2)] BM",
-    "B": "μ=n/2 BM",
+    "A": "$\\mu=\\sqrt{n(n+2)}$ BM",
+    "B": "$\\mu=\\frac{n}{2}$ BM",
     "C": "μ=2n BM",
-    "D": "μ=√n BM"
+    "D": "$\\mu=\\sqrt{n}$ BM"
    },
    "correct": "A",
    "marks": {
@@ -1734,7 +1734,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "The spin-only expression is √[n(n+2)] BM."
+   "explanation": "The spin-only expression is $\\sqrt{n(n+2)}$ BM."
   },
   {
    "id": 92,
@@ -1818,8 +1818,8 @@
    "question": "The osmotic pressure of a dilute non-electrolyte solution follows:",
    "options": {
     "A": "π=CRT",
-    "B": "π=C/RT",
-    "C": "π=RT/C",
+    "B": "$\\pi=\\frac{C}{RT}$",
+    "C": "$\\pi=\\frac{RT}{C}$",
     "D": "π=C+RT"
    },
    "correct": "A",

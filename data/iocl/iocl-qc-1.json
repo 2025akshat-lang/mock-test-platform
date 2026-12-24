@@ -176,7 +176,7 @@
     "D": "55.3 kJ/mol"
    },
    "correct": "B",
-   "explanation": "Using Clausius-Clapeyron: ln(P2/P1) = (ΔH_vap / R) * (1/T1 - 1/T2). ln(2) = (ΔH_vap / 8.314) * (1/300 - 1/320) = (ΔH_vap / 8.314) * (20 / 96000). 0.693 = ΔH_vap * (2.0833e-4 / 8.314). ΔH_vap = 0.693 * 8.314 / 2.0833e-4 = 27,654 J/mol ≈ 27.6 kJ/mol."
+   "explanation": "Using Clausius-Clapeyron: $$\\ln\\frac{P_2}{P_1}=\\frac{\\Delta H_{vap}}{R}\\left(\\frac{1}{T_1}-\\frac{1}{T_2}\\right)$$ $$\\ln 2=\\frac{\\Delta H_{vap}}{8.314}\\left(\\frac{1}{300}-\\frac{1}{320}\\right)=\\frac{\\Delta H_{vap}}{8.314}\\times\\frac{20}{96000}$$ 0.693 = ΔH_vap * (2.0833e-4 / 8.314). ΔH_vap = 0.693 * 8.314 / 2.0833e-4 = 27,654 J/mol ≈ 27.6 kJ/mol."
   },
   {
    "id": 14,
@@ -189,7 +189,7 @@
     "D": "210.5 kJ/mol"
    },
    "correct": "A",
-   "explanation": "Using Arrhenius Equation: ln(k2/k1) = (Ea / R) * (1/T1 - 1/T2). Substituting values yields Ea ≈ 104.2 kJ/mol."
+   "explanation": "Using Arrhenius Equation: $\\ln\\frac{k_2}{k_1}=\\frac{E_a}{R}\\left(\\frac{1}{T_1}-\\frac{1}{T_2}\\right)$. Substituting values yields Ea ≈ 104.2 kJ/mol."
   },
   {
    "id": 15,
@@ -371,7 +371,7 @@
     "D": "0.041%"
    },
    "correct": "D",
-   "explanation": "SG = Num / Denom = (m2 - m0) / (m1 - m0) = (47.500 - 25.000) / (50.000 - 25.000) = 22.500 / 25.000 = 0.9000."
+   "explanation": "$$SG=\\frac{m_2-m_0}{m_1-m_0}=\\frac{47.500-25.000}{50.000-25.000}=\\frac{22.500}{25.000}=0.9000$$."
   },
   {
    "id": 29,
