@@ -47,8 +47,8 @@
     var mmdd = ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
     var dated = entries.filter(function (e) { return e.date === mmdd; });
     var undated = entries.filter(function (e) { return !e.date; });
-    // same shuffle all day, different tomorrow
-    var rnd = seedRand(d.getFullYear() * 1000 + (d.getMonth() + 1) * 40 + d.getDate());
+    // fresh random shuffle on every load (no repeats within a cycle)
+    var rnd = Math.random;
     for (var k = undated.length - 1; k > 0; k--) {
       var j = Math.floor(rnd() * (k + 1));
       var t = undated[k]; undated[k] = undated[j]; undated[j] = t;
