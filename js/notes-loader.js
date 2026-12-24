@@ -489,9 +489,9 @@ const NotesEngine = {
       html += `
         <div onclick="NotesEngine.toggleCategory(${ci})" style="grid-column:1/-1;margin-top:15px;margin-bottom:5px;cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none;display:flex;align-items:center;justify-content:space-between;gap:10px;">
           <h3 style="margin:0;color:#0f172a;font-size:1.15rem;border-left:4px solid #2563eb;padding-left:8px;font-family:sans-serif;">${category.name}</h3>
-          <span class="pz-chev" id="caticon-${ci}" style="display:inline-block;font-size:0.8rem;color:#64748b;transition:transform .2s;transform:rotate(180deg);">▾</span>
+          <span class="pz-chev" id="caticon-${ci}" style="display:inline-block;font-size:0.8rem;color:#64748b;transition:transform .2s;transform:rotate(0deg);">▾</span>
         </div>
-        <div id="catbody-${ci}" style="grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;">
+        <div id="catbody-${ci}" style="grid-column:1/-1;display:none;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;">
       `;
       (category.subjects || []).forEach(subject => {
         html += `
@@ -590,7 +590,7 @@ const NotesEngine = {
       chapterDiv.innerHTML = `
         <div class="pz-box pz-box--chapter" onclick="NotesEngine.toggleChapter('${this._esc(ch.id)}','${this._esc(ch.file)}')">
           <span>${ch.title}<small>Tap to open</small></span>
-          <span class="pz-chev" id="chicon-${ch.id}" style="transform:rotate(180deg);">▾</span>
+          <span class="pz-chev" id="chicon-${ch.id}" style="transform:rotate(0deg);">▾</span>
         </div>
         <div id="chbody-${ch.id}" style="display:none;margin-top:10px;flex-direction:column;gap:10px;width:100%;box-sizing:border-box;"></div>
       `;
@@ -1036,7 +1036,7 @@ const NotesEngine = {
       </select>
     `;
 
-    searchWrapper.parentElement.insertBefore(qj, searchWrapper.nextSibling);
+    const _nc = document.querySelector('#notes-panel .notes-container'); if (_nc) _nc.insertBefore(qj, _nc.firstChild);
 
     const subjectSelect = qj.querySelector('#qj-subject');
     (this.manifestData.exam_categories || []).forEach(category => {

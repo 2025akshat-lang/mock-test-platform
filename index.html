@@ -262,6 +262,9 @@
       display:none !important;
     }
     #notes-panel #notes-filter-area.filter-open {
+      display:none !important;
+    }
+    #notes-panel #notes-filter-area:not(:empty).filter-open {
       display:flex !important;
     }
   </style>
@@ -651,7 +654,7 @@
 
   <!-- ===== Scripts (order matters) ===== -->
   <script src="js/data-loader.js?v=2"></script>
-  <script src="js/notes-loader.js?v=fix1"></script>
+  <script src="js/notes-loader.js?v=fix2"></script>
   <script src="js/daily-highlight.js?v=2"></script>
   <script src="js/gk-spark.js?v=2"></script>
   <!-- Settings: core → theme → language → offline → svg → recovery → panel -->
