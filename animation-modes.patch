@@ -1,0 +1,32 @@
+diff --git a/js/icecream-bg-animation.js b/js/icecream-bg-animation.js
+index bb39123..8906dbe 100644
+--- a/js/icecream-bg-animation.js
++++ b/js/icecream-bg-animation.js
+@@ -33,7 +33,7 @@
+ 
+   const STYLE_ID = "icl-bg-style";
+   const WRAP_ID = "icl-bg-wrap";
+-  const VISIBLE_OPACITY = 0.38; // 👈 halka fade — badhana/ghatana ho to sirf yeh number change karo
++  const VISIBLE_OPACITY = 0.16; // ON mode: bahut halka overlay — content par dhyan rahe
+ 
+   function injectStyles() {
+     if (document.getElementById(STYLE_ID)) return;
+@@ -50,16 +50,11 @@
+         transform-origin: bottom center;
+         pointer-events: none;
+         user-select: none;
+-        z-index: 9; /* content ke PEECHE: app-screen z:10 ke neeche, isliye card dhakta nahi */
++        z-index: 11; /* ON mode: content ke UPAR halka overlay (peeche nahi), opacity bahut kam hai */
+         opacity: 0;
+-        filter: saturate(0.65) brightness(1.12);
++        filter: saturate(0.55) brightness(1.18);
+         transition: opacity 0.6s ease;
+       }
+-      /* Home screen ka apna opaque background hata do, warna peeche wala
+-         animation dikhega hi nahi. Baaki screens waisi hi rahengi. */
+-      #home-dashboard {
+-        background: transparent !important;
+-      }
+       /* Settings ka on/off switch isi attribute se chalta hai */
+       html[data-bg-anim="off"] #icl-bg-wrap {
+         display: none !important;

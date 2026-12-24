@@ -727,7 +727,8 @@ const MockPanel = (() => {
     document.getElementById('sec-all').innerText = g.total;
     document.getElementById('sec-correct').innerText = g.correct;
     document.getElementById('sec-incorrect').innerText = g.incorrect;
-    document.getElementById('sec-unattempted').innerText = g.skipped;
+    document.getElementById('sec-skipped').innerText = g.seenSkipped;
+    document.getElementById('sec-unattempted').innerText = g.notVisited;
 
     const history = MockStats.all().filter(a => a.testId === data.testId && a.subCat === data.subCat);
     document.getElementById('stats-dashboard').innerHTML = MockStats.dashboard(data, rawQuizData, history);

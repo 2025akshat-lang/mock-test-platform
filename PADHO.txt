@@ -1,0 +1,17 @@
+EXPLANATIONS - PURE ENGLISH
+===========================
+Badli files:
+  data/barch/barch-1.json   - 8 drawing tasks ke explanations ab pure English
+  data/jmi/jmi-b54.json     - 48 MCQs ke explanations ab pure English
+
+Pehle explanations Hinglish me the ("pentagon banao", "yani order 2").
+Ab sabhi mathematical steps aur drawing guidance proper English me hain,
+jaise baaki mock tests me hota hai.
+
+TARIKA 1 (zip)
+  cd ~/mock-test-platform
+  git pull
+  unzip -o ~/storage/downloads/english-explanations.zip
+  git add data/barch data/jmi
+  git commit -m "B.Arch aur JMI B54: explanations in English"
+  git push
