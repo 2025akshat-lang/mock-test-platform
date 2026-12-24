@@ -345,76 +345,67 @@
       flex-direction:column !important;
       justify-content:space-between !important;
     }
-    #settings-panel,
-    #settings-panel > div,
-    #st-root {
-      width:100% !important;
-      max-width:100% !important;
-      box-sizing:border-box !important;
-    }
-    #st-root {
-      padding:10px 10px 84px !important;
-      margin:0 !important;
-    }
-    #st-root button.active,
-    #st-root button[aria-pressed="true"],
-    #st-root .st-btn.active,
-    #st-root .active {
-      background:#2563eb !important;
-      border-color:#2563eb !important;
-      color:#ffffff !important;
-    }
-    #notes-recursive-back {
-      display:none;
-      align-items:center;
-      gap:6px;
-      margin:0 0 12px;
-      padding:7px 14px;
-      border:1px solid #cbd5e1;
-      border-radius:10px;
-      background:#fff;
-      color:#0f172a;
-      font-size:0.86rem;
-      font-weight:700;
-      cursor:pointer;
-      width:fit-content;
-    }
-    #notes-recursive-back.show {
-      display:inline-flex;
-    }
-      #settings-panel,
-    #settings-panel > div,
-    #settings-panel main,
-    #settings-panel section,
-    #st-root,
-    #st-root > div {
-      width:100% !important;
-      max-width:100% !important;
+      #settings-panel {
+      padding-left:0 !important;
+      padding-right:0 !important;
       margin-left:0 !important;
       margin-right:0 !important;
+      width:100% !important;
+      max-width:100% !important;
       box-sizing:border-box !important;
     }
+    #settings-panel > .app-top-bar,
+    #settings-panel .app-top-bar {
+      width:100% !important;
+      max-width:100% !important;
+      margin:0 !important;
+      border-radius:0 !important;
+      box-sizing:border-box !important;
+      display:flex !important;
+      align-items:center !important;
+      gap:10px !important;
+    }
+    #settings-panel #quick-settings-search:not(.open):not(.is-open) {
+      display:none !important;
+    }
+    #settings-panel #settings-search-toggle {
+      margin-left:auto !important;
+      flex:0 0 auto !important;
+    }
     #st-root {
-      padding:6px 4px 86px !important;
+      width:100% !important;
+      max-width:100% !important;
+      margin:0 !important;
+      padding:12px 12px 92px !important;
+      box-sizing:border-box !important;
     }
     #st-root > * {
       width:100% !important;
-      margin-left:0 !important;
-      margin-right:0 !important;
-      border-radius:10px !important;
       box-sizing:border-box !important;
     }
-    #st-root button:not(.c6b-btn) {
+    #st-root button:not(.c6b-btn):not([role="switch"]):not([class*="toggle"]):not([class*="switch"]):not([aria-checked]) {
       flex:1 1 0 !important;
       min-width:0 !important;
       justify-content:center !important;
       text-align:center !important;
     }
-    #st-root div:has(> button:not(.c6b-btn)) {
+    #st-root div:has(> button:not(.c6b-btn):not([role="switch"]):not([class*="toggle"]):not([class*="switch"]):not([aria-checked])) {
       display:flex !important;
       flex-wrap:wrap !important;
       width:100% !important;
       gap:8px !important;
+    }
+    #st-root button[role="switch"],
+    #st-root button[class*="toggle"],
+    #st-root button[class*="switch"],
+    #st-root button[aria-checked],
+    #st-root label:has(input[type="checkbox"]) {
+      flex:0 0 auto !important;
+      width:52px !important;
+      min-width:52px !important;
+      max-width:52px !important;
+      height:30px !important;
+      border-radius:999px !important;
     }
   </style>
 
@@ -1242,11 +1233,19 @@
             window.HeaderSearch.toggleNotesFilter();
             return true;
           }
-          if (isInsideNotesSubject() && window.NotesEngine) {
-            if (typeof window.NotesEngine.renderHome === 'function') {
-              window.NotesEngine.renderHome();
+                              if (isInsideNotesSubject() && window.NotesEngine) {
+            const ne = window.NotesEngine;
+            if (typeof ne._handleBack === 'function') {
+              ne._handleBack();
               return true;
             }
+            if (typeof ne.renderExamCategories === 'function') {
+              ne.renderExamCategories();
+              return true;
+            }
+          }
+            }
+          }
             var fallbackFn = ['renderHome', 'renderCategories', 'showHome', 'showCategories', 'renderManifest', 'init'].find(function (fn) {
               return typeof window.NotesEngine[fn] === 'function';
             });
