@@ -62,8 +62,7 @@
    },
    "timeAvg": "00:30",
    "rightPct": "85%",
-   "explanation": "More oxygen atoms allow the negative charge on the conjugate base to spread out via resonance, stabilizing it further and thereby strengthening the parent acid.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "More oxygen atoms allow the negative charge on the conjugate base to spread out via resonance, stabilizing it further and thereby strengthening the parent acid."
   },
   {
    "id": 4,
@@ -239,8 +238,7 @@
    },
    "timeAvg": "00:30",
    "rightPct": "85%",
-   "explanation": "Scandium ([Ar] 3d¹ 4s²) is the first 3d-series element. Calcium's last electron enters 4s, while Kr and P are p-block elements.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><rect x='25' y='35' width='270' height='80' rx='8'/><path d='M25 60h270M25 85h270M120 35v80'/><text x='72' y='52' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>deficiency</text><text x='195' y='52' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>disease</text><text x='72' y='77' font-size='8' text-anchor='middle' fill='#334155' stroke='none'>Vit C</text><text x='195' y='77' font-size='8' text-anchor='middle' fill='#334155' stroke='none'>Scurvy</text><text x='72' y='102' font-size='8' text-anchor='middle' fill='#334155' stroke='none'>Vit D / Ca</text><text x='195' y='102' font-size='8' text-anchor='middle' fill='#334155' stroke='none'>Rickets</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Vitamin/mineral deficiency aur unki bimariyan</div></div>"
+   "explanation": "Scandium ([Ar] 3d¹ 4s²) is the first 3d-series element. Calcium's last electron enters 4s, while Kr and P are p-block elements."
   },
   {
    "id": 13,
@@ -434,8 +432,7 @@
    },
    "timeAvg": "00:40",
    "rightPct": "75%",
-   "explanation": "In oxy-hemoglobin, iron binds six groups (4 heme N, 1 proximal His N, 1 O2) and adopts a low-spin Fe(II) state.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><rect x='25' y='35' width='270' height='80' rx='8'/><path d='M25 60h270M25 85h270M120 35v80'/><text x='72' y='52' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>deficiency</text><text x='195' y='52' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>disease</text><text x='72' y='77' font-size='8' text-anchor='middle' fill='#334155' stroke='none'>Vit C</text><text x='195' y='77' font-size='8' text-anchor='middle' fill='#334155' stroke='none'>Scurvy</text><text x='72' y='102' font-size='8' text-anchor='middle' fill='#334155' stroke='none'>Vit D / Ca</text><text x='195' y='102' font-size='8' text-anchor='middle' fill='#334155' stroke='none'>Rickets</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Vitamin/mineral deficiency aur unki bimariyan</div></div>"
+   "explanation": "In oxy-hemoglobin, iron binds six groups (4 heme N, 1 proximal His N, 1 O2) and adopts a low-spin Fe(II) state."
   },
   {
    "id": 23,
@@ -473,8 +470,7 @@
    },
    "timeAvg": "01:00",
    "rightPct": "60%",
-   "explanation": "Bonding electrons concentrate near the atom whose atomic orbitals lie lower in energy — typically the more electronegative atom, here atom A.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "Bonding electrons concentrate near the atom whose atomic orbitals lie lower in energy — typically the more electronegative atom, here atom A."
   },
   {
    "id": 25,
@@ -493,8 +489,7 @@
    },
    "timeAvg": "00:30",
    "rightPct": "90%",
-   "explanation": "Since fluorine is more electronegative than oxygen, oxygen takes a +2 oxidation state in oxygen difluoride (OF2).",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "Since fluorine is more electronegative than oxygen, oxygen takes a +2 oxidation state in oxygen difluoride (OF2)."
   },
   {
    "id": 26,
@@ -608,8 +603,7 @@
    },
    "timeAvg": "00:20",
    "rightPct": "95%",
-   "explanation": "Huckel's rule requires a planar, cyclic, fully conjugated system to have (4n+2) π-electrons for aromaticity, n being a non-negative integer.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "Huckel's rule requires a planar, cyclic, fully conjugated system to have (4n+2) π-electrons for aromaticity, n being a non-negative integer."
   },
   {
    "id": 32,
@@ -628,8 +622,7 @@
    },
    "timeAvg": "00:25",
    "rightPct": "90%",
-   "explanation": "Biological systems show near-universal preference for L-configured chiral amino acids, known as biological homochirality.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M60 40h50M60 110h50'/><text x='40' y='44' font-size='9' fill='#2563eb' stroke='none'>σ*</text><text x='40' y='114' font-size='9' fill='#16a34a' stroke='none'>σ</text><path d='M60 40v70' stroke-dasharray='3 3' stroke-opacity='.5'/><path d='M200 55h50M200 95h50'/><text x='180' y='59' font-size='9' fill='#dc2626' stroke='none'>π* LUMO</text><text x='180' y='99' font-size='9' fill='#16a34a' stroke='none'>π HOMO</text><path d='M225 40v70' stroke='#dc2626' stroke-dasharray='4 4'/></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>MO diagram: HOMO = highest occupied, LUMO = lowest unoccupied</div></div>"
+   "explanation": "Biological systems show near-universal preference for L-configured chiral amino acids, known as biological homochirality."
   },
   {
    "id": 33,
@@ -648,8 +641,7 @@
    },
    "timeAvg": "00:40",
    "rightPct": "80%",
-   "explanation": "The sp2-hybridized carbon in formaldehyde (HCHO) gives it a trigonal planar shape with roughly 120° bond angles.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M50 40l30 52M80 92l30-52M50 40h60' /><circle cx='80' cy='66' r='3' fill='#dc2626' stroke='none'/><text x='80' y='130' font-size='9' text-anchor='middle' fill='#334155' stroke='none'>tetrahedral</text><path d='M180 30v60M150 60h60M165 45l30 30M195 45l-30 30'/><circle cx='180' cy='60' r='3' fill='#dc2626' stroke='none'/><text x='180' y='130' font-size='9' text-anchor='middle' fill='#334155' stroke='none'>octahedral</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>VSEPR shapes: tetrahedral (109.5°) aur octahedral (90°)</div></div>"
+   "explanation": "The sp2-hybridized carbon in formaldehyde (HCHO) gives it a trigonal planar shape with roughly 120° bond angles."
   },
   {
    "id": 34,
@@ -687,8 +679,7 @@
    },
    "timeAvg": "00:50",
    "rightPct": "60%",
-   "explanation": "Pyrrole's nitrogen lone pair is part of its six π-electron aromatic system, so it cannot readily bond to a proton, lowering its basicity.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "Pyrrole's nitrogen lone pair is part of its six π-electron aromatic system, so it cannot readily bond to a proton, lowering its basicity."
   },
   {
    "id": 36,
@@ -878,8 +869,7 @@
    },
    "timeAvg": "00:35",
    "rightPct": "80%",
-   "explanation": "The cyanide nucleophile attacks the electrophilic carbonyl carbon, forming a cyanohydrin via nucleophilic addition.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "The cyanide nucleophile attacks the electrophilic carbonyl carbon, forming a cyanohydrin via nucleophilic addition."
   },
   {
    "id": 46,
@@ -974,8 +964,7 @@
    },
    "timeAvg": "00:50",
    "rightPct": "40%",
-   "explanation": "This is best classified as an interaction between two non-aqueous solvents that can form complex addition compounds, rather than fitting a single simple category.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "This is best classified as an interaction between two non-aqueous solvents that can form complex addition compounds, rather than fitting a single simple category."
   },
   {
    "id": 51,
@@ -1089,8 +1078,7 @@
    },
    "timeAvg": "00:55",
    "rightPct": "65%",
-   "explanation": "Pyridine is most aromatic, closest in structure to benzene. Among five-membered rings, thiophene ranks highest since sulfur's lower electronegativity favors better delocalization.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "Pyridine is most aromatic, closest in structure to benzene. Among five-membered rings, thiophene ranks highest since sulfur's lower electronegativity favors better delocalization."
   },
   {
    "id": 57,
@@ -1242,8 +1230,7 @@
    },
    "timeAvg": "00:30",
    "rightPct": "90%",
-   "explanation": "Coagulating power rises with ion valency, so trivalent Al3+ beats divalent Ba2+, which beats monovalent Na+.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "Coagulating power rises with ion valency, so trivalent Al3+ beats divalent Ba2+, which beats monovalent Na+."
   },
   {
    "id": 65,
@@ -1262,8 +1249,7 @@
    },
    "timeAvg": "00:25",
    "rightPct": "85%",
-   "explanation": "A straight-line [A] vs. time plot (negative slope) indicates a rate independent of concentration — a zero-order reaction.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "A straight-line [A] vs. time plot (negative slope) indicates a rate independent of concentration — a zero-order reaction."
   },
   {
    "id": 66,
@@ -1435,8 +1421,7 @@
    },
    "timeAvg": "00:20",
    "rightPct": "90%",
-   "explanation": "By definition, ΔG is always zero at dynamic equilibrium, regardless of the equilibrium constant's magnitude.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "By definition, ΔG is always zero at dynamic equilibrium, regardless of the equilibrium constant's magnitude."
   },
   {
    "id": 75,
@@ -1608,8 +1593,7 @@
    },
    "timeAvg": "01:15",
    "rightPct": "60%",
-   "explanation": "π = MRT ⟹ 25 = M(0.0821)(298) ⟹ M ≈ 1.02 mol/L, approximately equal to molality in a dilute solution.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 125h230M40 125V25'/><path d='M45 60h90c10 0 14 30 40 45' stroke='#2563eb' stroke-width='2'/><path d='M45 70h100c10 0 16 26 40 40' stroke='#dc2626' stroke-width='2' stroke-dasharray='5 4'/><text x='150' y='55' font-size='8' fill='#2563eb' stroke='none'>pure solvent</text><text x='150' y='80' font-size='8' fill='#dc2626' stroke='none'>+ solute (BP badha)</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Colligative: solute milane par boiling point badhta hai</div></div>"
+   "explanation": "π = MRT ⟹ 25 = M(0.0821)(298) ⟹ M ≈ 1.02 mol/L, approximately equal to molality in a dilute solution."
   },
   {
    "id": 84,
@@ -1628,8 +1612,7 @@
    },
    "timeAvg": "00:50",
    "rightPct": "75%",
-   "explanation": "In FCC, atoms touch along the face diagonal: 4r = √2 a ⟹ r = (1.414×3.6)/4 ≈ 1.27 Å.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h240M40 120V30'/><path d='M40 100C120 100 180 70 270 40' stroke='#2563eb' stroke-width='2'/><path d='M270 40l-10-2 4 10z' fill='#2563eb' stroke='none'/><text x='150' y='60' font-size='9' fill='#2563eb' stroke='none'>electronegativity / IE badhti hai →</text><text x='60' y='140' font-size='9' fill='#334155' stroke='none'>period me baayein se daayein</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Period me baayein se daayein: IE aur electronegativity badhti hai</div></div>"
+   "explanation": "In FCC, atoms touch along the face diagonal: 4r = √2 a ⟹ r = (1.414×3.6)/4 ≈ 1.27 Å."
   },
   {
    "id": 85,
@@ -1954,8 +1937,7 @@
    },
    "timeAvg": "00:25",
    "rightPct": "85%",
-   "explanation": "Block polymers contain covalently joined repeating blocks of different monomers, making them a specific copolymer type.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "Block polymers contain covalently joined repeating blocks of different monomers, making them a specific copolymer type."
   },
   {
    "id": 102,
@@ -2050,8 +2032,7 @@
    },
    "timeAvg": "00:15",
    "rightPct": "96%",
-   "explanation": "Adsorption occurs strictly on a surface, unlike absorption, which is a bulk process.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "Adsorption occurs strictly on a surface, unlike absorption, which is a bulk process."
   },
   {
    "id": 107,

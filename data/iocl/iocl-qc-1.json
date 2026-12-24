@@ -34,8 +34,7 @@
     "D": "Mercaptans decompose the imidazole buffer; ketones form insoluble polymers that coat the indicator electrode."
    },
    "correct": "C",
-   "explanation": "Two distinct side reactions occur: (1) Mercaptans oxidized by I2 consume iodine anodically generated for water titration, registering as false moisture. (2) Ketones react with methanol to form ketals (R2CO + 2 CH3OH -> R2C(OCH3)2 + H2O), producing actual water during the titration.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "Two distinct side reactions occur: (1) Mercaptans oxidized by I2 consume iodine anodically generated for water titration, registering as false moisture. (2) Ketones react with methanol to form ketals (R2CO + 2 CH3OH -> R2C(OCH3)2 + H2O), producing actual water during the titration."
   },
   {
    "id": 3,
@@ -62,8 +61,7 @@
     "D": "Cesium nitrate (Radiation buffer)"
    },
    "correct": "B",
-   "explanation": "Phosphate forms thermally stable calcium pyrophosphate (Ca2P2O7) in air-acetylene flames, preventing atomization of Ca. Lanthanum acts as a releasing agent because La has a higher affinity for phosphate than Ca, forming stable LaPO4 and freeing Ca for atomization.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "Phosphate forms thermally stable calcium pyrophosphate (Ca2P2O7) in air-acetylene flames, preventing atomization of Ca. Lanthanum acts as a releasing agent because La has a higher affinity for phosphate than Ca, forming stable LaPO4 and freeing Ca for atomization."
   },
   {
    "id": 5,
@@ -76,8 +74,7 @@
     "D": "Additive depletion leading to zinc dithiophosphate (ZDDP) precipitation."
    },
    "correct": "B",
-   "explanation": "Absorption at ~1710 cm^-1 corresponds to C=O stretching of carbonyl compounds (carboxylic acids/ketones formed via oxidation). The broad peak at 3200-3500 cm^-1 corresponds to O-H stretching of carboxylic acids, alcohols, and hydroperoxides.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "Absorption at ~1710 cm^-1 corresponds to C=O stretching of carbonyl compounds (carboxylic acids/ketones formed via oxidation). The broad peak at 3200-3500 cm^-1 corresponds to O-H stretching of carboxylic acids, alcohols, and hydroperoxides."
   },
   {
    "id": 6,
@@ -131,8 +128,7 @@
     "D": "Both oils have identical VI values because their viscosities match at 100°C."
    },
    "correct": "B",
-   "explanation": "Viscosity Index measures the rate of viscosity change with temperature. A smaller drop in viscosity from 100°C down to 40°C (Oil M: 10 to 60 cSt vs Oil N: 10 to 110 cSt) signifies a higher VI. High paraffin content provides higher VI, whereas aromatics/naphthenes reduce VI.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "Viscosity Index measures the rate of viscosity change with temperature. A smaller drop in viscosity from 100°C down to 40°C (Oil M: 10 to 60 cSt vs Oil N: 10 to 110 cSt) signifies a higher VI. High paraffin content provides higher VI, whereas aromatics/naphthenes reduce VI."
   },
   {
    "id": 10,
@@ -210,8 +206,7 @@
     "D": "0.355 V"
    },
    "correct": "A",
-   "explanation": "Using Nernst equation for concentration cell: E_cell = (RT / nF) * ln([O2]_high / [O2]_low) = (0.0591 / 4) * log10(10^-3 / 10^-6) = 0.01477 * log10(1000) = 0.0443 V.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "Using Nernst equation for concentration cell: E_cell = (RT / nF) * ln([O2]_high / [O2]_low) = (0.0591 / 4) * log10(10^-3 / 10^-6) = 0.01477 * log10(1000) = 0.0443 V."
   },
   {
    "id": 16,
@@ -238,8 +233,7 @@
     "D": "Uncorrected C is greater than Uncorrected A before correction."
    },
    "correct": "C",
-   "explanation": "Corrected values: A_c = A_u + 3 (since thermometer read 3°C low) and C_c = C_u - 2. Given A_c > C_c => A_u + 3 > C_u - 2 => A_u - C_u > -5. Combined with the baseline ranking A_u > B_u > D_u > C_u, A_u - C_u > 0.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "Corrected values: A_c = A_u + 3 (since thermometer read 3°C low) and C_c = C_u - 2. Given A_c > C_c => A_u + 3 > C_u - 2 => A_u - C_u > -5. Combined with the baseline ranking A_u > B_u > D_u > C_u, A_u - C_u > 0."
   },
   {
    "id": 18,
@@ -278,8 +272,7 @@
     "D": "capriciously"
    },
    "correct": "A",
-   "explanation": "'Hermetically' means in a complete and airtight manner, which is the precise technical term for sealing containers against volatile gas loss.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "'Hermetically' means in a complete and airtight manner, which is the precise technical term for sealing containers against volatile gas loss."
   },
   {
    "id": 21,
@@ -347,8 +340,7 @@
     "D": "Solvent fluorescence emitting secondary photons directly into the sample photodiode detector."
    },
    "correct": "A",
-   "explanation": "Beer-Lambert Law (A = εbc) assumes dilute solutions (<0.01 M). At high concentrations (>0.1 M), close proximity of solute molecules causes electrostatic/hydrogen-bonding interactions, changing electron charge distribution and dimerization states. Additionally, high solute concentrations alter the refractive index (n) of the medium. Since molar absorptivity depends on refractive index [ε · n/(n²+2)²], this induces real chemical deviations leading to a negative curve flattening.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h240' stroke-dasharray='4 4' stroke-opacity='.5'/><path d='M80 120V50'/><text x='80' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>σ</text><path d='M130 120V65'/><text x='130' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>n</text><path d='M190 120V80'/><text x='190' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>π</text><path d='M245 120V98'/><text x='245' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>π*</text><path d='M80 50L190 98' stroke='#dc2626'/><text x='120' y='60' font-size='9' fill='#dc2626' stroke='none'>σ→π*</text><path d='M130 65L245 98' stroke='#16a34a'/><text x='170' y='72' font-size='9' fill='#16a34a' stroke='none'>n→π*</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>UV-Vis transitions: σ→σ* (sabse zyada energy), n→π* kam energy</div></div>"
+   "explanation": "Beer-Lambert Law (A = εbc) assumes dilute solutions (<0.01 M). At high concentrations (>0.1 M), close proximity of solute molecules causes electrostatic/hydrogen-bonding interactions, changing electron charge distribution and dimerization states. Additionally, high solute concentrations alter the refractive index (n) of the medium. Since molar absorptivity depends on refractive index [ε · n/(n²+2)²], this induces real chemical deviations leading to a negative curve flattening."
   },
   {
    "id": 26,

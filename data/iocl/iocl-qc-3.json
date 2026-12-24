@@ -83,7 +83,6 @@
    "id": 6,
    "section": "Analytical Chemistry & Instruments",
    "question": "Organic solvents like methanol, Isopropanol (IPA), and water are used in solvent reservoirs. Why are they sonicated or sparged with helium before use?",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>",
    "options": {
     "A": "To increase the temperature of the solvents.",
     "B": "To remove dissolved air and gases to prevent bubble formation.",
@@ -111,7 +110,6 @@
    "id": 8,
    "section": "Analytical Chemistry & Instruments",
    "question": "If a solute property detector (such as a UV-Vis detector) is being used, what is its characteristic feature regarding the mobile phase?",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h240' stroke-dasharray='4 4' stroke-opacity='.5'/><path d='M80 120V50'/><text x='80' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>σ</text><path d='M130 120V65'/><text x='130' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>n</text><path d='M190 120V80'/><text x='190' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>π</text><path d='M245 120V98'/><text x='245' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>π*</text><path d='M80 50L190 98' stroke='#dc2626'/><text x='120' y='60' font-size='9' fill='#dc2626' stroke='none'>σ→π*</text><path d='M130 65L245 98' stroke='#16a34a'/><text x='170' y='72' font-size='9' fill='#16a34a' stroke='none'>n→π*</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>UV-Vis transitions: σ→σ* (sabse zyada energy), n→π* kam energy</div></div>",
    "options": {
     "A": "It depends on the bulk property of the mobile phase.",
     "B": "It is ideally independent of mobile phase properties and responds only to specific physical/chemical characteristics of the solute.",

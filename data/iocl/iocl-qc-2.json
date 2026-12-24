@@ -76,8 +76,7 @@
     "D": "1,2-dibromo-4-methylbenzene"
    },
    "correct": "B",
-   "explanation": "1. Peak at $\\delta = 2.35\\text{ ppm}$ ($3\\text{H}$, singlet) indicates an aromatic methyl group ($-\\text{CH}_3$).\n2. The aromatic region shows 3 distinct protons, ruling out symmetric structures like 3,5-dibromotoluene.\n3. The coupling constants ($J = 8.2\\text{ Hz}$ for ortho, $J = 2.0\\text{ Hz}$ for meta) confirm a 1,2,4-trisubstituted pattern corresponding to **2,4-dibromo-1-methylbenzene**.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "1. Peak at $\\delta = 2.35\\text{ ppm}$ ($3\\text{H}$, singlet) indicates an aromatic methyl group ($-\\text{CH}_3$).\n2. The aromatic region shows 3 distinct protons, ruling out symmetric structures like 3,5-dibromotoluene.\n3. The coupling constants ($J = 8.2\\text{ Hz}$ for ortho, $J = 2.0\\text{ Hz}$ for meta) confirm a 1,2,4-trisubstituted pattern corresponding to **2,4-dibromo-1-methylbenzene**."
   },
   {
    "id": 6,

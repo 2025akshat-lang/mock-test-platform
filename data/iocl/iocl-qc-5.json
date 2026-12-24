@@ -76,8 +76,7 @@
     "D": "800 - 1200 nm"
    },
    "correct": "C",
-   "explanation": "Correct Answer is **C**. The visible electromagnetic spectrum spans 400 - 800 nm (VIBGYOR region).<br>*Why others are incorrect:*<br>- **A**: Vacuum UV region.<br>- **B**: Standard UV region.<br>- **D**: Near-Infrared (NIR) region.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h240' stroke-dasharray='4 4' stroke-opacity='.5'/><path d='M80 120V50'/><text x='80' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>σ</text><path d='M130 120V65'/><text x='130' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>n</text><path d='M190 120V80'/><text x='190' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>π</text><path d='M245 120V98'/><text x='245' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>π*</text><path d='M80 50L190 98' stroke='#dc2626'/><text x='120' y='60' font-size='9' fill='#dc2626' stroke='none'>σ→π*</text><path d='M130 65L245 98' stroke='#16a34a'/><text x='170' y='72' font-size='9' fill='#16a34a' stroke='none'>n→π*</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>UV-Vis transitions: σ→σ* (sabse zyada energy), n→π* kam energy</div></div>"
+   "explanation": "Correct Answer is **C**. The visible electromagnetic spectrum spans 400 - 800 nm (VIBGYOR region).<br>*Why others are incorrect:*<br>- **A**: Vacuum UV region.<br>- **B**: Standard UV region.<br>- **D**: Near-Infrared (NIR) region."
   },
   {
    "id": 6,
@@ -132,8 +131,7 @@
     "D": "Methanol (210 nm cutoff)"
    },
    "correct": "C",
-   "explanation": "Correct Answer is **C**. Benzene absorbs strongly above 240 - 280 nm due to aromatic ring π → π* transitions, making it completely opaque below 280 nm.<br>*Why others are incorrect:*<br>- **A, B, D**: Water (205 nm), ethanol (210 nm), and methanol (210 nm) have low UV cutoffs, remaining transparent at 220 nm.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "Correct Answer is **C**. Benzene absorbs strongly above 240 - 280 nm due to aromatic ring π → π* transitions, making it completely opaque below 280 nm.<br>*Why others are incorrect:*<br>- **A, B, D**: Water (205 nm), ethanol (210 nm), and methanol (210 nm) have low UV cutoffs, remaining transparent at 220 nm."
   },
   {
    "id": 10,
@@ -159,8 +157,7 @@
     "D": "n → σ* transition of oxygen lone pairs"
    },
    "correct": "A",
-   "explanation": "Correct Answer is **A**. The 279 nm band in acetone corresponds to the carbonyl n → π* transition, which experiences hydrogen-bonding stabilization in water, shifting λ_max to 264.5 nm.<br>*Why others are incorrect:*<br>- **B, C, D**: Saturated σ bonds and single bonds do not absorb in this near-UV region.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "Correct Answer is **A**. The 279 nm band in acetone corresponds to the carbonyl n → π* transition, which experiences hydrogen-bonding stabilization in water, shifting λ_max to 264.5 nm.<br>*Why others are incorrect:*<br>- **B, C, D**: Saturated σ bonds and single bonds do not absorb in this near-UV region."
   },
   {
    "id": 12,
@@ -173,8 +170,7 @@
     "D": "Benzene freezes at room temperature."
    },
    "correct": "B",
-   "explanation": "Correct Answer is **B**. Solvent cut-off windows dictate usability. Ethanol cuts off at 210 nm allowing full spectra scans, whereas benzene absorbs heavily above 240 nm.<br>*Why others are incorrect:*<br>- **A**: Toxicity is secondary to optical transparency.<br>- **C**: Solvents should ideally be inert.<br>- **D**: Benzene melting point is 5.5°C.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h240' stroke-dasharray='4 4' stroke-opacity='.5'/><path d='M80 120V50'/><text x='80' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>σ</text><path d='M130 120V65'/><text x='130' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>n</text><path d='M190 120V80'/><text x='190' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>π</text><path d='M245 120V98'/><text x='245' y='132' font-size='9' fill='#2563eb' stroke='none' text-anchor='middle'>π*</text><path d='M80 50L190 98' stroke='#dc2626'/><text x='120' y='60' font-size='9' fill='#dc2626' stroke='none'>σ→π*</text><path d='M130 65L245 98' stroke='#16a34a'/><text x='170' y='72' font-size='9' fill='#16a34a' stroke='none'>n→π*</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>UV-Vis transitions: σ→σ* (sabse zyada energy), n→π* kam energy</div></div>"
+   "explanation": "Correct Answer is **B**. Solvent cut-off windows dictate usability. Ethanol cuts off at 210 nm allowing full spectra scans, whereas benzene absorbs heavily above 240 nm.<br>*Why others are incorrect:*<br>- **A**: Toxicity is secondary to optical transparency.<br>- **C**: Solvents should ideally be inert.<br>- **D**: Benzene melting point is 5.5°C."
   },
   {
    "id": 13,
@@ -313,8 +309,7 @@
     "D": "Quaternary ammonium salts"
    },
    "correct": "C",
-   "explanation": "Correct Answer is **C**. Conjugated double bonds and aromatic systems provide allowed π → π* transitions with high molar absorptivity values.<br>*Why others are incorrect:*<br>- **A & B**: Isolated single bonds and hydroxyl groups lack π electrons.<br>- **D**: Quaternary salts do not promote intense UV bands.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M40 120h230M40 120V30'/><path d='M40 120L240 45' stroke='#2563eb' stroke-width='2.4'/><circle cx='100' cy='98' r='3' fill='#dc2626' stroke='none'/><circle cx='160' cy='75' r='3' fill='#dc2626' stroke='none'/><circle cx='215' cy='54' r='3' fill='#dc2626' stroke='none'/><text x='250' y='40' font-size='9' fill='#2563eb' stroke='none'>A = εbc</text><text x='140' y='140' font-size='9' fill='#334155' stroke='none'>concentration →</text><text x='6' y='80' font-size='9' fill='#334155' stroke='none' transform='rotate(-90 12 80)'>absorbance</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Beer-Lambert law: absorbance seedha concentration ke proportional</div></div>"
+   "explanation": "Correct Answer is **C**. Conjugated double bonds and aromatic systems provide allowed π → π* transitions with high molar absorptivity values.<br>*Why others are incorrect:*<br>- **A & B**: Isolated single bonds and hydroxyl groups lack π electrons.<br>- **D**: Quaternary salts do not promote intense UV bands."
   },
   {
    "id": 23,
@@ -327,8 +322,7 @@
     "D": "They absorb all wavelengths equally, acting as neutral filters."
    },
    "correct": "A",
-   "explanation": "Correct Answer is **A**. Saturated alkanes contain only strong σ bonds requiring vacuum UV photons (≤ 185 nm) to excite electrons.<br>*Why others are incorrect:*<br>- **B, C, D**: Alkanes do not sublime at room temp, dipole moment does not dictate UV transparency, and they do not act as neutral filters.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g neeche, eg upar (Δo)</div></div>"
+   "explanation": "Correct Answer is **A**. Saturated alkanes contain only strong σ bonds requiring vacuum UV photons (≤ 185 nm) to excite electrons.<br>*Why others are incorrect:*<br>- **B, C, D**: Alkanes do not sublime at room temp, dipole moment does not dictate UV transparency, and they do not act as neutral filters."
   },
   {
    "id": 24,
@@ -382,8 +376,7 @@
     "D": "Beer-Lambert's law is mathematically invalid for all values outside 0.5."
    },
    "correct": "A",
-   "explanation": "Correct Answer is **A**. Photometric error analysis confirms that relative concentration uncertainty spikes when absorbance is too low (<0.2) or too high (>0.8).<br>*Why others are incorrect:*<br>- **B & C**: Absorbent solutions are stable and do not explode or melt cuvettes.<br>- **D**: Beer-Lambert law remains valid over broader ranges if instrumental linearity holds.",
-   "diagram": "<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><rect x='20' y='55' width='45' height='35' rx='4'/><text x='42' y='76' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>source</text><path d='M65 72h20'/><path d='M85 62l12 10-12 10z'/><rect x='105' y='55' width='55' height='35' rx='4'/><text x='132' y='76' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>mono-chromator</text><path d='M160 72h18'/><rect x='178' y='52' width='45' height='42' rx='4'/><text x='200' y='76' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>sample</text><path d='M223 72h18'/><rect x='241' y='55' width='50' height='35' rx='4'/><text x='266' y='76' font-size='8' text-anchor='middle' fill='#2563eb' stroke='none'>detector</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>UV-Vis spectrophotometer ka block diagram</div></div>"
+   "explanation": "Correct Answer is **A**. Photometric error analysis confirms that relative concentration uncertainty spikes when absorbance is too low (<0.2) or too high (>0.8).<br>*Why others are incorrect:*<br>- **B & C**: Absorbent solutions are stable and do not explode or melt cuvettes.<br>- **D**: Beer-Lambert law remains valid over broader ranges if instrumental linearity holds."
   },
   {
    "id": 28,
