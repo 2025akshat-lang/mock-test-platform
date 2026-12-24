@@ -2,7 +2,7 @@
 // 🍧 SETTINGS: BACKGROUND ANIMATION — simple on/off
 // Sirf ek attribute lagata hai: <html data-bg-anim="on|off">
 // icecream-bg-animation.js ka CSS usi attribute par animation chhupa deta hai.
-// Default: ON (purana behaviour waisa hi).
+// Default: OFF. User Settings se on kar sakta hai.
 // ============================================================
 (() => {
   if (typeof SettingsCore === 'undefined') return;
@@ -10,7 +10,7 @@
   const ATTR = 'data-bg-anim';
 
   function current() {
-    return SettingsCore.get('bgAnim', 'on') === 'off' ? 'off' : 'on';
+    return SettingsCore.get('bgAnim', 'off') === 'on' ? 'on' : 'off';
   }
 
   function apply(value) {
@@ -25,7 +25,7 @@
 
   SettingsCore.register('bgAnim', {
     apply: () => apply(current()),
-    reset: () => { apply('on'); SettingsCore.set('bgAnim', 'on'); },
+    reset: () => { apply('off'); SettingsCore.set('bgAnim', 'off'); },
     set,
     get: current,
 
