@@ -121,6 +121,17 @@
     .notes-container { padding:20px; font-family:sans-serif; }
     /* Notes panel: ek hi fixed header + fixed footer, beech ka hissa hi scroll hota hai */
     #notes-panel.active { display:flex; flex-direction:column; height:100vh; height:100dvh; overflow:hidden; background:var(--bg); }
+    #settings-panel.active { display:flex; flex-direction:column; height:100vh; height:100dvh; overflow:hidden; background:var(--bg); }
+    #settings-panel > .app-top-bar { flex:0 0 auto; }
+    #notes-recursive-back, #settings-recursive-back {
+      display:none; align-items:center; gap:6px;
+      margin:0 0 10px; padding:8px 14px;
+      border:1px solid #e2e8f0; border-radius:10px; background:#fff;
+      color:#0f172a; font-size:.9rem; font-weight:700; cursor:pointer;
+      box-shadow:0 1px 3px rgba(15,23,42,.06);
+    }
+    #notes-recursive-back.show, #settings-recursive-back.show { display:inline-flex; }
+    #notes-recursive-back:active, #settings-recursive-back:active { transform:scale(.97); }
     #notes-panel .app-top-bar { flex:0 0 auto; }
     #notes-panel .notes-container { flex:1 1 auto; overflow-y:auto; -webkit-overflow-scrolling:touch; padding:12px 12px 84px; max-width:100%; }
     #notes-panel .bottom-nav { flex:0 0 auto; }
@@ -745,8 +756,7 @@
        ⚙️ PANEL 3: SETTINGS
        ============================================================ -->
   <div id="settings-panel" class="app-panel-wrapper">
-    <div class="st-wrap notes-container" style="height:100vh !important; height:100dvh !important; overflow-y:auto !important; -webkit-overflow-scrolling:touch; box-sizing:border-box; padding-bottom:90px;">
-      <div class="app-top-bar">
+    <div class="app-top-bar">
       <div class="hamburger-btn" role="button" tabindex="0" aria-label="Open menu" onclick="ControlPanel.toggleSidebar()">
         <span></span><span></span><span></span>
       </div>
@@ -773,6 +783,7 @@
         </svg>
       </button>
     </div>
+    <div class="st-wrap notes-container" style="flex:1 1 auto; overflow-y:auto; -webkit-overflow-scrolling:touch; box-sizing:border-box; padding-bottom:90px;">
       <div id="st-root">Settings are loading…</div>
     </div>
   </div>
@@ -1191,22 +1202,38 @@
 
       function ensureNotesBackButton() {
         var container = document.querySelector('#notes-panel .notes-container');
-        if (!container) return;
-        var btn = document.getElementById('notes-recursive-back');
-        if (!btn) {
-          btn = document.createElement('button');
-          btn.id = 'notes-recursive-back';
-          btn.type = 'button';
-          btn.textContent = '← Back';
-          btn.onclick = stepBackInApp;
-          container.insertBefore(btn, container.firstChild);
+        if (container) {
+          var btn = document.getElementById('notes-recursive-back');
+          if (!btn) {
+            btn = document.createElement('button');
+            btn.id = 'notes-recursive-back';
+            btn.type = 'button';
+            btn.textContent = '\u2190 Back';
+            btn.onclick = stepBackInApp;
+            container.insertBefore(btn, container.firstChild);
+          }
+          btn.classList.toggle('show', isInsideNotesSubject());
         }
-        btn.classList.toggle('show', isInsideNotesSubject());
+        // Settings panel: same back button, steps back to Home
+        var sWrap = document.querySelector('#settings-panel .st-wrap');
+        if (sWrap) {
+          var sbtn = document.getElementById('settings-recursive-back');
+          if (!sbtn) {
+            sbtn = document.createElement('button');
+            sbtn.id = 'settings-recursive-back';
+            sbtn.type = 'button';
+            sbtn.textContent = '\u2190 Back';
+            sbtn.onclick = stepBackInApp;
+            sWrap.insertBefore(sbtn, sWrap.firstChild);
+          }
+          var sActive = document.getElementById('settings-panel').classList.contains('active');
+          sbtn.classList.toggle('show', !!sActive);
+        }
       }
       setInterval(ensureNotesBackButton, 350);
 
       function stepBackInApp() {
-        // 1. Close open modals/overlays first
+        // 1. Close open modals / overlays first
         var savedModal = document.getElementById('saved-local-modal');
         if (savedModal) { savedModal.remove(); return true; }
         var solOverlay = document.getElementById('solution-detail-overlay');
@@ -1233,26 +1260,9 @@
             window.HeaderSearch.toggleNotesFilter();
             return true;
           }
-                              if (isInsideNotesSubject() && window.NotesEngine) {
-            const ne = window.NotesEngine;
-            if (typeof ne._handleBack === 'function') {
-              ne._handleBack();
-              return true;
-            }
-            if (typeof ne.renderExamCategories === 'function') {
-              ne.renderExamCategories();
-              return true;
-            }
-          }
-            }
-          }
-            var fallbackFn = ['renderHome', 'renderCategories', 'showHome', 'showCategories', 'renderManifest', 'init'].find(function (fn) {
-              return typeof window.NotesEngine[fn] === 'function';
-            });
-            if (fallbackFn) {
-              window.NotesEngine[fallbackFn]();
-              return true;
-            }
+          if (isInsideNotesSubject() && window.NotesEngine && typeof window.NotesEngine._handleBack === 'function') {
+            window.NotesEngine._handleBack();
+            return true;
           }
           if (window.ControlPanel && typeof window.ControlPanel.switchPanel === 'function') {
             window.ControlPanel.switchPanel('mock-panel');
