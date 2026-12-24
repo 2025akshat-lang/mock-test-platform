@@ -139,8 +139,7 @@ const MockPanel = (() => {
     const rest = all ? [] : ys.slice(2);
     const chips = show.map(y => `<span style="display:inline-block;font-size:11px;font-weight:700;color:#1d4ed8;background:#eff6ff;border:1px solid #dbeafe;border-radius:20px;padding:2px 8px;">${y}</span>`).join('');
     const more = rest.length ? `<button onclick="MockPanel.toggleYears(this)" data-rest="${rest.join('|')}" style="font-size:11px;font-weight:800;color:#fff;background:#2563eb;border:0;border-radius:20px;padding:2px 9px;cursor:pointer;">+${rest.length}</button>` : '';
-    return `<div class="q-years" style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-top:10px;">
-      <span style="font-size:10.5px;font-weight:800;letter-spacing:.4px;color:#64748b;">ASKED IN</span>${chips}${more}</div>`;
+    return `<div class="q-years" style="display:flex;gap:6px;justify-content:flex-end;align-items:center;flex-wrap:wrap;margin-top:10px;">${chips}${more}</div>`;
   }
 
   function toggleYears(btn){

@@ -157,7 +157,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "For five unpaired electrons, μso ≈ √(n(n+2)) = √35 ≈ 5.92 BM."
+   "explanation": "For five unpaired electrons, $\\mu_{so}\\approx\\sqrt{n(n+2)}=\\sqrt{35}$ ≈ 5.92 BM."
   },
   {
    "id": 9,
@@ -404,7 +404,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "An ideal gas obeys PV=nRT, so Z=PV/nRT=1."
+   "explanation": "An ideal gas obeys $PV=nRT$, so $Z=\\frac{PV}{nRT}=1$."
   },
   {
    "id": 22,
@@ -746,7 +746,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "t1/2 = ln2/k for a first-order reaction."
+   "explanation": "$t_{1/2}=\\frac{\\ln 2}{k}$ for a first-order reaction."
   },
   {
    "id": 40,
@@ -829,8 +829,8 @@
    "section": "Physical Chemistry",
    "question": "The chemical potential of component i in an ideal solution is related to activity by:",
    "options": {
-    "A": "μi=RT/ai",
-    "B": "μi=ai/RT",
+    "A": "$\\mu_i=\\frac{RT}{a_i}$",
+    "B": "$\\mu_i=\\frac{a_i}{RT}$",
     "C": "μi=μi°−RT ln ai",
     "D": "μi=μi°+RT ln ai"
    },
@@ -974,7 +974,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "k'=(tR−tM)/tM measures retention relative to unretained species."
+   "explanation": "$k'=\\frac{t_R-t_M}{t_M}$ measures retention relative to unretained species."
   },
   {
    "id": 52,
@@ -1247,10 +1247,10 @@
    "section": "Inorganic Chemistry",
    "question": "The effective magnetic moment from the spin-only formula is:",
    "options": {
-    "A": "μ=n/2 BM",
+    "A": "$\\mu=\\frac{n}{2}$ BM",
     "B": "μ=2n BM",
-    "C": "μ=√[n(n+2)] BM",
-    "D": "μ=√n BM"
+    "C": "$\\mu=\\sqrt{n(n+2)}$ BM",
+    "D": "$\\mu=\\sqrt{n}$ BM"
    },
    "correct": "C",
    "marks": {
@@ -1259,7 +1259,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "The spin-only expression is √[n(n+2)] BM."
+   "explanation": "The spin-only expression is $\\sqrt{n(n+2)}$ BM."
   },
   {
    "id": 67,
@@ -1285,9 +1285,9 @@
    "section": "Physical Chemistry",
    "question": "For an ideal solution, Raoult's law states that the partial vapor pressure of component i is:",
    "options": {
-    "A": "pi=xi/RT",
+    "A": "$\\pi=\\frac{x_i}{RT}$",
     "B": "pi=pi°/xi",
-    "C": "pi=RT/xi",
+    "C": "$\\pi=\\frac{RT}{x_i}$",
     "D": "pi=xi pi°"
    },
    "correct": "D",
@@ -1722,9 +1722,9 @@
    "section": "Physical Chemistry",
    "question": "The osmotic pressure of a dilute non-electrolyte solution follows:",
    "options": {
-    "A": "π=RT/C",
+    "A": "$\\pi=\\frac{RT}{C}$",
     "B": "π=C+RT",
-    "C": "π=C/RT",
+    "C": "$\\pi=\\frac{C}{RT}$",
     "D": "π=CRT"
    },
    "correct": "D",
@@ -1796,7 +1796,7 @@
   {
    "id": 95,
    "section": "Physical Chemistry",
-   "question": "A reaction obeys −d[A]/dt = k[A]^2. The unit of k is:",
+   "question": "A reaction obeys $-\\frac{d[A]}{dt}=k[A]^2$. The unit of k is:",
    "options": {
     "A": "L mol⁻¹ s⁻¹",
     "B": "mol L⁻¹ s⁻¹",

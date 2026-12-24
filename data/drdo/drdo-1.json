@@ -23,7 +23,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "70%",
-   "explanation": "A magnetic moment of 3.87 BM corresponds to 3 unpaired electrons per the spin-only formula √[n(n+2)]. In an octahedral field, a d3 ion always has 3 unpaired electrons occupying the t2g orbitals.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g lower, eg higher (Δo)</div></div>"
+   "explanation": "A magnetic moment of 3.87 BM corresponds to 3 unpaired electrons per the spin-only formula $\\sqrt{n(n+2)}$. In an octahedral field, a d3 ion always has 3 unpaired electrons occupying the t2g orbitals.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M150 130V20'/><path d='M110 45h34M156 45h34'/><text x='196' y='48' font-size='9' fill='#dc2626' stroke='none'>eg</text><path d='M110 95h34M156 95h34'/><text x='196' y='98' font-size='9' fill='#16a34a' stroke='none'>t2g</text><path d='M92 45v50' stroke='#2563eb'/><path d='M88 45l4-5 4 5M88 95l4 5 4-5' fill='#2563eb' stroke='none'/><text x='60' y='74' font-size='9' fill='#2563eb' stroke='none'>Δo</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>Octahedral crystal field splitting: t2g lower, eg higher (Δo)</div></div>"
   },
   {
    "id": 2,
@@ -194,7 +194,7 @@
    },
    "timeAvg": "00:50",
    "rightPct": "75%",
-   "explanation": "Since λ = h/√(2mK), quadrupling K increases the denominator by √4 = 2, so the wavelength drops to half its original value.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M30 75h260'/><path d='M45 75c15-30 30 30 45 0s30 30 45 0' stroke='#2563eb'/><path d='M180 75c8-18 16 18 24 0s16 18 24 0' stroke='#dc2626'/><text x='90' y='30' font-size='9' fill='#2563eb' stroke='none'>low momentum → long λ</text><text x='205' y='30' font-size='9' fill='#dc2626' stroke='none'>high p → short λ</text><text x='150' y='135' font-size='10' text-anchor='middle' fill='#334155' stroke='none'>λ = h / p</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>de Broglie: wavelength decreases as momentum increases</div></div>"
+   "explanation": "Since $\\lambda=\\frac{h}{\\sqrt{2mK}}$, quadrupling K increases the denominator by $\\sqrt{4}=2$, so the wavelength drops to half its original value.<div style='margin:12px 0;text-align:center'><svg viewBox='0 0 320 150' width='100%' style='max-width:340px' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='150' rx='10' fill='#f8fafc' stroke='#e2e8f0'/><g stroke=\"#1e293b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d='M30 75h260'/><path d='M45 75c15-30 30 30 45 0s30 30 45 0' stroke='#2563eb'/><path d='M180 75c8-18 16 18 24 0s16 18 24 0' stroke='#dc2626'/><text x='90' y='30' font-size='9' fill='#2563eb' stroke='none'>low momentum → long λ</text><text x='205' y='30' font-size='9' fill='#dc2626' stroke='none'>high p → short λ</text><text x='150' y='135' font-size='10' text-anchor='middle' fill='#334155' stroke='none'>λ = h / p</text></g></svg><div style='font-size:11px;color:#64748b;margin-top:4px'>de Broglie: wavelength decreases as momentum increases</div></div>"
   },
   {
    "id": 11,
@@ -1163,7 +1163,7 @@
    },
    "timeAvg": "01:40",
    "rightPct": "50%",
-   "explanation": "Via Arrhenius: log(k2/k1) = (Ea/2.303R)(1/T1 − 1/T2). With log10=1, T1=400, T2=500, Ea ≈ 38.3 kJ ≈ 40 kJ."
+   "explanation": "Via Arrhenius: $\\log\\frac{k_2}{k_1}=\\frac{E_a}{2.303R}\\left(\\frac{1}{T_1}-\\frac{1}{T_2}\\right)$. With log10=1, T1=400, T2=500, Ea ≈ 38.3 kJ ≈ 40 kJ."
   },
   {
    "id": 62,
@@ -1182,7 +1182,7 @@
    },
    "timeAvg": "01:20",
    "rightPct": "60%",
-   "explanation": "P_tol = 139×0.6 = 83.4; P_benz = 385×0.4 = 154; total = 237.4. Y_tol = 83.4/237.4 ≈ 0.35."
+   "explanation": "P_tol = 139×0.6 = 83.4; P_benz = 385×0.4 = 154; total = 237.4. $Y_{tol}=\\frac{83.4}{237.4}\\approx 0.35$."
   },
   {
    "id": 63,
@@ -1286,7 +1286,7 @@
    "options": {
     "A": "r = a₀",
     "B": "r = 0",
-    "C": "r = a₀/2",
+    "C": "$r=\\frac{a_0}{2}$",
     "D": "r = 2a₀"
    },
    "correct": "B",
@@ -1353,7 +1353,7 @@
    },
    "timeAvg": "00:50",
    "rightPct": "65%",
-   "explanation": "E = N_A h c / λ = (6.022×10²³ × 6.626×10⁻³⁴ × 3×10⁸) / (400×10⁻⁹) ≈ 300 kJ/mol."
+   "explanation": "$E=\\frac{N_Ahc}{\\lambda}=\\frac{6.022\\times10^{23}\\times6.626\\times10^{-34}\\times3\\times10^{8}}{400\\times10^{-9}}$ ≈ 300 kJ/mol."
   },
   {
    "id": 72,
@@ -1372,7 +1372,7 @@
    },
    "timeAvg": "01:10",
    "rightPct": "60%",
-   "explanation": "v_rms = √(3RT/M). For O2 (M=0.032 kg/mol): √(3×8.314×200/0.032) ≈ 394.8 m/s."
+   "explanation": "$v_{rms}=\\sqrt{\\frac{3RT}{M}}$. For O2 (M=0.032 kg/mol): $\\sqrt{\\frac{3\\times8.314\\times200}{0.032}}$ ≈ 394.8 m/s."
   },
   {
    "id": 73,
@@ -1429,7 +1429,7 @@
    },
    "timeAvg": "01:00",
    "rightPct": "50%",
-   "explanation": "k_f = Φ/τ = 0.4/(4.8×10⁻⁹ s) ≈ 8.33×10⁷ s⁻¹."
+   "explanation": "$k_f=\\frac{\\Phi}{\\tau}=\\frac{0.4}{4.8\\times10^{-9}\\ \\text{s}}$ ≈ 8.33×10⁷ s⁻¹."
   },
   {
    "id": 76,
@@ -1524,7 +1524,7 @@
    },
    "timeAvg": "01:15",
    "rightPct": "55%",
-   "explanation": "Using Clausius-Clapeyron: ln(P2/P1) = (ΔH/R)(1/T1 − 1/T2). Solving gives T2 ≈ 143 K."
+   "explanation": "Using Clausius-Clapeyron: $\\ln\\frac{P_2}{P_1}=\\frac{\\Delta H}{R}\\left(\\frac{1}{T_1}-\\frac{1}{T_2}\\right)$. Solving gives T2 ≈ 143 K."
   },
   {
    "id": 81,
@@ -1562,7 +1562,7 @@
    },
    "timeAvg": "01:20",
    "rightPct": "45%",
-   "explanation": "Φ = moles decomposed / moles photons absorbed. 6 = 0.01/n ⟹ n = (0.01/6) mol ⟹ photons = (0.01/6)×6.022×10²³ ≈ 1.0×10²¹."
+   "explanation": "Φ = moles decomposed / moles photons absorbed. $6=\\frac{0.01}{n}$ ⟹ n = (0.01/6) mol ⟹ photons = (0.01/6)×6.022×10²³ ≈ 1.0×10²¹."
   },
   {
    "id": 83,
@@ -1600,7 +1600,7 @@
    },
    "timeAvg": "00:50",
    "rightPct": "75%",
-   "explanation": "In FCC, atoms touch along the face diagonal: 4r = √2 a ⟹ r = (1.414×3.6)/4 ≈ 1.27 Å."
+   "explanation": "In FCC, atoms touch along the face diagonal: $4r=\\sqrt{2}\\,a \\Rightarrow r=\\frac{1.414\\times3.6}{4}$ ≈ 1.27 Å."
   },
   {
    "id": 85,
@@ -1714,7 +1714,7 @@
    },
    "timeAvg": "01:30",
    "rightPct": "55%",
-   "explanation": "%AE = (MW product/MW all reactants)×100 = (73/215)×100 ≈ 34%, i.e., less than 35%."
+   "explanation": "%AE = $\\frac{\\text{MW of product}}{\\text{MW of all reactants}}\\times100=\\frac{73}{215}\\times100$ ≈ 34%, i.e., less than 35%."
   },
   {
    "id": 91,
@@ -1798,9 +1798,9 @@
    "question": "How is the Beer-Lambert law expressed?",
    "options": {
     "A": "A = εcl",
-    "B": "A = log(I₀/I)",
-    "C": "I = I₀e^cl",
-    "D": "I = I₀e^-cl"
+    "B": "$A=\\log\\frac{I_0}{I}$",
+    "C": "$I=I_0e^{cl}$",
+    "D": "$I=I_0e^{-cl}$"
    },
    "correct": "A",
    "marks": {

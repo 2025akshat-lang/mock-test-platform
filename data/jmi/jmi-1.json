@@ -764,7 +764,7 @@
    },
    "timeAvg": "01:30",
    "rightPct": "55%",
-   "explanation": "Total time = (100/20)+(120/80)+(70/140) = 5+1.5+0.5 = 7 hours. Average speed = 290 ÷ 7 ≈ 41.42 kmph."
+   "explanation": "Total time = $\\frac{100}{20}+\\frac{120}{80}+\\frac{70}{140}$ = 5+1.5+0.5 = 7 hours. Average speed = 290 ÷ 7 ≈ 41.42 kmph."
   },
   {
    "id": 41,
@@ -1410,7 +1410,7 @@
    },
    "timeAvg": "01:15",
    "rightPct": "75%",
-   "explanation": "The displacement forms a right triangle with base 4 (12-8) and height 3, giving a straight-line distance of √(4²+3²) = 5 km."
+   "explanation": "The displacement forms a right triangle with base 4 (12-8) and height 3, giving a straight-line distance of $\\sqrt{4^2+3^2}$ = 5 km."
   },
   {
    "id": 75,

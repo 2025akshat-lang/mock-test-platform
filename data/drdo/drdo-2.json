@@ -80,7 +80,7 @@
       },
       "timeAvg": "00:12",
       "rightPct": "96%",
-      "explanation": "(15 / 100) * 200 = 30."
+      "explanation": "$\\frac{15}{100}\\times200$ = 30."
     }
   ]
 }

@@ -289,7 +289,7 @@
       "marks": { "pos": 1, "neg": 0.25 },
       "timeAvg": "00:30",
       "rightPct": "85%",
-      "explanation": "By the Pythagorean theorem, displacement = √(3²+4²) = √25 = 5 km."
+      "explanation": "By the Pythagorean theorem, displacement = $\\sqrt{3^2+4^2}=\\sqrt{25}$ = 5 km."
     },
     {
       "id": 26,
@@ -1002,7 +1002,7 @@
       "marks": { "pos": 1, "neg": 0.25 },
       "timeAvg": "00:45",
       "rightPct": "80%",
-      "explanation": "Slope = (6-2)/(3-1) = 4/2 = 2."
+      "explanation": "Slope = $\\frac{6-2}{3-1}=\\frac{4}{2}$ = 2."
     },
     {
       "id": 89,
@@ -1090,7 +1090,7 @@
       "marks": { "pos": 1, "neg": 0.25 },
       "timeAvg": "01:20",
       "rightPct": "55%",
-      "explanation": "sin(60°) = 8/Length, so Length = 16/√3; the source keys 16 m as the intended choice."
+      "explanation": "sin(60°) = 8/Length, so Length = $\\frac{16}{\\sqrt{3}}$; the source keys 16 m as the intended choice."
     },
     {
       "id": 97,
@@ -1592,7 +1592,7 @@
     {
       "id": 139,
       "section": "Social Science",
-      "question": "Comparing GDP — India $3.2T, USA $25T, Bangladesh $0.4T — which indicator gives a fairer development comparison?",
+      "question": "Comparing GDP — India \\$3.2T, USA \\$25T, Bangladesh \\$0.4T — which indicator gives a fairer development comparison?",
       "options": { "A": "GDP per capita", "B": "Latitude and longitude", "C": "Military strength", "D": "Number of languages spoken" },
       "correct": "A",
       "marks": { "pos": 1, "neg": 0.25 },

@@ -252,7 +252,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "An ideal gas obeys PV=nRT, so Z=PV/nRT=1."
+   "explanation": "An ideal gas obeys $PV=nRT$, so $Z=\\frac{PV}{nRT}=1$."
   },
   {
    "id": 14,
@@ -770,7 +770,7 @@
   {
    "id": 41,
    "section": "Physical Chemistry",
-   "question": "A reaction obeys −d[A]/dt = k[A]^2. The unit of k is:",
+   "question": "A reaction obeys $-\\frac{d[A]}{dt}=k[A]^2$. The unit of k is:",
    "options": {
     "A": "L mol⁻¹ s⁻¹",
     "B": "mol L⁻¹ s⁻¹",
@@ -1078,8 +1078,8 @@
    "options": {
     "A": "π=C+RT",
     "B": "π=CRT",
-    "C": "π=C/RT",
-    "D": "π=RT/C"
+    "C": "$\\pi=\\frac{C}{RT}$",
+    "D": "$\\pi=\\frac{RT}{C}$"
    },
    "correct": "B",
    "marks": {
@@ -1228,10 +1228,10 @@
    "section": "Physical Chemistry",
    "question": "For an ideal solution, Raoult's law states that the partial vapor pressure of component i is:",
    "options": {
-    "A": "pi=RT/xi",
+    "A": "$\\pi=\\frac{RT}{x_i}$",
     "B": "pi=xi pi°",
     "C": "pi=pi°/xi",
-    "D": "pi=xi/RT"
+    "D": "$\\pi=\\frac{x_i}{RT}$"
    },
    "correct": "B",
    "marks": {
@@ -1381,8 +1381,8 @@
    "question": "The chemical potential of component i in an ideal solution is related to activity by:",
    "options": {
     "A": "μi=μi°−RT ln ai",
-    "B": "μi=ai/RT",
-    "C": "μi=RT/ai",
+    "B": "$\\mu_i=\\frac{a_i}{RT}$",
+    "C": "$\\mu_i=\\frac{RT}{a_i}$",
     "D": "μi=μi°+RT ln ai"
    },
    "correct": "D",
@@ -1544,7 +1544,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "t1/2 = ln2/k for a first-order reaction."
+   "explanation": "$t_{1/2}=\\frac{\\ln 2}{k}$ for a first-order reaction."
   },
   {
    "id": 82,
@@ -1601,7 +1601,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "k'=(tR−tM)/tM measures retention relative to unretained species."
+   "explanation": "$k'=\\frac{t_R-t_M}{t_M}$ measures retention relative to unretained species."
   },
   {
    "id": 85,
@@ -1627,9 +1627,9 @@
    "section": "Inorganic Chemistry",
    "question": "The effective magnetic moment from the spin-only formula is:",
    "options": {
-    "A": "μ=√n BM",
-    "B": "μ=√[n(n+2)] BM",
-    "C": "μ=n/2 BM",
+    "A": "$\\mu=\\sqrt{n}$ BM",
+    "B": "$\\mu=\\sqrt{n(n+2)}$ BM",
+    "C": "$\\mu=\\frac{n}{2}$ BM",
     "D": "μ=2n BM"
    },
    "correct": "B",
@@ -1639,7 +1639,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "The spin-only expression is √[n(n+2)] BM."
+   "explanation": "The spin-only expression is $\\sqrt{n(n+2)}$ BM."
   },
   {
    "id": 87,
@@ -1867,7 +1867,7 @@
    },
    "timeAvg": "00:45",
    "rightPct": "--",
-   "explanation": "For five unpaired electrons, μso ≈ √(n(n+2)) = √35 ≈ 5.92 BM."
+   "explanation": "For five unpaired electrons, $\\mu_{so}\\approx\\sqrt{n(n+2)}=\\sqrt{35}$ ≈ 5.92 BM."
   },
   {
    "id": 99,
