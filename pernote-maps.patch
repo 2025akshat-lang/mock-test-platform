@@ -1,0 +1,1657 @@
+diff --git a/data/notes/govt-exam/gs/static-gk/indian-organization.json b/data/notes/govt-exam/gs/static-gk/indian-organization.json
+index 97e23da..11f30c8 100644
+--- a/data/notes/govt-exam/gs/static-gk/indian-organization.json
++++ b/data/notes/govt-exam/gs/static-gk/indian-organization.json
+@@ -12,162 +12,7 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: Supreme Court = Samvidhan ki highest judicial authority. Article 124 → Supreme Court ki establishment/constitution se joda hua. Article 32 ko Dr. B. R. Ambedkar ne Samvidhan ka 'Heart and Soul' kaha tha.",
+-   "map": {
+-    "file": "data/maps/india.svg",
+-    "vbw": 1000,
+-    "vbh": 1000,
+-    "caption": "Map: simplemaps.com — 21 sansthanon ke headquarters",
+-    "pins": [
+-     {
+-      "x": 214.2,
+-      "y": 583.6,
+-      "label": "📈 SEBI",
+-      "title": "📈 SEBI",
+-      "detail": "Mumbai — headquarters."
+-     },
+-     {
+-      "x": 317.6,
+-      "y": 305.1,
+-      "label": "🛡️ DRDO",
+-      "title": "🛡️ DRDO",
+-      "detail": "Delhi — headquarters."
+-     },
+-     {
+-      "x": 317.6,
+-      "y": 305.1,
+-      "label": "🚆 Bharatiya Railway Board",
+-      "title": "🚆 Bharatiya Railway Board",
+-      "detail": "New Delhi — headquarters."
+-     },
+-     {
+-      "x": 317.6,
+-      "y": 305.1,
+-      "label": "🏅 IOC",
+-      "title": "🏅 IOC",
+-      "detail": "New Delhi — headquarters."
+-     },
+-     {
+-      "x": 317.6,
+-      "y": 305.1,
+-      "label": "🛡️ CISF",
+-      "title": "🛡️ CISF",
+-      "detail": "New Delhi — headquarters."
+-     },
+-     {
+-      "x": 214.2,
+-      "y": 583.6,
+-      "label": "🏦 RBI",
+-      "title": "🏦 RBI",
+-      "detail": "Mumbai — headquarters."
+-     },
+-     {
+-      "x": 317.6,
+-      "y": 305.1,
+-      "label": "🏭 CII",
+-      "title": "🏭 CII",
+-      "detail": "New Delhi — headquarters."
+-     },
+-     {
+-      "x": 317.6,
+-      "y": 305.1,
+-      "label": "🏛️ NITI Aayog",
+-      "title": "🏛️ NITI Aayog",
+-      "detail": "New Delhi — headquarters."
+-     },
+-     {
+-      "x": 317.6,
+-      "y": 305.1,
+-      "label": "🪪 UIDAI",
+-      "title": "🪪 UIDAI",
+-      "detail": "Delhi — headquarters."
+-     },
+-     {
+-      "x": 214.2,
+-      "y": 583.6,
+-      "label": "🌾 NABARD",
+-      "title": "🌾 NABARD",
+-      "detail": "Mumbai — headquarters."
+-     },
+-     {
+-      "x": 214.2,
+-      "y": 583.6,
+-      "label": "🏏 BCCI",
+-      "title": "🏏 BCCI",
+-      "detail": "Mumbai — headquarters."
+-     },
+-     {
+-      "x": 348.2,
+-      "y": 633.0,
+-      "label": "🛡️ IRDAI",
+-      "title": "🛡️ IRDAI",
+-      "detail": "Hyderabad — headquarters."
+-     },
+-     {
+-      "x": 317.6,
+-      "y": 305.1,
+-      "label": "🏠 NHB",
+-      "title": "🏠 NHB",
+-      "detail": "New Delhi — headquarters."
+-     },
+-     {
+-      "x": 214.2,
+-      "y": 583.6,
+-      "label": "🏦 HDFC",
+-      "title": "🏦 HDFC",
+-      "detail": "Mumbai — headquarters."
+-     },
+-     {
+-      "x": 214.2,
+-      "y": 583.6,
+-      "label": "📈 NSE",
+-      "title": "📈 NSE",
+-      "detail": "Mumbai — headquarters."
+-     },
+-     {
+-      "x": 407.0,
+-      "y": 356.5,
+-      "label": "🏭 SIDBI",
+-      "title": "🏭 SIDBI",
+-      "detail": "Lucknow — headquarters."
+-     },
+-     {
+-      "x": 214.2,
+-      "y": 583.6,
+-      "label": "📊 CDSL",
+-      "title": "📊 CDSL",
+-      "detail": "Mumbai — headquarters."
+-     },
+-     {
+-      "x": 214.2,
+-      "y": 583.6,
+-      "label": "⛽ HPCL",
+-      "title": "⛽ HPCL",
+-      "detail": "Mumbai — headquarters."
+-     },
+-     {
+-      "x": 214.2,
+-      "y": 583.6,
+-      "label": "🏦 SBI",
+-      "title": "🏦 SBI",
+-      "detail": "Mumbai — headquarters."
+-     },
+-     {
+-      "x": 214.2,
+-      "y": 583.6,
+-      "label": "⚛️ BARC",
+-      "title": "⚛️ BARC",
+-      "detail": "Mumbai — headquarters."
+-     },
+-     {
+-      "x": 311.2,
+-      "y": 892.1,
+-      "label": "🚀 VSSC",
+-      "title": "🚀 VSSC",
+-      "detail": "Thiruvananthapuram — headquarters."
+-     }
+-    ]
+-   }
++   "extra_info_content": "🧠 Trick: Supreme Court = Samvidhan ki highest judicial authority. Article 124 → Supreme Court ki establishment/constitution se joda hua. Article 32 ko Dr. B. R. Ambedkar ne Samvidhan ka 'Heart and Soul' kaha tha."
+   },
+   {
+    "id": "sebi",
+@@ -181,7 +26,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: SEBI = Share market ki SECURITY. SEBI ko yaad rakho → Securities + Exchange + Board + India. Main focus = investors ke interests ki protection."
++   "extra_info_content": "🧠 Trick: SEBI = Share market ki SECURITY. SEBI ko yaad rakho → Securities + Exchange + Board + India. Main focus = investors ke interests ki protection.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 214.2,
++      "y": 583.6,
++      "label": "📈 SEBI",
++      "title": "📈 SEBI",
++      "detail": "Headquarters: Mumbai"
++     }
++    ]
++   }
+   },
+   {
+    "id": "drdo",
+@@ -195,7 +55,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: DRDO = Defence Research & Development Organisation → Defence ke liye Research + Development. 1958 ko DRDO se directly link karke yaad rakho."
++   "extra_info_content": "🧠 Trick: DRDO = Defence Research & Development Organisation → Defence ke liye Research + Development. 1958 ko DRDO se directly link karke yaad rakho.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 317.6,
++      "y": 305.1,
++      "label": "🛡️ DRDO",
++      "title": "🛡️ DRDO",
++      "detail": "Headquarters: Delhi"
++     }
++    ]
++   }
+   },
+   {
+    "id": "railway-board",
+@@ -209,7 +84,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: Railway Board → Railway ka central board. March 1905 = Railway Board ko yaad rakhne ki key date."
++   "extra_info_content": "🧠 Trick: Railway Board → Railway ka central board. March 1905 = Railway Board ko yaad rakhne ki key date.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 317.6,
++      "y": 305.1,
++      "label": "🚆 Bharatiya Railway Board",
++      "title": "🚆 Bharatiya Railway Board",
++      "detail": "Headquarters: New Delhi"
++     }
++    ]
++   }
+   },
+   {
+    "id": "indian-olympic-association",
+@@ -222,7 +112,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: Indian Olympic Association = India + Olympics. 1927 ko sports organizations ke context mein yaad rakho. Founders: Dorabji Tata + A. G. Noehren."
++   "extra_info_content": "🧠 Trick: Indian Olympic Association = India + Olympics. 1927 ko sports organizations ke context mein yaad rakho. Founders: Dorabji Tata + A. G. Noehren.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 317.6,
++      "y": 305.1,
++      "label": "🏅 IOC",
++      "title": "🏅 IOC",
++      "detail": "Headquarters: New Delhi"
++     }
++    ]
++   }
+   },
+   {
+    "id": "cisf",
+@@ -236,7 +141,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: CISF = Industrial installations ki Security Force. 'Sanrakshan evam Suraksha' → CISF ka direct motto."
++   "extra_info_content": "🧠 Trick: CISF = Industrial installations ki Security Force. 'Sanrakshan evam Suraksha' → CISF ka direct motto.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 317.6,
++      "y": 305.1,
++      "label": "🛡️ CISF",
++      "title": "🛡️ CISF",
++      "detail": "Headquarters: New Delhi"
++     }
++    ]
++   }
+   },
+   {
+    "id": "rbi",
+@@ -251,7 +171,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: RBI = India ka central banking institution. 1935 = establishment, 1949 = nationalization. Hilton Young Commission ko RBI se connect karo. First Indian Governor = C. D. Deshmukh."
++   "extra_info_content": "🧠 Trick: RBI = India ka central banking institution. 1935 = establishment, 1949 = nationalization. Hilton Young Commission ko RBI se connect karo. First Indian Governor = C. D. Deshmukh.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 214.2,
++      "y": 583.6,
++      "label": "🏦 RBI",
++      "title": "🏦 RBI",
++      "detail": "Headquarters: Mumbai"
++     }
++    ]
++   }
+   },
+   {
+    "id": "cii",
+@@ -265,7 +200,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: CII = Indian Industry ka representative organization. CII ko 'Industry' word se directly connect karke yaad rakho."
++   "extra_info_content": "🧠 Trick: CII = Indian Industry ka representative organization. CII ko 'Industry' word se directly connect karke yaad rakho.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 317.6,
++      "y": 305.1,
++      "label": "🏭 CII",
++      "title": "🏭 CII",
++      "detail": "Headquarters: New Delhi"
++     }
++    ]
++   }
+   },
+   {
+    "id": "niti-aayog",
+@@ -280,7 +230,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: NITI = National Institution for Transforming India. 2015 mein Planning Commission ke replacement ke roop mein NITI Aayog ko yaad karo. Chairman = Prime Minister."
++   "extra_info_content": "🧠 Trick: NITI = National Institution for Transforming India. 2015 mein Planning Commission ke replacement ke roop mein NITI Aayog ko yaad karo. Chairman = Prime Minister.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 317.6,
++      "y": 305.1,
++      "label": "🏛️ NITI Aayog",
++      "title": "🏛️ NITI Aayog",
++      "detail": "Headquarters: New Delhi"
++     }
++    ]
++   }
+   },
+   {
+    "id": "ndrf",
+@@ -307,7 +272,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: UIDAI = Unique Identification Authority → Aadhaar se direct connection. 28 January 2009 ko UIDAI se link karo."
++   "extra_info_content": "🧠 Trick: UIDAI = Unique Identification Authority → Aadhaar se direct connection. 28 January 2009 ko UIDAI se link karo.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 317.6,
++      "y": 305.1,
++      "label": "🪪 UIDAI",
++      "title": "🪪 UIDAI",
++      "detail": "Headquarters: Delhi"
++     }
++    ]
++   }
+   },
+   {
+    "id": "trai",
+@@ -404,7 +384,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: NABARD naam mein hi Agriculture + Rural Development ka clue hai. NABARD = rural/agricultural development finance."
++   "extra_info_content": "🧠 Trick: NABARD naam mein hi Agriculture + Rural Development ka clue hai. NABARD = rural/agricultural development finance.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 214.2,
++      "y": 583.6,
++      "label": "🌾 NABARD",
++      "title": "🌾 NABARD",
++      "detail": "Headquarters: Mumbai"
++     }
++    ]
++   }
+   },
+   {
+    "id": "nasscom",
+@@ -462,7 +457,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: BCCI = Cricket in India ka Board. BCCI ko India + Cricket se direct connect karo. 1928 = establishment."
++   "extra_info_content": "🧠 Trick: BCCI = Cricket in India ka Board. BCCI ko India + Cricket se direct connect karo. 1928 = establishment.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 214.2,
++      "y": 583.6,
++      "label": "🏏 BCCI",
++      "title": "🏏 BCCI",
++      "detail": "Headquarters: Mumbai"
++     }
++    ]
++   }
+   },
+   {
+    "id": "isro",
+@@ -491,7 +501,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: IRDAI = Insurance Regulatory + Development Authority. Insurance sector ka regulator yaad karo."
++   "extra_info_content": "🧠 Trick: IRDAI = Insurance Regulatory + Development Authority. Insurance sector ka regulator yaad karo.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 348.2,
++      "y": 633.0,
++      "label": "🛡️ IRDAI",
++      "title": "🛡️ IRDAI",
++      "detail": "Headquarters: Hyderabad"
++     }
++    ]
++   }
+   },
+   {
+    "id": "nhb",
+@@ -505,7 +530,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: NHB = National Housing Bank → Housing finance/banking se direct connection. 9 July 1988 = establishment."
++   "extra_info_content": "🧠 Trick: NHB = National Housing Bank → Housing finance/banking se direct connection. 9 July 1988 = establishment.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 317.6,
++      "y": 305.1,
++      "label": "🏠 NHB",
++      "title": "🏠 NHB",
++      "detail": "Headquarters: New Delhi"
++     }
++    ]
++   }
+   },
+   {
+    "id": "bsnl",
+@@ -562,7 +602,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: HDFC = Housing Development Finance Corporation. H = Housing, D = Development, F = Finance, C = Corporation."
++   "extra_info_content": "🧠 Trick: HDFC = Housing Development Finance Corporation. H = Housing, D = Development, F = Finance, C = Corporation.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 214.2,
++      "y": 583.6,
++      "label": "🏦 HDFC",
++      "title": "🏦 HDFC",
++      "detail": "Headquarters: Mumbai"
++     }
++    ]
++   }
+   },
+   {
+    "id": "cvc",
+@@ -604,7 +659,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: NSE = National Stock Exchange → Stock market se direct connection. Mumbai = major financial centre."
++   "extra_info_content": "🧠 Trick: NSE = National Stock Exchange → Stock market se direct connection. Mumbai = major financial centre.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 214.2,
++      "y": 583.6,
++      "label": "📈 NSE",
++      "title": "📈 NSE",
++      "detail": "Headquarters: Mumbai"
++     }
++    ]
++   }
+   },
+   {
+    "id": "cag",
+@@ -633,7 +703,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: SIDBI = Small Industries Development Bank → Small Industries/MSME finance se direct connection. Headquarters = Lucknow."
++   "extra_info_content": "🧠 Trick: SIDBI = Small Industries Development Bank → Small Industries/MSME finance se direct connection. Headquarters = Lucknow.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 407.0,
++      "y": 356.5,
++      "label": "🏭 SIDBI",
++      "title": "🏭 SIDBI",
++      "detail": "Headquarters: Lucknow"
++     }
++    ]
++   }
+   },
+   {
+    "id": "bis",
+@@ -690,7 +775,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: CDSL = Central Depository Services → shares/securities ke dematerialized records/depository system se connection."
++   "extra_info_content": "🧠 Trick: CDSL = Central Depository Services → shares/securities ke dematerialized records/depository system se connection.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 214.2,
++      "y": 583.6,
++      "label": "📊 CDSL",
++      "title": "📊 CDSL",
++      "detail": "Headquarters: Mumbai"
++     }
++    ]
++   }
+   },
+   {
+    "id": "lic",
+@@ -718,7 +818,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: HPCL = Hindustan Petroleum Corporation Limited → Petroleum sector ka PSU. Mumbai headquarters ko HPCL se connect karo."
++   "extra_info_content": "🧠 Trick: HPCL = Hindustan Petroleum Corporation Limited → Petroleum sector ka PSU. Mumbai headquarters ko HPCL se connect karo.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 214.2,
++      "y": 583.6,
++      "label": "⛽ HPCL",
++      "title": "⛽ HPCL",
++      "detail": "Headquarters: Mumbai"
++     }
++    ]
++   }
+   },
+   {
+    "id": "ongc",
+@@ -748,7 +863,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: SBI = State Bank of India. 1 July 1955 ko SBI se directly connect karo. Headquarters = Mumbai."
++   "extra_info_content": "🧠 Trick: SBI = State Bank of India. 1 July 1955 ko SBI se directly connect karo. Headquarters = Mumbai.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 214.2,
++      "y": 583.6,
++      "label": "🏦 SBI",
++      "title": "🏦 SBI",
++      "detail": "Headquarters: Mumbai"
++     }
++    ]
++   }
+   },
+   {
+    "id": "barc",
+@@ -763,7 +893,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: BARC = Bhabha + Atomic Research Centre. Atomic/Nuclear research ko BARC se direct connect karo."
++   "extra_info_content": "🧠 Trick: BARC = Bhabha + Atomic Research Centre. Atomic/Nuclear research ko BARC se direct connect karo.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 214.2,
++      "y": 583.6,
++      "label": "⚛️ BARC",
++      "title": "⚛️ BARC",
++      "detail": "Headquarters: Mumbai"
++     }
++    ]
++   }
+   },
+   {
+    "id": "vssc",
+@@ -778,7 +923,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: VSSC = Vikram Sarabhai Space Centre → Space research + Vikram Sarabhai. Location = Thiruvananthapuram."
++   "extra_info_content": "🧠 Trick: VSSC = Vikram Sarabhai Space Centre → Space research + Vikram Sarabhai. Location = Thiruvananthapuram.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 311.2,
++      "y": 892.1,
++      "label": "🚀 VSSC",
++      "title": "🚀 VSSC",
++      "detail": "Headquarters: Thiruvananthapuram"
++     }
++    ]
++   }
+   },
+   {
+    "id": "cbi",
+diff --git a/data/notes/govt-exam/gs/static-gk/music-gharanas.json b/data/notes/govt-exam/gs/static-gk/music-gharanas.json
+index 308a88a..dfe544b 100644
+--- a/data/notes/govt-exam/gs/static-gk/music-gharanas.json
++++ b/data/notes/govt-exam/gs/static-gk/music-gharanas.json
+@@ -15,98 +15,14 @@
+     "file": "data/maps/india.svg",
+     "vbw": 1000,
+     "vbh": 1000,
+-    "caption": "Map: simplemaps.com — 13 gharanon ke kendra",
++    "caption": "Map: simplemaps.com",
+     "pins": [
+      {
+       "x": 340.8,
+       "y": 374.9,
+       "label": "Gwalior",
+       "title": "Gwalior Gharana",
+-      "detail": "Gwalior — gharana ka kendra."
+-     },
+-     {
+-      "x": 285.4,
+-      "y": 477.2,
+-      "label": "Indore",
+-      "title": "Indore Gharana",
+-      "detail": "Indore — gharana ka kendra."
+-     },
+-     {
+-      "x": 455.3,
+-      "y": 401.2,
+-      "label": "Banaras",
+-      "title": "Banaras Gharana",
+-      "detail": "Banaras — gharana ka kendra."
+-     },
+-     {
+-      "x": 361.1,
+-      "y": 299.2,
+-      "label": "Rampur",
+-      "title": "Rampur-Sahaswan Gharana",
+-      "detail": "Rampur — gharana ka kendra."
+-     },
+-     {
+-      "x": 317.6,
+-      "y": 305.1,
+-      "label": "Delhi",
+-      "title": "Delhi Gharana",
+-      "detail": "Delhi — gharana ka kendra."
+-     },
+-     {
+-      "x": 298.1,
+-      "y": 254.5,
+-      "label": "Patiala",
+-      "title": "Patiala Gharana",
+-      "detail": "Patiala — gharana ka kendra."
+-     },
+-     {
+-      "x": 303.8,
+-      "y": 336.1,
+-      "label": "Mewat (Alwar)",
+-      "title": "Mewati Gharana",
+-      "detail": "Mewat (Alwar) — gharana ka kendra."
+-     },
+-     {
+-      "x": 283.7,
+-      "y": 354.8,
+-      "label": "Jaipur",
+-      "title": "Jaipur-Atrauli Gharana",
+-      "detail": "Jaipur — gharana ka kendra."
+-     },
+-     {
+-      "x": 402.5,
+-      "y": 431.9,
+-      "label": "Maihar",
+-      "title": "Maihar Gharana",
+-      "detail": "Maihar — gharana ka kendra."
+-     },
+-     {
+-      "x": 213.0,
+-      "y": 587.1,
+-      "label": "Bhendi Bazaar, Mumbai",
+-      "title": "Mandi (Bhendi) Bazaar Gharana",
+-      "detail": "Bhendi Bazaar, Mumbai — gharana ka kendra."
+-     },
+-     {
+-      "x": 491.8,
+-      "y": 358.0,
+-      "label": "Bettiah",
+-      "title": "Bettiah Gharana",
+-      "detail": "Bettiah — gharana ka kendra."
+-     },
+-     {
+-      "x": 317.4,
+-      "y": 282.0,
+-      "label": "Kirana (Kairana)",
+-      "title": "Kirana Gharana",
+-      "detail": "Kirana (Kairana) — gharana ka kendra."
+-     },
+-     {
+-      "x": 337.0,
+-      "y": 346.9,
+-      "label": "Agra",
+-      "title": "Agra Gharana",
+-      "detail": "Agra — gharana ka kendra."
++      "detail": "Gwalior — gharana ka kendra"
+      }
+     ]
+    }
+@@ -121,7 +37,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#7c3aed",
+-   "extra_info_content": "🧠 Trick: Indore ka 'Amir' sheher → Amir Khan."
++   "extra_info_content": "🧠 Trick: Indore ka 'Amir' sheher → Amir Khan.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 285.4,
++      "y": 477.2,
++      "label": "Indore",
++      "title": "Indore Gharana",
++      "detail": "Indore — gharana ka kendra"
++     }
++    ]
++   }
+   },
+   {
+    "id": "banaras",
+@@ -133,7 +64,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#7c3aed",
+-   "extra_info_content": "🧠 Trick: Banaras = Shiv ki nagri → Shiv Kumar. Ganga ghat par 'Bismillah' bolke shehnai → Bismillah Khan. Maharaj log (Kishan, Kanthe) tabla ke Maharaj."
++   "extra_info_content": "🧠 Trick: Banaras = Shiv ki nagri → Shiv Kumar. Ganga ghat par 'Bismillah' bolke shehnai → Bismillah Khan. Maharaj log (Kishan, Kanthe) tabla ke Maharaj.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 455.3,
++      "y": 401.2,
++      "label": "Banaras",
++      "title": "Banaras Gharana",
++      "detail": "Banaras — gharana ka kendra"
++     }
++    ]
++   }
+   },
+   {
+    "id": "rampur-sahaswan",
+@@ -145,7 +91,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#7c3aed",
+-   "extra_info_content": "🧠 Trick: Rampur ka Rashid → R-R (Rampur–Rashid). Inayat = 'inayat' (meherbani) karke gharana shuru kiya."
++   "extra_info_content": "🧠 Trick: Rampur ka Rashid → R-R (Rampur–Rashid). Inayat = 'inayat' (meherbani) karke gharana shuru kiya.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 361.1,
++      "y": 299.2,
++      "label": "Rampur",
++      "title": "Rampur-Sahaswan Gharana",
++      "detail": "Rampur — gharana ka kendra"
++     }
++    ]
++   }
+   },
+   {
+    "id": "delhi",
+@@ -157,7 +118,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#7c3aed",
+-   "extra_info_content": "🧠 Trick: Dilli ka 'Iqbal' buland hai → Iqbal Ahmad Khan. Tanras = Tan + ras → Delhi ke tabla/gayaki ki ras."
++   "extra_info_content": "🧠 Trick: Dilli ka 'Iqbal' buland hai → Iqbal Ahmad Khan. Tanras = Tan + ras → Delhi ke tabla/gayaki ki ras.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 317.6,
++      "y": 305.1,
++      "label": "Delhi",
++      "title": "Delhi Gharana",
++      "detail": "Delhi — gharana ka kendra"
++     }
++    ]
++   }
+   },
+   {
+    "id": "patiala",
+@@ -169,7 +145,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#7c3aed",
+-   "extra_info_content": "🧠 Trick: Patiala peg = BADA peg → 'Bade' Ghulam Ali, 'Bade' Fateh Ali. Bade log = 20vi sadi ke Tansen."
++   "extra_info_content": "🧠 Trick: Patiala peg = BADA peg → 'Bade' Ghulam Ali, 'Bade' Fateh Ali. Bade log = 20vi sadi ke Tansen.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 298.1,
++      "y": 254.5,
++      "label": "Patiala",
++      "title": "Patiala Gharana",
++      "detail": "Patiala — gharana ka kendra"
++     }
++    ]
++   }
+   },
+   {
+    "id": "mewati",
+@@ -181,7 +172,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#7c3aed",
+-   "extra_info_content": "🧠 Trick: Mewat → 'Mewa' khao to 'Jas' (yash) milega → Pt. Jasraj."
++   "extra_info_content": "🧠 Trick: Mewat → 'Mewa' khao to 'Jas' (yash) milega → Pt. Jasraj.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 303.8,
++      "y": 336.1,
++      "label": "Mewat (Alwar)",
++      "title": "Mewati Gharana",
++      "detail": "Mewat (Alwar) — gharana ka kendra"
++     }
++    ]
++   }
+   },
+   {
+    "id": "jaipur-atrauli",
+@@ -193,7 +199,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#7c3aed",
+-   "extra_info_content": "🧠 Trick: Kishore Kumar ke 'atrangi' gaane → Kishori Amonkar → Jaipur-Atrauli (Atrauli = atrangi). Mallika + Arjun → Mallikarjun Mansur."
++   "extra_info_content": "🧠 Trick: Kishore Kumar ke 'atrangi' gaane → Kishori Amonkar → Jaipur-Atrauli (Atrauli = atrangi). Mallika + Arjun → Mallikarjun Mansur.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 283.7,
++      "y": 354.8,
++      "label": "Jaipur",
++      "title": "Jaipur-Atrauli Gharana",
++      "detail": "Jaipur — gharana ka kendra"
++     }
++    ]
++   }
+   },
+   {
+    "id": "maihar",
+@@ -205,7 +226,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#7c3aed",
+-   "extra_info_content": "🧠 Trick: Maihar = Maa ka ghar → 'Baba' (pita samaan) Allauddin ne sikhaya → beta Ali Akbar. Maihar me Ali Akbar (sarod) aur Ravi Shankar (sitar) dono."
++   "extra_info_content": "🧠 Trick: Maihar = Maa ka ghar → 'Baba' (pita samaan) Allauddin ne sikhaya → beta Ali Akbar. Maihar me Ali Akbar (sarod) aur Ravi Shankar (sitar) dono.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 402.5,
++      "y": 431.9,
++      "label": "Maihar",
++      "title": "Maihar Gharana",
++      "detail": "Maihar — gharana ka kendra"
++     }
++    ]
++   }
+   },
+   {
+    "id": "bhendibazaar",
+@@ -217,7 +253,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#7c3aed",
+-   "extra_info_content": "🧠 Trick: Mandi Bazaar me 'Chhajju' sabzi bech raha tha, Lata Mangeshkar ne Amanat (jama) ki → Chhajju Khan, Amanat Ali, Lata."
++   "extra_info_content": "🧠 Trick: Mandi Bazaar me 'Chhajju' sabzi bech raha tha, Lata Mangeshkar ne Amanat (jama) ki → Chhajju Khan, Amanat Ali, Lata.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 213.0,
++      "y": 587.1,
++      "label": "Bhendi Bazaar, Mumbai",
++      "title": "Mandi (Bhendi) Bazaar Gharana",
++      "detail": "Bhendi Bazaar, Mumbai — gharana ka kendra"
++     }
++    ]
++   }
+   },
+   {
+    "id": "bettiah",
+@@ -229,7 +280,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#7c3aed",
+-   "extra_info_content": "🧠 Trick: Bettiah = 'Betiya' → Indra ki Betiya → Indra Kishore Mishra (dhrupad)."
++   "extra_info_content": "🧠 Trick: Bettiah = 'Betiya' → Indra ki Betiya → Indra Kishore Mishra (dhrupad).",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 491.8,
++      "y": 358.0,
++      "label": "Bettiah",
++      "title": "Bettiah Gharana",
++      "detail": "Bettiah — gharana ka kendra"
++     }
++    ]
++   }
+   },
+   {
+    "id": "kirana",
+@@ -241,7 +307,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#7c3aed",
+-   "extra_info_content": "🧠 Trick: Kirana store se Gangubai ne cream li, Prabha ne neem li → Gangubai Hangal, Prabha Atre. Bhimsen = Bheem jaisi taakat wali awaaz. Abdul KARIM = KIRANA (K-K)."
++   "extra_info_content": "🧠 Trick: Kirana store se Gangubai ne cream li, Prabha ne neem li → Gangubai Hangal, Prabha Atre. Bhimsen = Bheem jaisi taakat wali awaaz. Abdul KARIM = KIRANA (K-K).",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 317.4,
++      "y": 282.0,
++      "label": "Kirana (Kairana)",
++      "title": "Kirana Gharana",
++      "detail": "Kirana (Kairana) — gharana ka kendra"
++     }
++    ]
++   }
+   },
+   {
+    "id": "agra",
+@@ -253,7 +334,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#7c3aed",
+-   "extra_info_content": "🧠 Trick: Agra me 'Sujan' (sujaan = samajhdaar) damad mila Tansen ko → Haji Sujan Khan. Agra ka Faiyaz = 'fayda' dene wala."
++   "extra_info_content": "🧠 Trick: Agra me 'Sujan' (sujaan = samajhdaar) damad mila Tansen ko → Haji Sujan Khan. Agra ka Faiyaz = 'fayda' dene wala.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 337.0,
++      "y": 346.9,
++      "label": "Agra",
++      "title": "Agra Gharana",
++      "detail": "Agra — gharana ka kendra"
++     }
++    ]
++   }
+   },
+   {
+    "id": "tabla",
+diff --git a/data/notes/govt-exam/gs/static-gk/temples-architecture.json b/data/notes/govt-exam/gs/static-gk/temples-architecture.json
+index a5cf346..ced2e41 100644
+--- a/data/notes/govt-exam/gs/static-gk/temples-architecture.json
++++ b/data/notes/govt-exam/gs/static-gk/temples-architecture.json
+@@ -16,168 +16,28 @@
+     "file": "data/maps/india.svg",
+     "vbw": 1000,
+     "vbh": 1000,
+-    "caption": "Map: simplemaps.com — 23 pramukh mandir",
++    "caption": "Map: simplemaps.com",
+     "pins": [
+      {
+       "x": 529.8,
+       "y": 559.9,
+       "label": "Konark",
+       "title": "Konark Sun Temple",
+-      "detail": "Odisha — Black Pagoda, Narasimhadeva I."
++      "detail": "Black Pagoda — Narasimhadeva I."
+      },
+      {
+       "x": 523.6,
+       "y": 562.2,
+       "label": "Puri",
+       "title": "Jagannath Temple",
+-      "detail": "Odisha — Rath Yatra ke liye prasiddh."
++      "detail": "White Pagoda — Rath Yatra."
+      },
+      {
+-      "x": 339.4,
+-      "y": 850.9,
+-      "label": "Madurai",
+-      "title": "Meenakshi Temple",
+-      "detail": "Tamil Nadu — Pandya shasak."
+-     },
+-     {
+-      "x": 363.8,
+-      "y": 825.8,
+-      "label": "Thanjavur",
+-      "title": "Brihadeshwara Temple",
+-      "detail": "Tamil Nadu — Chola raja Rajaraja I."
+-     },
+-     {
+-      "x": 388.8,
+-      "y": 772.3,
+-      "label": "Mahabalipuram",
+-      "title": "Shore Temple",
+-      "detail": "Tamil Nadu — Pallava daur."
+-     },
+-     {
+-      "x": 367.8,
+-      "y": 869.6,
+-      "label": "Rameswaram",
+-      "title": "Ramanathaswamy Temple",
+-      "detail": "Tamil Nadu — char dham me se ek."
+-     },
+-     {
+-      "x": 261.5,
+-      "y": 184.7,
+-      "label": "Jammu",
+-      "title": "Raghunath Temple",
+-      "detail": "J&K — Ram ko samarpit."
+-     },
+-     {
+-      "x": 263.7,
+-      "y": 177.1,
+-      "label": "Katra",
+-      "title": "Vaishno Devi",
+-      "detail": "J&K — pahadi gufa mandir."
+-     },
+-     {
+-      "x": 154.9,
+-      "y": 530.7,
+-      "label": "Somnath",
+-      "title": "Somnath Temple",
+-      "detail": "Gujarat — pehla jyotirlinga."
+-     },
+-     {
+-      "x": 120.8,
+-      "y": 491.2,
+-      "label": "Dwarka",
+-      "title": "Dwarkadhish Temple",
+-      "detail": "Gujarat — Gomti nadi ke kinare."
+-     },
+-     {
+-      "x": 210.1,
+-      "y": 422.6,
+-      "label": "Mount Abu",
+-      "title": "Dilwara Jain Temple",
+-      "detail": "Rajasthan — Chalukya daur."
+-     },
+-     {
+-      "x": 225.2,
+-      "y": 329.0,
+-      "label": "Deshnok",
+-      "title": "Karni Mata Temple",
+-      "detail": "Rajasthan — chuhon ka mandir."
+-     },
+-     {
+-      "x": 299.7,
+-      "y": 692.9,
+-      "label": "Hampi",
+-      "title": "Virupaksha & Vittala Temple",
+-      "detail": "Karnataka — Vijayanagara daur."
+-     },
+-     {
+-      "x": 261.0,
+-      "y": 765.0,
+-      "label": "Mangaluru",
+-      "title": "Kadri Manjunath Temple",
+-      "detail": "Karnataka."
+-     },
+-     {
+-      "x": 664.8,
+-      "y": 377.3,
+-      "label": "Guwahati",
+-      "title": "Kamakhya Temple",
+-      "detail": "Assam — shakti peeth."
+-     },
+-     {
+-      "x": 372.1,
+-      "y": 242.8,
+-      "label": "Badrinath",
+-      "title": "Badrinath Temple",
+-      "detail": "Uttarakhand — char dham."
+-     },
+-     {
+-      "x": 362.1,
+-      "y": 243.1,
+-      "label": "Kedarnath",
+-      "title": "Kedarnath Temple",
+-      "detail": "Uttarakhand — jyotirlinga."
+-     },
+-     {
+-      "x": 570.6,
+-      "y": 442.7,
+-      "label": "Tarapith",
+-      "title": "Tarapith Temple",
+-      "detail": "West Bengal — shakti peeth."
+-     },
+-     {
+-      "x": 584.0,
+-      "y": 479.2,
+-      "label": "Dakshineswar",
+-      "title": "Dakshineswar Kali Temple",
+-      "detail": "West Bengal — Kolkata ke paas."
+-     },
+-     {
+-      "x": 583.5,
+-      "y": 483.0,
+-      "label": "Kalighat",
+-      "title": "Kalighat Kali Temple",
+-      "detail": "West Bengal — Kolkata."
+-     },
+-     {
+-      "x": 347.7,
+-      "y": 632.4,
+-      "label": "Hyderabad",
+-      "title": "Birla Mandir",
+-      "detail": "Telangana."
+-     },
+-     {
+-      "x": 374.5,
+-      "y": 615.4,
+-      "label": "Warangal",
+-      "title": "Bhadrakali Temple",
+-      "detail": "Telangana."
+-     },
+-     {
+-      "x": 262.0,
+-      "y": 217.1,
+-      "label": "Amritsar",
+-      "title": "Golden Temple",
+-      "detail": "Punjab — Harmandir Sahib."
++      "x": 523.3,
++      "y": 547.9,
++      "label": "Bhubaneswar",
++      "title": "Mukteshwar & Lingaraj",
++      "detail": "Kalinga sthapatya."
+      }
+     ]
+    }
+@@ -194,7 +54,29 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: Surya ki dhoop me koi bhi rahe → kala PAKODA ban jaata hai → Black Pagoda = Surya Mandir (Konark). Jagna = savera = white → Jagannath White Pagoda. ODIsha = 'oDessi hole' = side ho ja, warna black pakoda ban jaayega."
++   "extra_info_content": "🧠 Trick: Surya ki dhoop me koi bhi rahe → kala PAKODA ban jaata hai → Black Pagoda = Surya Mandir (Konark). Jagna = savera = white → Jagannath White Pagoda. ODIsha = 'oDessi hole' = side ho ja, warna black pakoda ban jaayega.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 529.8,
++      "y": 559.9,
++      "label": "Konark",
++      "title": "Black Pagoda",
++      "detail": "Konark Sun Temple, Odisha."
++     },
++     {
++      "x": 523.6,
++      "y": 562.2,
++      "label": "Puri",
++      "title": "White Pagoda",
++      "detail": "Jagannath Temple, Puri."
++     }
++    ]
++   }
+   },
+   {
+    "id": "mandir-builders",
+@@ -207,7 +89,36 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: Surya (nar) → Narasimha. Meena + KASI (kudaal) = Pandit log kasi nahi chalate → PANDE → Pandya. Brihad-ESHWAR = ishwar ki daya se raja RAJ karta hai → Rajaraja Chola. Dilwara: dil me jise baadte ho wo CHAL ke aata hai → Chalukya."
++   "extra_info_content": "🧠 Trick: Surya (nar) → Narasimha. Meena + KASI (kudaal) = Pandit log kasi nahi chalate → PANDE → Pandya. Brihad-ESHWAR = ishwar ki daya se raja RAJ karta hai → Rajaraja Chola. Dilwara: dil me jise baadte ho wo CHAL ke aata hai → Chalukya.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 529.8,
++      "y": 559.9,
++      "label": "Konark",
++      "title": "Narasimhadeva I",
++      "detail": "Ganga dynasty."
++     },
++     {
++      "x": 339.4,
++      "y": 850.9,
++      "label": "Madurai",
++      "title": "Meenakshi Temple",
++      "detail": "Pandya shasak."
++     },
++     {
++      "x": 363.8,
++      "y": 825.8,
++      "label": "Thanjavur",
++      "title": "Brihadeshwara",
++      "detail": "Rajaraja Chola I."
++     }
++    ]
++   }
+   },
+   {
+    "id": "jk-temples",
+@@ -220,7 +131,29 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: Raghunath = Ram (Raghukul); J&K map ka taaj → Ram ko taaj → Raghunath. Vaishno = VESH badal ke aatankwadi ghuste hain. Amarnath = jahan sabse zyada fight, wahan sabse zyada 'amar' (shaheed). Martand = MARna/MAAR-kaat. Kheer = barf ka rang kheer jaisa safed."
++   "extra_info_content": "🧠 Trick: Raghunath = Ram (Raghukul); J&K map ka taaj → Ram ko taaj → Raghunath. Vaishno = VESH badal ke aatankwadi ghuste hain. Amarnath = jahan sabse zyada fight, wahan sabse zyada 'amar' (shaheed). Martand = MARna/MAAR-kaat. Kheer = barf ka rang kheer jaisa safed.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 261.5,
++      "y": 184.7,
++      "label": "Jammu",
++      "title": "Raghunath Temple",
++      "detail": "Ram ko samarpit."
++     },
++     {
++      "x": 263.7,
++      "y": 177.1,
++      "label": "Katra",
++      "title": "Vaishno Devi",
++      "detail": "Pahadi gufa mandir."
++     }
++    ]
++   }
+   },
+   {
+    "id": "gujarat-temples",
+@@ -233,7 +166,36 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: GUJ-RAAT = raat gujaarna. Somnath: Somvaar aa gaya, 'nath uth le', raat yahin nahi gujaarni → Somnath. Dwarka samudra ke neeche → samundar ka kinara Gujarat. Dwarkadhish → Gomti (gota maarke jaana padega → GOmti). Swaminarayan: Narayan = Krishna, Krishna = Dwarkadhish. Galteshwar: GALAT kaam raat ko → Gujarat. Modhera: 'Mo' = main bhi raat ko DHERI (dher) ho jaata hoon. ⚠️ Delhi me bhi Akshardham hai, par 'Swaminarayan Akshardham' Gujarat me hota hai (PYQ)."
++   "extra_info_content": "🧠 Trick: GUJ-RAAT = raat gujaarna. Somnath: Somvaar aa gaya, 'nath uth le', raat yahin nahi gujaarni → Somnath. Dwarka samudra ke neeche → samundar ka kinara Gujarat. Dwarkadhish → Gomti (gota maarke jaana padega → GOmti). Swaminarayan: Narayan = Krishna, Krishna = Dwarkadhish. Galteshwar: GALAT kaam raat ko → Gujarat. Modhera: 'Mo' = main bhi raat ko DHERI (dher) ho jaata hoon. ⚠️ Delhi me bhi Akshardham hai, par 'Swaminarayan Akshardham' Gujarat me hota hai (PYQ).",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 154.9,
++      "y": 530.7,
++      "label": "Somnath",
++      "title": "Somnath Temple",
++      "detail": "Pehla jyotirlinga."
++     },
++     {
++      "x": 120.8,
++      "y": 491.2,
++      "label": "Dwarka",
++      "title": "Dwarkadhish",
++      "detail": "Gomti nadi ke kinare."
++     },
++     {
++      "x": 208.7,
++      "y": 462.6,
++      "label": "Gandhinagar",
++      "title": "Swaminarayan Akshardham",
++      "detail": "Adhunik mandir."
++     }
++    ]
++   }
+   },
+   {
+    "id": "karnataka-temples",
+@@ -246,7 +208,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: KARNATAKA = NATAK. Viru (Sehwag) team select karte time pakshpaat ka natak nahi karta → Virupaksha. Collar upar karne ka natak → Kollur (collar) Mookambika, mukam tak nahi pahuncha. Sharavan = 'bal ka gola' hone ka natak. Chamunda = 'chhoo chhoo' natak. Vithala = khaali (thaali) baitha aadmi natak karta hai. Hoysala = HOLEsale: purana maal sasta bechne ka natak → UNESCO 2023. Lad = zyada LAAD → Aankh me HOLE (Aihole) → Ladkhan. Buddha ke paas sone ka mandir? Natak → Karnataka (Tibetan Golden Temple). Navalinga: direct yaad (Rashtrakuta)."
++   "extra_info_content": "🧠 Trick: KARNATAKA = NATAK. Viru (Sehwag) team select karte time pakshpaat ka natak nahi karta → Virupaksha. Collar upar karne ka natak → Kollur (collar) Mookambika, mukam tak nahi pahuncha. Sharavan = 'bal ka gola' hone ka natak. Chamunda = 'chhoo chhoo' natak. Vithala = khaali (thaali) baitha aadmi natak karta hai. Hoysala = HOLEsale: purana maal sasta bechne ka natak → UNESCO 2023. Lad = zyada LAAD → Aankh me HOLE (Aihole) → Ladkhan. Buddha ke paas sone ka mandir? Natak → Karnataka (Tibetan Golden Temple). Navalinga: direct yaad (Rashtrakuta).",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 299.7,
++      "y": 692.9,
++      "label": "Hampi",
++      "title": "Virupaksha & Vittala",
++      "detail": "Vijayanagara sthapatya."
++     }
++    ]
++   }
+   },
+   {
+    "id": "karnataka-extra",
+@@ -259,7 +236,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: Direct yaad kar lo, koi trick nahi. ⚠️ Note: Asli me Kadri Manjunath Mangaluru me hai; exam me options me ye hi sahi mana gaya tha."
++   "extra_info_content": "🧠 Trick: Direct yaad kar lo, koi trick nahi. ⚠️ Note: Asli me Kadri Manjunath Mangaluru me hai; exam me options me ye hi sahi mana gaya tha.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 261.0,
++      "y": 765.0,
++      "label": "Mangaluru",
++      "title": "Kadri Manjunath",
++      "detail": "Shiv ka avtar Manjunath."
++     }
++    ]
++   }
+   },
+   {
+    "id": "assam-temples",
+@@ -272,7 +264,29 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: ASAM = ASAMAAN. KAAM kisi ka bhi samaan nahi hota, 'asamaan' hota hai → Kamakhya (Kaam) → Assam. Sukreswar: 'Shukr hai Bhagwan ka sab asamaan banaya' → Assam."
++   "extra_info_content": "🧠 Trick: ASAM = ASAMAAN. KAAM kisi ka bhi samaan nahi hota, 'asamaan' hota hai → Kamakhya (Kaam) → Assam. Sukreswar: 'Shukr hai Bhagwan ka sab asamaan banaya' → Assam.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 664.8,
++      "y": 377.3,
++      "label": "Guwahati",
++      "title": "Kamakhya Devi",
++      "detail": "Shakti peeth."
++     },
++     {
++      "x": 664.8,
++      "y": 377.3,
++      "label": "Guwahati",
++      "title": "Sukreswar Temple",
++      "detail": "Brahmaputra ke kinare."
++     }
++    ]
++   }
+   },
+   {
+    "id": "uttarakhand-temples",
+@@ -285,7 +299,29 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: Uttara-KHAND = pahadon ke hisse (khand). Badri-NATH + Kedar-NATH = dono 'nath' pahadi dham. Direct yaad. (Swarn Mandir = Punjab, Amritsar.)"
++   "extra_info_content": "🧠 Trick: Uttara-KHAND = pahadon ke hisse (khand). Badri-NATH + Kedar-NATH = dono 'nath' pahadi dham. Direct yaad. (Swarn Mandir = Punjab, Amritsar.)",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 372.1,
++      "y": 242.8,
++      "label": "Badrinath",
++      "title": "Badrinath Temple",
++      "detail": "Char dham."
++     },
++     {
++      "x": 362.1,
++      "y": 243.1,
++      "label": "Kedarnath",
++      "title": "Kedarnath Temple",
++      "detail": "Jyotirlinga."
++     }
++    ]
++   }
+   },
+   {
+    "id": "tamilnadu-temples",
+@@ -298,7 +334,36 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Master Trick: 'He Meenakshi, RAAM ki daya se ek baar tu mere se BAAHAR (Brihad) TU-MIL (Tamil), KAAM-KAAM ke saare RANG (Rang-nath) dikha doonga.' → Meenakshi, Rameswaram, Brihadeeswara, Tamilnadu, Kamakshi, Ranganathaswamy. Airavatesh: TANNA (tan ke) → 'tu mil to sahi, tanav dikhaunga'. Shore: 'tu mil to sahi, tera SHOR (awaaz) nikalwa dunga'. Kapaleeswarar: direct yaad, Shiv."
++   "extra_info_content": "🧠 Master Trick: 'He Meenakshi, RAAM ki daya se ek baar tu mere se BAAHAR (Brihad) TU-MIL (Tamil), KAAM-KAAM ke saare RANG (Rang-nath) dikha doonga.' → Meenakshi, Rameswaram, Brihadeeswara, Tamilnadu, Kamakshi, Ranganathaswamy. Airavatesh: TANNA (tan ke) → 'tu mil to sahi, tanav dikhaunga'. Shore: 'tu mil to sahi, tera SHOR (awaaz) nikalwa dunga'. Kapaleeswarar: direct yaad, Shiv.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 339.4,
++      "y": 850.9,
++      "label": "Madurai",
++      "title": "Meenakshi Temple",
++      "detail": "Pandya daur."
++     },
++     {
++      "x": 367.8,
++      "y": 869.6,
++      "label": "Rameswaram",
++      "title": "Ramanathaswamy",
++      "detail": "Char dham."
++     },
++     {
++      "x": 363.8,
++      "y": 825.8,
++      "label": "Thanjavur",
++      "title": "Brihadeshwara",
++      "detail": "Chola daur."
++     }
++    ]
++   }
+   },
+   {
+    "id": "westbengal-temples",
+@@ -311,7 +376,36 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: TAARA (sitara/Surya) pehle Poorv me, phir PEETH ki taraf Paschim me jaata hai → Tarapith = Paschim Bengal. Kaali (Kaala rang) → Bengal/Bihar side dhoop zyada → Dakshineswar + Kalighat Kali Mandir. Jangipur: JANG (lohe pe lagi) ka rang kaala → Bengal."
++   "extra_info_content": "🧠 Trick: TAARA (sitara/Surya) pehle Poorv me, phir PEETH ki taraf Paschim me jaata hai → Tarapith = Paschim Bengal. Kaali (Kaala rang) → Bengal/Bihar side dhoop zyada → Dakshineswar + Kalighat Kali Mandir. Jangipur: JANG (lohe pe lagi) ka rang kaala → Bengal.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 570.6,
++      "y": 442.7,
++      "label": "Tarapith",
++      "title": "Tarapith Temple",
++      "detail": "Shakti peeth."
++     },
++     {
++      "x": 584.0,
++      "y": 479.2,
++      "label": "Dakshineswar",
++      "title": "Dakshineswar Kali",
++      "detail": "Kolkata ke paas."
++     },
++     {
++      "x": 583.5,
++      "y": 483.0,
++      "label": "Kalighat",
++      "title": "Kalighat Kali",
++      "detail": "Kolkata."
++     }
++    ]
++   }
+   },
+   {
+    "id": "rajasthan-temples",
+@@ -324,7 +418,29 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: Dilwara = dil me BAADA jise, usse RAJA ka sthaan deta ho → RAJasthan; wo CHAL ke aata hai → Chalukya. Karni = RAJA ke sthaan par baithe ho to maatao/bahno ke prati achchhe KARM karni padegi + unhe CHUHON se bachana → Karni Mata = chuhon wala mandir. Govind = Krishna (raja se bhi upar). Eklingji: EK-LINGji → KALING → raja ka sthaan."
++   "extra_info_content": "🧠 Trick: Dilwara = dil me BAADA jise, usse RAJA ka sthaan deta ho → RAJasthan; wo CHAL ke aata hai → Chalukya. Karni = RAJA ke sthaan par baithe ho to maatao/bahno ke prati achchhe KARM karni padegi + unhe CHUHON se bachana → Karni Mata = chuhon wala mandir. Govind = Krishna (raja se bhi upar). Eklingji: EK-LINGji → KALING → raja ka sthaan.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 210.1,
++      "y": 422.6,
++      "label": "Mount Abu",
++      "title": "Dilwara Jain Temple",
++      "detail": "Chalukya daur."
++     },
++     {
++      "x": 225.2,
++      "y": 329.0,
++      "label": "Deshnok",
++      "title": "Karni Mata Temple",
++      "detail": "Chuhon ka mandir."
++     }
++    ]
++   }
+   },
+   {
+    "id": "telangana-temples",
+@@ -337,7 +453,29 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: TEL-ANGANA = TEL lagana. BIRLA = BHIDLE (tel lagake bhidoge to grip nahi banegi). BhadraKALI: KALA tel koi nahi lagata. KALEshwar MUKTEshwar: kaale tel se mukti. CHILKUR: chhote chilkut bachche kaala tel laga lete hain. YADAgiri: unhe yaad nahi rehta (yaad se gir jaata hai) isliye."
++   "extra_info_content": "🧠 Trick: TEL-ANGANA = TEL lagana. BIRLA = BHIDLE (tel lagake bhidoge to grip nahi banegi). BhadraKALI: KALA tel koi nahi lagata. KALEshwar MUKTEshwar: kaale tel se mukti. CHILKUR: chhote chilkut bachche kaala tel laga lete hain. YADAgiri: unhe yaad nahi rehta (yaad se gir jaata hai) isliye.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 347.7,
++      "y": 632.4,
++      "label": "Hyderabad",
++      "title": "Birla Mandir",
++      "detail": "Telangana."
++     },
++     {
++      "x": 374.5,
++      "y": 615.4,
++      "label": "Warangal",
++      "title": "Bhadrakali Temple",
++      "detail": "Kakatiya daur."
++     }
++    ]
++   }
+   },
+   {
+    "id": "punjab-temple",
+@@ -350,7 +488,22 @@
+    ],
+    "has_extra_info": true,
+    "extra_info_btn_color": "#0d9488",
+-   "extra_info_content": "🧠 Trick: Swarn (sone) wala mandir = Punjab. Direct yaad."
++   "extra_info_content": "🧠 Trick: Swarn (sone) wala mandir = Punjab. Direct yaad.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com",
++    "pins": [
++     {
++      "x": 262.0,
++      "y": 217.1,
++      "label": "Amritsar",
++      "title": "Golden Temple",
++      "detail": "Harmandir Sahib."
++     }
++    ]
++   }
+   }
+  ]
+ }
+\ No newline at end of file

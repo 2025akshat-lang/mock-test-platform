@@ -1,0 +1,2239 @@
+diff --git a/data/notes/govt-exam/gs/static-gk/indian-organization.json b/data/notes/govt-exam/gs/static-gk/indian-organization.json
+index 430438b..97e23da 100644
+--- a/data/notes/govt-exam/gs/static-gk/indian-organization.json
++++ b/data/notes/govt-exam/gs/static-gk/indian-organization.json
+@@ -1,490 +1,928 @@
+ {
+-  "notes_list": [
+-    {
+-      "id": "supreme-court",
+-      "title": "⚖️ Supreme Court of India",
+-      "basic_overview": "📅 Established: 28 January 1950\n📜 Article: 124\n❤️ Article 32: Samvidhan ka Hridaya\n👨‍⚖️ First CJI: Harilal Kania\n👩‍⚖️ First Woman Justice: Fathima M. Beevi\n👨‍⚖️ Current CJI: B. R. Gavai",
+-      "tags": ["static-gk", "organizations", "polity", "important"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: Supreme Court = Samvidhan ki highest judicial authority. Article 124 → Supreme Court ki establishment/constitution se joda hua. Article 32 ko Dr. B. R. Ambedkar ne Samvidhan ka 'Heart and Soul' kaha tha."
+-    },
+-    {
+-      "id": "sebi",
+-      "title": "📈 SEBI – Securities and Exchange Board of India",
+-      "basic_overview": "📅 Established: 12 April 1988\n📜 Statutory Status: SEBI Act 1992 (30 Jan 1992)\n📍 Headquarters: Mumbai\n👤 Current Chairman: Tuhin Kanta Pandey\n🎯 Agenda: Share bazaron mein niveshakon ke hiton ki raksha",
+-      "tags": ["static-gk", "organizations", "banking", "economy"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: SEBI = Share market ki SECURITY. SEBI ko yaad rakho → Securities + Exchange + Board + India. Main focus = investors ke interests ki protection."
+-    },
+-    {
+-      "id": "drdo",
+-      "title": "🛡️ DRDO – Defence Research and Development Organisation",
+-      "basic_overview": "📅 Established: 1958\n📍 Headquarters: Delhi\n👤 CEO: Sameer V. Kamat",
+-      "tags": ["static-gk", "organizations", "defence", "science"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: DRDO = Defence Research & Development Organisation → Defence ke liye Research + Development. 1958 ko DRDO se directly link karke yaad rakho."
+-    },
+-    {
+-      "id": "railway-board",
++ "notes_list": [
++  {
++   "id": "supreme-court",
++   "title": "⚖️ Supreme Court of India",
++   "basic_overview": "📅 Established: 28 January 1950\n📜 Article: 124\n❤️ Article 32: Samvidhan ka Hridaya\n👨‍⚖️ First CJI: Harilal Kania\n👩‍⚖️ First Woman Justice: Fathima M. Beevi\n👨‍⚖️ Current CJI: B. R. Gavai",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "polity",
++    "important"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: Supreme Court = Samvidhan ki highest judicial authority. Article 124 → Supreme Court ki establishment/constitution se joda hua. Article 32 ko Dr. B. R. Ambedkar ne Samvidhan ka 'Heart and Soul' kaha tha.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com — 21 sansthanon ke headquarters",
++    "pins": [
++     {
++      "x": 214.2,
++      "y": 583.6,
++      "label": "📈 SEBI",
++      "title": "📈 SEBI",
++      "detail": "Mumbai — headquarters."
++     },
++     {
++      "x": 317.6,
++      "y": 305.1,
++      "label": "🛡️ DRDO",
++      "title": "🛡️ DRDO",
++      "detail": "Delhi — headquarters."
++     },
++     {
++      "x": 317.6,
++      "y": 305.1,
++      "label": "🚆 Bharatiya Railway Board",
+       "title": "🚆 Bharatiya Railway Board",
+-      "basic_overview": "📅 Established: March 1905\n📍 Headquarters: New Delhi\n👤 CEO: Satish Kumar",
+-      "tags": ["static-gk", "organizations", "railways", "transport"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: Railway Board → Railway ka central board. March 1905 = Railway Board ko yaad rakhne ki key date."
+-    },
+-    {
+-      "id": "indian-olympic-association",
+-      "title": "🏅 IOC – Indian Olympic Association",
+-      "basic_overview": "📅 Established: 1927\n📍 Headquarters: New Delhi\n👥 Founders: Sir Dorabji Tata, A. G. Noehren",
+-      "tags": ["static-gk", "organizations", "sports"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: Indian Olympic Association = India + Olympics. 1927 ko sports organizations ke context mein yaad rakho. Founders: Dorabji Tata + A. G. Noehren."
+-    },
+-    {
+-      "id": "cisf",
+-      "title": "🛡️ CISF – Central Industrial Security Force",
+-      "basic_overview": "📅 Established: 10 March 1969\n📍 Headquarters: New Delhi\n👤 DG: Rajwinder Singh Bhatti\n🎯 Motto: Sanrakshan evam Suraksha",
+-      "tags": ["static-gk", "organizations", "defence", "security"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: CISF = Industrial installations ki Security Force. 'Sanrakshan evam Suraksha' → CISF ka direct motto."
+-    },
+-    {
+-      "id": "rbi",
+-      "title": "🏦 RBI – Reserve Bank of India",
+-      "basic_overview": "📅 Established: 1 April 1935\n📜 Commission: Hilton Young Commission\n🇮🇳 Nationalization: 1 January 1949\n📍 Headquarters: Mumbai\n👤 First Governor: Osborne Smith\n🇮🇳 First Indian Governor: C. D. Deshmukh\n👤 Current Governor: Sanjay Malhotra",
+-      "tags": ["static-gk", "organizations", "banking", "economy", "important"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: RBI = India ka central banking institution. 1935 = establishment, 1949 = nationalization. Hilton Young Commission ko RBI se connect karo. First Indian Governor = C. D. Deshmukh."
+-    },
+-    {
+-      "id": "cii",
+-      "title": "🏭 CII – Confederation of Indian Industry",
+-      "basic_overview": "📅 Established: 1895\n📍 Headquarters: New Delhi\n👤 CEO: Sanjiv Puri",
+-      "tags": ["static-gk", "organizations", "industry", "economy"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: CII = Indian Industry ka representative organization. CII ko 'Industry' word se directly connect karke yaad rakho."
+-    },
+-    {
+-      "id": "niti-aayog",
+-      "title": "🏛️ NITI Aayog – National Institution for Transforming India",
+-      "basic_overview": "📅 Established: 1 January 2015\n📍 Headquarters: New Delhi\n👑 Chairman: PM\n👤 Vice-Chairman: Suman Bery\n👤 CEO: B. V. R. Subrahmanyam",
+-      "tags": ["static-gk", "organizations", "polity", "economy", "important"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: NITI = National Institution for Transforming India. 2015 mein Planning Commission ke replacement ke roop mein NITI Aayog ko yaad karo. Chairman = Prime Minister."
+-    },
+-    {
+-      "id": "ndrf",
+-      "title": "🚨 NDRF – National Disaster Response Force",
+-      "basic_overview": "📅 Established: 19 January 2006\n🎯 Motto: Aapda Seva Sadaiv Sarvatra\n👤 DG: Piyush Anand",
+-      "tags": ["static-gk", "organizations", "disaster-management"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: NDRF = Disaster Response Force. 'Aapda Seva Sadaiv Sarvatra' → disaster ke time seva, hamesha aur har jagah."
+-    },
+-    {
+-      "id": "uidai",
+-      "title": "🪪 UIDAI – Unique Identification Authority of India",
+-      "basic_overview": "📅 Established: 28 January 2009\n📍 Headquarters: Delhi\n👤 CEO: Bhubnesh Kumar",
+-      "tags": ["static-gk", "organizations", "government", "aadhaar"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: UIDAI = Unique Identification Authority → Aadhaar se direct connection. 28 January 2009 ko UIDAI se link karo."
+-    },
+-    {
+-      "id": "trai",
+-      "title": "📡 TRAI – Telecom Regulatory Authority of India",
+-      "basic_overview": "📅 Established: 20 February 1997\n👤 CEO: Anil Kumar Lahoti",
+-      "tags": ["static-gk", "organizations", "telecom"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: TRAI = Telecom Regulatory Authority of India → Telecom sector ka regulator. TRAI ko 'Telephone/Telecom Regulation' se yaad rakho."
+-    },
+-    {
+-      "id": "pnb",
+-      "title": "🏦 Punjab National Bank – PNB",
+-      "basic_overview": "📅 Established: 19 May 1894\n👤 Chairman: Ashok Chandra\n🎯 Motto: The name you can bank upon",
+-      "tags": ["static-gk", "organizations", "banking"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: PNB = Punjab National Bank. 1894 → important old Indian bank. Motto mein 'bank upon' directly PNB se connect hota hai."
+-    },
+-    {
+-      "id": "csir",
+-      "title": "🔬 CSIR – Council of Scientific and Industrial Research",
+-      "basic_overview": "📅 Established: 26 September 1942\n👤 CEO: Nallathamby Kalaiselvi",
+-      "tags": ["static-gk", "organizations", "science", "research"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: CSIR = Scientific + Industrial Research. Science aur industry dono words ko CSIR ke naam se directly connect karo."
+-    },
+-    {
+-      "id": "nsg",
+-      "title": "🛡️ NSG – National Security Guard",
+-      "basic_overview": "📅 Established: 22 September 1986\n👤 DG: B. Srinivasan\n🎯 Motto: Sarvatra Sarvottam Suraksha",
+-      "tags": ["static-gk", "organizations", "security", "defence"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: NSG = National Security Guard. Motto mein 'Sarvottam Suraksha' → Security Guard ko direct yaad karata hai."
+-    },
+-    {
+-      "id": "itbp",
+-      "title": "🏔️ ITBP – Indo-Tibetan Border Police",
+-      "basic_overview": "📅 Established: 1962\n👤 DG: Rahul Rasgotra",
+-      "tags": ["static-gk", "organizations", "security", "border-forces"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: ITBP = Indo-Tibetan Border Police → India-Tibet border. 1962 ko China/Tibet border security context se yaad rakho."
+-    },
+-    {
+-      "id": "crpf",
+-      "title": "🛡️ CRPF – Central Reserve Police Force",
+-      "basic_overview": "📅 Established: 27 July 1939\n👤 DG: Anish Dayal Singh",
+-      "tags": ["static-gk", "organizations", "security", "police"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: CRPF = Central Reserve Police Force. 'Central + Reserve + Police' ko naam ke through directly remember karo."
+-    },
+-    {
+-      "id": "nabard",
+-      "title": "🌾 NABARD – National Bank for Agriculture and Rural Development",
+-      "basic_overview": "📅 Established: 1982\n📍 Headquarters: Mumbai\n👤 CEO: K. V. Shaji",
+-      "tags": ["static-gk", "organizations", "banking", "agriculture", "rural-development"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: NABARD naam mein hi Agriculture + Rural Development ka clue hai. NABARD = rural/agricultural development finance."
+-    },
+-    {
+-      "id": "nasscom",
+-      "title": "💻 NASSCOM – National Association of Software and Service Companies",
+-      "basic_overview": "📅 Established: 1998\n👤 CEO: Rajesh Nambiar",
+-      "tags": ["static-gk", "organizations", "computer", "it", "industry"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: NASSCOM = Software + Services Companies. Computer/IT industry se NASSCOM ko direct connect karo."
+-    },
+-    {
+-      "id": "upsc",
+-      "title": "🏛️ UPSC – Union Public Service Commission",
+-      "basic_overview": "📅 Established: 1 October 1926\n📜 Article: 315",
+-      "tags": ["static-gk", "organizations", "polity", "constitutional-body", "exams"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: UPSC = Union Public Service Commission. Article 315 → Public Service Commissions. 1 October 1926 ko UPSC se link karo."
+-    },
+-    {
+-      "id": "ficci",
+-      "title": "🏢 FICCI – Federation of Indian Chambers of Commerce & Industry",
+-      "basic_overview": "📅 Established: 1927\n👤 CEO: Subhrakant Panda",
+-      "tags": ["static-gk", "organizations", "industry", "economy"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: FICCI = Indian Commerce + Industry chambers ka federation. Commerce aur Industry dono ko naam se connect karo."
+-    },
+-    {
+-      "id": "bcci",
+-      "title": "🏏 BCCI – Board of Control for Cricket in India",
+-      "basic_overview": "📅 Established: 1928\n📍 Headquarters: Mumbai\n👤 CEO: Roger Binny",
+-      "tags": ["static-gk", "organizations", "sports", "cricket"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: BCCI = Cricket in India ka Board. BCCI ko India + Cricket se direct connect karo. 1928 = establishment."
+-    },
+-    {
+-      "id": "isro",
+-      "title": "🚀 ISRO – Indian Space Research Organisation",
+-      "basic_overview": "📅 Established: 1969\n👤 CEO: S. Somanath\n🎯 Ideology: Manav jati ki seva mein antariksh praudyogiki",
+-      "tags": ["static-gk", "organizations", "space", "science", "important"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: ISRO = Indian Space Research Organisation → Space + Research. 1969 ko ISRO ke establishment year ke roop mein yaad rakho."
+-    },
+-    {
+-      "id": "irdai",
+-      "title": "🛡️ IRDAI – Insurance Regulatory and Development Authority of India",
+-      "basic_overview": "📅 Established: 1999\n📍 Headquarters: Hyderabad\n👤 CEO: Debasish Panda",
+-      "tags": ["static-gk", "organizations", "insurance", "economy"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: IRDAI = Insurance Regulatory + Development Authority. Insurance sector ka regulator yaad karo."
+-    },
+-    {
+-      "id": "nhb",
+-      "title": "🏠 NHB – National Housing Bank",
+-      "basic_overview": "📅 Established: 9 July 1988\n📍 Headquarters: New Delhi\n👤 CFO: Sanjay Shukla",
+-      "tags": ["static-gk", "organizations", "banking", "housing"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: NHB = National Housing Bank → Housing finance/banking se direct connection. 9 July 1988 = establishment."
+-    },
+-    {
+-      "id": "bsnl",
+-      "title": "📞 BSNL – Bharat Sanchar Nigam Limited",
+-      "basic_overview": "📅 Established: 2000\n👤 CEO: P. K. Purwar",
+-      "tags": ["static-gk", "organizations", "telecom", "psu"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: BSNL = Bharat Sanchar → communication/telecom. 'Sanchar' word ko telecom se direct connect karo."
+-    },
+-    {
+-      "id": "nalco",
+-      "title": "⚙️ NALCO – National Aluminium Company",
+-      "basic_overview": "📅 Established: 1981\n👤 CEO: Sridhar Patra",
+-      "tags": ["static-gk", "organizations", "psu", "industry"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: NALCO ke naam mein Aluminium ka direct clue hai. NALCO = National Aluminium Company."
+-    },
+-    {
+-      "id": "icai",
+-      "title": "📊 ICAI – Institute of Chartered Accountants of India",
+-      "basic_overview": "📅 Established: 1949\n👤 CEO: Ranjeet Kumar Agarwal",
+-      "tags": ["static-gk", "organizations", "finance", "accountancy"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: ICAI = Chartered Accountants ka professional institute. 'CA' ko ICAI ke beech mein identify karo."
+-    },
+-    {
+-      "id": "hdfc",
+-      "title": "🏦 HDFC – Housing Development Finance Corporation",
+-      "basic_overview": "📅 Established: 1994\n📍 Headquarters: Mumbai\n👤 CEO: Sashi Jagdishan\n🎯 Motto: We understand your world",
+-      "tags": ["static-gk", "organizations", "banking", "finance", "housing"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: HDFC = Housing Development Finance Corporation. H = Housing, D = Development, F = Finance, C = Corporation."
+-    },
+-    {
+-      "id": "cvc",
+-      "title": "🔎 CVC – Central Vigilance Commission",
+-      "basic_overview": "📅 Established: 11 February 1964\n👤 CEO: Praveen Kumar Srivastava",
+-      "tags": ["static-gk", "organizations", "polity", "vigilance"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: CVC = Central Vigilance Commission → Vigilance = monitoring/checking. 'V' ko Vigilance se direct connect karo."
+-    },
+-    {
+-      "id": "fci",
+-      "title": "🌾 FCI – Food Corporation of India",
+-      "basic_overview": "📅 Established: 11 January 1965\n👤 CEO: Ashutosh Agnihotri",
+-      "tags": ["static-gk", "organizations", "food", "agriculture"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: FCI = Food Corporation of India. F = Food → naam se hi direct answer."
+-    },
+-    {
+-      "id": "nse",
+-      "title": "📈 NSE – National Stock Exchange of India",
+-      "basic_overview": "📅 Established: 1992\n📍 Headquarters: Mumbai\n👤 CEO: Ashishkumar Chauhan",
+-      "tags": ["static-gk", "organizations", "stock-market", "economy"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: NSE = National Stock Exchange → Stock market se direct connection. Mumbai = major financial centre."
+-    },
+-    {
+-      "id": "cag",
+-      "title": "📑 CAG – Comptroller and Auditor General of India",
+-      "basic_overview": "📅 Established: 1858\n👤 CEO: K. Sanjay Murthy",
+-      "tags": ["static-gk", "organizations", "polity", "audit"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: CAG = Comptroller + Auditor General → Government accounts ka audit. 'Auditor' word ko CAG se direct connect karo."
+-    },
+-    {
+-      "id": "sidbi",
+-      "title": "🏭 SIDBI – Small Industries Development Bank of India",
+-      "basic_overview": "📅 Established: 2 April 1990\n📍 Headquarters: Lucknow, U.P.\n👤 CEO: Manoj Mittal",
+-      "tags": ["static-gk", "organizations", "banking", "msme", "industry"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: SIDBI = Small Industries Development Bank → Small Industries/MSME finance se direct connection. Headquarters = Lucknow."
+-    },
+-    {
+-      "id": "bis",
+-      "title": "📏 BIS – Bureau of Indian Standards",
+-      "basic_overview": "📅 Established: 23 December 1986\n🏛️ Founders: Bharatiya Sansad",
+-      "tags": ["static-gk", "organizations", "standards", "quality"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: BIS = Indian Standards. Quality/standardization ko BIS se direct connect karo. ISI mark bhi standards context mein important hai."
+-    },
+-    {
+-      "id": "fssai",
+-      "title": "🍱 FSSAI – Food Safety and Standards Authority of India",
+-      "basic_overview": "📅 Established: 5 September 2008\n👤 CEO: G. Kamala Vardhana Rao",
+-      "tags": ["static-gk", "organizations", "food", "health", "standards"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: FSSAI = Food Safety + Standards. Food safety aur food standards ko FSSAI se directly connect karo."
+-    },
+-    {
+-      "id": "ifci",
+-      "title": "🏦 IFCI – Industrial Finance Corporation of India",
+-      "basic_overview": "📅 Established: 1 July 1948",
+-      "tags": ["static-gk", "organizations", "finance", "industry"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: IFCI = Industrial Finance Corporation of India. 'Industrial Finance' ko IFCI acronym se direct yaad karo."
+-    },
+-    {
+-      "id": "cdsl",
+-      "title": "📊 CDSL – Central Depository Services Limited",
+-      "basic_overview": "📅 Established: February 1999\n📍 Headquarters: Mumbai\n👤 CEO: Nehal Vora",
+-      "tags": ["static-gk", "organizations", "stock-market", "finance"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: CDSL = Central Depository Services → shares/securities ke dematerialized records/depository system se connection."
+-    },
+-    {
+-      "id": "lic",
+-      "title": "🛡️ LIC – Life Insurance Corporation of India",
+-      "basic_overview": "📅 Established: 1 September 1956\n📍 Headquarters: 1 September 1956\n👤 CEO: Siddhartha Mohanty",
+-      "tags": ["static-gk", "organizations", "insurance", "finance"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: LIC = Life Insurance Corporation → Life Insurance ko LIC se direct connect karo. Source data mein headquarters field bhi 1 September 1956 diya gaya hai."
+-    },
+-    {
+-      "id": "hpcl",
+-      "title": "⛽ HPCL – Hindustan Petroleum Corporation Limited",
+-      "basic_overview": "📅 Established: 1974\n📍 Headquarters: Mumbai\n👤 CEO: Vikas Kaushal",
+-      "tags": ["static-gk", "organizations", "psu", "petroleum"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: HPCL = Hindustan Petroleum Corporation Limited → Petroleum sector ka PSU. Mumbai headquarters ko HPCL se connect karo."
+-    },
+-    {
+-      "id": "ongc",
+-      "title": "🛢️ ONGC – Oil and Natural Gas Corporation",
+-      "basic_overview": "📅 Established: 14 August 1956\n👤 CEO: Arun Kumar Singh",
+-      "tags": ["static-gk", "organizations", "psu", "petroleum", "energy"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: ONGC = Oil + Natural Gas Corporation. Naam mein hi Oil aur Gas dono ka clue hai."
+-    },
+-    {
+-      "id": "sbi",
+-      "title": "🏦 SBI – State Bank of India",
+-      "basic_overview": "📅 Established: 1 July 1955\n📍 Headquarters: Mumbai\n👤 CEO: Challa Sreenivasulu Setty",
+-      "tags": ["static-gk", "organizations", "banking", "finance", "important"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: SBI = State Bank of India. 1 July 1955 ko SBI se directly connect karo. Headquarters = Mumbai."
+-    },
+-    {
+-      "id": "barc",
+-      "title": "⚛️ BARC – Bhabha Atomic Research Centre",
+-      "basic_overview": "📅 Established: January 1954\n📍 Headquarters: Mumbai\n👤 Director: Vivek Bhasin",
+-      "tags": ["static-gk", "organizations", "science", "nuclear", "research"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: BARC = Bhabha + Atomic Research Centre. Atomic/Nuclear research ko BARC se direct connect karo."
+-    },
+-    {
+-      "id": "vssc",
+-      "title": "🚀 VSSC – Vikram Sarabhai Space Centre",
+-      "basic_overview": "📅 Established: 21 November 1963\n📍 Headquarters: Thiruvananthapuram\n👤 CEO: Dr. S. Unnikrishnan Nair",
+-      "tags": ["static-gk", "organizations", "space", "isro", "science"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: VSSC = Vikram Sarabhai Space Centre → Space research + Vikram Sarabhai. Location = Thiruvananthapuram."
+-    },
+-    {
+-      "id": "cbi",
+-      "title": "🔍 CBI – Central Bureau of Investigation",
+-      "basic_overview": "📅 Established: 1963\n👤 CEO: Praveen Sood",
+-      "tags": ["static-gk", "organizations", "investigation", "polity"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: CBI = Central Bureau of Investigation → Investigation ko CBI se direct connect karo."
+-    },
+-    {
+-      "id": "assocham",
+-      "title": "🏢 ASSOCHAM – Associated Chambers of Commerce and Industry of India",
+-      "basic_overview": "📅 Established: 1920\n👤 CEO: Sanjay Nayar",
+-      "tags": ["static-gk", "organizations", "industry", "commerce"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: ASSOCHAM = Associated Chambers + Commerce + Industry. Commerce aur Industry chambers ko ASSOCHAM se yaad rakho."
+-    },
+-    {
+-      "id": "cbdt",
+-      "title": "💰 CBDT – Central Board of Direct Taxes",
+-      "basic_overview": "📅 Established: 1963\n👤 CEO: Ravi Agrawal",
+-      "tags": ["static-gk", "organizations", "taxation", "economy"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: CBDT = Central Board of Direct Taxes → Direct Tax = Income Tax type taxes. CBDT ko direct taxation se connect karo."
+-    },
+-    {
+-      "id": "bse",
+-      "title": "📈 BSE – Bombay Stock Exchange",
+-      "basic_overview": "📅 Established: 1875\n👤 CEO: Sundararaman Ramamurthy",
+-      "tags": ["static-gk", "organizations", "stock-market", "economy", "important"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: BSE = Bombay Stock Exchange. 1875 ko Indian stock market history ke context mein yaad rakho."
+-    },
+-    {
+-      "id": "nia",
+-      "title": "🔍 NIA – National Investigation Agency",
+-      "basic_overview": "📅 Established: 31 December 2008\n👤 CEO: Sadanand Vasant Date",
+-      "tags": ["static-gk", "organizations", "investigation", "security"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: NIA = National Investigation Agency → National-level investigation. NIA ko investigation/security se direct connect karo."
+-    },
+-    {
+-      "id": "bsf",
+-      "title": "🛡️ BSF – Border Security Force",
+-      "basic_overview": "📅 Established: 1 December 1965\n🎯 Motto: Jeevan Paryant Kartavya (Duty Unto Death)\n👤 DG: Daljit Singh Chawdhary",
+-      "tags": ["static-gk", "organizations", "security", "border-forces"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: BSF = Border Security Force → Border = BSF. 1 December 1965 ko BSF establishment ke saath yaad karo. Motto = Duty Unto Death."
+-    },
+-    {
+-      "id": "iffco",
+-      "title": "🌾 IFFCO – Indian Farmers Fertiliser Cooperative Limited",
+-      "basic_overview": "📅 Established: 3 November 1967\n👤 CEO: Dilip Sanghani",
+-      "tags": ["static-gk", "organizations", "agriculture", "fertilizer", "cooperative"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: IFFCO = Farmers + Fertiliser + Cooperative. Agriculture/fertilizer sector se direct connection."
+-    },
+-    {
+-      "id": "iba",
+-      "title": "🏦 IBA – Indian Banks' Association",
+-      "basic_overview": "📅 Established: 26 September 1946\n👤 CEO: M. V. Rao",
+-      "tags": ["static-gk", "organizations", "banking", "finance"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: IBA = Indian Banks' Association → Indian Banks ka association. Banking sector se direct connection."
+-    },
+-    {
+-      "id": "cbic",
+-      "title": "💰 CBIC – Central Board of Indirect Taxes and Customs",
+-      "basic_overview": "📅 Established: 1 January 1964\n👤 CEO: Sanjay Kumar Agarwal",
+-      "tags": ["static-gk", "organizations", "taxation", "customs", "economy"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: CBIC = Central Board of Indirect Taxes + Customs. Indirect tax + Customs ko CBIC se direct connect karo."
+-    },
+-    {
+-      "id": "election-commission",
+-      "title": "🗳️ Election Commission of India",
+-      "basic_overview": "📅 Established: 25 January 1950\n👤 First CEC: Sukumar Sen\n👤 Current CEC: Gyanesh Kumar",
+-      "tags": ["static-gk", "organizations", "polity", "elections", "important"],
+-      "has_extra_info": true,
+-      "extra_info_btn_color": "#0d9488",
+-      "extra_info_content": "🧠 Trick: Election Commission = Elections conduct karne wali constitutional authority. 25 January 1950 → National Voters' Day bhi isi date se linked hai. First CEC = Sukumar Sen."
+-    }
+-  ]
+-        }
++      "detail": "New Delhi — headquarters."
++     },
++     {
++      "x": 317.6,
++      "y": 305.1,
++      "label": "🏅 IOC",
++      "title": "🏅 IOC",
++      "detail": "New Delhi — headquarters."
++     },
++     {
++      "x": 317.6,
++      "y": 305.1,
++      "label": "🛡️ CISF",
++      "title": "🛡️ CISF",
++      "detail": "New Delhi — headquarters."
++     },
++     {
++      "x": 214.2,
++      "y": 583.6,
++      "label": "🏦 RBI",
++      "title": "🏦 RBI",
++      "detail": "Mumbai — headquarters."
++     },
++     {
++      "x": 317.6,
++      "y": 305.1,
++      "label": "🏭 CII",
++      "title": "🏭 CII",
++      "detail": "New Delhi — headquarters."
++     },
++     {
++      "x": 317.6,
++      "y": 305.1,
++      "label": "🏛️ NITI Aayog",
++      "title": "🏛️ NITI Aayog",
++      "detail": "New Delhi — headquarters."
++     },
++     {
++      "x": 317.6,
++      "y": 305.1,
++      "label": "🪪 UIDAI",
++      "title": "🪪 UIDAI",
++      "detail": "Delhi — headquarters."
++     },
++     {
++      "x": 214.2,
++      "y": 583.6,
++      "label": "🌾 NABARD",
++      "title": "🌾 NABARD",
++      "detail": "Mumbai — headquarters."
++     },
++     {
++      "x": 214.2,
++      "y": 583.6,
++      "label": "🏏 BCCI",
++      "title": "🏏 BCCI",
++      "detail": "Mumbai — headquarters."
++     },
++     {
++      "x": 348.2,
++      "y": 633.0,
++      "label": "🛡️ IRDAI",
++      "title": "🛡️ IRDAI",
++      "detail": "Hyderabad — headquarters."
++     },
++     {
++      "x": 317.6,
++      "y": 305.1,
++      "label": "🏠 NHB",
++      "title": "🏠 NHB",
++      "detail": "New Delhi — headquarters."
++     },
++     {
++      "x": 214.2,
++      "y": 583.6,
++      "label": "🏦 HDFC",
++      "title": "🏦 HDFC",
++      "detail": "Mumbai — headquarters."
++     },
++     {
++      "x": 214.2,
++      "y": 583.6,
++      "label": "📈 NSE",
++      "title": "📈 NSE",
++      "detail": "Mumbai — headquarters."
++     },
++     {
++      "x": 407.0,
++      "y": 356.5,
++      "label": "🏭 SIDBI",
++      "title": "🏭 SIDBI",
++      "detail": "Lucknow — headquarters."
++     },
++     {
++      "x": 214.2,
++      "y": 583.6,
++      "label": "📊 CDSL",
++      "title": "📊 CDSL",
++      "detail": "Mumbai — headquarters."
++     },
++     {
++      "x": 214.2,
++      "y": 583.6,
++      "label": "⛽ HPCL",
++      "title": "⛽ HPCL",
++      "detail": "Mumbai — headquarters."
++     },
++     {
++      "x": 214.2,
++      "y": 583.6,
++      "label": "🏦 SBI",
++      "title": "🏦 SBI",
++      "detail": "Mumbai — headquarters."
++     },
++     {
++      "x": 214.2,
++      "y": 583.6,
++      "label": "⚛️ BARC",
++      "title": "⚛️ BARC",
++      "detail": "Mumbai — headquarters."
++     },
++     {
++      "x": 311.2,
++      "y": 892.1,
++      "label": "🚀 VSSC",
++      "title": "🚀 VSSC",
++      "detail": "Thiruvananthapuram — headquarters."
++     }
++    ]
++   }
++  },
++  {
++   "id": "sebi",
++   "title": "📈 SEBI – Securities and Exchange Board of India",
++   "basic_overview": "📅 Established: 12 April 1988\n📜 Statutory Status: SEBI Act 1992 (30 Jan 1992)\n📍 Headquarters: Mumbai\n👤 Current Chairman: Tuhin Kanta Pandey\n🎯 Agenda: Share bazaron mein niveshakon ke hiton ki raksha",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "banking",
++    "economy"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: SEBI = Share market ki SECURITY. SEBI ko yaad rakho → Securities + Exchange + Board + India. Main focus = investors ke interests ki protection."
++  },
++  {
++   "id": "drdo",
++   "title": "🛡️ DRDO – Defence Research and Development Organisation",
++   "basic_overview": "📅 Established: 1958\n📍 Headquarters: Delhi\n👤 CEO: Sameer V. Kamat",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "defence",
++    "science"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: DRDO = Defence Research & Development Organisation → Defence ke liye Research + Development. 1958 ko DRDO se directly link karke yaad rakho."
++  },
++  {
++   "id": "railway-board",
++   "title": "🚆 Bharatiya Railway Board",
++   "basic_overview": "📅 Established: March 1905\n📍 Headquarters: New Delhi\n👤 CEO: Satish Kumar",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "railways",
++    "transport"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: Railway Board → Railway ka central board. March 1905 = Railway Board ko yaad rakhne ki key date."
++  },
++  {
++   "id": "indian-olympic-association",
++   "title": "🏅 IOC – Indian Olympic Association",
++   "basic_overview": "📅 Established: 1927\n📍 Headquarters: New Delhi\n👥 Founders: Sir Dorabji Tata, A. G. Noehren",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "sports"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: Indian Olympic Association = India + Olympics. 1927 ko sports organizations ke context mein yaad rakho. Founders: Dorabji Tata + A. G. Noehren."
++  },
++  {
++   "id": "cisf",
++   "title": "🛡️ CISF – Central Industrial Security Force",
++   "basic_overview": "📅 Established: 10 March 1969\n📍 Headquarters: New Delhi\n👤 DG: Rajwinder Singh Bhatti\n🎯 Motto: Sanrakshan evam Suraksha",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "defence",
++    "security"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: CISF = Industrial installations ki Security Force. 'Sanrakshan evam Suraksha' → CISF ka direct motto."
++  },
++  {
++   "id": "rbi",
++   "title": "🏦 RBI – Reserve Bank of India",
++   "basic_overview": "📅 Established: 1 April 1935\n📜 Commission: Hilton Young Commission\n🇮🇳 Nationalization: 1 January 1949\n📍 Headquarters: Mumbai\n👤 First Governor: Osborne Smith\n🇮🇳 First Indian Governor: C. D. Deshmukh\n👤 Current Governor: Sanjay Malhotra",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "banking",
++    "economy",
++    "important"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: RBI = India ka central banking institution. 1935 = establishment, 1949 = nationalization. Hilton Young Commission ko RBI se connect karo. First Indian Governor = C. D. Deshmukh."
++  },
++  {
++   "id": "cii",
++   "title": "🏭 CII – Confederation of Indian Industry",
++   "basic_overview": "📅 Established: 1895\n📍 Headquarters: New Delhi\n👤 CEO: Sanjiv Puri",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "industry",
++    "economy"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: CII = Indian Industry ka representative organization. CII ko 'Industry' word se directly connect karke yaad rakho."
++  },
++  {
++   "id": "niti-aayog",
++   "title": "🏛️ NITI Aayog – National Institution for Transforming India",
++   "basic_overview": "📅 Established: 1 January 2015\n📍 Headquarters: New Delhi\n👑 Chairman: PM\n👤 Vice-Chairman: Suman Bery\n👤 CEO: B. V. R. Subrahmanyam",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "polity",
++    "economy",
++    "important"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: NITI = National Institution for Transforming India. 2015 mein Planning Commission ke replacement ke roop mein NITI Aayog ko yaad karo. Chairman = Prime Minister."
++  },
++  {
++   "id": "ndrf",
++   "title": "🚨 NDRF – National Disaster Response Force",
++   "basic_overview": "📅 Established: 19 January 2006\n🎯 Motto: Aapda Seva Sadaiv Sarvatra\n👤 DG: Piyush Anand",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "disaster-management"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: NDRF = Disaster Response Force. 'Aapda Seva Sadaiv Sarvatra' → disaster ke time seva, hamesha aur har jagah."
++  },
++  {
++   "id": "uidai",
++   "title": "🪪 UIDAI – Unique Identification Authority of India",
++   "basic_overview": "📅 Established: 28 January 2009\n📍 Headquarters: Delhi\n👤 CEO: Bhubnesh Kumar",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "government",
++    "aadhaar"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: UIDAI = Unique Identification Authority → Aadhaar se direct connection. 28 January 2009 ko UIDAI se link karo."
++  },
++  {
++   "id": "trai",
++   "title": "📡 TRAI – Telecom Regulatory Authority of India",
++   "basic_overview": "📅 Established: 20 February 1997\n👤 CEO: Anil Kumar Lahoti",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "telecom"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: TRAI = Telecom Regulatory Authority of India → Telecom sector ka regulator. TRAI ko 'Telephone/Telecom Regulation' se yaad rakho."
++  },
++  {
++   "id": "pnb",
++   "title": "🏦 Punjab National Bank – PNB",
++   "basic_overview": "📅 Established: 19 May 1894\n👤 Chairman: Ashok Chandra\n🎯 Motto: The name you can bank upon",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "banking"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: PNB = Punjab National Bank. 1894 → important old Indian bank. Motto mein 'bank upon' directly PNB se connect hota hai."
++  },
++  {
++   "id": "csir",
++   "title": "🔬 CSIR – Council of Scientific and Industrial Research",
++   "basic_overview": "📅 Established: 26 September 1942\n👤 CEO: Nallathamby Kalaiselvi",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "science",
++    "research"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: CSIR = Scientific + Industrial Research. Science aur industry dono words ko CSIR ke naam se directly connect karo."
++  },
++  {
++   "id": "nsg",
++   "title": "🛡️ NSG – National Security Guard",
++   "basic_overview": "📅 Established: 22 September 1986\n👤 DG: B. Srinivasan\n🎯 Motto: Sarvatra Sarvottam Suraksha",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "security",
++    "defence"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: NSG = National Security Guard. Motto mein 'Sarvottam Suraksha' → Security Guard ko direct yaad karata hai."
++  },
++  {
++   "id": "itbp",
++   "title": "🏔️ ITBP – Indo-Tibetan Border Police",
++   "basic_overview": "📅 Established: 1962\n👤 DG: Rahul Rasgotra",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "security",
++    "border-forces"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: ITBP = Indo-Tibetan Border Police → India-Tibet border. 1962 ko China/Tibet border security context se yaad rakho."
++  },
++  {
++   "id": "crpf",
++   "title": "🛡️ CRPF – Central Reserve Police Force",
++   "basic_overview": "📅 Established: 27 July 1939\n👤 DG: Anish Dayal Singh",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "security",
++    "police"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: CRPF = Central Reserve Police Force. 'Central + Reserve + Police' ko naam ke through directly remember karo."
++  },
++  {
++   "id": "nabard",
++   "title": "🌾 NABARD – National Bank for Agriculture and Rural Development",
++   "basic_overview": "📅 Established: 1982\n📍 Headquarters: Mumbai\n👤 CEO: K. V. Shaji",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "banking",
++    "agriculture",
++    "rural-development"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: NABARD naam mein hi Agriculture + Rural Development ka clue hai. NABARD = rural/agricultural development finance."
++  },
++  {
++   "id": "nasscom",
++   "title": "💻 NASSCOM – National Association of Software and Service Companies",
++   "basic_overview": "📅 Established: 1998\n👤 CEO: Rajesh Nambiar",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "computer",
++    "it",
++    "industry"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: NASSCOM = Software + Services Companies. Computer/IT industry se NASSCOM ko direct connect karo."
++  },
++  {
++   "id": "upsc",
++   "title": "🏛️ UPSC – Union Public Service Commission",
++   "basic_overview": "📅 Established: 1 October 1926\n📜 Article: 315",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "polity",
++    "constitutional-body",
++    "exams"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: UPSC = Union Public Service Commission. Article 315 → Public Service Commissions. 1 October 1926 ko UPSC se link karo."
++  },
++  {
++   "id": "ficci",
++   "title": "🏢 FICCI – Federation of Indian Chambers of Commerce & Industry",
++   "basic_overview": "📅 Established: 1927\n👤 CEO: Subhrakant Panda",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "industry",
++    "economy"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: FICCI = Indian Commerce + Industry chambers ka federation. Commerce aur Industry dono ko naam se connect karo."
++  },
++  {
++   "id": "bcci",
++   "title": "🏏 BCCI – Board of Control for Cricket in India",
++   "basic_overview": "📅 Established: 1928\n📍 Headquarters: Mumbai\n👤 CEO: Roger Binny",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "sports",
++    "cricket"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: BCCI = Cricket in India ka Board. BCCI ko India + Cricket se direct connect karo. 1928 = establishment."
++  },
++  {
++   "id": "isro",
++   "title": "🚀 ISRO – Indian Space Research Organisation",
++   "basic_overview": "📅 Established: 1969\n👤 CEO: S. Somanath\n🎯 Ideology: Manav jati ki seva mein antariksh praudyogiki",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "space",
++    "science",
++    "important"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: ISRO = Indian Space Research Organisation → Space + Research. 1969 ko ISRO ke establishment year ke roop mein yaad rakho."
++  },
++  {
++   "id": "irdai",
++   "title": "🛡️ IRDAI – Insurance Regulatory and Development Authority of India",
++   "basic_overview": "📅 Established: 1999\n📍 Headquarters: Hyderabad\n👤 CEO: Debasish Panda",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "insurance",
++    "economy"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: IRDAI = Insurance Regulatory + Development Authority. Insurance sector ka regulator yaad karo."
++  },
++  {
++   "id": "nhb",
++   "title": "🏠 NHB – National Housing Bank",
++   "basic_overview": "📅 Established: 9 July 1988\n📍 Headquarters: New Delhi\n👤 CFO: Sanjay Shukla",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "banking",
++    "housing"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: NHB = National Housing Bank → Housing finance/banking se direct connection. 9 July 1988 = establishment."
++  },
++  {
++   "id": "bsnl",
++   "title": "📞 BSNL – Bharat Sanchar Nigam Limited",
++   "basic_overview": "📅 Established: 2000\n👤 CEO: P. K. Purwar",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "telecom",
++    "psu"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: BSNL = Bharat Sanchar → communication/telecom. 'Sanchar' word ko telecom se direct connect karo."
++  },
++  {
++   "id": "nalco",
++   "title": "⚙️ NALCO – National Aluminium Company",
++   "basic_overview": "📅 Established: 1981\n👤 CEO: Sridhar Patra",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "psu",
++    "industry"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: NALCO ke naam mein Aluminium ka direct clue hai. NALCO = National Aluminium Company."
++  },
++  {
++   "id": "icai",
++   "title": "📊 ICAI – Institute of Chartered Accountants of India",
++   "basic_overview": "📅 Established: 1949\n👤 CEO: Ranjeet Kumar Agarwal",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "finance",
++    "accountancy"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: ICAI = Chartered Accountants ka professional institute. 'CA' ko ICAI ke beech mein identify karo."
++  },
++  {
++   "id": "hdfc",
++   "title": "🏦 HDFC – Housing Development Finance Corporation",
++   "basic_overview": "📅 Established: 1994\n📍 Headquarters: Mumbai\n👤 CEO: Sashi Jagdishan\n🎯 Motto: We understand your world",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "banking",
++    "finance",
++    "housing"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: HDFC = Housing Development Finance Corporation. H = Housing, D = Development, F = Finance, C = Corporation."
++  },
++  {
++   "id": "cvc",
++   "title": "🔎 CVC – Central Vigilance Commission",
++   "basic_overview": "📅 Established: 11 February 1964\n👤 CEO: Praveen Kumar Srivastava",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "polity",
++    "vigilance"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: CVC = Central Vigilance Commission → Vigilance = monitoring/checking. 'V' ko Vigilance se direct connect karo."
++  },
++  {
++   "id": "fci",
++   "title": "🌾 FCI – Food Corporation of India",
++   "basic_overview": "📅 Established: 11 January 1965\n👤 CEO: Ashutosh Agnihotri",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "food",
++    "agriculture"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: FCI = Food Corporation of India. F = Food → naam se hi direct answer."
++  },
++  {
++   "id": "nse",
++   "title": "📈 NSE – National Stock Exchange of India",
++   "basic_overview": "📅 Established: 1992\n📍 Headquarters: Mumbai\n👤 CEO: Ashishkumar Chauhan",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "stock-market",
++    "economy"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: NSE = National Stock Exchange → Stock market se direct connection. Mumbai = major financial centre."
++  },
++  {
++   "id": "cag",
++   "title": "📑 CAG – Comptroller and Auditor General of India",
++   "basic_overview": "📅 Established: 1858\n👤 CEO: K. Sanjay Murthy",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "polity",
++    "audit"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: CAG = Comptroller + Auditor General → Government accounts ka audit. 'Auditor' word ko CAG se direct connect karo."
++  },
++  {
++   "id": "sidbi",
++   "title": "🏭 SIDBI – Small Industries Development Bank of India",
++   "basic_overview": "📅 Established: 2 April 1990\n📍 Headquarters: Lucknow, U.P.\n👤 CEO: Manoj Mittal",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "banking",
++    "msme",
++    "industry"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: SIDBI = Small Industries Development Bank → Small Industries/MSME finance se direct connection. Headquarters = Lucknow."
++  },
++  {
++   "id": "bis",
++   "title": "📏 BIS – Bureau of Indian Standards",
++   "basic_overview": "📅 Established: 23 December 1986\n🏛️ Founders: Bharatiya Sansad",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "standards",
++    "quality"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: BIS = Indian Standards. Quality/standardization ko BIS se direct connect karo. ISI mark bhi standards context mein important hai."
++  },
++  {
++   "id": "fssai",
++   "title": "🍱 FSSAI – Food Safety and Standards Authority of India",
++   "basic_overview": "📅 Established: 5 September 2008\n👤 CEO: G. Kamala Vardhana Rao",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "food",
++    "health",
++    "standards"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: FSSAI = Food Safety + Standards. Food safety aur food standards ko FSSAI se directly connect karo."
++  },
++  {
++   "id": "ifci",
++   "title": "🏦 IFCI – Industrial Finance Corporation of India",
++   "basic_overview": "📅 Established: 1 July 1948",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "finance",
++    "industry"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: IFCI = Industrial Finance Corporation of India. 'Industrial Finance' ko IFCI acronym se direct yaad karo."
++  },
++  {
++   "id": "cdsl",
++   "title": "📊 CDSL – Central Depository Services Limited",
++   "basic_overview": "📅 Established: February 1999\n📍 Headquarters: Mumbai\n👤 CEO: Nehal Vora",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "stock-market",
++    "finance"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: CDSL = Central Depository Services → shares/securities ke dematerialized records/depository system se connection."
++  },
++  {
++   "id": "lic",
++   "title": "🛡️ LIC – Life Insurance Corporation of India",
++   "basic_overview": "📅 Established: 1 September 1956\n📍 Headquarters: 1 September 1956\n👤 CEO: Siddhartha Mohanty",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "insurance",
++    "finance"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: LIC = Life Insurance Corporation → Life Insurance ko LIC se direct connect karo. Source data mein headquarters field bhi 1 September 1956 diya gaya hai."
++  },
++  {
++   "id": "hpcl",
++   "title": "⛽ HPCL – Hindustan Petroleum Corporation Limited",
++   "basic_overview": "📅 Established: 1974\n📍 Headquarters: Mumbai\n👤 CEO: Vikas Kaushal",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "psu",
++    "petroleum"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: HPCL = Hindustan Petroleum Corporation Limited → Petroleum sector ka PSU. Mumbai headquarters ko HPCL se connect karo."
++  },
++  {
++   "id": "ongc",
++   "title": "🛢️ ONGC – Oil and Natural Gas Corporation",
++   "basic_overview": "📅 Established: 14 August 1956\n👤 CEO: Arun Kumar Singh",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "psu",
++    "petroleum",
++    "energy"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: ONGC = Oil + Natural Gas Corporation. Naam mein hi Oil aur Gas dono ka clue hai."
++  },
++  {
++   "id": "sbi",
++   "title": "🏦 SBI – State Bank of India",
++   "basic_overview": "📅 Established: 1 July 1955\n📍 Headquarters: Mumbai\n👤 CEO: Challa Sreenivasulu Setty",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "banking",
++    "finance",
++    "important"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: SBI = State Bank of India. 1 July 1955 ko SBI se directly connect karo. Headquarters = Mumbai."
++  },
++  {
++   "id": "barc",
++   "title": "⚛️ BARC – Bhabha Atomic Research Centre",
++   "basic_overview": "📅 Established: January 1954\n📍 Headquarters: Mumbai\n👤 Director: Vivek Bhasin",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "science",
++    "nuclear",
++    "research"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: BARC = Bhabha + Atomic Research Centre. Atomic/Nuclear research ko BARC se direct connect karo."
++  },
++  {
++   "id": "vssc",
++   "title": "🚀 VSSC – Vikram Sarabhai Space Centre",
++   "basic_overview": "📅 Established: 21 November 1963\n📍 Headquarters: Thiruvananthapuram\n👤 CEO: Dr. S. Unnikrishnan Nair",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "space",
++    "isro",
++    "science"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: VSSC = Vikram Sarabhai Space Centre → Space research + Vikram Sarabhai. Location = Thiruvananthapuram."
++  },
++  {
++   "id": "cbi",
++   "title": "🔍 CBI – Central Bureau of Investigation",
++   "basic_overview": "📅 Established: 1963\n👤 CEO: Praveen Sood",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "investigation",
++    "polity"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: CBI = Central Bureau of Investigation → Investigation ko CBI se direct connect karo."
++  },
++  {
++   "id": "assocham",
++   "title": "🏢 ASSOCHAM – Associated Chambers of Commerce and Industry of India",
++   "basic_overview": "📅 Established: 1920\n👤 CEO: Sanjay Nayar",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "industry",
++    "commerce"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: ASSOCHAM = Associated Chambers + Commerce + Industry. Commerce aur Industry chambers ko ASSOCHAM se yaad rakho."
++  },
++  {
++   "id": "cbdt",
++   "title": "💰 CBDT – Central Board of Direct Taxes",
++   "basic_overview": "📅 Established: 1963\n👤 CEO: Ravi Agrawal",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "taxation",
++    "economy"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: CBDT = Central Board of Direct Taxes → Direct Tax = Income Tax type taxes. CBDT ko direct taxation se connect karo."
++  },
++  {
++   "id": "bse",
++   "title": "📈 BSE – Bombay Stock Exchange",
++   "basic_overview": "📅 Established: 1875\n👤 CEO: Sundararaman Ramamurthy",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "stock-market",
++    "economy",
++    "important"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: BSE = Bombay Stock Exchange. 1875 ko Indian stock market history ke context mein yaad rakho."
++  },
++  {
++   "id": "nia",
++   "title": "🔍 NIA – National Investigation Agency",
++   "basic_overview": "📅 Established: 31 December 2008\n👤 CEO: Sadanand Vasant Date",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "investigation",
++    "security"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: NIA = National Investigation Agency → National-level investigation. NIA ko investigation/security se direct connect karo."
++  },
++  {
++   "id": "bsf",
++   "title": "🛡️ BSF – Border Security Force",
++   "basic_overview": "📅 Established: 1 December 1965\n🎯 Motto: Jeevan Paryant Kartavya (Duty Unto Death)\n👤 DG: Daljit Singh Chawdhary",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "security",
++    "border-forces"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: BSF = Border Security Force → Border = BSF. 1 December 1965 ko BSF establishment ke saath yaad karo. Motto = Duty Unto Death."
++  },
++  {
++   "id": "iffco",
++   "title": "🌾 IFFCO – Indian Farmers Fertiliser Cooperative Limited",
++   "basic_overview": "📅 Established: 3 November 1967\n👤 CEO: Dilip Sanghani",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "agriculture",
++    "fertilizer",
++    "cooperative"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: IFFCO = Farmers + Fertiliser + Cooperative. Agriculture/fertilizer sector se direct connection."
++  },
++  {
++   "id": "iba",
++   "title": "🏦 IBA – Indian Banks' Association",
++   "basic_overview": "📅 Established: 26 September 1946\n👤 CEO: M. V. Rao",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "banking",
++    "finance"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: IBA = Indian Banks' Association → Indian Banks ka association. Banking sector se direct connection."
++  },
++  {
++   "id": "cbic",
++   "title": "💰 CBIC – Central Board of Indirect Taxes and Customs",
++   "basic_overview": "📅 Established: 1 January 1964\n👤 CEO: Sanjay Kumar Agarwal",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "taxation",
++    "customs",
++    "economy"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: CBIC = Central Board of Indirect Taxes + Customs. Indirect tax + Customs ko CBIC se direct connect karo."
++  },
++  {
++   "id": "election-commission",
++   "title": "🗳️ Election Commission of India",
++   "basic_overview": "📅 Established: 25 January 1950\n👤 First CEC: Sukumar Sen\n👤 Current CEC: Gyanesh Kumar",
++   "tags": [
++    "static-gk",
++    "organizations",
++    "polity",
++    "elections",
++    "important"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: Election Commission = Elections conduct karne wali constitutional authority. 25 January 1950 → National Voters' Day bhi isi date se linked hai. First CEC = Sukumar Sen."
++  }
++ ]
++}
+\ No newline at end of file
+diff --git a/data/notes/govt-exam/gs/static-gk/music-gharanas.json b/data/notes/govt-exam/gs/static-gk/music-gharanas.json
+index 4bf88cc..308a88a 100644
+--- a/data/notes/govt-exam/gs/static-gk/music-gharanas.json
++++ b/data/notes/govt-exam/gs/static-gk/music-gharanas.json
+@@ -1,30 +1,403 @@
+ {
+-  "notes_list": [
+-    { "id": "gwalior", "title": "🎼 Gwalior Gharana", "basic_overview": "📍 Madhya Pradesh | Sabse purana khayal gharana (Oldest)\n✍️ Sansthapak: Haddu Khan, Hassu Khan, Nathu Khan (Nathan Pir Bakhsh ki parampara)\n⭐ Prasiddh: Ustad Amjad Ali Khan, Vishnu Digambar Paluskar", "tags": ["music-art", "gharana"], "has_extra_info": true, "extra_info_btn_color": "#7c3aed", "extra_info_content": "🧠 Trick: Gwalior = pehla/oldest. 'Haddu-Hassu-Nathu' teen bhai gwale ki tarah dudh bechte the. Amjad (sarod) + Paluskar dono Gwalior se." },
+-    { "id": "indore", "title": "🎼 Indore Gharana", "basic_overview": "⭐ Prasiddh: Ustad Amir Khan", "tags": ["music-art", "gharana"], "has_extra_info": true, "extra_info_btn_color": "#7c3aed", "extra_info_content": "🧠 Trick: Indore ka 'Amir' sheher → Amir Khan." },
+-    { "id": "banaras", "title": "🎼 Banaras Gharana", "basic_overview": "⭐ Prasiddh: Ustad Bismillah Khan, Pt. Ravi Shankar, Pt. Shiv Kumar, Pt. Kishan Maharaj, Pt. Anokhelal, Pt. Kanthe Maharaj", "tags": ["music-art", "gharana"], "has_extra_info": true, "extra_info_btn_color": "#7c3aed", "extra_info_content": "🧠 Trick: Banaras = Shiv ki nagri → Shiv Kumar. Ganga ghat par 'Bismillah' bolke shehnai → Bismillah Khan. Maharaj log (Kishan, Kanthe) tabla ke Maharaj." },
+-    { "id": "rampur-sahaswan", "title": "🎼 Rampur-Sahaswan Gharana", "basic_overview": "✍️ Sansthapak: Ustad Inayat Hussain Khan\n⭐ Prasiddh: Ustad Rashid Khan, Ghulam Mustafa Khan, Mehboob Khan, Asad Ali Khan", "tags": ["music-art", "gharana"], "has_extra_info": true, "extra_info_btn_color": "#7c3aed", "extra_info_content": "🧠 Trick: Rampur ka Rashid → R-R (Rampur–Rashid). Inayat = 'inayat' (meherbani) karke gharana shuru kiya." },
+-    { "id": "delhi", "title": "🎼 Delhi Gharana", "basic_overview": "⭐ Prasiddh: Ustad Mamman Khan, Ustad Tanras Khan, Sabu Khan, Ustad Iqbal Ahmad Khan", "tags": ["music-art", "gharana"], "has_extra_info": true, "extra_info_btn_color": "#7c3aed", "extra_info_content": "🧠 Trick: Dilli ka 'Iqbal' buland hai → Iqbal Ahmad Khan. Tanras = Tan + ras → Delhi ke tabla/gayaki ki ras." },
+-    { "id": "patiala", "title": "🎼 Patiala Gharana", "basic_overview": "✍️ Sansthapak: Ali Baksh & Fateh Ali Khan\n⭐ Prasiddh: Bade Ghulam Ali Khan (20vi sadi ka Tansen)", "tags": ["music-art", "gharana"], "has_extra_info": true, "extra_info_btn_color": "#7c3aed", "extra_info_content": "🧠 Trick: Patiala peg = BADA peg → 'Bade' Ghulam Ali, 'Bade' Fateh Ali. Bade log = 20vi sadi ke Tansen." },
+-    { "id": "mewati", "title": "🎼 Mewati Gharana", "basic_overview": "⭐ Prasiddh: Pt. Jasraj\n📌 Sansthapak: Ghagge Nazir Khan", "tags": ["music-art", "gharana"], "has_extra_info": true, "extra_info_btn_color": "#7c3aed", "extra_info_content": "🧠 Trick: Mewat → 'Mewa' khao to 'Jas' (yash) milega → Pt. Jasraj." },
+-    { "id": "jaipur-atrauli", "title": "🎼 Jaipur-Atrauli Gharana", "basic_overview": "✍️ Sansthapak: Alladiya Khan\n⭐ Prasiddh: Kishori Amonkar, Mallikarjun Mansur, Mogubai Kurdikar", "tags": ["music-art", "gharana"], "has_extra_info": true, "extra_info_btn_color": "#7c3aed", "extra_info_content": "🧠 Trick: Kishore Kumar ke 'atrangi' gaane → Kishori Amonkar → Jaipur-Atrauli (Atrauli = atrangi). Mallika + Arjun → Mallikarjun Mansur." },
+-    { "id": "maihar", "title": "🎼 Maihar Gharana", "basic_overview": "✍️ Sansthapak: Baba Allauddin Khan\n⭐ Prasiddh: Ali Akbar Khan, Pt. Ravi Shankar", "tags": ["music-art", "gharana"], "has_extra_info": true, "extra_info_btn_color": "#7c3aed", "extra_info_content": "🧠 Trick: Maihar = Maa ka ghar → 'Baba' (pita samaan) Allauddin ne sikhaya → beta Ali Akbar. Maihar me Ali Akbar (sarod) aur Ravi Shankar (sitar) dono." },
+-    { "id": "bhendibazaar", "title": "🎼 Mandi (Bhendi) Bazaar Gharana", "basic_overview": "✍️ Sansthapak: Chhajju Khan, Nazir Khan, Khadim Hussain Khan\n⭐ Prasiddh: Ustad Amanat Ali, Lata Mangeshkar, Anjanibai Malpekar", "tags": ["music-art", "gharana"], "has_extra_info": true, "extra_info_btn_color": "#7c3aed", "extra_info_content": "🧠 Trick: Mandi Bazaar me 'Chhajju' sabzi bech raha tha, Lata Mangeshkar ne Amanat (jama) ki → Chhajju Khan, Amanat Ali, Lata." },
+-    { "id": "bettiah", "title": "🎼 Bettiah Gharana", "basic_overview": "📍 Bihar | Dhrupad gharana\n⭐ Prasiddh: Indra Kishore Mishra", "tags": ["music-art", "gharana"], "has_extra_info": true, "extra_info_btn_color": "#7c3aed", "extra_info_content": "🧠 Trick: Bettiah = 'Betiya' → Indra ki Betiya → Indra Kishore Mishra (dhrupad)." },
+-    { "id": "kirana", "title": "🎼 Kirana Gharana", "basic_overview": "✍️ Sansthapak: Abdul Karim Khan (Abdul Wahid Khan bhi)\n⭐ Prasiddh: Pt. Bhimsen Joshi, Gangubai Hangal, Dr. Prabha Atre", "tags": ["music-art", "gharana"], "has_extra_info": true, "extra_info_btn_color": "#7c3aed", "extra_info_content": "🧠 Trick: Kirana store se Gangubai ne cream li, Prabha ne neem li → Gangubai Hangal, Prabha Atre. Bhimsen = Bheem jaisi taakat wali awaaz. Abdul KARIM = KIRANA (K-K)." },
+-    { "id": "agra", "title": "🎼 Agra Gharana", "basic_overview": "✍️ Sansthapak: Haji Sujan Khan (Tansen ke damad)\n⭐ Prasiddh: Faiyaz Khan, Ghagge Khuda Baksh, Tahawwur Hussain, S.R. Vyas, Mohsin Niyazi", "tags": ["music-art", "gharana"], "has_extra_info": true, "extra_info_btn_color": "#7c3aed", "extra_info_content": "🧠 Trick: Agra me 'Sujan' (sujaan = samajhdaar) damad mila Tansen ko → Haji Sujan Khan. Agra ka Faiyaz = 'fayda' dene wala." },
+-
+-    { "id": "tabla", "title": "🥁 Tabla", "basic_overview": "⭐ Zakir Hussain: Padma Shri (1988), Padma Bhushan (2002), Padma Vibhushan (2023); Global Drum Project ke liye Grammy\n👨 Pita: Allah Rakha (Punjab gharana)\n🥁 Anya: Ustad Tafu Khan, Pt. Kishan Maharaj, Ahmad Jan Thirakwa, Anindo Chatterjee, Swapan Chaudhuri, Gyan Prakash Ghosh, Sandeep Das", "tags": ["music-art", "instrument"], "has_extra_info": true, "extra_info_btn_color": "#db2777", "extra_info_content": "🧠 Trick: 88-02-23 → Shri-Bhushan-Vibhushan (har 'Zakir' hua badaa). 'Allah Rakha' (Allah bachaye) → pita. Global Drum = Grammy. Sandeep Das → 'Das' ka bal (tabla)." },
+-    { "id": "sitar", "title": "🎸 Sitar", "basic_overview": "⭐ Nikhil Banerjee, Shahid Parvez, Pt. Ravi Shankar, Anushka Shankar, Arvind Parikh, Smita Nagdev, Vilayat Khan\n📌 Vishnunarayan Bhatkhande: Sanketan Pranali (notation)\n🏆 Bharat Ratna (Sangeet): M.S. Subbulakshmi 1998, Ravi Shankar 1999, Bismillah Khan 2001, Bhimsen Joshi 2009", "tags": ["music-art", "instrument"], "has_extra_info": true, "extra_info_btn_color": "#db2777", "extra_info_content": "🧠 Trick: Bharat Ratna order → SuBBu (98), RaVi (99), BiSmillah (01), BhimSen (09) = 98-99-01-09. Ravi + Anushka Shankar = Shankar family sitar." },
+-    { "id": "santoor", "title": "🎶 Santoor", "basic_overview": "⭐ Pt. Shivkumar Sharma, Bhajan Sopori, Rahul Sharma, Pt. Ulhas Bapat, Tarun Bhattacharya", "tags": ["music-art", "instrument"], "has_extra_info": true, "extra_info_btn_color": "#db2777", "extra_info_content": "🧠 Trick: SANTOOR = SANT → Shiv (Sant) Kumar. Sopori = Soap (ri) se saaf santoor. Rahul bhi Sant ka beta. Bapat = 'Bap re Bap'. Sant + Sopori + Sharma = santoor." },
+-    { "id": "bansuri", "title": "🪈 Bansuri (Flute)", "basic_overview": "⭐ Pt. Hariprasad Chaurasia, Pannalal Ghosh, Raghunath Seth, T.R. Mahalingam, Sikkil Mala Chandrashekhar, K. Bhaskaran, Sarasvati Ammal", "tags": ["music-art", "instrument"], "has_extra_info": true, "extra_info_btn_color": "#db2777", "extra_info_content": "🧠 Trick: Bansuri = Krishna ka kanhaiya → Hari (Krishna) prasad → Hariprasad Chaurasia. Pannalal = Panna (heera) jaisi dhun. Mala = Sikkil Mala (mala pehne Krishna)." },
+-    { "id": "sarangi", "title": "🎻 Sarangi", "basic_overview": "⭐ Ustad Bundu Khan, Ustad Shakoor Khan, Pt. Ram Narayan", "tags": ["music-art", "instrument"], "has_extra_info": true, "extra_info_btn_color": "#db2777", "extra_info_content": "🧠 Trick: Sarangi = 'Sa-rang-i' → sabrang. Bundu = 'Bundi' me sabrang hota hai. Ram Narayan = sabko sikhaya (Narayan sabka)." },
+-    { "id": "shehnai", "title": "🎷 Shehnai", "basic_overview": "⭐ Bageshwari Qamar, Daya Shankar, Ali Ahmad Hussain (Bismillah Khan bhi - Banaras)", "tags": ["music-art", "instrument"], "has_extra_info": true, "extra_info_btn_color": "#db2777", "extra_info_content": "🧠 Trick: Shaadi me kamar dikhake nachte hain → Qamar (kamar) → Bageshwari Qamar. Shehnai = shaadi ka instrument." },
+-    { "id": "sarod", "title": "🪕 Sarod", "basic_overview": "⭐ Ustad Amjad Ali Khan (Gwalior), Ustad Ali Akbar Khan (Maihar), Buddhadev Dasgupta, Zarin Sharma", "tags": ["music-art", "instrument"], "has_extra_info": true, "extra_info_btn_color": "#db2777", "extra_info_content": "🧠 Trick: SAROD = 'A' se shuru: Amjad + Ali Akbar (A-A). Amjad → Gwalior, Ali Akbar → Maihar. Buddhadev = Buddha bhi sarod sunte the." },
+-    { "id": "sur-bahar", "title": "🎶 Sur Bahar", "basic_overview": "⭐ Annapurna Devi (Maihar gharana)", "tags": ["music-art", "instrument"], "has_extra_info": true, "extra_info_btn_color": "#db2777", "extra_info_content": "🧠 Trick: Sur ki Bahar = Annapurna (Devi ke haath ka swaad bhi, sur bhi)." },
+-    { "id": "veena", "title": "🪕 Veena", "basic_overview": "⭐ Sundaram Balachander, Jayanti Kumaresh, Veena Dhanammal, V. Balsara", "tags": ["music-art", "instrument"], "has_extra_info": true, "extra_info_btn_color": "#db2777", "extra_info_content": "🧠 Trick: 'Bal ki vaani sundar' → Sundaram Balachander. 'Jai-Jai vaani' → Jayanti. 'Dhan wale ki vaani' → Dhanammal." },
+-    { "id": "mohan-veena", "title": "🪕 Mohan Veena", "basic_overview": "⭐ Vishwa Mohan Bhatt", "tags": ["music-art", "instrument"], "has_extra_info": true, "extra_info_btn_color": "#db2777", "extra_info_content": "🧠 Trick: Mohan Veena → Vishwa MOHAN Bhatt (naam me hi Mohan)." },
+-    { "id": "mridangam", "title": "🥁 Mridangam", "basic_overview": "⭐ Palghat Mani Iyer, K.V. Prasad, Raja Rao", "tags": ["music-art", "instrument"], "has_extra_info": true, "extra_info_btn_color": "#db2777", "extra_info_content": "🧠 Trick: Palghat = Pal-ghat par mridangam. Mani Iyer = 'mani' (mridangam ki mani). Prasad lekar dang reh gaye → K.V. Prasad." },
+-    { "id": "harmonium", "title": "🎹 Harmonium", "basic_overview": "⭐ Pt. Purushottam Walawalkar, Appa Jalgaonkar, Gyan Prakash Ghosh", "tags": ["music-art", "instrument"], "has_extra_info": true, "extra_info_btn_color": "#db2777", "extra_info_content": "🧠 Trick: Harmonium = Hari ka mohan → Purushottam (Vishnu ka naam). Appa ne Jal-gaon me bajaya → Appa Jalgaonkar." }
+-  ]
+-}
++ "notes_list": [
++  {
++   "id": "gwalior",
++   "title": "🎼 Gwalior Gharana",
++   "basic_overview": "📍 Madhya Pradesh | Sabse purana khayal gharana (Oldest)\n✍️ Sansthapak: Haddu Khan, Hassu Khan, Nathu Khan (Nathan Pir Bakhsh ki parampara)\n⭐ Prasiddh: Ustad Amjad Ali Khan, Vishnu Digambar Paluskar",
++   "tags": [
++    "music-art",
++    "gharana"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#7c3aed",
++   "extra_info_content": "🧠 Trick: Gwalior = pehla/oldest. 'Haddu-Hassu-Nathu' teen bhai gwale ki tarah dudh bechte the. Amjad (sarod) + Paluskar dono Gwalior se.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com — 13 gharanon ke kendra",
++    "pins": [
++     {
++      "x": 340.8,
++      "y": 374.9,
++      "label": "Gwalior",
++      "title": "Gwalior Gharana",
++      "detail": "Gwalior — gharana ka kendra."
++     },
++     {
++      "x": 285.4,
++      "y": 477.2,
++      "label": "Indore",
++      "title": "Indore Gharana",
++      "detail": "Indore — gharana ka kendra."
++     },
++     {
++      "x": 455.3,
++      "y": 401.2,
++      "label": "Banaras",
++      "title": "Banaras Gharana",
++      "detail": "Banaras — gharana ka kendra."
++     },
++     {
++      "x": 361.1,
++      "y": 299.2,
++      "label": "Rampur",
++      "title": "Rampur-Sahaswan Gharana",
++      "detail": "Rampur — gharana ka kendra."
++     },
++     {
++      "x": 317.6,
++      "y": 305.1,
++      "label": "Delhi",
++      "title": "Delhi Gharana",
++      "detail": "Delhi — gharana ka kendra."
++     },
++     {
++      "x": 298.1,
++      "y": 254.5,
++      "label": "Patiala",
++      "title": "Patiala Gharana",
++      "detail": "Patiala — gharana ka kendra."
++     },
++     {
++      "x": 303.8,
++      "y": 336.1,
++      "label": "Mewat (Alwar)",
++      "title": "Mewati Gharana",
++      "detail": "Mewat (Alwar) — gharana ka kendra."
++     },
++     {
++      "x": 283.7,
++      "y": 354.8,
++      "label": "Jaipur",
++      "title": "Jaipur-Atrauli Gharana",
++      "detail": "Jaipur — gharana ka kendra."
++     },
++     {
++      "x": 402.5,
++      "y": 431.9,
++      "label": "Maihar",
++      "title": "Maihar Gharana",
++      "detail": "Maihar — gharana ka kendra."
++     },
++     {
++      "x": 213.0,
++      "y": 587.1,
++      "label": "Bhendi Bazaar, Mumbai",
++      "title": "Mandi (Bhendi) Bazaar Gharana",
++      "detail": "Bhendi Bazaar, Mumbai — gharana ka kendra."
++     },
++     {
++      "x": 491.8,
++      "y": 358.0,
++      "label": "Bettiah",
++      "title": "Bettiah Gharana",
++      "detail": "Bettiah — gharana ka kendra."
++     },
++     {
++      "x": 317.4,
++      "y": 282.0,
++      "label": "Kirana (Kairana)",
++      "title": "Kirana Gharana",
++      "detail": "Kirana (Kairana) — gharana ka kendra."
++     },
++     {
++      "x": 337.0,
++      "y": 346.9,
++      "label": "Agra",
++      "title": "Agra Gharana",
++      "detail": "Agra — gharana ka kendra."
++     }
++    ]
++   }
++  },
++  {
++   "id": "indore",
++   "title": "🎼 Indore Gharana",
++   "basic_overview": "⭐ Prasiddh: Ustad Amir Khan",
++   "tags": [
++    "music-art",
++    "gharana"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#7c3aed",
++   "extra_info_content": "🧠 Trick: Indore ka 'Amir' sheher → Amir Khan."
++  },
++  {
++   "id": "banaras",
++   "title": "🎼 Banaras Gharana",
++   "basic_overview": "⭐ Prasiddh: Ustad Bismillah Khan, Pt. Ravi Shankar, Pt. Shiv Kumar, Pt. Kishan Maharaj, Pt. Anokhelal, Pt. Kanthe Maharaj",
++   "tags": [
++    "music-art",
++    "gharana"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#7c3aed",
++   "extra_info_content": "🧠 Trick: Banaras = Shiv ki nagri → Shiv Kumar. Ganga ghat par 'Bismillah' bolke shehnai → Bismillah Khan. Maharaj log (Kishan, Kanthe) tabla ke Maharaj."
++  },
++  {
++   "id": "rampur-sahaswan",
++   "title": "🎼 Rampur-Sahaswan Gharana",
++   "basic_overview": "✍️ Sansthapak: Ustad Inayat Hussain Khan\n⭐ Prasiddh: Ustad Rashid Khan, Ghulam Mustafa Khan, Mehboob Khan, Asad Ali Khan",
++   "tags": [
++    "music-art",
++    "gharana"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#7c3aed",
++   "extra_info_content": "🧠 Trick: Rampur ka Rashid → R-R (Rampur–Rashid). Inayat = 'inayat' (meherbani) karke gharana shuru kiya."
++  },
++  {
++   "id": "delhi",
++   "title": "🎼 Delhi Gharana",
++   "basic_overview": "⭐ Prasiddh: Ustad Mamman Khan, Ustad Tanras Khan, Sabu Khan, Ustad Iqbal Ahmad Khan",
++   "tags": [
++    "music-art",
++    "gharana"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#7c3aed",
++   "extra_info_content": "🧠 Trick: Dilli ka 'Iqbal' buland hai → Iqbal Ahmad Khan. Tanras = Tan + ras → Delhi ke tabla/gayaki ki ras."
++  },
++  {
++   "id": "patiala",
++   "title": "🎼 Patiala Gharana",
++   "basic_overview": "✍️ Sansthapak: Ali Baksh & Fateh Ali Khan\n⭐ Prasiddh: Bade Ghulam Ali Khan (20vi sadi ka Tansen)",
++   "tags": [
++    "music-art",
++    "gharana"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#7c3aed",
++   "extra_info_content": "🧠 Trick: Patiala peg = BADA peg → 'Bade' Ghulam Ali, 'Bade' Fateh Ali. Bade log = 20vi sadi ke Tansen."
++  },
++  {
++   "id": "mewati",
++   "title": "🎼 Mewati Gharana",
++   "basic_overview": "⭐ Prasiddh: Pt. Jasraj\n📌 Sansthapak: Ghagge Nazir Khan",
++   "tags": [
++    "music-art",
++    "gharana"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#7c3aed",
++   "extra_info_content": "🧠 Trick: Mewat → 'Mewa' khao to 'Jas' (yash) milega → Pt. Jasraj."
++  },
++  {
++   "id": "jaipur-atrauli",
++   "title": "🎼 Jaipur-Atrauli Gharana",
++   "basic_overview": "✍️ Sansthapak: Alladiya Khan\n⭐ Prasiddh: Kishori Amonkar, Mallikarjun Mansur, Mogubai Kurdikar",
++   "tags": [
++    "music-art",
++    "gharana"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#7c3aed",
++   "extra_info_content": "🧠 Trick: Kishore Kumar ke 'atrangi' gaane → Kishori Amonkar → Jaipur-Atrauli (Atrauli = atrangi). Mallika + Arjun → Mallikarjun Mansur."
++  },
++  {
++   "id": "maihar",
++   "title": "🎼 Maihar Gharana",
++   "basic_overview": "✍️ Sansthapak: Baba Allauddin Khan\n⭐ Prasiddh: Ali Akbar Khan, Pt. Ravi Shankar",
++   "tags": [
++    "music-art",
++    "gharana"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#7c3aed",
++   "extra_info_content": "🧠 Trick: Maihar = Maa ka ghar → 'Baba' (pita samaan) Allauddin ne sikhaya → beta Ali Akbar. Maihar me Ali Akbar (sarod) aur Ravi Shankar (sitar) dono."
++  },
++  {
++   "id": "bhendibazaar",
++   "title": "🎼 Mandi (Bhendi) Bazaar Gharana",
++   "basic_overview": "✍️ Sansthapak: Chhajju Khan, Nazir Khan, Khadim Hussain Khan\n⭐ Prasiddh: Ustad Amanat Ali, Lata Mangeshkar, Anjanibai Malpekar",
++   "tags": [
++    "music-art",
++    "gharana"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#7c3aed",
++   "extra_info_content": "🧠 Trick: Mandi Bazaar me 'Chhajju' sabzi bech raha tha, Lata Mangeshkar ne Amanat (jama) ki → Chhajju Khan, Amanat Ali, Lata."
++  },
++  {
++   "id": "bettiah",
++   "title": "🎼 Bettiah Gharana",
++   "basic_overview": "📍 Bihar | Dhrupad gharana\n⭐ Prasiddh: Indra Kishore Mishra",
++   "tags": [
++    "music-art",
++    "gharana"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#7c3aed",
++   "extra_info_content": "🧠 Trick: Bettiah = 'Betiya' → Indra ki Betiya → Indra Kishore Mishra (dhrupad)."
++  },
++  {
++   "id": "kirana",
++   "title": "🎼 Kirana Gharana",
++   "basic_overview": "✍️ Sansthapak: Abdul Karim Khan (Abdul Wahid Khan bhi)\n⭐ Prasiddh: Pt. Bhimsen Joshi, Gangubai Hangal, Dr. Prabha Atre",
++   "tags": [
++    "music-art",
++    "gharana"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#7c3aed",
++   "extra_info_content": "🧠 Trick: Kirana store se Gangubai ne cream li, Prabha ne neem li → Gangubai Hangal, Prabha Atre. Bhimsen = Bheem jaisi taakat wali awaaz. Abdul KARIM = KIRANA (K-K)."
++  },
++  {
++   "id": "agra",
++   "title": "🎼 Agra Gharana",
++   "basic_overview": "✍️ Sansthapak: Haji Sujan Khan (Tansen ke damad)\n⭐ Prasiddh: Faiyaz Khan, Ghagge Khuda Baksh, Tahawwur Hussain, S.R. Vyas, Mohsin Niyazi",
++   "tags": [
++    "music-art",
++    "gharana"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#7c3aed",
++   "extra_info_content": "🧠 Trick: Agra me 'Sujan' (sujaan = samajhdaar) damad mila Tansen ko → Haji Sujan Khan. Agra ka Faiyaz = 'fayda' dene wala."
++  },
++  {
++   "id": "tabla",
++   "title": "🥁 Tabla",
++   "basic_overview": "⭐ Zakir Hussain: Padma Shri (1988), Padma Bhushan (2002), Padma Vibhushan (2023); Global Drum Project ke liye Grammy\n👨 Pita: Allah Rakha (Punjab gharana)\n🥁 Anya: Ustad Tafu Khan, Pt. Kishan Maharaj, Ahmad Jan Thirakwa, Anindo Chatterjee, Swapan Chaudhuri, Gyan Prakash Ghosh, Sandeep Das",
++   "tags": [
++    "music-art",
++    "instrument"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#db2777",
++   "extra_info_content": "🧠 Trick: 88-02-23 → Shri-Bhushan-Vibhushan (har 'Zakir' hua badaa). 'Allah Rakha' (Allah bachaye) → pita. Global Drum = Grammy. Sandeep Das → 'Das' ka bal (tabla)."
++  },
++  {
++   "id": "sitar",
++   "title": "🎸 Sitar",
++   "basic_overview": "⭐ Nikhil Banerjee, Shahid Parvez, Pt. Ravi Shankar, Anushka Shankar, Arvind Parikh, Smita Nagdev, Vilayat Khan\n📌 Vishnunarayan Bhatkhande: Sanketan Pranali (notation)\n🏆 Bharat Ratna (Sangeet): M.S. Subbulakshmi 1998, Ravi Shankar 1999, Bismillah Khan 2001, Bhimsen Joshi 2009",
++   "tags": [
++    "music-art",
++    "instrument"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#db2777",
++   "extra_info_content": "🧠 Trick: Bharat Ratna order → SuBBu (98), RaVi (99), BiSmillah (01), BhimSen (09) = 98-99-01-09. Ravi + Anushka Shankar = Shankar family sitar."
++  },
++  {
++   "id": "santoor",
++   "title": "🎶 Santoor",
++   "basic_overview": "⭐ Pt. Shivkumar Sharma, Bhajan Sopori, Rahul Sharma, Pt. Ulhas Bapat, Tarun Bhattacharya",
++   "tags": [
++    "music-art",
++    "instrument"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#db2777",
++   "extra_info_content": "🧠 Trick: SANTOOR = SANT → Shiv (Sant) Kumar. Sopori = Soap (ri) se saaf santoor. Rahul bhi Sant ka beta. Bapat = 'Bap re Bap'. Sant + Sopori + Sharma = santoor."
++  },
++  {
++   "id": "bansuri",
++   "title": "🪈 Bansuri (Flute)",
++   "basic_overview": "⭐ Pt. Hariprasad Chaurasia, Pannalal Ghosh, Raghunath Seth, T.R. Mahalingam, Sikkil Mala Chandrashekhar, K. Bhaskaran, Sarasvati Ammal",
++   "tags": [
++    "music-art",
++    "instrument"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#db2777",
++   "extra_info_content": "🧠 Trick: Bansuri = Krishna ka kanhaiya → Hari (Krishna) prasad → Hariprasad Chaurasia. Pannalal = Panna (heera) jaisi dhun. Mala = Sikkil Mala (mala pehne Krishna)."
++  },
++  {
++   "id": "sarangi",
++   "title": "🎻 Sarangi",
++   "basic_overview": "⭐ Ustad Bundu Khan, Ustad Shakoor Khan, Pt. Ram Narayan",
++   "tags": [
++    "music-art",
++    "instrument"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#db2777",
++   "extra_info_content": "🧠 Trick: Sarangi = 'Sa-rang-i' → sabrang. Bundu = 'Bundi' me sabrang hota hai. Ram Narayan = sabko sikhaya (Narayan sabka)."
++  },
++  {
++   "id": "shehnai",
++   "title": "🎷 Shehnai",
++   "basic_overview": "⭐ Bageshwari Qamar, Daya Shankar, Ali Ahmad Hussain (Bismillah Khan bhi - Banaras)",
++   "tags": [
++    "music-art",
++    "instrument"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#db2777",
++   "extra_info_content": "🧠 Trick: Shaadi me kamar dikhake nachte hain → Qamar (kamar) → Bageshwari Qamar. Shehnai = shaadi ka instrument."
++  },
++  {
++   "id": "sarod",
++   "title": "🪕 Sarod",
++   "basic_overview": "⭐ Ustad Amjad Ali Khan (Gwalior), Ustad Ali Akbar Khan (Maihar), Buddhadev Dasgupta, Zarin Sharma",
++   "tags": [
++    "music-art",
++    "instrument"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#db2777",
++   "extra_info_content": "🧠 Trick: SAROD = 'A' se shuru: Amjad + Ali Akbar (A-A). Amjad → Gwalior, Ali Akbar → Maihar. Buddhadev = Buddha bhi sarod sunte the."
++  },
++  {
++   "id": "sur-bahar",
++   "title": "🎶 Sur Bahar",
++   "basic_overview": "⭐ Annapurna Devi (Maihar gharana)",
++   "tags": [
++    "music-art",
++    "instrument"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#db2777",
++   "extra_info_content": "🧠 Trick: Sur ki Bahar = Annapurna (Devi ke haath ka swaad bhi, sur bhi)."
++  },
++  {
++   "id": "veena",
++   "title": "🪕 Veena",
++   "basic_overview": "⭐ Sundaram Balachander, Jayanti Kumaresh, Veena Dhanammal, V. Balsara",
++   "tags": [
++    "music-art",
++    "instrument"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#db2777",
++   "extra_info_content": "🧠 Trick: 'Bal ki vaani sundar' → Sundaram Balachander. 'Jai-Jai vaani' → Jayanti. 'Dhan wale ki vaani' → Dhanammal."
++  },
++  {
++   "id": "mohan-veena",
++   "title": "🪕 Mohan Veena",
++   "basic_overview": "⭐ Vishwa Mohan Bhatt",
++   "tags": [
++    "music-art",
++    "instrument"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#db2777",
++   "extra_info_content": "🧠 Trick: Mohan Veena → Vishwa MOHAN Bhatt (naam me hi Mohan)."
++  },
++  {
++   "id": "mridangam",
++   "title": "🥁 Mridangam",
++   "basic_overview": "⭐ Palghat Mani Iyer, K.V. Prasad, Raja Rao",
++   "tags": [
++    "music-art",
++    "instrument"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#db2777",
++   "extra_info_content": "🧠 Trick: Palghat = Pal-ghat par mridangam. Mani Iyer = 'mani' (mridangam ki mani). Prasad lekar dang reh gaye → K.V. Prasad."
++  },
++  {
++   "id": "harmonium",
++   "title": "🎹 Harmonium",
++   "basic_overview": "⭐ Pt. Purushottam Walawalkar, Appa Jalgaonkar, Gyan Prakash Ghosh",
++   "tags": [
++    "music-art",
++    "instrument"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#db2777",
++   "extra_info_content": "🧠 Trick: Harmonium = Hari ka mohan → Purushottam (Vishnu ka naam). Appa ne Jal-gaon me bajaya → Appa Jalgaonkar."
++  }
++ ]
++}
+\ No newline at end of file
+diff --git a/data/notes/govt-exam/gs/static-gk/temples-architecture.json b/data/notes/govt-exam/gs/static-gk/temples-architecture.json
+index ea023d5..a5cf346 100644
+--- a/data/notes/govt-exam/gs/static-gk/temples-architecture.json
++++ b/data/notes/govt-exam/gs/static-gk/temples-architecture.json
+@@ -1,18 +1,356 @@
+ {
+-  "notes_list": [
+-    { "id": "odisha-temples", "title": "🛕 Odisha ke Mandir", "basic_overview": "📍 Konark Sun Temple (Puri) – Black Pagoda; builder: Narasimhadeva I (Ganga dynasty)\n📍 Jagannath Temple (Puri) – White Pagoda; meethi dhara/rasgulla (GI tag)\n📍 Mukteshwar Temple (Bhubaneswar)\n📍 Lingaraj Temple (Bhubaneswar)", "tags": ["static-gk", "temples", "odisha"], "has_extra_info": true, "extra_info_btn_color": "#0d9488", "extra_info_content": "🧠 Trick: ODIsha = UDna. Puri ko dhoop me ek jagah rakho to Black Pakoda, isliye UDao (Odisha) → Konark. Jagna (jagte hi) → safedi aati hai → Jagannath = White Pagoda. Mukti milte hi udne lagte ho → Mukteshwar (Odisha). Meethi cheez = khane ki cheez = Puri Jagannath. Surya = 'nar' → Narasimhadeva I." },
+-    { "id": "black-white-pagoda", "title": "⚫⚪ Black Pagoda vs White Pagoda", "basic_overview": "⚫ Black Pagoda → Konark Sun Temple, Odisha (SSC me sabse zyada repeat)\n⚪ White Pagoda → Jagannath Temple, Puri, Odisha", "tags": ["static-gk", "temples", "odisha", "important"], "has_extra_info": true, "extra_info_btn_color": "#0d9488", "extra_info_content": "🧠 Trick: Surya ki dhoop me koi bhi rahe → kala PAKODA ban jaata hai → Black Pagoda = Surya Mandir (Konark). Jagna = savera = white → Jagannath White Pagoda. ODIsha = 'oDessi hole' = side ho ja, warna black pakoda ban jaayega." },
+-    { "id": "mandir-builders", "title": "🏗️ Mandir kisne banwaya? (PYQ)", "basic_overview": "☀️ Konark Sun Temple → Narasimhadeva I (Ganga dynasty)\n🛕 Meenakshi Temple (Madurai) → Pandya shasak (Kulasekara Pandya)\n🛕 Brihadeeswara (Thanjavur) → Rajaraja Chola I (Chola)\n🛕 Dilwara Jain Temple (Mt. Abu) → Chalukya (Solanki) shasak", "tags": ["static-gk", "temples", "important"], "has_extra_info": true, "extra_info_btn_color": "#0d9488", "extra_info_content": "🧠 Trick: Surya (nar) → Narasimha. Meena + KASI (kudaal) = Pandit log kasi nahi chalate → PANDE → Pandya. Brihad-ESHWAR = ishwar ki daya se raja RAJ karta hai → Rajaraja Chola. Dilwara: dil me jise baadte ho wo CHAL ke aata hai → Chalukya." },
+-    { "id": "jk-temples", "title": "🛕 Jammu & Kashmir ke Mandir", "basic_overview": "📍 Raghunath Temple (Jammu) – Bhagwan Ram ko samarpit\n📍 Vaishno Devi (Katra)\n📍 Amarnath Cave Temple\n📍 Martand Sun Temple (Anantnag)\n📍 Kheer Bhawani Temple (+ Mela Kheer Bhawani)", "tags": ["static-gk", "temples", "jammu-kashmir"], "has_extra_info": true, "extra_info_btn_color": "#0d9488", "extra_info_content": "🧠 Trick: Raghunath = Ram (Raghukul); J&K map ka taaj → Ram ko taaj → Raghunath. Vaishno = VESH badal ke aatankwadi ghuste hain. Amarnath = jahan sabse zyada fight, wahan sabse zyada 'amar' (shaheed). Martand = MARna/MAAR-kaat. Kheer = barf ka rang kheer jaisa safed." },
+-    { "id": "gujarat-temples", "title": "🛕 Gujarat ke Mandir", "basic_overview": "📍 Somnath Temple\n📍 Dwarkadhish Temple (Gomti nadi ke kinare)\n📍 Swaminarayan Akshardham\n📍 Galteshwar Temple\n📍 Modhera Sun Temple", "tags": ["static-gk", "temples", "gujarat"], "has_extra_info": true, "extra_info_btn_color": "#0d9488", "extra_info_content": "🧠 Trick: GUJ-RAAT = raat gujaarna. Somnath: Somvaar aa gaya, 'nath uth le', raat yahin nahi gujaarni → Somnath. Dwarka samudra ke neeche → samundar ka kinara Gujarat. Dwarkadhish → Gomti (gota maarke jaana padega → GOmti). Swaminarayan: Narayan = Krishna, Krishna = Dwarkadhish. Galteshwar: GALAT kaam raat ko → Gujarat. Modhera: 'Mo' = main bhi raat ko DHERI (dher) ho jaata hoon. ⚠️ Delhi me bhi Akshardham hai, par 'Swaminarayan Akshardham' Gujarat me hota hai (PYQ)." },
+-    { "id": "karnataka-temples", "title": "🛕 Karnataka ke Mandir", "basic_overview": "📍 Virupaksha Temple (Hampi, Ballari district)\n📍 Vithala Temple (Hampi)\n📍 Kollur Mookambika Temple\n📍 Sharavan Belagola (Shravanabelagola)\n📍 Chamundeshwari Temple\n📍 Ladkhan Temple (Aihole)\n📍 Navalinga Temple (Rashtrakuta)\n📍 Hoysala Temples (UNESCO World Heritage, Sept 2023)\n📍 Tibetan Buddhist Golden Temple (Bylakuppe)", "tags": ["static-gk", "temples", "karnataka"], "has_extra_info": true, "extra_info_btn_color": "#0d9488", "extra_info_content": "🧠 Trick: KARNATAKA = NATAK. Viru (Sehwag) team select karte time pakshpaat ka natak nahi karta → Virupaksha. Collar upar karne ka natak → Kollur (collar) Mookambika, mukam tak nahi pahuncha. Sharavan = 'bal ka gola' hone ka natak. Chamunda = 'chhoo chhoo' natak. Vithala = khaali (thaali) baitha aadmi natak karta hai. Hoysala = HOLEsale: purana maal sasta bechne ka natak → UNESCO 2023. Lad = zyada LAAD → Aankh me HOLE (Aihole) → Ladkhan. Buddha ke paas sone ka mandir? Natak → Karnataka (Tibetan Golden Temple). Navalinga: direct yaad (Rashtrakuta)." },
+-    { "id": "karnataka-extra", "title": "🛕 Karnataka: Extra (PYQ options)", "basic_overview": "📍 Kadri Manjunath Temple – Shiv ke avtar ko samarpit (exam me Bengaluru wale option me yahi answer tha)\n❌ Parameshwar mandir – Karnataka me nahi (PYQ option)", "tags": ["static-gk", "temples", "karnataka"], "has_extra_info": true, "extra_info_btn_color": "#0d9488", "extra_info_content": "🧠 Trick: Direct yaad kar lo, koi trick nahi. ⚠️ Note: Asli me Kadri Manjunath Mangaluru me hai; exam me options me ye hi sahi mana gaya tha." },
+-    { "id": "assam-temples", "title": "🛕 Assam ke Mandir", "basic_overview": "📍 Kamakhya Devi Temple (Guwahati)\n📍 Sukreswar Temple", "tags": ["static-gk", "temples", "assam"], "has_extra_info": true, "extra_info_btn_color": "#0d9488", "extra_info_content": "🧠 Trick: ASAM = ASAMAAN. KAAM kisi ka bhi samaan nahi hota, 'asamaan' hota hai → Kamakhya (Kaam) → Assam. Sukreswar: 'Shukr hai Bhagwan ka sab asamaan banaya' → Assam." },
+-    { "id": "uttarakhand-temples", "title": "🛕 Uttarakhand ke Mandir", "basic_overview": "📍 Badrinath (Badri Narayan) Temple\n📍 Kedarnath Temple", "tags": ["static-gk", "temples", "uttarakhand"], "has_extra_info": true, "extra_info_btn_color": "#0d9488", "extra_info_content": "🧠 Trick: Uttara-KHAND = pahadon ke hisse (khand). Badri-NATH + Kedar-NATH = dono 'nath' pahadi dham. Direct yaad. (Swarn Mandir = Punjab, Amritsar.)" },
+-    { "id": "tamilnadu-temples", "title": "🛕 Tamil Nadu ke Mandir", "basic_overview": "📍 Meenakshi Temple (Madurai) – Pandya shasak\n📍 Rameswaram Temple\n📍 Brihadeeswara (Thanjavur) – Rajaraja Chola I\n📍 Kamakshi Temple (Kanchipuram)\n📍 Sri Ranganathaswamy (Srirangam)\n📍 Airavateswara Temple\n📍 Shore Temple (Mahabalipuram)\n📍 Kapaleeswarar Temple – Bhagwan Shiv ko samarpit", "tags": ["static-gk", "temples", "tamil-nadu"], "has_extra_info": true, "extra_info_btn_color": "#0d9488", "extra_info_content": "🧠 Master Trick: 'He Meenakshi, RAAM ki daya se ek baar tu mere se BAAHAR (Brihad) TU-MIL (Tamil), KAAM-KAAM ke saare RANG (Rang-nath) dikha doonga.' → Meenakshi, Rameswaram, Brihadeeswara, Tamilnadu, Kamakshi, Ranganathaswamy. Airavatesh: TANNA (tan ke) → 'tu mil to sahi, tanav dikhaunga'. Shore: 'tu mil to sahi, tera SHOR (awaaz) nikalwa dunga'. Kapaleeswarar: direct yaad, Shiv." },
+-    { "id": "westbengal-temples", "title": "🛕 West Bengal ke Mandir", "basic_overview": "📍 Tarapith Temple\n📍 Dakshineswar Kali Temple\n📍 Kalighat Kali Temple\n📍 Jangipur Hanuman Mandir", "tags": ["static-gk", "temples", "west-bengal"], "has_extra_info": true, "extra_info_btn_color": "#0d9488", "extra_info_content": "🧠 Trick: TAARA (sitara/Surya) pehle Poorv me, phir PEETH ki taraf Paschim me jaata hai → Tarapith = Paschim Bengal. Kaali (Kaala rang) → Bengal/Bihar side dhoop zyada → Dakshineswar + Kalighat Kali Mandir. Jangipur: JANG (lohe pe lagi) ka rang kaala → Bengal." },
+-    { "id": "rajasthan-temples", "title": "🛕 Rajasthan ke Mandir", "basic_overview": "📍 Dilwara Jain Temple (Mount Abu) – Chalukya shasak\n📍 Karni Mata Temple (Deshnok) – chuhon ke liye prasiddh\n📍 Govind Dev Ji Temple\n📍 Shri Eklingji Temple", "tags": ["static-gk", "temples", "rajasthan"], "has_extra_info": true, "extra_info_btn_color": "#0d9488", "extra_info_content": "🧠 Trick: Dilwara = dil me BAADA jise, usse RAJA ka sthaan deta ho → RAJasthan; wo CHAL ke aata hai → Chalukya. Karni = RAJA ke sthaan par baithe ho to maatao/bahno ke prati achchhe KARM karni padegi + unhe CHUHON se bachana → Karni Mata = chuhon wala mandir. Govind = Krishna (raja se bhi upar). Eklingji: EK-LINGji → KALING → raja ka sthaan." },
+-    { "id": "telangana-temples", "title": "🛕 Telangana ke Mandir", "basic_overview": "📍 Birla Mandir (Hyderabad)\n📍 Bhadrakali Temple\n📍 Kaleshwaram Mukteshwara Swamy Temple\n📍 Chilkur Balaji Temple\n📍 Yadagirigutta Temple", "tags": ["static-gk", "temples", "telangana"], "has_extra_info": true, "extra_info_btn_color": "#0d9488", "extra_info_content": "🧠 Trick: TEL-ANGANA = TEL lagana. BIRLA = BHIDLE (tel lagake bhidoge to grip nahi banegi). BhadraKALI: KALA tel koi nahi lagata. KALEshwar MUKTEshwar: kaale tel se mukti. CHILKUR: chhote chilkut bachche kaala tel laga lete hain. YADAgiri: unhe yaad nahi rehta (yaad se gir jaata hai) isliye." },
+-    { "id": "punjab-temple", "title": "🛕 Punjab: Swarn Mandir", "basic_overview": "📍 Golden Temple (Harmandir Sahib), Amritsar", "tags": ["static-gk", "temples", "punjab"], "has_extra_info": true, "extra_info_btn_color": "#0d9488", "extra_info_content": "🧠 Trick: Swarn (sone) wala mandir = Punjab. Direct yaad." }
+-  ]
+-}
++ "notes_list": [
++  {
++   "id": "odisha-temples",
++   "title": "🛕 Odisha ke Mandir",
++   "basic_overview": "📍 Konark Sun Temple (Puri) – Black Pagoda; builder: Narasimhadeva I (Ganga dynasty)\n📍 Jagannath Temple (Puri) – White Pagoda; meethi dhara/rasgulla (GI tag)\n📍 Mukteshwar Temple (Bhubaneswar)\n📍 Lingaraj Temple (Bhubaneswar)",
++   "tags": [
++    "static-gk",
++    "temples",
++    "odisha"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: ODIsha = UDna. Puri ko dhoop me ek jagah rakho to Black Pakoda, isliye UDao (Odisha) → Konark. Jagna (jagte hi) → safedi aati hai → Jagannath = White Pagoda. Mukti milte hi udne lagte ho → Mukteshwar (Odisha). Meethi cheez = khane ki cheez = Puri Jagannath. Surya = 'nar' → Narasimhadeva I.",
++   "map": {
++    "file": "data/maps/india.svg",
++    "vbw": 1000,
++    "vbh": 1000,
++    "caption": "Map: simplemaps.com — 23 pramukh mandir",
++    "pins": [
++     {
++      "x": 529.8,
++      "y": 559.9,
++      "label": "Konark",
++      "title": "Konark Sun Temple",
++      "detail": "Odisha — Black Pagoda, Narasimhadeva I."
++     },
++     {
++      "x": 523.6,
++      "y": 562.2,
++      "label": "Puri",
++      "title": "Jagannath Temple",
++      "detail": "Odisha — Rath Yatra ke liye prasiddh."
++     },
++     {
++      "x": 339.4,
++      "y": 850.9,
++      "label": "Madurai",
++      "title": "Meenakshi Temple",
++      "detail": "Tamil Nadu — Pandya shasak."
++     },
++     {
++      "x": 363.8,
++      "y": 825.8,
++      "label": "Thanjavur",
++      "title": "Brihadeshwara Temple",
++      "detail": "Tamil Nadu — Chola raja Rajaraja I."
++     },
++     {
++      "x": 388.8,
++      "y": 772.3,
++      "label": "Mahabalipuram",
++      "title": "Shore Temple",
++      "detail": "Tamil Nadu — Pallava daur."
++     },
++     {
++      "x": 367.8,
++      "y": 869.6,
++      "label": "Rameswaram",
++      "title": "Ramanathaswamy Temple",
++      "detail": "Tamil Nadu — char dham me se ek."
++     },
++     {
++      "x": 261.5,
++      "y": 184.7,
++      "label": "Jammu",
++      "title": "Raghunath Temple",
++      "detail": "J&K — Ram ko samarpit."
++     },
++     {
++      "x": 263.7,
++      "y": 177.1,
++      "label": "Katra",
++      "title": "Vaishno Devi",
++      "detail": "J&K — pahadi gufa mandir."
++     },
++     {
++      "x": 154.9,
++      "y": 530.7,
++      "label": "Somnath",
++      "title": "Somnath Temple",
++      "detail": "Gujarat — pehla jyotirlinga."
++     },
++     {
++      "x": 120.8,
++      "y": 491.2,
++      "label": "Dwarka",
++      "title": "Dwarkadhish Temple",
++      "detail": "Gujarat — Gomti nadi ke kinare."
++     },
++     {
++      "x": 210.1,
++      "y": 422.6,
++      "label": "Mount Abu",
++      "title": "Dilwara Jain Temple",
++      "detail": "Rajasthan — Chalukya daur."
++     },
++     {
++      "x": 225.2,
++      "y": 329.0,
++      "label": "Deshnok",
++      "title": "Karni Mata Temple",
++      "detail": "Rajasthan — chuhon ka mandir."
++     },
++     {
++      "x": 299.7,
++      "y": 692.9,
++      "label": "Hampi",
++      "title": "Virupaksha & Vittala Temple",
++      "detail": "Karnataka — Vijayanagara daur."
++     },
++     {
++      "x": 261.0,
++      "y": 765.0,
++      "label": "Mangaluru",
++      "title": "Kadri Manjunath Temple",
++      "detail": "Karnataka."
++     },
++     {
++      "x": 664.8,
++      "y": 377.3,
++      "label": "Guwahati",
++      "title": "Kamakhya Temple",
++      "detail": "Assam — shakti peeth."
++     },
++     {
++      "x": 372.1,
++      "y": 242.8,
++      "label": "Badrinath",
++      "title": "Badrinath Temple",
++      "detail": "Uttarakhand — char dham."
++     },
++     {
++      "x": 362.1,
++      "y": 243.1,
++      "label": "Kedarnath",
++      "title": "Kedarnath Temple",
++      "detail": "Uttarakhand — jyotirlinga."
++     },
++     {
++      "x": 570.6,
++      "y": 442.7,
++      "label": "Tarapith",
++      "title": "Tarapith Temple",
++      "detail": "West Bengal — shakti peeth."
++     },
++     {
++      "x": 584.0,
++      "y": 479.2,
++      "label": "Dakshineswar",
++      "title": "Dakshineswar Kali Temple",
++      "detail": "West Bengal — Kolkata ke paas."
++     },
++     {
++      "x": 583.5,
++      "y": 483.0,
++      "label": "Kalighat",
++      "title": "Kalighat Kali Temple",
++      "detail": "West Bengal — Kolkata."
++     },
++     {
++      "x": 347.7,
++      "y": 632.4,
++      "label": "Hyderabad",
++      "title": "Birla Mandir",
++      "detail": "Telangana."
++     },
++     {
++      "x": 374.5,
++      "y": 615.4,
++      "label": "Warangal",
++      "title": "Bhadrakali Temple",
++      "detail": "Telangana."
++     },
++     {
++      "x": 262.0,
++      "y": 217.1,
++      "label": "Amritsar",
++      "title": "Golden Temple",
++      "detail": "Punjab — Harmandir Sahib."
++     }
++    ]
++   }
++  },
++  {
++   "id": "black-white-pagoda",
++   "title": "⚫⚪ Black Pagoda vs White Pagoda",
++   "basic_overview": "⚫ Black Pagoda → Konark Sun Temple, Odisha (SSC me sabse zyada repeat)\n⚪ White Pagoda → Jagannath Temple, Puri, Odisha",
++   "tags": [
++    "static-gk",
++    "temples",
++    "odisha",
++    "important"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: Surya ki dhoop me koi bhi rahe → kala PAKODA ban jaata hai → Black Pagoda = Surya Mandir (Konark). Jagna = savera = white → Jagannath White Pagoda. ODIsha = 'oDessi hole' = side ho ja, warna black pakoda ban jaayega."
++  },
++  {
++   "id": "mandir-builders",
++   "title": "🏗️ Mandir kisne banwaya? (PYQ)",
++   "basic_overview": "☀️ Konark Sun Temple → Narasimhadeva I (Ganga dynasty)\n🛕 Meenakshi Temple (Madurai) → Pandya shasak (Kulasekara Pandya)\n🛕 Brihadeeswara (Thanjavur) → Rajaraja Chola I (Chola)\n🛕 Dilwara Jain Temple (Mt. Abu) → Chalukya (Solanki) shasak",
++   "tags": [
++    "static-gk",
++    "temples",
++    "important"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: Surya (nar) → Narasimha. Meena + KASI (kudaal) = Pandit log kasi nahi chalate → PANDE → Pandya. Brihad-ESHWAR = ishwar ki daya se raja RAJ karta hai → Rajaraja Chola. Dilwara: dil me jise baadte ho wo CHAL ke aata hai → Chalukya."
++  },
++  {
++   "id": "jk-temples",
++   "title": "🛕 Jammu & Kashmir ke Mandir",
++   "basic_overview": "📍 Raghunath Temple (Jammu) – Bhagwan Ram ko samarpit\n📍 Vaishno Devi (Katra)\n📍 Amarnath Cave Temple\n📍 Martand Sun Temple (Anantnag)\n📍 Kheer Bhawani Temple (+ Mela Kheer Bhawani)",
++   "tags": [
++    "static-gk",
++    "temples",
++    "jammu-kashmir"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: Raghunath = Ram (Raghukul); J&K map ka taaj → Ram ko taaj → Raghunath. Vaishno = VESH badal ke aatankwadi ghuste hain. Amarnath = jahan sabse zyada fight, wahan sabse zyada 'amar' (shaheed). Martand = MARna/MAAR-kaat. Kheer = barf ka rang kheer jaisa safed."
++  },
++  {
++   "id": "gujarat-temples",
++   "title": "🛕 Gujarat ke Mandir",
++   "basic_overview": "📍 Somnath Temple\n📍 Dwarkadhish Temple (Gomti nadi ke kinare)\n📍 Swaminarayan Akshardham\n📍 Galteshwar Temple\n📍 Modhera Sun Temple",
++   "tags": [
++    "static-gk",
++    "temples",
++    "gujarat"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: GUJ-RAAT = raat gujaarna. Somnath: Somvaar aa gaya, 'nath uth le', raat yahin nahi gujaarni → Somnath. Dwarka samudra ke neeche → samundar ka kinara Gujarat. Dwarkadhish → Gomti (gota maarke jaana padega → GOmti). Swaminarayan: Narayan = Krishna, Krishna = Dwarkadhish. Galteshwar: GALAT kaam raat ko → Gujarat. Modhera: 'Mo' = main bhi raat ko DHERI (dher) ho jaata hoon. ⚠️ Delhi me bhi Akshardham hai, par 'Swaminarayan Akshardham' Gujarat me hota hai (PYQ)."
++  },
++  {
++   "id": "karnataka-temples",
++   "title": "🛕 Karnataka ke Mandir",
++   "basic_overview": "📍 Virupaksha Temple (Hampi, Ballari district)\n📍 Vithala Temple (Hampi)\n📍 Kollur Mookambika Temple\n📍 Sharavan Belagola (Shravanabelagola)\n📍 Chamundeshwari Temple\n📍 Ladkhan Temple (Aihole)\n📍 Navalinga Temple (Rashtrakuta)\n📍 Hoysala Temples (UNESCO World Heritage, Sept 2023)\n📍 Tibetan Buddhist Golden Temple (Bylakuppe)",
++   "tags": [
++    "static-gk",
++    "temples",
++    "karnataka"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: KARNATAKA = NATAK. Viru (Sehwag) team select karte time pakshpaat ka natak nahi karta → Virupaksha. Collar upar karne ka natak → Kollur (collar) Mookambika, mukam tak nahi pahuncha. Sharavan = 'bal ka gola' hone ka natak. Chamunda = 'chhoo chhoo' natak. Vithala = khaali (thaali) baitha aadmi natak karta hai. Hoysala = HOLEsale: purana maal sasta bechne ka natak → UNESCO 2023. Lad = zyada LAAD → Aankh me HOLE (Aihole) → Ladkhan. Buddha ke paas sone ka mandir? Natak → Karnataka (Tibetan Golden Temple). Navalinga: direct yaad (Rashtrakuta)."
++  },
++  {
++   "id": "karnataka-extra",
++   "title": "🛕 Karnataka: Extra (PYQ options)",
++   "basic_overview": "📍 Kadri Manjunath Temple – Shiv ke avtar ko samarpit (exam me Bengaluru wale option me yahi answer tha)\n❌ Parameshwar mandir – Karnataka me nahi (PYQ option)",
++   "tags": [
++    "static-gk",
++    "temples",
++    "karnataka"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: Direct yaad kar lo, koi trick nahi. ⚠️ Note: Asli me Kadri Manjunath Mangaluru me hai; exam me options me ye hi sahi mana gaya tha."
++  },
++  {
++   "id": "assam-temples",
++   "title": "🛕 Assam ke Mandir",
++   "basic_overview": "📍 Kamakhya Devi Temple (Guwahati)\n📍 Sukreswar Temple",
++   "tags": [
++    "static-gk",
++    "temples",
++    "assam"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: ASAM = ASAMAAN. KAAM kisi ka bhi samaan nahi hota, 'asamaan' hota hai → Kamakhya (Kaam) → Assam. Sukreswar: 'Shukr hai Bhagwan ka sab asamaan banaya' → Assam."
++  },
++  {
++   "id": "uttarakhand-temples",
++   "title": "🛕 Uttarakhand ke Mandir",
++   "basic_overview": "📍 Badrinath (Badri Narayan) Temple\n📍 Kedarnath Temple",
++   "tags": [
++    "static-gk",
++    "temples",
++    "uttarakhand"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: Uttara-KHAND = pahadon ke hisse (khand). Badri-NATH + Kedar-NATH = dono 'nath' pahadi dham. Direct yaad. (Swarn Mandir = Punjab, Amritsar.)"
++  },
++  {
++   "id": "tamilnadu-temples",
++   "title": "🛕 Tamil Nadu ke Mandir",
++   "basic_overview": "📍 Meenakshi Temple (Madurai) – Pandya shasak\n📍 Rameswaram Temple\n📍 Brihadeeswara (Thanjavur) – Rajaraja Chola I\n📍 Kamakshi Temple (Kanchipuram)\n📍 Sri Ranganathaswamy (Srirangam)\n📍 Airavateswara Temple\n📍 Shore Temple (Mahabalipuram)\n📍 Kapaleeswarar Temple – Bhagwan Shiv ko samarpit",
++   "tags": [
++    "static-gk",
++    "temples",
++    "tamil-nadu"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Master Trick: 'He Meenakshi, RAAM ki daya se ek baar tu mere se BAAHAR (Brihad) TU-MIL (Tamil), KAAM-KAAM ke saare RANG (Rang-nath) dikha doonga.' → Meenakshi, Rameswaram, Brihadeeswara, Tamilnadu, Kamakshi, Ranganathaswamy. Airavatesh: TANNA (tan ke) → 'tu mil to sahi, tanav dikhaunga'. Shore: 'tu mil to sahi, tera SHOR (awaaz) nikalwa dunga'. Kapaleeswarar: direct yaad, Shiv."
++  },
++  {
++   "id": "westbengal-temples",
++   "title": "🛕 West Bengal ke Mandir",
++   "basic_overview": "📍 Tarapith Temple\n📍 Dakshineswar Kali Temple\n📍 Kalighat Kali Temple\n📍 Jangipur Hanuman Mandir",
++   "tags": [
++    "static-gk",
++    "temples",
++    "west-bengal"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: TAARA (sitara/Surya) pehle Poorv me, phir PEETH ki taraf Paschim me jaata hai → Tarapith = Paschim Bengal. Kaali (Kaala rang) → Bengal/Bihar side dhoop zyada → Dakshineswar + Kalighat Kali Mandir. Jangipur: JANG (lohe pe lagi) ka rang kaala → Bengal."
++  },
++  {
++   "id": "rajasthan-temples",
++   "title": "🛕 Rajasthan ke Mandir",
++   "basic_overview": "📍 Dilwara Jain Temple (Mount Abu) – Chalukya shasak\n📍 Karni Mata Temple (Deshnok) – chuhon ke liye prasiddh\n📍 Govind Dev Ji Temple\n📍 Shri Eklingji Temple",
++   "tags": [
++    "static-gk",
++    "temples",
++    "rajasthan"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: Dilwara = dil me BAADA jise, usse RAJA ka sthaan deta ho → RAJasthan; wo CHAL ke aata hai → Chalukya. Karni = RAJA ke sthaan par baithe ho to maatao/bahno ke prati achchhe KARM karni padegi + unhe CHUHON se bachana → Karni Mata = chuhon wala mandir. Govind = Krishna (raja se bhi upar). Eklingji: EK-LINGji → KALING → raja ka sthaan."
++  },
++  {
++   "id": "telangana-temples",
++   "title": "🛕 Telangana ke Mandir",
++   "basic_overview": "📍 Birla Mandir (Hyderabad)\n📍 Bhadrakali Temple\n📍 Kaleshwaram Mukteshwara Swamy Temple\n📍 Chilkur Balaji Temple\n📍 Yadagirigutta Temple",
++   "tags": [
++    "static-gk",
++    "temples",
++    "telangana"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: TEL-ANGANA = TEL lagana. BIRLA = BHIDLE (tel lagake bhidoge to grip nahi banegi). BhadraKALI: KALA tel koi nahi lagata. KALEshwar MUKTEshwar: kaale tel se mukti. CHILKUR: chhote chilkut bachche kaala tel laga lete hain. YADAgiri: unhe yaad nahi rehta (yaad se gir jaata hai) isliye."
++  },
++  {
++   "id": "punjab-temple",
++   "title": "🛕 Punjab: Swarn Mandir",
++   "basic_overview": "📍 Golden Temple (Harmandir Sahib), Amritsar",
++   "tags": [
++    "static-gk",
++    "temples",
++    "punjab"
++   ],
++   "has_extra_info": true,
++   "extra_info_btn_color": "#0d9488",
++   "extra_info_content": "🧠 Trick: Swarn (sone) wala mandir = Punjab. Direct yaad."
++  }
++ ]
++}
+\ No newline at end of file
