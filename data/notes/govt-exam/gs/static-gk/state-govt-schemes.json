@@ -1,0 +1,17 @@
+{
+  "notes_list": [
+    {
+      "id": "sample-state-scheme",
+      "title": "Sample State Scheme",
+      "basic_overview": "Replace this starter entry with state-wise welfare schemes.",
+      "tags": [
+        "state-government-schemes",
+        "government-schemes",
+        "important"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Add state name, launch year, target group, and key benefits here."
+    }
+  ]
+}
