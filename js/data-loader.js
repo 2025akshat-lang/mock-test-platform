@@ -67,3 +67,10 @@ const DataLoader = (() => {
   js.src = "js/review-tools.js?v=1";
   document.head.appendChild(js);
 })();
+
+// Question palette live status colors
+(function () {
+  const qp = document.createElement("script");
+  qp.src = "js/palette-status.js?v=1";
+  document.head.appendChild(qp);
+})();
