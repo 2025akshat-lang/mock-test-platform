@@ -1,0 +1,198 @@
+{
+  "notes_list": [
+    {
+      "id": "jim-corbett-np",
+      "title": "Jim Corbett National Park (Uttarakhand)",
+      "basic_overview": "India's first National Park, established in 1936 as Hailey National Park.",
+      "tags": [
+        "national-parks",
+        "uttarakhand",
+        "tiger-reserve",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Located in Nainital/Pauri Garhwal along the Ramganga River. Project Tiger was launched here on 1 April 1973."
+    },
+    {
+      "id": "kaziranga-np",
+      "title": "Kaziranga National Park (Assam)",
+      "basic_overview": "UNESCO World Heritage Site famous for the Greater One-Horned Rhinoceros.",
+      "tags": [
+        "national-parks",
+        "assam",
+        "unesco",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Located on the south bank of the Brahmaputra River in Golaghat and Nagaon districts; inscribed as a UNESCO site in 1985."
+    },
+    {
+      "id": "keibul-lamjao-np",
+      "title": "Keibul Lamjao National Park (Manipur)",
+      "basic_overview": "The world's only floating National Park, situated on Loktak Lake.",
+      "tags": [
+        "national-parks",
+        "manipur",
+        "ramsar",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Known for floating biomass mats called phumdis and the endangered brow-antlered deer (Sangai)."
+    },
+    {
+      "id": "hemis-np",
+      "title": "Hemis National Park (Ladakh)",
+      "basic_overview": "India's largest National Park by area and the only one north of the Greater Himalayas.",
+      "tags": [
+        "national-parks",
+        "ladakh",
+        "snow-leopard",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Located in eastern Ladakh within the Palearctic realm; globally known for snow leopards."
+    },
+    {
+      "id": "gir-np",
+      "title": "Gir National Park (Gujarat)",
+      "basic_overview": "The sole natural habitat of the Asiatic Lion.",
+      "tags": [
+        "national-parks",
+        "gujarat",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Situated in the Saurashtra peninsula (Junagadh, Gir Somnath, and Amreli districts) of Gujarat."
+    },
+    {
+      "id": "sundarbans-np-ramsar",
+      "title": "Sundarbans National Park & Wetland (West Bengal)",
+      "basic_overview": "India's largest Ramsar Site (4,23,000 hectares) and UNESCO mangrove biosphere.",
+      "tags": [
+        "national-parks",
+        "ramsar",
+        "west-bengal",
+        "unesco",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Designated a Ramsar Site on 30 January 2019; home to the Royal Bengal Tiger and estuarine crocodiles."
+    },
+    {
+      "id": "dachigam-np",
+      "title": "Dachigam National Park (Jammu & Kashmir)",
+      "basic_overview": "Primary habitat of the critically endangered Hangul (Kashmir stag).",
+      "tags": [
+        "national-parks",
+        "jammu-kashmir",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Located near Srinagar in the Zabarwan Range of the western Himalayas."
+    },
+    {
+      "id": "namdapha-np",
+      "title": "Namdapha National Park (Arunachal Pradesh)",
+      "basic_overview": "Eastern Himalayan park lying between the Dapha Bum and Patkai ranges.",
+      "tags": [
+        "national-parks",
+        "arunachal-pradesh",
+        "tiger-reserve",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Spans tropical evergreen to alpine zones and hosts tiger, leopard, snow leopard, and clouded leopard."
+    },
+    {
+      "id": "silent-valley-eravikulam-kerala",
+      "title": "Silent Valley & Eravikulam National Parks (Kerala)",
+      "basic_overview": "Key Western Ghats parks protecting the Lion-tailed Macaque and Nilgiri Tahr.",
+      "tags": [
+        "national-parks",
+        "kerala",
+        "western-ghats",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Silent Valley lies in the Nilgiri Hills (Palakkad); Eravikulam (Idukki) contains Anamudi, South India's highest peak."
+    },
+    {
+      "id": "ramsar-overview-2026",
+      "title": "Ramsar Sites in India — Key Facts (103 Sites, Oct 2026)",
+      "basic_overview": "India has 103 Ramsar Sites covering over 13.87 lakh hectares (1st in Asia, 3rd globally).",
+      "tags": [
+        "ramsar",
+        "wetlands",
+        "current-affairs",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Ramsar Convention adopted on 2 Feb 1971 (Iran); India joined on 1 Feb 1982. Highest count: Tamil Nadu (20), followed by Uttar Pradesh (14). Protected under Wetlands (Conservation and Management) Rules, 2017."
+    },
+    {
+      "id": "ramsar-first-chilika-keoladeo",
+      "title": "First Ramsar Sites: Chilika Lake & Keoladeo (1981)",
+      "basic_overview": "Chilika Lake (Odisha) and Keoladeo National Park (Rajasthan) were listed on 1 October 1981.",
+      "tags": [
+        "ramsar",
+        "odisha",
+        "rajasthan",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Chilika is India's largest brackish water lagoon and was removed from the Montreux Record in 2002 after restoration."
+    },
+    {
+      "id": "ramsar-smallest-renuka-vembannur",
+      "title": "Smallest Ramsar Sites: Renuka & Vembannur",
+      "basic_overview": "Renuka Wetland (Himachal Pradesh) and Vembannur Wetland Complex (Tamil Nadu) tie at 20 hectares each.",
+      "tags": [
+        "ramsar",
+        "himachal-pradesh",
+        "tamil-nadu",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Frequently asked extreme-value pair alongside Sundarban Wetland (largest at 4,23,000 ha)."
+    },
+    {
+      "id": "ramsar-montreux-record",
+      "title": "Montreux Record Sites in India",
+      "basic_overview": "Register of Ramsar Sites facing ecological change: Keoladeo National Park and Loktak Lake.",
+      "tags": [
+        "ramsar",
+        "montreux-record",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Keoladeo National Park (Rajasthan, listed 1990) and Loktak Lake (Manipur, listed 1993) remain on the Montreux Record; Chilika Lake was removed in 2002."
+    },
+    {
+      "id": "ramsar-latest-oct-2026",
+      "title": "Latest 2026 Ramsar Additions (99th to 103rd)",
+      "basic_overview": "7 wetlands were added in 2026, ending with Sukhna Wetland (Chandigarh) and Sauj Jheel (UP) on 15 Oct 2026.",
+      "tags": [
+        "ramsar",
+        "current-affairs",
+        "2026",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Recent milestones: Shekha Jheel, UP (99th); Jai Prakash Narayan Bird Sanctuary / Surha Tal, UP (100th, June 2026); Glaw Lake, Arunachal Pradesh (101st, Aug 2026); Sukhna Wetland and Sauj Jheel (102nd & 103rd, 15 Oct 2026)."
+    }
+  ]
+}
