@@ -187,16 +187,9 @@
     e.preventDefault();
     e.stopImmediatePropagation();
 
-    const pills = Array.from(document.querySelectorAll("[data-qp-state]"));
-    let ans = 0, notAns = 0, rev = 0, ansRev = 0, unvis = 0;
-    pills.forEach((p) => {
-      const s = p.getAttribute("data-qp-state");
-      if (s === "answered") ans++;
-      else if (s === "not-answered") notAns++;
-      else if (s === "marked") rev++;
-      else if (s === "answered-marked") ansRev++;
-      else unvis++;
-    });
+    if (typeof window.__aszSyncPalette === "function") window.__aszSyncPalette();
+    const c = window.__aszPaletteCounts || { ans: 0, notAns: 0, rev: 0, ansRev: 0, unvis: 0 };
+    const ans = c.ans, notAns = c.notAns, rev = c.rev, ansRev = c.ansRev, unvis = c.unvis;
 
     const bg = document.createElement("div");
     bg.className = "asz-modal-bg";
