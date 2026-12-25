@@ -1,0 +1,213 @@
+{
+  "notes_list": [
+    {
+      "id": "cgl-percentage-ab-rule",
+      "title": "1. Percentage — AB Rule & Successive Change",
+      "basic_overview": "Must-do for price-consumption, area change, and successive percentage questions.",
+      "tags": [
+        "ssc-cgl",
+        "checklist",
+        "arithmetic",
+        "percentage",
+        "shortcut"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Formula: Net % = a + b + (ab)/100. Viral AB Rule (constant product A*B = K): If A increases by x/y, then B decreases by x/(x + y); if A decreases by x/y, then B increases by x/(y - x). Example: Price +25% (+1/4) -> Consumption -1/(4+1) = -1/5 (-20%) without setting up any equation."
+    },
+    {
+      "id": "cgl-profit-loss-dishonest",
+      "title": "2. Profit, Loss & Dishonest Shopkeeper (Ratio Chain)",
+      "basic_overview": "Covers MP-CP relation, false weight, and equal-profit/equal-loss traps.",
+      "tags": [
+        "ssc-cgl",
+        "checklist",
+        "arithmetic",
+        "profit-loss",
+        "shortcut"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Golden MP:CP Formula: CP / MP = (100 - D%) / (100 + P%). Dishonest Dealer Ratio Trick: Multiply CP:SP ratios for every step (for false weight giving w grams instead of W grams, write ratio w : W). Profit = k * Loss shortcut: CP divides the gap between SP1 and SP2 in ratio k : 1 (for k = 1, CP = (SP1 + SP2)/2)."
+    },
+    {
+      "id": "cgl-ci-si-installments",
+      "title": "3. SI, CI & 30-Second Installment Tricks",
+      "basic_overview": "High-weightage Tier-1 & Tier-2 formulas for CI-SI difference and equal installments.",
+      "tags": [
+        "ssc-cgl",
+        "checklist",
+        "arithmetic",
+        "ci-si",
+        "shortcut"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "CI - SI Diff: 2 yrs = P*(R/100)^2; 3 yrs = P*(R/100)^2 * (300 + R)/100. CI Installment Ratio Trick: Convert R% = b/a so 1-yr ratio is a : (a+b). For 2 yrs write row 1: a*(a+b) : (a+b)^2 and row 2: a^2 : (a+b)^2; sum left = Principal, each right = Installment. SI Installment (n yrs, each x): Total debt discharged = n*x + x*(R/100)*(0 + 1 + ... + (n-1))."
+    },
+    {
+      "id": "cgl-ratio-cross-method",
+      "title": "4. Ratio, Age & Income-Expenditure (Cross-Multiplication)",
+      "basic_overview": "Solves two-ratio shift problems (ages, income-saving, mixture additions) in 10 seconds.",
+      "tags": [
+        "ssc-cgl",
+        "checklist",
+        "arithmetic",
+        "ratio",
+        "shortcut"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Cross-Product Trick: Initial ratio a:b changes by (+p, +q) to final ratio c:d. 1 unit = |c*q - d*p| / |a*d - b*c|. Always multiply this unit value by the INITIAL ratio terms (a and b), never the final ratio. When both change by the same amount, just equalize |a - b| and |c - d|."
+    },
+    {
+      "id": "cgl-mixture-alligation",
+      "title": "5. Mixture & Repeated Replacement",
+      "basic_overview": "Essential for milk-water removal/replacement and weighted average mixing.",
+      "tags": [
+        "ssc-cgl",
+        "checklist",
+        "arithmetic",
+        "mixture",
+        "shortcut"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Repeated Replacement Formula: Final pure qty / Initial qty = (1 - x/V)^n (for unequal removals x1, x2: multiply (1 - x1/V)*(1 - x2/V)). Ratio shortcut: If initial:final pure ratio after 2 equal operations is 16:25 (actually 25:16), take square root -> 5:4, so 1/5 of vessel was replaced each time."
+    },
+    {
+      "id": "cgl-average-deviation",
+      "title": "6. Average — Deviation & Group Change Shortcut",
+      "basic_overview": "Zero-multiplication method for replacement, joining/leaving, and cricket averages.",
+      "tags": [
+        "ssc-cgl",
+        "checklist",
+        "arithmetic",
+        "average",
+        "shortcut"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Replacement (same count): New = Old +/- (N * delta_avg). Joining/Leaving: Compare incoming and outgoing values against the OLD average; the net surplus/deficit gets divided equally across the FINAL headcount N_final to give delta_avg. Cricket bowling avg = Runs / Wickets (use Alligation between old avg and match avg)."
+    },
+    {
+      "id": "cgl-time-work-pipes",
+      "title": "7. Time & Work, Efficiency & MDH Formula",
+      "basic_overview": "LCM unit method, alternate-day cycles, and negative-work pipe questions.",
+      "tags": [
+        "ssc-cgl",
+        "checklist",
+        "arithmetic",
+        "time-work",
+        "shortcut"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Formula: (M1 * D1 * H1 * E1) / W1 = (M2 * D2 * H2 * E2) / W2. Leaving-before-completion trick: Never subtract days—ADD the work of anyone who leaves x days before the end to Total Work, then divide by combined efficiency of everyone."
+    },
+    {
+      "id": "cgl-tsd-trains-races",
+      "title": "8. TSD, Circular Races & Boats-Streams",
+      "basic_overview": "Guaranteed Tier-1 & Tier-2 questions on late/early arrival, meeting time, and tracks.",
+      "tags": [
+        "ssc-cgl",
+        "checklist",
+        "arithmetic",
+        "tsd",
+        "shortcut"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Late/Early Distance = (S1 * S2 / |S1 - S2|) * delta_t (in hours). After-meeting time rule: t = sqrt(t1 * t2) and S1/S2 = sqrt(t2/t1). Stoppage time per hour = (S_without - S_with) / S_without * 60 min. Circular track first meeting anywhere = L / (S1 -/+ S2); at starting point = LCM(L/S1, L/S2)."
+    },
+    {
+      "id": "cgl-number-system-lcm",
+      "title": "9. Number System, Divisibility & Decimal LCM/HCF",
+      "basic_overview": "7-11-13 combined rule, 72/88/99 split, unit digit, remainders, and decimal LCM hack.",
+      "tags": [
+        "ssc-cgl",
+        "checklist",
+        "number-system",
+        "shortcut"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Combined Rule: 7 * 11 * 13 = 1001, so any 6-digit abcabc is divisible by 7, 11, and 13; for large numbers take alternating 3-digit block difference. For 72 check 8 & 9; for 88 check 8 & 11. Decimal LCM hack: Pad equal decimal places, take integer LCM, re-insert decimal (watch trailing zeros like 0.50 -> 0.5). Fractions: LCM = LCM(num)/HCF(den)."
+    },
+    {
+      "id": "cgl-algebra-identities",
+      "title": "10. Algebra — Reciprocal Powers & Cubic Identities",
+      "basic_overview": "Highest-frequency SSC CGL algebra patterns (x + 1/x ladders and a^3 + b^3 + c^3 - 3abc).",
+      "tags": [
+        "ssc-cgl",
+        "checklist",
+        "advance",
+        "algebra",
+        "shortcut"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "If x + 1/x = k: x^2 + 1/x^2 = k^2 - 2; x^3 + 1/x^3 = k^3 - 3k; x^5 + 1/x^5 = (x^2 + 1/x^2)(x^3 + 1/x^3) - k. Cubic identity: a^3 + b^3 + c^3 - 3abc = (a+b+c) * 1/2 * [(a-b)^2 + (b-c)^2 + (c-a)^2]; if a, b, c are in AP with common difference d, this simplifies directly to 9 * middle_term * d^2."
+    },
+    {
+      "id": "cgl-trigonometry-value-putting",
+      "title": "11. Trigonometry — Value-Putting & Complementary Pairs",
+      "basic_overview": "Eliminates long identity derivations while avoiding 0/0 or infinity denominators.",
+      "tags": [
+        "ssc-cgl",
+        "checklist",
+        "advance",
+        "trigonometry",
+        "shortcut"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Value-putting priority: For sin/cos expressions try 0 or 90 deg first; for tan/cot/sec/cosec try 45 deg (switch to 30 or 60 deg if two options match). Max/Min of a*sin(x) + b*cos(x) is +/- sqrt(a^2 + b^2); min of a*tan^2(x) + b*cot^2(x) is 2*sqrt(a*b). If A + B = 90 deg, then tanA*tanB = 1 and sin^2(A) + sin^2(B) = 1."
+    },
+    {
+      "id": "cgl-geometry-circle-triangle",
+      "title": "12. Geometry — Triangle Centres & Circle Theorems",
+      "basic_overview": "Non-negotiable theorems for angle chasing, chord lengths, and similarity.",
+      "tags": [
+        "ssc-cgl",
+        "checklist",
+        "advance",
+        "geometry",
+        "shortcut"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Angle at Incentre BIC = 90 + A/2 (excentre = 90 - A/2); Circumcentre BOC = 2A; Orthocentre BHC = 180 - A. Right triangle: r = (p + b - h)/2 and R = h/2. Power of a Point: PT^2 = PA * PB; intersecting chords AE * EB = CE * ED. Direct Common Tangent = sqrt(d^2 - (R - r)^2); Transverse = sqrt(d^2 - (R + r)^2)."
+    },
+    {
+      "id": "cgl-mensuration-2d-3d",
+      "title": "13. Mensuration 2D/3D — Scaling, Cutting & Frustum",
+      "basic_overview": "Fast ratio shortcuts for cone cutting, melting/recasting, and regular polygons.",
+      "tags": [
+        "ssc-cgl",
+        "checklist",
+        "advance",
+        "mensuration",
+        "shortcut"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Cone cut parallel to base (height ratio h1:h2): r1:r2 = h1:h2, CSA ratio = h1^2 : h2^2, Volume ratio = h1^3 : h2^3 (for equal height cuts from top, slice volumes follow 1 : 7 : 19 : 37). Frustum V = (1/3)*pi*h*(R^2 + r^2 + R*r). Cylinder/cone % scaling: treat r^2*h as successive % changes. Polygon diagonals = n(n - 3)/2."
+    },
+    {
+      "id": "cgl-stats-prob-option-hacks",
+      "title": "14. Tier-2 Statistics, Probability & Digital Sum Check",
+      "basic_overview": "High-scoring Tier-2 formulas plus last-step calculation verification.",
+      "tags": [
+        "ssc-cgl",
+        "checklist",
+        "advance",
+        "statistics",
+        "shortcut"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Empirical relation: Mode = 3*Median - 2*Mean. Variance = sum((x_i - mean)^2)/n and SD = sqrt(Variance); adding a constant changes Mean/Median/Mode by that constant but leaves Variance/SD unchanged. Digital Sum (mod 9): Matches LHS and RHS in exact +, -, * calculations (skip for rounded decimals or divisions by 3, 6, 9)."
+    }
+  ]
+}
