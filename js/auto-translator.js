@@ -368,10 +368,19 @@
     setTimeout(() => setLanguage(initialLang), 700);
   }
 
+  // Language button (bottom nav + exam footer) hata diya gaya hai —
+  // bottom nav me Home/Reports/Saved ko squeeze kar raha tha aur exam footer
+  // me "Save & Next" ke upar chadh jata tha.
+  function removeLangButtons() {
+    const navBtn = document.getElementById("asz-nav-lang-btn");
+    if (navBtn) navBtn.remove();
+    const footBtn = document.getElementById("asz-footer-lang-btn");
+    if (footBtn) footBtn.remove();
+  }
+
   setInterval(() => {
     markNoTranslate();
-    mountBetweenReportsAndSaved();
-    mountExamFooterLang();
+    removeLangButtons();
     const saved = getSavedLang();
     if (saved === "en") return;
     const qBox = document.getElementById("question-container") || document.getElementById("exam-viewport");
