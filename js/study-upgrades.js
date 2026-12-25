@@ -249,7 +249,7 @@
     }
 
     const doneMap = readJSON(LS_DONE, {});
-    const topicCards = Array.from(notesPanel.querySelectorAll(".notes-card, .topic-card, [data-topic-id], details"));
+    const topicCards = Array.from(notesPanel.querySelectorAll(".notes-card, .topic-card, [data-topic-id], details, .pz-box--chapter, .pz-box--section"));
     if (topicCards.length) {
       let prog = notesPanel.querySelector(".asz-progress-bar");
       if (!prog) {

@@ -272,7 +272,7 @@
     if (oldBar) oldBar.remove();
 
     const cleanTxt = (el) => (el.textContent || "").replace(/[^a-zA-Z]/g, "").toLowerCase();
-    const candidates = Array.from(document.querySelectorAll("button, a, [role='button'], [role='tab']"));
+    const candidates = Array.from(document.querySelectorAll("button, a, [role='button'], [role='tab'], .nav-tab-item"));
     const savedList = candidates.filter((el) => cleanTxt(el) === "saved" && el.getBoundingClientRect().top > window.innerHeight - 130);
 
     for (const savedEl of savedList) {

@@ -74,14 +74,14 @@ const DataLoader = (() => {
 // Study upgrades: option elimination, submit summary, notes progress/flashcards, JSON backup
 (function () {
   const up = document.createElement("script");
-  up.src = "js/study-upgrades.js?v=9";
+  up.src = "js/study-upgrades.js?v=10";
   document.head.appendChild(up);
 })();
 
 // Zero-API auto translator (built-in Translator API + Google widget fallback)
 (function () {
   const tr = document.createElement("script");
-  tr.src = "js/auto-translator.js?v=9";
+  tr.src = "js/auto-translator.js?v=10";
   document.head.appendChild(tr);
 })();
 
@@ -95,6 +95,6 @@ const DataLoader = (() => {
 // History Notes vertical year timeline
 (function () {
   const ht = document.createElement("script");
-  ht.src = "js/history-timeline.js?v=9";
+  ht.src = "js/history-timeline.js?v=10";
   document.head.appendChild(ht);
 })();
