@@ -1,0 +1,200 @@
+{
+  "notes_list": [
+    {
+      "id": "eng-sva-connectors",
+      "title": "1. Subject-Verb Agreement — Connector Traps",
+      "basic_overview": "Highest-frequency error-spotting rule: identify whether the verb follows the 1st subject or the nearest subject.",
+      "tags": [
+        "ssc-english",
+        "do-or-die",
+        "grammar",
+        "sva"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Follow 1st Subject with: as well as, along with, together with, with, in addition to, besides, like, unlike, accompanied by, led by. Follow NEAREST Subject with: either...or, neither...nor, not only...but also, or, nor. 'A number of' + plural noun = plural verb; 'The number of' + plural noun = singular verb."
+    },
+    {
+      "id": "eng-each-every-one-of",
+      "title": "2. One of / Each / Every / Neither / Either",
+      "basic_overview": "Classic SSC trap mixing a plural noun with a singular verb and singular pronoun.",
+      "tags": [
+        "ssc-english",
+        "do-or-die",
+        "grammar",
+        "pronoun"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Structure: One of / Each of / Either of / Neither of + PLURAL noun/pronoun + SINGULAR verb (his/her/its). Exception (Relative Pronoun trap): 'She is one of the players who PLAY well' — here the verb agrees with 'players' (antecedent of who), unless 'ONLY one of' is used ('the only one of the players who PLAYS well')."
+    },
+    {
+      "id": "eng-conditionals-all-4",
+      "title": "3. All 4 Conditional Sentences & Inversion",
+      "basic_overview": "Guaranteed 1–2 questions in error spotting and sentence improvement.",
+      "tags": [
+        "ssc-english",
+        "do-or-die",
+        "grammar",
+        "tense"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Zero: If + V1, V1 (facts). Type 1: If + V1, will/shall/can + V1 (never put will/would inside the if-clause). Type 2 (imaginary): If + were / V2, would + V1. Type 3 (unfulfilled past): If + had + V3, would have + V3 (inverted form: 'Had he studied, he would have passed')."
+    },
+    {
+      "id": "eng-inversion-hardly-no-sooner",
+      "title": "4. Hardly / Scarcely / No Sooner & Inversion",
+      "basic_overview": "Paired conjunctions and negative-adverb inversion tested in almost every shift.",
+      "tags": [
+        "ssc-english",
+        "do-or-die",
+        "grammar",
+        "conjunction"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Exact pairs: Hardly / Scarcely ... WHEN (never 'than'); No sooner ... THAN (never 'when/then'); Lest ... SHOULD (never 'not'); Although / Though ... YET or comma (never 'but'). Starting a sentence with Hardly, Scarcely, Seldom, Never, Rarely, Not only, or No sooner requires Helping Verb + Subject ('No sooner did the bell ring than...')."
+    },
+    {
+      "id": "eng-time-markers-tense",
+      "title": "5. Tense Time-Markers & 'It Is High Time'",
+      "basic_overview": "Instant 3-second elimination using keyword triggers.",
+      "tags": [
+        "ssc-english",
+        "do-or-die",
+        "grammar",
+        "tense"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Yesterday, ago, last week/year, in 1995 -> strictly Simple Past (V2), never Present Perfect (has/have + V3). Since/For + duration -> Perfect or Perfect Continuous ('since' = point of time, 'for' = period of time). 'It is time / It is high time / It is about time' + Subject -> always V2."
+    },
+    {
+      "id": "eng-gerund-to-v1-traps",
+      "title": "6. 'To + V-ing' (Gerund) & Bare Infinitive",
+      "basic_overview": "Most repeated non-finite verb trap where 'to' acts as a preposition.",
+      "tags": [
+        "ssc-english",
+        "do-or-die",
+        "grammar",
+        "verb"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Always use V-ing after: look forward to, accustomed to, addicted to, used to (after be/get), dedicated/devoted/committed to, prone to, with a view to, in addition to, object to. Also V-ing after: avoid, enjoy, mind, deny, admit, suggest, finish, worth. Bare infinitive (V1 without 'to') after: had better, would rather, let, make (active), bid."
+    },
+    {
+      "id": "eng-uncountable-nouns",
+      "title": "7. Uncountable Nouns & Confusing Plurals",
+      "basic_overview": "Words that never take 's/es' or 'a/an' in SSC exams.",
+      "tags": [
+        "ssc-english",
+        "do-or-die",
+        "grammar",
+        "noun"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Always singular (no -s, no a/an): furniture, luggage, baggage, scenery, poetry, machinery, information, advice, equipment, jewellery, crockery, stationery, hair, bread, work, mischief. Use 'a piece of / items of' to count. Always plural verb: scissors, trousers, spectacles, binoculars, cattle, poultry, peasantry, police, gentry."
+    },
+    {
+      "id": "eng-fixed-prepositions",
+      "title": "8. Most Repeated Fixed Prepositions & Superfluous Traps",
+      "basic_overview": "High-yield pairs for cloze tests, fillers, and error spotting.",
+      "tags": [
+        "ssc-english",
+        "do-or-die",
+        "preposition",
+        "cloze"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Senior/junior/superior/inferior/prior/prefer + TO (never 'than'). Comply WITH, abide BY, adhere TO, abstain/refrain FROM, accuse OF, acquit OF, adept AT/IN, cope WITH (never 'cope up with'), die OF (disease) vs die FROM (cause/wound). NO preposition after (active): discuss, describe, comprise (= consist of), await (= wait for), despite (= in spite of), enter (a room), resemble."
+    },
+    {
+      "id": "eng-comparative-modifier-rules",
+      "title": "9. Adjective, Adverb & Parallel Comparison Rules",
+      "basic_overview": "Eliminates double comparatives, 'that of / those of' omissions, and adverb mix-ups.",
+      "tags": [
+        "ssc-english",
+        "do-or-die",
+        "grammar",
+        "adjective"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Compare like with like: 'The climate of Delhi is hotter than THAT of Shimla' (use 'those of' for plural). 'Comparatively / relatively' take positive degree (comparatively good, not better). 'Enough' goes AFTER an adjective ('smart enough') but BEFORE a noun ('enough money'). Few/little = almost none; a few/a little = some; the few/the little = all that exists."
+    },
+    {
+      "id": "eng-voice-narration-3sec",
+      "title": "10. Active-Passive & Direct-Indirect 3-Second Elimination",
+      "basic_overview": "Free full marks in Tier-1 and heavy weightage in Tier-2 by checking only the verb.",
+      "tags": [
+        "ssc-english",
+        "do-or-die",
+        "voice",
+        "narration"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Voice NEVER changes tense: V1/V5 -> is/am/are + V3; V2 -> was/were + V3; continuous -> add BEING + V3; perfect -> add BEEN + V3; modal -> modal + BE + V3. Narration shifts tense back when reporting verb is past (V1->V2, V2->had+V3, will->would, can->could, may->might); keep tense unchanged for universal truths and check pronoun + time words (now->then, ago->before, yesterday->the previous day)."
+    },
+    {
+      "id": "eng-question-tag-rules",
+      "title": "11. Question Tags — All Repeated Exceptions",
+      "basic_overview": "Positive statement takes negative tag; negative statement takes positive tag.",
+      "tags": [
+        "ssc-english",
+        "do-or-die",
+        "grammar",
+        "question-tag"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "I am -> aren't I? (I am not -> am I?). Let us / Let's -> shall we?. Imperative request/order -> will you? / won't you?. Hardly, scarcely, seldom, rarely, barely, few, little, nobody, nothing are already negative -> use POSITIVE tag. Indefinite pronouns (everyone, someone, nobody) take pronoun 'they' in the tag."
+    },
+    {
+      "id": "eng-top-ows-cluster",
+      "title": "12. Top Repeated One-Word Substitutions (OWS)",
+      "basic_overview": "High-frequency root clusters tested across CGL, CHSL, CPO, and MTS.",
+      "tags": [
+        "ssc-english",
+        "do-or-die",
+        "vocab",
+        "ows"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Altruist (lover of mankind), Misanthrope (hater of mankind), Misogynist (hater of women), Stoic (indifferent to pleasure/pain), Fastidious (hard to please), Loquacious/Garrulous (talkative), Reticent/Taciturn (reserved in speech), Ephemeral (short-lived), Ubiquitous/Omnipresent (present everywhere), Panacea (cure for all ills), Iconoclast (breaker of idols/traditions), Ambidextrous (uses both hands equally), Gregarious (sociable)."
+    },
+    {
+      "id": "eng-top-idioms-cluster",
+      "title": "13. Top Repeated Idioms & Phrases",
+      "basic_overview": "Evergreen SSC idioms that reappear across shifts.",
+      "tags": [
+        "ssc-english",
+        "do-or-die",
+        "vocab",
+        "idioms"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Bite the bullet (face a difficult situation bravely), Break the ice (start conversation in awkward silence), Burn the midnight oil (study/work late), Call it a day (stop working), Cry over spilt milk (regret past loss), Cut corners (do cheaply/carelessly), Devil's advocate (argue opposite view to test it), Hit the nail on the head (say the exact right thing), Once in a blue moon (very rarely), Spill the beans (reveal a secret), Under the weather (feeling unwell)."
+    },
+    {
+      "id": "eng-pqrs-cloze-hacks",
+      "title": "14. PQRS (Para-Jumble) & Cloze Test Elimination Hacks",
+      "basic_overview": "Fast mandatory-pair method to maximize Tier-2 comprehension accuracy.",
+      "tags": [
+        "ssc-english",
+        "do-or-die",
+        "pqrs",
+        "cloze"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "PQRS: (1) Full noun comes before pronoun (he/she/they/this/these). (2) Indefinite article 'a/an' introduces a noun before definite article 'the'. (3) Full form comes before acronym. (4) Lock mandatory pairs via connectors (however, therefore, moreover, firstly...secondly) and eliminate options. Cloze Test: Read the entire passage first for tone (+/-), then match grammar slot (noun/adj/adv) and collocation before meaning."
+    }
+  ]
+}
