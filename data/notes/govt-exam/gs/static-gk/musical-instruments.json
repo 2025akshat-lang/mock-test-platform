@@ -1,0 +1,200 @@
+{
+  "notes_list": [
+    {
+      "id": "natyashastra-classification",
+      "title": "Four-Fold Classification (Natyashastra)",
+      "basic_overview": "Bharata Muni's Natyashastra divides Indian musical instruments into Tat, Sushira, Avanaddha, and Ghana.",
+      "tags": [
+        "musical-instruments",
+        "culture",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Tat Vadya (chordophones/string: Sitar, Sarod, Veena); Sushira Vadya (aerophones/wind: Bansuri, Shehnai, Nadaswaram); Avanaddha Vadya (membranophones/percussion: Tabla, Mridangam, Pakhawaj); Ghana Vadya (idiophones/solid: Ghatam, Manjira, Khartal)."
+    },
+    {
+      "id": "sitar-exponents",
+      "title": "Sitar (Tat Vadya)",
+      "basic_overview": "Plucked string instrument of Hindustani music popularized globally by Pt. Ravi Shankar.",
+      "tags": [
+        "musical-instruments",
+        "sitar",
+        "string",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Key exponents: Pt. Ravi Shankar (Bharat Ratna 1999, Maihar gharana), Ustad Vilayat Khan (Etawah/Imdadkhani gharana), Pt. Nikhil Banerjee, Ustad Shahid Parvez Khan, Budhaditya Mukherjee, and Anoushka Shankar."
+    },
+    {
+      "id": "sarod-exponents",
+      "title": "Sarod (Tat Vadya)",
+      "basic_overview": "Fretless plucked string instrument known for deep, resonant tone and sliding notes (meend).",
+      "tags": [
+        "musical-instruments",
+        "sarod",
+        "string",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Key exponents: Ustad Amjad Ali Khan (Senia Bangash gharana), Ustad Ali Akbar Khan, Ustad Allauddin Khan (founder of Maihar gharana), Sharan Rani, Buddhadev Das Gupta, and Ayaan & Amaan Ali Bangash."
+    },
+    {
+      "id": "santoor-exponents",
+      "title": "Santoor (Tat Vadya)",
+      "basic_overview": "Trapezoidal hammered dulcimer from Kashmir adapted to Hindustani classical music.",
+      "tags": [
+        "musical-instruments",
+        "santoor",
+        "string",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Key exponents: Pt. Shivkumar Sharma, Pt. Bhajan Sopori (Sufiana gharana), Rahul Sharma, Abhay Rustum Sopori, and Tarun Bhattacharya."
+    },
+    {
+      "id": "sarangi-exponents",
+      "title": "Sarangi (Tat Vadya — Bowed)",
+      "basic_overview": "Short-necked bowed string instrument considered closest to the human voice.",
+      "tags": [
+        "musical-instruments",
+        "sarangi",
+        "string",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Key exponents: Pt. Ram Narayan (elevated Sarangi to solo concert status), Ustad Sultan Khan, Ustad Sabri Khan, Ustad Bundu Khan, and Ramesh Mishra."
+    },
+    {
+      "id": "veena-rudra-saraswati",
+      "title": "Saraswati Veena & Rudra Veena (Tat Vadya)",
+      "basic_overview": "Ancient plucked string instruments used in Carnatic (Saraswati Veena) and Dhrupad (Rudra Veena).",
+      "tags": [
+        "musical-instruments",
+        "veena",
+        "carnatic",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Saraswati Veena: S. Balachander, Emani Sankara Sastry, Chitti Babu, Doraiswamy Iyengar, Jayanthi Kumaresh. Rudra Veena (Been): Ustad Zia Mohiuddin Dagar, Ustad Asad Ali Khan, Bahauddin Dagar. Mohan Veena: Pt. Vishwa Mohan Bhatt (Grammy 1994)."
+    },
+    {
+      "id": "violin-exponents",
+      "title": "Violin (Hindustani & Carnatic)",
+      "basic_overview": "Bowed string instrument played seated in both Carnatic and Hindustani traditions.",
+      "tags": [
+        "musical-instruments",
+        "violin",
+        "carnatic",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Carnatic: Lalgudi Jayaraman, M. S. Gopalakrishnan, T. N. Krishnan, L. Subramaniam, Kunnakudi Vaidyanathan. Hindustani: Dr. N. Rajam, V. G. Jog, Kala Ramnath."
+    },
+    {
+      "id": "bansuri-flute-exponents",
+      "title": "Bansuri / Bamboo Flute (Sushira Vadya)",
+      "basic_overview": "Side-blown bamboo flute brought to Hindustani solo concert prominence by Pt. Pannalal Ghosh.",
+      "tags": [
+        "musical-instruments",
+        "bansuri",
+        "flute",
+        "wind",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Hindustani: Pt. Pannalal Ghosh, Pt. Hariprasad Chaurasia, Pt. Ronu Majumdar, Nityanand Haldipur. Carnatic (Venu): T. R. Mahalingam (Mali), N. Ramani."
+    },
+    {
+      "id": "shehnai-nadaswaram-exponents",
+      "title": "Shehnai & Nadaswaram (Sushira Vadya)",
+      "basic_overview": "Auspicious double-reed wind instruments of North India (Shehnai) and South India (Nadaswaram).",
+      "tags": [
+        "musical-instruments",
+        "shehnai",
+        "wind",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Shehnai: Ustad Bismillah Khan (Bharat Ratna 2001; performed at Red Fort on 15 Aug 1947), Ali Ahmad Hussain Khan, Daya Shankar, Anant Lal. Nadaswaram: T. N. Rajarathinam Pillai, Sheikh Chinna Moulana."
+    },
+    {
+      "id": "tabla-exponents",
+      "title": "Tabla (Avanaddha Vadya)",
+      "basic_overview": "Twin hand drums (Dayan and bayan) central to Hindustani rhythm across six major gharanas.",
+      "tags": [
+        "musical-instruments",
+        "tabla",
+        "percussion",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Punjab gharana: Ustad Alla Rakha, Ustad Zakir Hussain. Benaras gharana: Pt. Kishan Maharaj, Pt. Samta Prasad (Gudai Maharaj), Pt. Anokhelal Mishra. Delhi/Farrukhabad/Lucknow: Ustad Ahmed Jan Thirakwa, Pt. Swapan Chaudhuri, Ustad Latif Ahmed Khan."
+    },
+    {
+      "id": "mridangam-exponents",
+      "title": "Mridangam (Avanaddha Vadya)",
+      "basic_overview": "Double-headed jackfruit-wood drum serving as the primary rhythm instrument of Carnatic music.",
+      "tags": [
+        "musical-instruments",
+        "mridangam",
+        "carnatic",
+        "percussion",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Key exponents: Palghat Mani Iyer, Umayalpuram K. Sivaraman, T. K. Murthy, Palani Subramania Pillai, Karaikudi Mani, and Trichy Sankaran."
+    },
+    {
+      "id": "pakhawaj-exponents",
+      "title": "Pakhawaj (Avanaddha Vadya)",
+      "basic_overview": "Barrel-shaped two-headed drum accompanying Dhrupad vocal music, Rudra Veena, and Kathak.",
+      "tags": [
+        "musical-instruments",
+        "pakhawaj",
+        "percussion",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Key exponents: Pt. Ayodhya Prasad, Gopal Das, Rahman Khan, Pt. Bhawani Shankar, and Kelucharan Mohapatra (also Odissi maestro)."
+    },
+    {
+      "id": "ghatam-kanjira-exponents",
+      "title": "Ghatam & Kanjira (Ghana & Avanaddha Vadya)",
+      "basic_overview": "Narrow-mouthed clay pot (Ghatam, idiophone) and lizard-skin frame drum (Kanjira) in Carnatic concerts.",
+      "tags": [
+        "musical-instruments",
+        "ghatam",
+        "carnatic",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Ghatam: T. H. 'Vikku' Vinayakram (Grammy winner), E. M. Subramaniam, Suresh Vaidyanathan. Kanjira: Pudukkottai Dakshinamurthy Pillai, G. Harishankar, V. Selvaganesh."
+    },
+    {
+      "id": "mandolin-guitar-fusion",
+      "title": "Mandolin & Slide Guitar Pioneers",
+      "basic_overview": "Western plucked instruments adapted seamlessly to Indian classical ragas.",
+      "tags": [
+        "musical-instruments",
+        "mandolin",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Electric Mandolin (Carnatic): U. Srinivas ('Mandolin' Srinivas). Hindustani Slide Guitar: Pt. Brij Bhushan Kabra, Pt. Vishwa Mohan Bhatt (Mohan Veena), Debashish Bhattacharya."
+    }
+  ]
+}
