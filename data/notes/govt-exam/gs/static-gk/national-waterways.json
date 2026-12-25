@@ -1,0 +1,17 @@
+{
+  "notes_list": [
+    {
+      "id": "nw-1",
+      "title": "National Waterway 1 (Ganga-Bhagirathi-Hooghly)",
+      "basic_overview": "India's longest operational inland waterway from Prayagraj to Haldia.",
+      "tags": [
+        "national-waterways",
+        "transport",
+        "important"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "NW-1 covers 1,620 km along the Ganga-Bhagirathi-Hooghly river system."
+    }
+  ]
+}

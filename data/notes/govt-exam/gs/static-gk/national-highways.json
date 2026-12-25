@@ -1,0 +1,17 @@
+{
+  "notes_list": [
+    {
+      "id": "nh-44",
+      "title": "NH 44 (Srinagar to Kanyakumari)",
+      "basic_overview": "India's longest north-south national highway connecting Srinagar to Kanyakumari.",
+      "tags": [
+        "national-highways",
+        "transport",
+        "important"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "NH 44 spans roughly 3,745 km across 11 states and union territories."
+    }
+  ]
+}
