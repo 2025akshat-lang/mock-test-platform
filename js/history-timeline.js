@@ -197,6 +197,12 @@
   }
 
   function findHistoryHost(notesPanel) {
+    // notes-loader me chapter ka title ek <span> me hota hai (.pz-box--chapter),
+    // isliye pehle usko dekho, phir purane heading selectors par giri pado.
+    const chapBoxes = Array.from(notesPanel.querySelectorAll(".pz-box--chapter"));
+    const chapHit = chapBoxes.find((el) => /\b(history|itihas|modern india|ancient india|medieval india)\b/i.test((el.textContent || "").trim()));
+    if (chapHit && chapHit.parentElement) return chapHit.parentElement;
+
     const candidates = Array.from(notesPanel.querySelectorAll("div, section, main"));
     return candidates.find((el) => {
       if (el.closest("header, nav, .asz-ht-modal-bg")) return false;

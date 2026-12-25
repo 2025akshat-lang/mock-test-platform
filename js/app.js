@@ -73,7 +73,12 @@ const ControlPanel = (() => {
     const activeBtn = document.getElementById(`menu-btn-${panelId}`);
     if (activeBtn) activeBtn.classList.add('active');
 
-    toggleSidebar();
+    // sidebar ko band karo (pehle toggleSidebar() tha -> har panel switch par
+    // sidebar khul jata tha agar pehle se band ho)
+    const _sb = document.getElementById('sidebar-menu');
+    const _ov = document.getElementById('sidebar-overlay');
+    if (_sb) _sb.classList.remove('open');
+    if (_ov) _ov.classList.remove('active');
 
     const next = panelHooks[panelId];
     if (next) safeCall(next.onShow, `${panelId}.onShow`);
@@ -782,7 +787,7 @@ const MockPanel = (() => {
     const grid = document.getElementById('palette-grid');
     if(grid) {
       grid.innerHTML = userState.map((st, i) => `
-        <div class="palette-node status-${st.status}" onclick="MockPanel.loadQuestion(${i})" style="width:100%; height:32px; display:flex; align-items:center; justify-content:center; background:#e2e8f0; border-radius:4px; cursor:pointer; font-weight:bold;">${i + 1}</div>
+        <div class="palette-node status-${st.status}" onclick="MockPanel.loadQuestion(${i})" style="width:100%; height:32px; display:flex; align-items:center; justify-content:center; border-radius:4px; cursor:pointer; font-weight:bold;">${i + 1}</div>
       `).join('');
     }
   }
