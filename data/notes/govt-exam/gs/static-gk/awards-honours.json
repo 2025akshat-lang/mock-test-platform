@@ -1,0 +1,144 @@
+{
+  "notes_list": [
+    {
+      "id": "bharat-ratna-static",
+      "title": "Bharat Ratna (Highest Civilian Award)",
+      "basic_overview": "Instituted on 2 January 1954; carries a peepal-leaf bronze medal and President-signed certificate (no cash prize).",
+      "tags": [
+        "awards",
+        "bharat-ratna",
+        "civilian",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "First recipients (1954): C. Rajagopalachari, Sarvepalli Radhakrishnan, and C. V. Raman. First posthumous: Lal Bahadur Shastri (1966). First woman: Indira Gandhi (1971). Youngest: Sachin Tendulkar (2014). Non-Indians: Khan Abdul Ghaffar Khan (1987) and Nelson Mandela (1990)."
+    },
+    {
+      "id": "bharat-ratna-latest",
+      "title": "Bharat Ratna — Latest Recipients (53 Total)",
+      "basic_overview": "Five awards were conferred in 2024; no new Bharat Ratna was announced in 2025 or 2026.",
+      "tags": [
+        "awards",
+        "bharat-ratna",
+        "current-affairs",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "2024 recipients: Karpoori Thakur (posthumous), Lal Krishna Advani, Chaudhary Charan Singh (posthumous), P. V. Narasimha Rao (posthumous), and M. S. Swaminathan (posthumous). Not a title under Article 18(1) of the Constitution."
+    },
+    {
+      "id": "padma-awards-2026",
+      "title": "Padma Awards 2026 (131 Total)",
+      "basic_overview": "Announced on 25 January 2026: 5 Padma Vibhushan, 13 Padma Bhushan, and 113 Padma Shri awards (including 2 duo cases).",
+      "tags": [
+        "awards",
+        "padma-awards",
+        "2026",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Instituted in 1954; 2026 list includes 19 women, 6 Foreigners/NRI/PIO/OCI, and 16 posthumous awardees. Padma Vibhushan (5): Dharmendra Singh Deol (Posthumous, Art), K. T. Thomas (Public Affairs), N. Rajam (Art), P. Narayanan (Literature & Education), and V. S. Achuthanandhan (Posthumous, Public Affairs)."
+    },
+    {
+      "id": "padma-bhushan-2026-highlights",
+      "title": "Padma Bhushan 2026 — Notable Awardees",
+      "basic_overview": "13 Padma Bhushan honours were approved for 2026 across art, medicine, public affairs, industry, and sports.",
+      "tags": [
+        "awards",
+        "padma-bhushan",
+        "2026",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Includes Alka Yagnik (Art), Mammootty (Art), Piyush Pandey (Posthumous, Art), Shatavadhani R. Ganesh (Art), Uday Kotak (Trade & Industry), Vijay Amritraj (Sports, USA), Dr. Nori Dattatreyudu (Medicine, USA), Bhagat Singh Koshyari, Shibu Soren (Posthumous), and V. K. Malhotra (Posthumous)."
+    },
+    {
+      "id": "jnanpith-award",
+      "title": "Jnanpith Award (Highest Literary Honour)",
+      "basic_overview": "Instituted in 1961 by Bharatiya Jnanpith (first awarded in 1965 to Malayalam poet G. Sankara Kurup); Rs 11 lakh prize.",
+      "tags": [
+        "awards",
+        "jnanpith",
+        "literature",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Recent winners: 58th (2023) — Gulzar (Urdu) and Jagadguru Rambhadracharya (Sanskrit); 59th (2024) — Vinod Kumar Shukla (Hindi, first from Chhattisgarh); 60th (2025, announced March 2026) — R. Vairamuthu (Tamil, 3rd Tamil writer and 1st for Tamil poetry)."
+    },
+    {
+      "id": "dadasaheb-phalke-award",
+      "title": "Dadasaheb Phalke Award (Highest Cinema Honour)",
+      "basic_overview": "Official Government of India lifetime cinema honour presented at the National Film Awards.",
+      "tags": [
+        "awards",
+        "dadasaheb-phalke",
+        "cinema",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Recent winners: 2021 (69th NFA) — Waheeda Rehman; 2022 (70th NFA) — Mithun Chakraborty; 2023 (71st NFA) — Mohanlal (Malayalam); 2024 (72nd NFA, Sept 2026) — Anant Nag (Kannada)."
+    },
+    {
+      "id": "sahitya-akademi-award",
+      "title": "Sahitya Akademi Award",
+      "basic_overview": "Conferred annually by Sahitya Akademi for literary works in 24 languages (22 Eighth Schedule + English and Rajasthani).",
+      "tags": [
+        "awards",
+        "literature",
+        "sahitya-akademi",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Frequently tested distinction in SSC/UPSC: Jnanpith covers the 22 Eighth Schedule languages plus English (23 eligible), whereas Sahitya Akademi covers 24 languages (adding Rajasthani as well)."
+    },
+    {
+      "id": "gallantry-awards-order",
+      "title": "Gallantry Awards — Order of Precedence",
+      "basic_overview": "Split into wartime gallantry honours and peacetime gallantry honours.",
+      "tags": [
+        "awards",
+        "gallantry",
+        "defence",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Wartime order: Param Vir Chakra (PVC), Maha Vir Chakra (MVC), Vir Chakra (VrC). Peacetime order: Ashoka Chakra, Kirti Chakra, Shaurya Chakra. Announced twice a year (Republic Day and Independence Day)."
+    },
+    {
+      "id": "national-sports-awards",
+      "title": "National Sports Awards (India)",
+      "basic_overview": "Conferred annually by the Ministry of Youth Affairs and Sports (usually on National Sports Day, 29 August).",
+      "tags": [
+        "awards",
+        "sports",
+        "khel-ratna",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Includes Major Dhyan Chand Khel Ratna Award (highest sporting honour, renamed in 2021; first winner Viswanathan Anand), Arjuna Award (instituted 1961), Dronacharya Award (coaches, 1985), Dhyan Chand Award for Lifetime Achievement, and Maulana Abul Kalam Azad (MAKA) Trophy."
+    },
+    {
+      "id": "nobel-prize-static",
+      "title": "Nobel Prize — Categories & Indian Laureates",
+      "basic_overview": "Awarded since 1901 in 6 fields: Physics, Chemistry, Physiology or Medicine, Literature, Peace, and Economic Sciences (added 1968).",
+      "tags": [
+        "awards",
+        "nobel",
+        "international",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Peace Prize is presented in Oslo (Norway); the other five in Stockholm (Sweden). Key Indian/Indian-origin laureates: Rabindranath Tagore (1913, Literature), C. V. Raman (1930, Physics), Hargobind Khorana (1968), Mother Teresa (1979), Subrahmanyan Chandrasekhar (1983), Amartya Sen (1998), Venkatraman Ramakrishnan (2009), Kailash Satyarthi (2014), Abhijit Banerjee (2019)."
+    }
+  ]
+}

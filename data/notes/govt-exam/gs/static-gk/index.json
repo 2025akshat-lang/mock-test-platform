@@ -79,6 +79,11 @@
       "topic_id": "musical-instruments",
       "topic_title": "Musical Instruments & Exponents",
       "file": "data/notes/govt-exam/gs/static-gk/musical-instruments.json"
+    },
+    {
+      "topic_id": "awards-honours",
+      "topic_title": "Awards & Honours",
+      "file": "data/notes/govt-exam/gs/static-gk/awards-honours.json"
     }
   ]
 }
