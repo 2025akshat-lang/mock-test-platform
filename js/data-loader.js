@@ -81,7 +81,7 @@ const DataLoader = (() => {
 // Zero-API auto translator (built-in Translator API + Google widget fallback)
 (function () {
   const tr = document.createElement("script");
-  tr.src = "js/auto-translator.js?v=11";
+  tr.src = "js/auto-translator.js?v=12";
   document.head.appendChild(tr);
 })();
 
