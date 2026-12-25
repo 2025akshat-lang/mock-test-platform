@@ -1,0 +1,149 @@
+{
+  "notes_list": [
+    {
+      "id": "unesco-india-overview-2026",
+      "title": "UNESCO World Heritage Sites in India — Overview (45 Total)",
+      "basic_overview": "India has 45 UNESCO World Heritage Sites (37 Cultural, 7 Natural, 1 Mixed), ranking 6th globally and 2nd in Asia-Pacific.",
+      "tags": [
+        "unesco",
+        "world-heritage",
+        "2026",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "India ratified the UNESCO World Heritage Convention on 14 November 1977. Total reached 45 on 25 July 2026 at the 48th World Heritage Committee session in Busan, Republic of Korea."
+    },
+    {
+      "id": "unesco-first-four-1983",
+      "title": "First 4 Sites Inscribed (1983)",
+      "basic_overview": "Ajanta Caves, Ellora Caves, Agra Fort, and Taj Mahal were India's first World Heritage Sites in 1983.",
+      "tags": [
+        "unesco",
+        "maharashtra",
+        "uttar-pradesh",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Ajanta and Ellora Caves are in Maharashtra; Agra Fort and Taj Mahal are in Uttar Pradesh. All four are Cultural sites."
+    },
+    {
+      "id": "unesco-45th-sarnath-2026",
+      "title": "45th Site: Ancient Buddhist Site of Sarnath (2026)",
+      "basic_overview": "Inscribed on 25 July 2026 (48th session, Busan); Uttar Pradesh's 4th UNESCO World Heritage Site.",
+      "tags": [
+        "unesco",
+        "uttar-pradesh",
+        "buddhism",
+        "2026",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Located near Varanasi, where Gautama Buddha delivered his first sermon (Dharmachakra Pravartana). Added to India's Tentative List in 1998; UP's other sites are Taj Mahal, Agra Fort, and Fatehpur Sikri."
+    },
+    {
+      "id": "unesco-44th-maratha-forts-2025",
+      "title": "44th Site: Maratha Military Landscapes of India (2025)",
+      "basic_overview": "Serial inscription of 12 forts (11 in Maharashtra, 1 in Tamil Nadu) added at the 47th session in Paris (2025).",
+      "tags": [
+        "unesco",
+        "maharashtra",
+        "tamil-nadu",
+        "maratha",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Represents hill, coastal, and island fortifications associated with Chhatrapati Shivaji Maharaj and the Maratha Empire (including Raigad and Gingee Fort in Tamil Nadu)."
+    },
+    {
+      "id": "unesco-43rd-moidams-2024",
+      "title": "43rd Site: Moidams of the Ahom Dynasty (2024)",
+      "basic_overview": "Royal mound-burial system at Charaideo, Assam, inscribed on 26 July 2024 (46th session, New Delhi).",
+      "tags": [
+        "unesco",
+        "assam",
+        "ahom",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Charaideo was the first capital of the Ahom kingdom (1228–1826). Cultural criteria iii and iv."
+    },
+    {
+      "id": "unesco-recent-2021-2023",
+      "title": "Recent Additions (39th to 42nd, 2021–2023)",
+      "basic_overview": "Ramappa Temple (39th), Dholavira (40th), Santiniketan (41st), and Sacred Ensembles of the Hoysalas (42nd).",
+      "tags": [
+        "unesco",
+        "telangana",
+        "gujarat",
+        "karnataka",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "2021 (44th session, Fuzhou): Kakatiya Rudreshwara/Ramappa Temple (Telangana) and Dholavira (Gujarat). 2023 (45th session, Riyadh): Santiniketan (West Bengal) and Hoysala temples at Belur, Halebidu, and Somanathapura (Karnataka)."
+    },
+    {
+      "id": "unesco-seven-natural-sites",
+      "title": "All 7 Natural World Heritage Sites in India",
+      "basic_overview": "Kaziranga, Keoladeo, Manas, Sundarbans, Nanda Devi & Valley of Flowers, Western Ghats, and Great Himalayan NP.",
+      "tags": [
+        "unesco",
+        "natural",
+        "national-parks",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Assam (Kaziranga, Manas — 1985), Rajasthan (Keoladeo — 1985), West Bengal (Sundarbans — 1987), Uttarakhand (Nanda Devi — 1988, Valley of Flowers added 2005), Western Ghats (2012), and Great Himalayan National Park, HP (2014)."
+    },
+    {
+      "id": "unesco-mixed-site-khangchendzonga",
+      "title": "Only Mixed Site: Khangchendzonga National Park (2016)",
+      "basic_overview": "Located in Sikkim; India's sole property inscribed under both Cultural and Natural criteria.",
+      "tags": [
+        "unesco",
+        "mixed",
+        "sikkim",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Combines sacred indigenous Sikkimese traditions around Mount Khangchendzonga with eastern Himalayan biodiversity from subtropical to alpine zones."
+    },
+    {
+      "id": "unesco-transnational-historic-cities",
+      "title": "Transnational Site & Historic Walled Cities",
+      "basic_overview": "Capitol Complex, Chandigarh (2016) is part of a 7-country transnational listing for Le Corbusier's work.",
+      "tags": [
+        "unesco",
+        "chandigarh",
+        "gujarat",
+        "rajasthan",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Historic Walled Cities on the list: Historic City of Ahmadabad (Gujarat, 2017 — India's first World Heritage City) and Jaipur City (Rajasthan, 2019)."
+    },
+    {
+      "id": "unesco-mountain-railways-ich",
+      "title": "Mountain Railways & Intangible Cultural Heritage (2026)",
+      "basic_overview": "Mountain Railways serial site links Darjeeling, Nilgiri, and Kalka-Shimla; India has 17 Intangible Heritage elements.",
+      "tags": [
+        "unesco",
+        "railways",
+        "intangible-heritage",
+        "2026",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Mountain Railways: Darjeeling Himalayan (1999), Nilgiri (2005), and Kalka-Shimla (2008). On 3 December 2026, multinational Henna rituals took India's Intangible Cultural Heritage count to 17."
+    }
+  ]
+}
