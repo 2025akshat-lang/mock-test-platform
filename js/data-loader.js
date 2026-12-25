@@ -74,3 +74,10 @@ const DataLoader = (() => {
   qp.src = "js/palette-status.js?v=1";
   document.head.appendChild(qp);
 })();
+
+// Study upgrades: option elimination, submit summary, notes progress/flashcards, JSON backup
+(function () {
+  const up = document.createElement("script");
+  up.src = "js/study-upgrades.js?v=1";
+  document.head.appendChild(up);
+})();
