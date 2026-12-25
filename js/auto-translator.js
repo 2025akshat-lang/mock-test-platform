@@ -270,42 +270,51 @@
   function mountBetweenReportsAndSaved() {
     const oldBar = document.getElementById("asz-lang-bar");
     if (oldBar) oldBar.remove();
-    if (document.getElementById("asz-nav-lang-btn")) return;
 
-    const items = Array.from(document.querySelectorAll("nav button, nav a, footer button, footer a, [class*='bottom'] button, [class*='bottom'] a, button, a"));
     const cleanTxt = (el) => (el.textContent || "").replace(/[^a-zA-Z]/g, "").toLowerCase();
-    const reportsEl = items.find((el) => cleanTxt(el) === "reports");
-    const savedEl = items.find((el) => cleanTxt(el) === "saved");
-    if (!reportsEl || !savedEl || reportsEl.parentElement !== savedEl.parentElement) return;
+    const candidates = Array.from(document.querySelectorAll("button, a, [role='button'], [role='tab']"));
+    const savedList = candidates.filter((el) => cleanTxt(el) === "saved" && el.getBoundingClientRect().top > window.innerHeight - 130);
 
-    const parent = reportsEl.parentElement;
-    const btn = document.createElement("button");
-    btn.id = "asz-nav-lang-btn";
-    btn.type = "button";
-    btn.className = "notranslate";
-    btn.setAttribute("translate", "no");
-    btn.setAttribute("aria-label", "Change language");
-    btn.innerHTML = `
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <circle cx="12" cy="12" r="9"></circle>
-        <path d="M3 12h18"></path>
-        <path d="M12 3a14 14 0 0 1 0 18"></path>
-        <path d="M12 3a14 14 0 0 0 0 18"></path>
-      </svg>
-      <span>Lang</span>
-    `;
+    for (const savedEl of savedList) {
+      const parent = savedEl.parentElement;
+      if (!parent) continue;
+      if (parent.querySelector("#asz-nav-lang-btn")) return;
 
-    btn.addEventListener("click", (ev) => {
-      ev.preventDefault();
-      ev.stopPropagation();
-      const pop = ensurePopover();
-      pop.classList.toggle("open");
+      const siblings = Array.from(parent.children);
+      const midEl = siblings.find((el) => {
+        const t = cleanTxt(el);
+        return t === "reports" || t === "notes";
+      });
+      if (!midEl) continue;
+
+      const btn = document.createElement("button");
+      btn.id = "asz-nav-lang-btn";
+      btn.type = "button";
+      btn.className = "notranslate";
+      btn.setAttribute("translate", "no");
+      btn.setAttribute("aria-label", "Change language");
+      btn.innerHTML = `
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"></circle>
+          <path d="M3 12h18"></path>
+          <path d="M12 3a14 14 0 0 1 0 18"></path>
+          <path d="M12 3a14 14 0 0 0 0 18"></path>
+        </svg>
+        <span>Lang</span>
+      `;
+      btn.addEventListener("click", (ev) => {
+        ev.preventDefault();
+        ev.stopPropagation();
+        const pop = ensurePopover();
+        pop.classList.toggle("open");
+        refreshMenuState();
+      });
+
+      parent.insertBefore(btn, savedEl);
+      ensurePopover();
       refreshMenuState();
-    });
-
-    parent.insertBefore(btn, savedEl);
-    ensurePopover();
-    refreshMenuState();
+      return;
+    }
   }
 
   let lastTextSig = "";

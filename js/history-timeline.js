@@ -26,112 +26,136 @@
   ];
 
   let events = DEFAULT_EVENTS.slice();
-  let forceOpen = false;
   let activeYear = null;
 
   fetch("data/notes/govt-exam/gs/history-timeline.json")
     .then((r) => (r.ok ? r.json() : null))
     .then((data) => {
-      if (Array.isArray(data) && data.length) {
-        events = data;
-      }
+      if (Array.isArray(data) && data.length) events = data;
     })
     .catch(() => {});
 
-  if (!document.getElementById("asz-ht-css")) {
-    const st = document.createElement("style");
-    st.id = "asz-ht-css";
-    st.textContent = `
-      @keyframes aszIncidentReveal {
-        0% { opacity: 0; transform: translateX(-6px); }
-        100% { opacity: 1; transform: translateX(0); }
-      }
-      .asz-ht-wrap {
-        margin: 8px 0 !important;
-        padding: 10px 12px !important;
-        border: 1px solid #cbd5e1 !important;
-        border-radius: 10px !important;
-        background: #ffffff !important;
-        color: #0f172a !important;
-      }
-      .asz-ht-line {
-        position: relative !important;
-        margin: 10px 0 4px 14px !important;
-        padding-left: 22px !important;
-        border-left: 3px solid #1d4ed8 !important;
-      }
-      .asz-ht-node {
-        position: relative !important;
-        margin: 10px 0 !important;
-      }
-      .asz-ht-dot {
-        position: absolute !important;
-        left: -30px !important;
-        top: 6px !important;
-        width: 13px !important;
-        height: 13px !important;
-        border-radius: 50% !important;
-        background: #ffffff !important;
-        border: 3px solid #1d4ed8 !important;
-      }
-      .asz-ht-node.active .asz-ht-dot {
-        background: #1d4ed8 !important;
-      }
-      .asz-ht-year-btn {
-        display: inline-block !important;
-        padding: 3px 10px !important;
-        border-radius: 999px !important;
-        border: 1px solid #1d4ed8 !important;
-        background: #eff6ff !important;
-        color: #1e3a8a !important;
-        font-weight: 800 !important;
-        font-size: 14px !important;
-        cursor: pointer !important;
-      }
-      .asz-ht-node.active .asz-ht-year-btn {
-        background: #1d4ed8 !important;
-        color: #ffffff !important;
-      }
-      .asz-ht-incidents {
-        margin: 6px 0 2px !important;
-        padding: 8px 10px 8px 22px !important;
-        border-radius: 8px !important;
-        background: #f8fafc !important;
-        border: 1px solid #cbd5e1 !important;
-        animation: aszIncidentReveal 0.2s ease both !important;
-      }
-      .asz-ht-incidents li {
-        margin: 3px 0 !important;
-        font-size: 14px !important;
-      }
-    `;
-    document.head.appendChild(st);
-  }
-
-  function renderTimeline(host) {
-    let box = host.querySelector(".asz-ht-wrap");
-    if (!box) {
-      box = document.createElement("div");
-      box.className = "asz-ht-wrap";
-      host.insertBefore(box, host.firstChild);
+  const st = document.createElement("style");
+  st.textContent = `
+    @keyframes aszIncidentReveal {
+      0% { opacity: 0; transform: translateX(-6px); }
+      100% { opacity: 1; transform: translateX(0); }
     }
-    box.innerHTML = "";
+    .asz-ht-launch-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin: 8px 0;
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: 1px solid #1d4ed8;
+      background: #eff6ff;
+      color: #1e3a8a;
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .asz-ht-modal-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 100001;
+      background: rgba(15, 23, 42, 0.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+    }
+    .asz-ht-modal {
+      width: 100%;
+      max-width: 460px;
+      max-height: 78vh;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      background: #ffffff;
+      color: #0f172a;
+      border-radius: 12px;
+      padding: 12px 14px;
+      border: 1px solid #cbd5e1;
+      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.28);
+    }
+    .asz-ht-line {
+      position: relative;
+      margin: 12px 0 6px 12px;
+      padding-left: 22px;
+      border-left: 3px solid #1d4ed8;
+    }
+    .asz-ht-node {
+      position: relative;
+      margin: 10px 0;
+    }
+    .asz-ht-dot {
+      position: absolute;
+      left: -30px;
+      top: 6px;
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 3px solid #1d4ed8;
+    }
+    .asz-ht-node.active .asz-ht-dot {
+      background: #1d4ed8;
+    }
+    .asz-ht-year-btn {
+      padding: 3px 11px;
+      border-radius: 999px;
+      border: 1px solid #1d4ed8;
+      background: #eff6ff;
+      color: #1e3a8a;
+      font-weight: 800;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .asz-ht-node.active .asz-ht-year-btn {
+      background: #1d4ed8;
+      color: #ffffff;
+    }
+    .asz-ht-incidents {
+      margin: 6px 0 2px;
+      padding: 8px 10px 8px 22px;
+      border-radius: 8px;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      animation: aszIncidentReveal 0.18s ease both;
+    }
+    .asz-ht-incidents li {
+      margin: 3px 0;
+      font-size: 13px;
+      line-height: 1.4;
+    }
+  `;
+  document.head.appendChild(st);
 
-    const header = document.createElement("div");
-    header.style.cssText = "display:flex;justify-content:space-between;align-items:center;gap:8px;";
-    header.innerHTML = `<strong>History Year Timeline (Tap any year)</strong>`;
-    if (forceOpen) {
-      const hideBtn = document.createElement("button");
-      hideBtn.type = "button";
-      hideBtn.className = "asz-mn-btn";
-      hideBtn.textContent = "Hide";
-      hideBtn.addEventListener("click", () => {
-        forceOpen = false;
-        box.remove();
+  function renderModal() {
+    let bg = document.querySelector(".asz-ht-modal-bg");
+    if (!bg) {
+      bg = document.createElement("div");
+      bg.className = "asz-ht-modal-bg";
+      bg.addEventListener("click", (ev) => {
+        if (ev.target === bg) bg.remove();
       });
-      header.appendChild(hideBtn);
+      document.body.appendChild(bg);
     }
-    box.appendChild(header);
+    bg.innerHTML = "";
+
+    const modal = document.createElement("div");
+    modal.className = "asz-ht-modal";
+
+    const top = document.createElement("div");
+    top.style.cssText = "display:flex;justify-content:space-between;align-items:center;position:sticky;top:-12px;background:#fff;padding:6px 0 8px;z-index:2;border-bottom:1px solid #e2e8f0;";
+    top.innerHTML = `<strong style="font-size:14px;">History Year Timeline</strong>`;
+    const closeBtn = document.createElement("button");
+    closeBtn.type = "button";
+    closeBtn.textContent = "Close";
+    closeBtn.style.cssText = "padding:4px 10px;border-radius:6px;border:1px solid #64748b;background:#fff;color:#0f172a;font-size:12px;cursor:pointer;";
+    closeBtn.addEventListener("click", () => bg.remove());
+    top.appendChild(closeBtn);
+    modal.appendChild(top);
 
     const line = document.createElement("div");
     line.className = "asz-ht-line";
@@ -151,7 +175,7 @@
       yBtn.textContent = ev.year;
       yBtn.addEventListener("click", () => {
         activeYear = activeYear === ev.year ? null : ev.year;
-        renderTimeline(host);
+        renderModal();
       });
       node.appendChild(yBtn);
 
@@ -165,40 +189,47 @@
         });
         node.appendChild(ul);
       }
-
       line.appendChild(node);
     });
 
-    box.appendChild(line);
+    modal.appendChild(line);
+    bg.appendChild(modal);
   }
 
-  function syncHistoryNotes() {
-    const notesPanel = document.getElementById("notes-panel") || document.querySelector("[id*='notes']");
+  function findHistoryHost(notesPanel) {
+    const candidates = Array.from(notesPanel.querySelectorAll("div, section, main"));
+    return candidates.find((el) => {
+      if (el.closest("header, nav, .asz-ht-modal-bg")) return false;
+      const headings = Array.from(el.querySelectorAll(":scope > h1, :scope > h2, :scope > h3, :scope > .notes-header, :scope > div > strong"));
+      return headings.some((h) => /\b(history|itihas|modern india|ancient india|medieval india)\b/i.test((h.textContent || "").trim()));
+    });
+  }
+
+  function syncHistoryButton() {
+    const notesPanel = document.getElementById("notes-panel");
     if (!notesPanel) return;
 
-    if (!notesPanel.querySelector(".asz-ht-toggle-btn")) {
-      const tBtn = document.createElement("button");
-      tBtn.type = "button";
-      tBtn.className = "asz-ht-toggle-btn asz-mn-btn";
-      tBtn.style.margin = "4px 0";
-      tBtn.textContent = "History Timeline";
-      tBtn.addEventListener("click", () => {
-        forceOpen = !forceOpen;
-        if (forceOpen) renderTimeline(notesPanel);
-        else {
-          const b = notesPanel.querySelector(".asz-ht-wrap");
-          if (b) b.remove();
-        }
-      });
-      notesPanel.insertBefore(tBtn, notesPanel.firstChild);
-    }
+    // Remove any old inline chart that covered Notes controls
+    notesPanel.querySelectorAll(".asz-ht-wrap, .asz-ht-toggle-btn").forEach((el) => el.remove());
 
-    const panelText = (notesPanel.textContent || "").toLowerCase();
-    const isHistoryContext = forceOpen || /\bhistory\b|\bitihas\b|modern india|freedom struggle/.test(panelText);
-    if (isHistoryContext && !notesPanel.querySelector(".asz-ht-wrap")) {
-      renderTimeline(notesPanel);
+    const host = findHistoryHost(notesPanel);
+    const existingBtn = notesPanel.querySelector(".asz-ht-launch-btn");
+    if (!host) {
+      if (existingBtn) existingBtn.remove();
+      return;
     }
+    if (existingBtn) return;
+
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "asz-ht-launch-btn";
+    btn.textContent = "History Year Timeline";
+    btn.addEventListener("click", (ev) => {
+      ev.stopPropagation();
+      renderModal();
+    });
+    host.appendChild(btn);
   }
 
-  setInterval(syncHistoryNotes, 900);
+  setInterval(syncHistoryButton, 800);
 })();
