@@ -84,6 +84,11 @@
       "topic_id": "awards-honours",
       "topic_title": "Awards & Honours",
       "file": "data/notes/govt-exam/gs/static-gk/awards-honours.json"
+    },
+    {
+      "topic_id": "unesco-world-heritage-sites",
+      "topic_title": "UNESCO World Heritage Sites",
+      "file": "data/notes/govt-exam/gs/static-gk/unesco-world-heritage-sites.json"
     }
   ]
 }
