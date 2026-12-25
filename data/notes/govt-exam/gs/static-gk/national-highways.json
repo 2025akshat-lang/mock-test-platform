@@ -3,7 +3,7 @@
     {
       "id": "nh-44",
       "title": "NH 44 (Srinagar to Kanyakumari)",
-      "basic_overview": "India's longest north-south national highway connecting Srinagar to Kanyakumari.",
+      "basic_overview": "India's longest national highway (formerly NH 7) forming the North-South Corridor.",
       "tags": [
         "national-highways",
         "transport",
@@ -11,7 +11,117 @@
       ],
       "has_extra_info": true,
       "extra_info_btn_color": "#0d9488",
-      "extra_info_content": "NH 44 spans roughly 3,745 km across 11 states and union territories."
+      "extra_info_content": "Route: Srinagar (J&K) to Kanyakumari (TN). Approx. length: 3,745–4,112 km (varies by official alignment updates). Passes through J&K, Punjab, Haryana, Delhi, UP, MP, Maharashtra, Telangana, Andhra Pradesh, Karnataka, and Tamil Nadu."
+    },
+    {
+      "id": "nh-27",
+      "title": "NH 27 (Porbandar to Silchar)",
+      "basic_overview": "India's second-longest national highway forming the East-West Corridor.",
+      "tags": [
+        "national-highways",
+        "transport",
+        "important"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Route: Porbandar (Gujarat) to Silchar (Assam). Length: 3,507 km across 7 states (Gujarat, Rajasthan, MP, UP, Bihar, West Bengal, Assam). Intersects NH 44 near Jhansi."
+    },
+    {
+      "id": "nh-48",
+      "title": "NH 48 (Delhi to Chennai)",
+      "basic_overview": "Major Golden Quadrilateral highway linking Delhi with Mumbai, Bengaluru, and Chennai.",
+      "tags": [
+        "national-highways",
+        "golden-quadrilateral",
+        "important"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Formerly NH 8 (with southern stretches). Length: 2,807 km through Delhi, Haryana, Rajasthan, Gujarat, Maharashtra, Karnataka, and Tamil Nadu."
+    },
+    {
+      "id": "nh-52",
+      "title": "NH 52 (Sangrur to Ankola)",
+      "basic_overview": "North-west to south-west corridor connecting Punjab to coastal Karnataka.",
+      "tags": [
+        "national-highways",
+        "transport"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Route: Sangrur (Punjab) to Ankola (Karnataka). Length: 2,317 km across Punjab, Haryana, Rajasthan, MP, Maharashtra, and Karnataka."
+    },
+    {
+      "id": "nh-30",
+      "title": "NH 30 (Sitarganj to Ibrahimpatnam)",
+      "basic_overview": "Central India highway linking Uttarakhand to Andhra Pradesh.",
+      "tags": [
+        "national-highways",
+        "transport"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Formerly part of NH 221. Length: approx. 2,040 km across Uttarakhand, UP, MP, Chhattisgarh, Telangana, and Andhra Pradesh (via Lucknow, Prayagraj, Jabalpur, and Raipur)."
+    },
+    {
+      "id": "nh-6",
+      "title": "NH 6 (Jorabat to Selling)",
+      "basic_overview": "Key North-East India highway linking Meghalaya, Assam, and Mizoram.",
+      "tags": [
+        "national-highways",
+        "north-east"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Route: Jorabat (Meghalaya) to Selling (Mizoram). Length: 1,873 km."
+    },
+    {
+      "id": "nh-53",
+      "title": "NH 53 (Hazira to Paradip Port)",
+      "basic_overview": "West-to-east freight corridor connecting Gujarat coast to Odisha port.",
+      "tags": [
+        "national-highways",
+        "ports"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Route: Hazira (Gujarat) to Paradip Port (Odisha). Length: approx. 1,781 km across Gujarat, Maharashtra, Chhattisgarh, and Odisha."
+    },
+    {
+      "id": "nh-16",
+      "title": "NH 16 (Kolkata to Chennai)",
+      "basic_overview": "East coast Golden Quadrilateral corridor (formerly NH 5).",
+      "tags": [
+        "national-highways",
+        "golden-quadrilateral"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Length: 1,711 km running along the eastern coast from West Bengal (Dankuni/Kolkata) through Odisha and Andhra Pradesh to Chennai."
+    },
+    {
+      "id": "nh-66",
+      "title": "NH 66 (Panvel to Kanyakumari)",
+      "basic_overview": "West coast highway running parallel to the Arabian Sea (formerly NH 17).",
+      "tags": [
+        "national-highways",
+        "west-coast"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Length: approx. 1,622 km connecting Panvel (Maharashtra) through Goa, Karnataka, and Kerala to Kanyakumari (Tamil Nadu)."
+    },
+    {
+      "id": "nh-19",
+      "title": "NH 19 (Delhi/Agra to Kolkata)",
+      "basic_overview": "Historic Grand Trunk Road corridor forming the northern arm of the Golden Quadrilateral.",
+      "tags": [
+        "national-highways",
+        "golden-quadrilateral"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Formerly NH 2. Length: 1,435 km linking Delhi/Agra via Kanpur, Prayagraj, Varanasi, and Dhanbad to Kolkata."
     }
   ]
 }

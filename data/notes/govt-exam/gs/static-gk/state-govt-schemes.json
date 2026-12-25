@@ -1,17 +1,104 @@
 {
   "notes_list": [
     {
-      "id": "sample-state-scheme",
-      "title": "Sample State Scheme",
-      "basic_overview": "Replace this starter entry with state-wise welfare schemes.",
+      "id": "kanyashree-prakalpa-wb",
+      "title": "Kanyashree Prakalpa (West Bengal)",
+      "basic_overview": "Conditional cash transfer scheme to improve girls' education and prevent child marriage.",
       "tags": [
         "state-government-schemes",
-        "government-schemes",
+        "west-bengal",
         "important"
       ],
       "has_extra_info": true,
       "extra_info_btn_color": "#0d9488",
-      "extra_info_content": "Add state name, launch year, target group, and key benefits here."
+      "extra_info_content": "Launched in 2013 by West Bengal. Supports adolescent girls continuing schooling and higher education; received the UN Public Service Award (2017)."
+    },
+    {
+      "id": "lakshmir-bhandar-wb",
+      "title": "Lakshmir Bhandar (West Bengal)",
+      "basic_overview": "Basic monthly income support scheme for women heads of households.",
+      "tags": [
+        "state-government-schemes",
+        "west-bengal"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Launched in 2021 by West Bengal for eligible women aged 25 to 60 years via Direct Benefit Transfer (DBT)."
+    },
+    {
+      "id": "ladli-behna-mp",
+      "title": "Mukhyamantri Ladli Behna Yojana (Madhya Pradesh)",
+      "basic_overview": "Monthly financial assistance scheme for women's economic independence and nutrition.",
+      "tags": [
+        "state-government-schemes",
+        "madhya-pradesh",
+        "important"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Launched in 2023 by Madhya Pradesh providing direct monthly bank transfers to eligible women."
+    },
+    {
+      "id": "gruha-lakshmi-karnataka",
+      "title": "Gruha Lakshmi Scheme (Karnataka)",
+      "basic_overview": "Direct monthly cash assistance for women heads of households in Karnataka.",
+      "tags": [
+        "state-government-schemes",
+        "karnataka"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Launched in 2023 under Karnataka's five guarantee programmes, providing Rs 2,000 per month to eligible women household heads."
+    },
+    {
+      "id": "rythu-bandhu-telangana",
+      "title": "Rythu Bandhu / Rythu Bharosa (Telangana)",
+      "basic_overview": "Agriculture investment support scheme providing per-acre seasonal grants to farmers.",
+      "tags": [
+        "state-government-schemes",
+        "telangana",
+        "agriculture"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Originally launched in 2018 as Rythu Bandhu to cover Kharif and Rabi crop input expenses before harvest."
+    },
+    {
+      "id": "kalia-odisha",
+      "title": "KALIA Scheme (Odisha)",
+      "basic_overview": "Krushak Assistance for Livelihood and Income Augmentation for small farmers and landless households.",
+      "tags": [
+        "state-government-schemes",
+        "odisha",
+        "agriculture"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Launched by Odisha to support cultivation, livelihood activities for landless agricultural households, and financial assistance to vulnerable families."
+    },
+    {
+      "id": "majhi-ladki-bahin-mh",
+      "title": "Mukhyamantri Majhi Ladki Bahin Yojana (Maharashtra)",
+      "basic_overview": "Monthly DBT welfare scheme aimed at women's health, nutrition, and self-reliance.",
+      "tags": [
+        "state-government-schemes",
+        "maharashtra"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Launched in 2024 by Maharashtra providing Rs 1,500 per month to eligible women aged 21 to 65 years."
+    },
+    {
+      "id": "kalaignar-magalir-urimai-tn",
+      "title": "Kalaignar Magalir Urimai Thittam (Tamil Nadu)",
+      "basic_overview": "Monthly rights grant recognizing women's unpaid household labour.",
+      "tags": [
+        "state-government-schemes",
+        "tamil-nadu"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Launched in September 2023 by Tamil Nadu providing Rs 1,000 per month to eligible women heads of families."
     }
   ]
 }
