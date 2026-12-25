@@ -93,8 +93,8 @@
       }
       #asz-mn-fab {
         position: fixed !important;
-        left: 8px !important;
-        bottom: 62px !important;
+        right: 8px !important;
+        bottom: 66px !important;
         z-index: 9998 !important;
         padding: 5px 9px !important;
         border-radius: 999px !important;

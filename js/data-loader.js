@@ -81,20 +81,20 @@ const DataLoader = (() => {
 // Zero-API auto translator (built-in Translator API + Google widget fallback)
 (function () {
   const tr = document.createElement("script");
-  tr.src = "js/auto-translator.js?v=3";
+  tr.src = "js/auto-translator.js?v=4";
   document.head.appendChild(tr);
 })();
 
 // Mistake Notebook (1-3-7 day revision + 25/50/75/100% reward cards)
 (function () {
   const mn = document.createElement("script");
-  mn.src = "js/mistake-notebook.js?v=1";
+  mn.src = "js/mistake-notebook.js?v=2";
   document.head.appendChild(mn);
 })();
 
 // History Notes vertical year timeline
 (function () {
   const ht = document.createElement("script");
-  ht.src = "js/history-timeline.js?v=1";
+  ht.src = "js/history-timeline.js?v=2";
   document.head.appendChild(ht);
 })();
