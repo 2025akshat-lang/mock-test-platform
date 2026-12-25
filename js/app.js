@@ -327,7 +327,6 @@ const MockPanel = (() => {
       if(testsContainer) {
         testsContainer.innerHTML = currentSubCatTests.map(m => `
           <div class="test-series-card">
-            <span class="card-badge ${m.badgeClass}">${m.badgeText}</span>
             <div class="series-title">${m.title}</div>
             <div class="series-meta">
               <span>📝 ${m.questionCount} Qs</span>
@@ -335,7 +334,8 @@ const MockPanel = (() => {
               <span>🎯 ${m.maxMarks} Marks</span>
             </div>
             <div class="series-action">
-              <button class="btn btn-secondary" onclick="MockPanel.viewPreviousAttempt('${m.id}')">Results</button>
+              <span class="card-badge ${m.badgeClass}">${m.badgeText}</span>
+            <button class="btn btn-secondary" onclick="MockPanel.viewPreviousAttempt('${m.id}')">Results</button>
               <button class="btn btn-primary" onclick="MockPanel.startMock('${m.id}')">Start Test 🚀</button>
             </div>
           </div>
