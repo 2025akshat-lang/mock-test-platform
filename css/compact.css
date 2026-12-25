@@ -52,18 +52,3 @@ main, section, [class*="container"], [class*="wrapper"],
   padding-left: 4px !important;
   padding-right: 4px !important;
 }
-
-/* global-font-boost */
-html, body {
-  font-size: 17px !important;
-  line-height: 1.55 !important;
-}
-p, li, label, span, div, td, th, a {
-  font-size: max(16px, 1em) !important;
-}
-button, input, select, textarea {
-  font-size: 16px !important;
-}
-h1 { font-size: 1.55rem !important; }
-h2 { font-size: 1.35rem !important; }
-h3 { font-size: 1.18rem !important; }
