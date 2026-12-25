@@ -61,7 +61,7 @@ const DataLoader = (() => {
 (function () {
   const css = document.createElement("link");
   css.rel = "stylesheet";
-  css.href = "css/compact.css?v=1";
+  css.href = "css/compact.css?v=2";
   document.head.appendChild(css);
   const js = document.createElement("script");
   js.src = "js/review-tools.js?v=1";

@@ -30,3 +30,25 @@
 .rt-Hard { background:#fee2e2; color:#991b1b; }
 .rt-dia { margin-top:8px; max-width:100%; overflow-x:auto; }
 .rt-dia svg, .rt-dia img, #q-diagram svg, #q-diagram img { max-width:100%; height:auto; }
+
+/* full-screen-edge-override */
+html, body {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow-x: hidden !important;
+}
+body > *, main, section, header, footer,
+[class*="container"], [class*="wrapper"], [class*="shell"],
+[class*="panel"], [class*="card"], [id$="-panel"], [id$="-root"] {
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  box-sizing: border-box !important;
+}
+main, section, [class*="container"], [class*="wrapper"],
+[class*="shell"], [id$="-panel"], [id$="-root"] {
+  padding-left: 4px !important;
+  padding-right: 4px !important;
+}
