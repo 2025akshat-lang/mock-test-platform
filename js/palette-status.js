@@ -6,10 +6,13 @@
   st.textContent = `
     .qp-legend {
       display: flex;
-      flex-wrap: wrap;
-      gap: 6px 8px;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      white-space: nowrap;
+      gap: 6px 10px;
       margin: 6px 0 8px;
-      padding: 6px 8px;
+      padding: 5px 8px;
       border: 1px solid #cbd5e1;
       border-radius: 6px;
       background: #f8fafc;
@@ -21,6 +24,7 @@
       display: inline-flex;
       align-items: center;
       gap: 4px;
+      flex: 0 0 auto;
       font-size: 11px !important;
     }
     .qp-dot {
@@ -83,49 +87,18 @@
   }
 
   function findPaletteContainerAndButtons() {
-    const headers = Array.from(document.querySelectorAll("div, h1, h2, h3, h4, span, p"))
-      .filter((el) => /question\s+palette/i.test((el.textContent || "").trim()) && el.children.length <= 3);
-
-    let drawer = null;
-    for (const h of headers) {
-      let cur = h.parentElement;
-      for (let i = 0; i < 4 && cur && cur !== document.body; i++) {
-        if (/submit\s+test/i.test(cur.textContent || "")) {
-          drawer = cur;
-          break;
-        }
-        cur = cur.parentElement;
-      }
-      if (drawer) break;
-    }
-
-    const searchRoot = drawer || document.body;
-    const raw = Array.from(searchRoot.querySelectorAll("button, [role='button'], div, span"))
-      .filter((el) => {
-        if (el.children.length > 1) return false;
-        const t = (el.textContent || "").trim();
-        if (!/^\d{1,3}$/.test(t)) return false;
-        const n = parseInt(t, 10);
-        return n >= 1 && n <= 300;
-      });
-
-    // Group by shared parent and pick the grid with sequential numbers starting near 1
-    const groups = new Map();
-    for (const el of raw) {
-      const p = el.parentElement;
-      if (!p) continue;
-      if (!groups.has(p)) groups.set(p, []);
-      groups.get(p).push(el);
-    }
-
-    let best = [];
-    for (const list of groups.values()) {
-      const nums = list.map((x) => parseInt(x.textContent.trim(), 10));
-      if (nums.includes(1) && list.length > best.length) {
-        best = list;
-      }
-    }
-    return best;
+    // Sirf asli palette grid se lo. Pehle yeh document.body tak gira tha aur
+    // exam ke meta-bar me "Question 1" wale number ko pakad kar wahan legend
+    // strip daal deta tha (vertical, jagah khaata hua).
+    const grid = document.getElementById('palette-grid');
+    if (!grid) return [];
+    const nodes = Array.from(grid.querySelectorAll('.palette-node'));
+    if (nodes.length) return nodes;
+    return Array.from(grid.querySelectorAll('div, button, span')).filter((el) => {
+      if (el.children.length > 1) return false;
+      const t = (el.textContent || '').trim();
+      return /^\d{1,3}$/.test(t) && +t >= 1 && +t <= 300;
+    });
   }
 
   function resolveState(q) {
@@ -177,6 +150,11 @@
       ansRev,
       unvis
     };
+
+    // drawer ke bahar jo legend bach gaya ho use hata do
+    document.querySelectorAll('.qp-legend').forEach((el) => {
+      if (!el.closest('#question-palette-drawer')) el.remove();
+    });
 
     if (btns.length && btns[0].parentElement && btns[0].parentElement.parentElement) {
       const grid = btns[0].parentElement;
