@@ -67,34 +67,34 @@ const DataLoader = (() => {
 // Question palette live status colors
 (function () {
   const qp = document.createElement("script");
-  qp.src = "js/palette-status.js?v=1";
+  qp.src = "js/palette-status.js?v=9";
   document.head.appendChild(qp);
 })();
 
 // Study upgrades: option elimination, submit summary, notes progress/flashcards, JSON backup
 (function () {
   const up = document.createElement("script");
-  up.src = "js/study-upgrades.js?v=1";
+  up.src = "js/study-upgrades.js?v=9";
   document.head.appendChild(up);
 })();
 
 // Zero-API auto translator (built-in Translator API + Google widget fallback)
 (function () {
   const tr = document.createElement("script");
-  tr.src = "js/auto-translator.js?v=4";
+  tr.src = "js/auto-translator.js?v=9";
   document.head.appendChild(tr);
 })();
 
 // Mistake Notebook (1-3-7 day revision + 25/50/75/100% reward cards)
 (function () {
   const mn = document.createElement("script");
-  mn.src = "js/mistake-notebook.js?v=2";
+  mn.src = "js/mistake-notebook.js?v=9";
   document.head.appendChild(mn);
 })();
 
 // History Notes vertical year timeline
 (function () {
   const ht = document.createElement("script");
-  ht.src = "js/history-timeline.js?v=2";
+  ht.src = "js/history-timeline.js?v=9";
   document.head.appendChild(ht);
 })();

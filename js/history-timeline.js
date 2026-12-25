@@ -231,5 +231,10 @@
     host.appendChild(btn);
   }
 
-  setInterval(syncHistoryButton, 800);
+  
+  document.querySelectorAll(".asz-ht-wrap, .asz-ht-toggle-btn, .asz-ht-line").forEach((el) => {
+    if (!el.closest(".asz-ht-modal-bg")) el.remove();
+  });
+
+  setInterval(syncHistoryButton, 600);
 })();
