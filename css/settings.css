@@ -89,3 +89,14 @@ html[data-theme] #mock-panel [style*="background: #f8fafc"] {
 /* inline grey text (#64748b) ko readable rakho */
 html[data-theme] #mock-panel [style*="color:#64748b"],
 html[data-theme] #mock-panel [style*="color: #64748b"] { color: var(--pz-muted) !important; }
+
+/* Keep test card badge inline with Results / Start Test row */
+.test-series-card .series-title { padding-right: 0 !important; }
+.test-series-card .series-action { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.test-series-card .series-action .card-badge {
+  position: static !important;
+  top: auto !important;
+  right: auto !important;
+  margin: 0 auto 0 0 !important;
+  align-self: center;
+}
