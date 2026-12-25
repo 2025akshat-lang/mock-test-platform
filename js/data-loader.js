@@ -88,3 +88,17 @@ const DataLoader = (() => {
   tr.src = "js/auto-translator.js?v=1";
   document.head.appendChild(tr);
 })();
+
+// Mistake Notebook (1-3-7 day revision + 25/50/75/100% reward cards)
+(function () {
+  const mn = document.createElement("script");
+  mn.src = "js/mistake-notebook.js?v=1";
+  document.head.appendChild(mn);
+})();
+
+// History Notes vertical year timeline
+(function () {
+  const ht = document.createElement("script");
+  ht.src = "js/history-timeline.js?v=1";
+  document.head.appendChild(ht);
+})();
