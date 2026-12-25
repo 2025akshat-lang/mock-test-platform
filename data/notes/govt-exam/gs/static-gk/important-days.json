@@ -1,18 +1,298 @@
 {
   "notes_list": [
-    { "id": "jan-9", "title": "9 Jan", "basic_overview": "Pravasi Bharatiya Diwas", "tags": ["national"] },
-    { "id": "jan-12", "title": "12 Jan", "basic_overview": "National Youth Day (Swami Vivekananda Jayanti)", "tags": ["national"] },
-    { "id": "jan-25", "title": "25 Jan", "basic_overview": "National Voters' Day", "tags": ["national"] },
-    { "id": "feb-28", "title": "28 Feb", "basic_overview": "National Science Day", "tags": ["national"] },
-    { "id": "mar-8", "title": "8 Mar", "basic_overview": "International Women's Day", "tags": ["international"] },
-    { "id": "mar-22", "title": "22 Mar", "basic_overview": "World Water Day", "tags": ["international"] },
-    { "id": "apr-24", "title": "24 Apr", "basic_overview": "National Panchayati Raj Day", "tags": ["national"] },
-    { "id": "jun-5", "title": "5 Jun", "basic_overview": "World Environment Day", "tags": ["international"] },
-    { "id": "aug-29", "title": "29 Aug", "basic_overview": "National Sports Day (Major Dhyan Chand Jayanti)", "tags": ["national"] },
-    { "id": "sep-5", "title": "5 Sep", "basic_overview": "Teachers' Day (Dr. S. Radhakrishnan Jayanti)", "tags": ["national"] },
-    { "id": "sep-15", "title": "15 Sep", "basic_overview": "Engineers' Day (M. Visvesvaraya Jayanti)", "tags": ["national"] },
-    { "id": "oct-31", "title": "31 Oct", "basic_overview": "National Unity Day (Sardar Patel Jayanti)", "tags": ["national"] },
-    { "id": "nov-14", "title": "14 Nov", "basic_overview": "Children's Day (Nehru Jayanti)", "tags": ["national"] },
-    { "id": "dec-10", "title": "10 Dec", "basic_overview": "Human Rights Day", "tags": ["international"] }
+    {
+      "id": "jan-9",
+      "title": "9 Jan",
+      "basic_overview": "Pravasi Bharatiya Diwas",
+      "tags": [
+        "national"
+      ]
+    },
+    {
+      "id": "jan-12",
+      "title": "12 Jan",
+      "basic_overview": "National Youth Day (Swami Vivekananda Jayanti)",
+      "tags": [
+        "national"
+      ]
+    },
+    {
+      "id": "jan-25",
+      "title": "25 Jan",
+      "basic_overview": "National Voters' Day",
+      "tags": [
+        "national"
+      ]
+    },
+    {
+      "id": "feb-28",
+      "title": "28 Feb",
+      "basic_overview": "National Science Day",
+      "tags": [
+        "national"
+      ]
+    },
+    {
+      "id": "mar-8",
+      "title": "8 Mar",
+      "basic_overview": "International Women's Day",
+      "tags": [
+        "international"
+      ]
+    },
+    {
+      "id": "mar-22",
+      "title": "22 Mar",
+      "basic_overview": "World Water Day",
+      "tags": [
+        "international"
+      ]
+    },
+    {
+      "id": "apr-24",
+      "title": "24 Apr",
+      "basic_overview": "National Panchayati Raj Day",
+      "tags": [
+        "national"
+      ]
+    },
+    {
+      "id": "jun-5",
+      "title": "5 Jun",
+      "basic_overview": "World Environment Day",
+      "tags": [
+        "international"
+      ]
+    },
+    {
+      "id": "aug-29",
+      "title": "29 Aug",
+      "basic_overview": "National Sports Day (Major Dhyan Chand Jayanti)",
+      "tags": [
+        "national"
+      ]
+    },
+    {
+      "id": "sep-5",
+      "title": "5 Sep",
+      "basic_overview": "Teachers' Day (Dr. S. Radhakrishnan Jayanti)",
+      "tags": [
+        "national"
+      ]
+    },
+    {
+      "id": "sep-15",
+      "title": "15 Sep",
+      "basic_overview": "Engineers' Day (M. Visvesvaraya Jayanti)",
+      "tags": [
+        "national"
+      ]
+    },
+    {
+      "id": "oct-31",
+      "title": "31 Oct",
+      "basic_overview": "National Unity Day (Sardar Patel Jayanti)",
+      "tags": [
+        "national"
+      ]
+    },
+    {
+      "id": "nov-14",
+      "title": "14 Nov",
+      "basic_overview": "Children's Day (Nehru Jayanti)",
+      "tags": [
+        "national"
+      ]
+    },
+    {
+      "id": "dec-10",
+      "title": "10 Dec",
+      "basic_overview": "Human Rights Day",
+      "tags": [
+        "international"
+      ]
+    },
+    {
+      "id": "pravasi-bharatiya-divas",
+      "title": "9 January — Pravasi Bharatiya Divas",
+      "basic_overview": "Marks Mahatma Gandhi's return to India from South Africa in 1915.",
+      "tags": [
+        "important-days",
+        "january",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Marks Mahatma Gandhi's return to India from South Africa in 1915."
+    },
+    {
+      "id": "national-youth-day",
+      "title": "12 January — National Youth Day",
+      "basic_overview": "Celebrated on the birth anniversary of Swami Vivekananda.",
+      "tags": [
+        "important-days",
+        "january",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Celebrated on the birth anniversary of Swami Vivekananda."
+    },
+    {
+      "id": "national-voters-day",
+      "title": "25 January — National Voters' Day",
+      "basic_overview": "Marks the foundation day of the Election Commission of India (1950).",
+      "tags": [
+        "important-days",
+        "january",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Marks the foundation day of the Election Commission of India (1950)."
+    },
+    {
+      "id": "world-wetlands-day",
+      "title": "2 February — World Wetlands Day",
+      "basic_overview": "Marks the adoption of the Ramsar Convention on Wetlands (1971).",
+      "tags": [
+        "important-days",
+        "february",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Marks the adoption of the Ramsar Convention on Wetlands (1971)."
+    },
+    {
+      "id": "national-science-day",
+      "title": "28 February — National Science Day",
+      "basic_overview": "Commemorates C. V. Raman's discovery of the Raman Effect (1928).",
+      "tags": [
+        "important-days",
+        "february",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Commemorates C. V. Raman's discovery of the Raman Effect (1928)."
+    },
+    {
+      "id": "world-water-day",
+      "title": "22 March — World Water Day",
+      "basic_overview": "UN observance highlighting freshwater conservation (also Bihar Diwas).",
+      "tags": [
+        "important-days",
+        "march",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "UN observance highlighting freshwater conservation (also Bihar Diwas)."
+    },
+    {
+      "id": "earth-day",
+      "title": "22 April — International Mother Earth Day",
+      "basic_overview": "Global environmental protection observance held annually since 1970.",
+      "tags": [
+        "important-days",
+        "april",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Global environmental protection observance held annually since 1970."
+    },
+    {
+      "id": "panchayati-raj-day",
+      "title": "24 April — National Panchayati Raj Day",
+      "basic_overview": "Marks the 73rd Constitutional Amendment Act coming into force (1993).",
+      "tags": [
+        "important-days",
+        "april",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Marks the 73rd Constitutional Amendment Act coming into force (1993)."
+    },
+    {
+      "id": "biodiversity-day",
+      "title": "22 May — International Day for Biological Diversity",
+      "basic_overview": "Commemorates the adoption of the Convention on Biological Diversity (1992).",
+      "tags": [
+        "important-days",
+        "may",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Commemorates the adoption of the Convention on Biological Diversity (1992)."
+    },
+    {
+      "id": "world-environment-day",
+      "title": "5 June — World Environment Day",
+      "basic_overview": "Led by UNEP since 1973 to drive global environmental action.",
+      "tags": [
+        "important-days",
+        "june",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Led by UNEP since 1973 to drive global environmental action."
+    },
+    {
+      "id": "international-yoga-day",
+      "title": "21 June — International Day of Yoga",
+      "basic_overview": "Adopted by the UN General Assembly in 2014 on the summer solstice.",
+      "tags": [
+        "important-days",
+        "june",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Adopted by the UN General Assembly in 2014 on the summer solstice."
+    },
+    {
+      "id": "ozone-day",
+      "title": "16 September — World Ozone Day",
+      "basic_overview": "Marks the signing of the Montreal Protocol (1987) on ozone-depleting substances.",
+      "tags": [
+        "important-days",
+        "september",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Marks the signing of the Montreal Protocol (1987) on ozone-depleting substances."
+    },
+    {
+      "id": "constitution-day",
+      "title": "26 November — Constitution Day (Samvidhan Diwas)",
+      "basic_overview": "Marks the adoption of the Constitution of India in 1949.",
+      "tags": [
+        "important-days",
+        "november",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Marks the adoption of the Constitution of India in 1949."
+    },
+    {
+      "id": "human-rights-day",
+      "title": "10 December — Human Rights Day",
+      "basic_overview": "Marks the UN adoption of the Universal Declaration of Human Rights (1948).",
+      "tags": [
+        "important-days",
+        "december",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Marks the UN adoption of the Universal Declaration of Human Rights (1948)."
+    }
   ]
 }
