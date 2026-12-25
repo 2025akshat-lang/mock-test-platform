@@ -2,8 +2,8 @@
   "notes_list": [
     {
       "id": "nw-1",
-      "title": "National Waterway 1 (Ganga-Bhagirathi-Hooghly)",
-      "basic_overview": "India's longest operational inland waterway from Prayagraj to Haldia.",
+      "title": "NW-1: Ganga-Bhagirathi-Hooghly River System",
+      "basic_overview": "India's longest and oldest National Waterway (declared in 1986).",
       "tags": [
         "national-waterways",
         "transport",
@@ -11,7 +11,82 @@
       ],
       "has_extra_info": true,
       "extra_info_btn_color": "#0d9488",
-      "extra_info_content": "NW-1 covers 1,620 km along the Ganga-Bhagirathi-Hooghly river system."
+      "extra_info_content": "Stretch: Prayagraj (Allahabad) to Haldia. Length: 1,620 km across Uttar Pradesh, Bihar, Jharkhand, and West Bengal. Developed under the World Bank-assisted Jal Marg Vikas Project (JMVP)."
+    },
+    {
+      "id": "nw-2",
+      "title": "NW-2: Brahmaputra River",
+      "basic_overview": "Major inland waterway serving Assam and North-East India (declared in 1988).",
+      "tags": [
+        "national-waterways",
+        "north-east",
+        "important"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Stretch: Sadiya to Dhubri (Assam). Length: 891 km."
+    },
+    {
+      "id": "nw-3",
+      "title": "NW-3: West Coast Canal (Kerala)",
+      "basic_overview": "First National Waterway in India with 24-hour navigation facility (declared in 1993).",
+      "tags": [
+        "national-waterways",
+        "kerala",
+        "important"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Stretch: Kottapuram to Kollam, including Champakara and Udyogmandal canals. Length: 205 km in Kerala."
+    },
+    {
+      "id": "nw-4",
+      "title": "NW-4: Krishna-Godavari & Buckingham Canal",
+      "basic_overview": "Second-longest declared National Waterway network (declared in 2008).",
+      "tags": [
+        "national-waterways",
+        "south-india"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Stretch: Kakinada to Puducherry canal system along with Godavari (Bhadrachalam-Rajahmundry) and Krishna (Wazirabad-Vijayawada) stretches. Total length: 1,095 km across Andhra Pradesh, Tamil Nadu, and Puducherry."
+    },
+    {
+      "id": "nw-5",
+      "title": "NW-5: Brahmani-Dhamra & East Coast Canal",
+      "basic_overview": "Key mineral and coal freight waterway in eastern India.",
+      "tags": [
+        "national-waterways",
+        "odisha"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Covers Talcher-Dhamra (Brahmani, Kharsua, Dhamra rivers), Geonkhali-Charbatia (East Coast Canal), and Matai/Mahanadi delta stretches. Length: 623 km across Odisha and West Bengal."
+    },
+    {
+      "id": "nw-6",
+      "title": "NW-6: Barak River (Assam)",
+      "basic_overview": "Inland waterway serving southern Assam's Barak/Cachar valley.",
+      "tags": [
+        "national-waterways",
+        "north-east"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Stretch: Lakhipur to Bhanga on the Barak River in Assam. Length: 121 km."
+    },
+    {
+      "id": "nw-act-2016",
+      "title": "National Waterways Act, 2016",
+      "basic_overview": "Legislation that added 106 new waterways to bring India's declared total to 111.",
+      "tags": [
+        "national-waterways",
+        "polity",
+        "important"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Enacted on 12 April 2016. Managed by the Inland Waterways Authority of India (IWAI) under the Ministry of Ports, Shipping and Waterways."
     }
   ]
 }
