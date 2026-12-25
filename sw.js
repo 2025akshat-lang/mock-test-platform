@@ -6,7 +6,7 @@
 // requests ko chhuta hai. Tumhari apni files (index.html, app.js, JSON,
 // CSS) ke liye yeh kuch nahi karta, browser unhe normal tarah load karta hai.
 // ============================================================
-const CACHE = 'pz-math-v1-r219786';
+const CACHE = 'pz-math-v1-r219786-r219887';
 const HOSTS = ['cdn.jsdelivr.net', 'cdnjs.cloudflare.com'];
 
 self.addEventListener('install', () => self.skipWaiting());

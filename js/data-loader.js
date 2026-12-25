@@ -59,10 +59,6 @@ const DataLoader = (() => {
 
 // Compact layout + review tools
 (function () {
-  const css = document.createElement("link");
-  css.rel = "stylesheet";
-  css.href = "css/compact.css?v=5";
-  document.head.appendChild(css);
   const js = document.createElement("script");
   js.src = "js/review-tools.js?v=1";
   document.head.appendChild(js);
@@ -85,7 +81,7 @@ const DataLoader = (() => {
 // Zero-API auto translator (built-in Translator API + Google widget fallback)
 (function () {
   const tr = document.createElement("script");
-  tr.src = "js/auto-translator.js?v=2";
+  tr.src = "js/auto-translator.js?v=3";
   document.head.appendChild(tr);
 })();
 
