@@ -74,6 +74,11 @@
       "topic_id": "national-parks-ramsar",
       "topic_title": "National Parks & Ramsar Sites",
       "file": "data/notes/govt-exam/gs/static-gk/national-parks-ramsar.json"
+    },
+    {
+      "topic_id": "musical-instruments",
+      "topic_title": "Musical Instruments & Exponents",
+      "file": "data/notes/govt-exam/gs/static-gk/musical-instruments.json"
     }
   ]
 }
