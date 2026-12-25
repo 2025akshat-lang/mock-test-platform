@@ -355,7 +355,8 @@
   "international-museum-day.json"
  ],
  "05-20": [
-  "world-metrology-day.json"
+  "world-metrology-day.json",
+  "world-bee-day.json"
  ],
  "05-21": [
   "anti-terrorism-day.json",
@@ -562,7 +563,8 @@
  "08-01": [
   "tilak-punyatithi.json",
   "world-wide-web-day.json",
-  "world-lung-cancer-day.json"
+  "world-lung-cancer-day.json",
+  "friendship-day.json"
  ],
  "08-02": [
   "pingali-venkayya-jayanti.json"
@@ -608,7 +610,8 @@
  ],
  "08-20": [
   "rajiv-gandhi-jayanti.json",
-  "sadbhavana-diwas.json"
+  "sadbhavana-diwas.json",
+  "world-mosquito-day.json"
  ],
  "08-21": [
   "international-day-of-remembrance-and-tribute-to-victims-of-terrorism.json",
@@ -662,7 +665,8 @@
   "subramania-bharati-punyatithi.json"
  ],
  "09-14": [
-  "hindi-diwas.json"
+  "hindi-diwas.json",
+  "world-first-aid-day.json"
  ],
  "09-15": [
   "engineers-day.json",
@@ -699,14 +703,17 @@
  ],
  "09-25": [
   "antyodaya-diwas.json",
-  "deendayal-upadhyaya-jayanti.json"
+  "deendayal-upadhyaya-jayanti.json",
+  "world-pharmacists-day.json"
  ],
  "09-26": [
-  "ishwar-chandra-vidyasagar-jayanti.json"
+  "ishwar-chandra-vidyasagar-jayanti.json",
+  "world-contraception-day.json"
  ],
  "09-27": [
   "tourism.json",
-  "vithalbhai-patel-jayanti.json"
+  "vithalbhai-patel-jayanti.json",
+  "world-rivers-day.json"
  ],
  "09-28": [
   "bhagat-singh-jayanti.json",
@@ -777,7 +784,8 @@
   "accession-day-of-jammu-and-kashmir.json"
  ],
  "10-30": [
-  "homibhabha-jayanti.json"
+  "homibhabha-jayanti.json",
+  "world-thrift-day.json"
  ],
  "10-31": [
   "sardar-patel-jayanti.json",
@@ -810,7 +818,8 @@
   "world-radiography-day.json"
  ],
  "11-09": [
-  "uttarakhand-sthapna-diwas.json"
+  "uttarakhand-sthapna-diwas.json",
+  "national-legal-services-day.json"
  ],
  "11-10": [
   "world-science-day-for-peace-and-development.json"
@@ -838,7 +847,8 @@
  ],
  "11-17": [
   "national-epilepsy-day.json",
-  "lala-lajpat-rai-punyatithi.json"
+  "lala-lajpat-rai-punyatithi.json",
+  "international-students-day.json"
  ],
  "11-18": [
   "world-day-for-prevention-of-child-sexual-abuse.json"
@@ -846,13 +856,15 @@
  "11-19": [
   "rani-lakshmibai-jayanti.json",
   "world-toilet-day.json",
-  "indira-gandhi-jayanti.json"
+  "indira-gandhi-jayanti.json",
+  "international-mens-day.json"
  ],
  "11-20": [
   "world-childrens-day.json"
  ],
  "11-21": [
-  "world-television-day.json"
+  "world-television-day.json",
+  "world-fisheries-day.json"
  ],
  "11-22": [
   "jhalkari-bai-jayanti.json"
@@ -890,13 +902,15 @@
   "international-cheetah-day.json"
  ],
  "12-05": [
-  "world-soil-day.json"
+  "world-soil-day.json",
+  "international-volunteer-day.json"
  ],
  "12-06": [
   "ambedkar-mahaparinirvan-diwas.json"
  ],
  "12-07": [
-  "armed-forces-flag-day.json"
+  "armed-forces-flag-day.json",
+  "international-civil-aviation-day.json"
  ],
  "12-10": [
   "human-rights-day.json"
@@ -989,5 +1003,44 @@
  ],
  "12-27": [
   "international-day-of-epidemic-preparedness.json"
+ ],
+ "02-29": [
+  "rare-disease-day.json"
+ ],
+ "03-18": [
+  "global-recycling-day.json"
+ ],
+ "04-12": [
+  "international-day-of-human-space-flight.json"
+ ],
+ "05-02": [
+  "world-tuna-day.json"
+ ],
+ "07-20": [
+  "international-chess-day.json"
+ ],
+ "09-01": [
+  "national-nutrition-week.json"
+ ],
+ "10-03": [
+  "world-animal-welfare-day.json"
+ ],
+ "10-12": [
+  "world-arthritis-day.json"
+ ],
+ "10-20": [
+  "world-statistics-day.json"
+ ],
+ "10-27": [
+  "world-day-for-audiovisual-heritage.json"
+ ],
+ "11-06": [
+  "international-day-for-preventing-the-exploitation-of-the-environment-in-war.json"
+ ],
+ "05-06": [
+  "world-asthma-day.json"
+ ],
+ "03-13": [
+  "world-sleep-day.json"
  ]
 }
