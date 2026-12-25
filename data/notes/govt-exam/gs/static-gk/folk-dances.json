@@ -1,16 +1,335 @@
 {
   "notes_list": [
-    { "id": "ghoomar", "title": "Ghoomar", "basic_overview": "State: Rajasthan", "tags": ["north-west"] },
-    { "id": "kalbelia", "title": "Kalbelia", "basic_overview": "State: Rajasthan (UNESCO Intangible Heritage)", "tags": ["north-west"] },
-    { "id": "bihu", "title": "Bihu", "basic_overview": "State: Assam", "tags": ["east"] },
-    { "id": "garba", "title": "Garba", "basic_overview": "State: Gujarat", "tags": ["north-west"] },
-    { "id": "bhangra", "title": "Bhangra", "basic_overview": "State: Punjab (male dance)", "tags": ["north-west"] },
-    { "id": "giddha", "title": "Giddha", "basic_overview": "State: Punjab (female dance)", "tags": ["north-west"] },
-    { "id": "lavani", "title": "Lavani", "basic_overview": "State: Maharashtra", "tags": ["north-west"] },
-    { "id": "yakshagana", "title": "Yakshagana", "basic_overview": "State: Karnataka", "tags": ["south"] },
-    { "id": "theyyam", "title": "Theyyam", "basic_overview": "State: Kerala (North Malabar)", "tags": ["south"] },
-    { "id": "chhau", "title": "Chhau", "basic_overview": "States: Odisha, Jharkhand, West Bengal (UNESCO listed)", "tags": ["east"] },
-    { "id": "rouf", "title": "Rouf", "basic_overview": "Region: Jammu & Kashmir", "tags": ["north-west"] },
-    { "id": "cheraw", "title": "Cheraw (Bamboo Dance)", "basic_overview": "State: Mizoram", "tags": ["east"] }
+    {
+      "id": "ghoomar",
+      "title": "Ghoomar",
+      "basic_overview": "State: Rajasthan",
+      "tags": [
+        "north-west"
+      ]
+    },
+    {
+      "id": "kalbelia",
+      "title": "Kalbelia",
+      "basic_overview": "State: Rajasthan (UNESCO Intangible Heritage)",
+      "tags": [
+        "north-west"
+      ]
+    },
+    {
+      "id": "bihu",
+      "title": "Bihu",
+      "basic_overview": "State: Assam",
+      "tags": [
+        "east"
+      ]
+    },
+    {
+      "id": "garba",
+      "title": "Garba",
+      "basic_overview": "State: Gujarat",
+      "tags": [
+        "north-west"
+      ]
+    },
+    {
+      "id": "bhangra",
+      "title": "Bhangra",
+      "basic_overview": "State: Punjab (male dance)",
+      "tags": [
+        "north-west"
+      ]
+    },
+    {
+      "id": "giddha",
+      "title": "Giddha",
+      "basic_overview": "State: Punjab (female dance)",
+      "tags": [
+        "north-west"
+      ]
+    },
+    {
+      "id": "lavani",
+      "title": "Lavani",
+      "basic_overview": "State: Maharashtra",
+      "tags": [
+        "north-west"
+      ]
+    },
+    {
+      "id": "yakshagana",
+      "title": "Yakshagana",
+      "basic_overview": "State: Karnataka",
+      "tags": [
+        "south"
+      ]
+    },
+    {
+      "id": "theyyam",
+      "title": "Theyyam",
+      "basic_overview": "State: Kerala (North Malabar)",
+      "tags": [
+        "south"
+      ]
+    },
+    {
+      "id": "chhau",
+      "title": "Chhau",
+      "basic_overview": "States: Odisha, Jharkhand, West Bengal (UNESCO listed)",
+      "tags": [
+        "east"
+      ]
+    },
+    {
+      "id": "rouf",
+      "title": "Rouf",
+      "basic_overview": "Region: Jammu & Kashmir",
+      "tags": [
+        "north-west"
+      ]
+    },
+    {
+      "id": "cheraw",
+      "title": "Cheraw (Bamboo Dance)",
+      "basic_overview": "State: Mizoram",
+      "tags": [
+        "east"
+      ]
+    },
+    {
+      "id": "bihu-assam",
+      "title": "Bihu (Assam)",
+      "basic_overview": "Harvest folk dance performed during Rongali/Bohag Bihu in Assam.",
+      "tags": [
+        "folk-dances",
+        "assam",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Harvest folk dance performed during Rongali/Bohag Bihu in Assam."
+    },
+    {
+      "id": "garba-gujarat",
+      "title": "Garba & Dandiya Raas (Gujarat)",
+      "basic_overview": "Circular devotional folk dances performed during Navratri in Gujarat.",
+      "tags": [
+        "folk-dances",
+        "gujarat",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Circular devotional folk dances performed during Navratri in Gujarat."
+    },
+    {
+      "id": "ghoomar-rajasthan",
+      "title": "Ghoomar (Rajasthan)",
+      "basic_overview": "Traditional swirling folk dance of Rajasthan originally performed by the Bhil tribe.",
+      "tags": [
+        "folk-dances",
+        "rajasthan",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Traditional swirling folk dance of Rajasthan originally performed by the Bhil tribe."
+    },
+    {
+      "id": "kalbelia-rajasthan",
+      "title": "Kalbelia (Rajasthan)",
+      "basic_overview": "Serpent-inspired folk dance of the Kalbelia community; UNESCO Intangible Cultural Heritage (2010).",
+      "tags": [
+        "folk-dances",
+        "rajasthan",
+        "unesco",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Serpent-inspired folk dance of the Kalbelia community; UNESCO Intangible Cultural Heritage (2010)."
+    },
+    {
+      "id": "lavani-maharashtra",
+      "title": "Lavani (Maharashtra)",
+      "basic_overview": "Energetic folk dance performed to the beat of the Dholki in Maharashtra.",
+      "tags": [
+        "folk-dances",
+        "maharashtra",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Energetic folk dance performed to the beat of the Dholki in Maharashtra."
+    },
+    {
+      "id": "bhangra-giddha-punjab",
+      "title": "Bhangra & Giddha (Punjab)",
+      "basic_overview": "Harvest folk dances of Punjab performed by men (Bhangra) and women (Giddha).",
+      "tags": [
+        "folk-dances",
+        "punjab",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Harvest folk dances of Punjab performed by men (Bhangra) and women (Giddha)."
+    },
+    {
+      "id": "rouf-jk",
+      "title": "Rouf (Jammu & Kashmir)",
+      "basic_overview": "Spring and festival folk dance performed by Kashmiri women in facing rows.",
+      "tags": [
+        "folk-dances",
+        "jammu-kashmir",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Spring and festival folk dance performed by Kashmiri women in facing rows."
+    },
+    {
+      "id": "chhau-east",
+      "title": "Chhau (Jharkhand, Odisha, West Bengal)",
+      "basic_overview": "Semi-classical martial mask dance with Seraikela, Mayurbhanj, and Purulia styles.",
+      "tags": [
+        "folk-dances",
+        "unesco",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Semi-classical martial mask dance with Seraikela, Mayurbhanj, and Purulia styles."
+    },
+    {
+      "id": "yakshagana-karnataka",
+      "title": "Yakshagana (Karnataka)",
+      "basic_overview": "Traditional dance-drama combining music, dialogue, costume, and mythology.",
+      "tags": [
+        "folk-dances",
+        "karnataka",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Traditional dance-drama combining music, dialogue, costume, and mythology."
+    },
+    {
+      "id": "cheraw-mizoram",
+      "title": "Cheraw / Bamboo Dance (Mizoram)",
+      "basic_overview": "Folk dance where dancers step rhythmically between clapping bamboo staves.",
+      "tags": [
+        "folk-dances",
+        "mizoram",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Folk dance where dancers step rhythmically between clapping bamboo staves."
+    },
+    {
+      "id": "wangala-meghalaya",
+      "title": "Wangala (Meghalaya)",
+      "basic_overview": "Hundred Drums harvest dance of the Garo tribe honoring Saljong.",
+      "tags": [
+        "folk-dances",
+        "meghalaya",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Hundred Drums harvest dance of the Garo tribe honoring Saljong."
+    },
+    {
+      "id": "hojagiri-tripura",
+      "title": "Hojagiri (Tripura)",
+      "basic_overview": "Balancing folk dance of the Reang (Bru) community performed on earthen pitchers.",
+      "tags": [
+        "folk-dances",
+        "tripura",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Balancing folk dance of the Reang (Bru) community performed on earthen pitchers."
+    },
+    {
+      "id": "panthi-raut-cg",
+      "title": "Panthi & Raut Nacha (Chhattisgarh)",
+      "basic_overview": "Devotional dance of the Satnami community (Panthi) and Yadava community (Raut Nacha).",
+      "tags": [
+        "folk-dances",
+        "chhattisgarh",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Devotional dance of the Satnami community (Panthi) and Yadava community (Raut Nacha)."
+    },
+    {
+      "id": "jat-jatin-bihar",
+      "title": "Jat-Jatin & Bidesia (Bihar)",
+      "basic_overview": "Popular folk dance-dramas of Mithila and Bhojpuri regions in Bihar.",
+      "tags": [
+        "folk-dances",
+        "bihar",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Popular folk dance-dramas of Mithila and Bhojpuri regions in Bihar."
+    },
+    {
+      "id": "nati-hp",
+      "title": "Nati (Himachal Pradesh)",
+      "basic_overview": "Traditional group folk dance of Kullu and Shimla valleys in Himachal Pradesh.",
+      "tags": [
+        "folk-dances",
+        "himachal-pradesh",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Traditional group folk dance of Kullu and Shimla valleys in Himachal Pradesh."
+    },
+    {
+      "id": "fugdi-goa",
+      "title": "Fugdi & Dekhni (Goa)",
+      "basic_overview": "Konkani folk dances performed by women during Ganesh Chaturthi and Dhalo.",
+      "tags": [
+        "folk-dances",
+        "goa",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Konkani folk dances performed by women during Ganesh Chaturthi and Dhalo."
+    },
+    {
+      "id": "perini-telangana",
+      "title": "Perini Shivatandavam (Telangana)",
+      "basic_overview": "Ancient warrior dance revived from the Kakatiya dynasty period.",
+      "tags": [
+        "folk-dances",
+        "telangana",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Ancient warrior dance revived from the Kakatiya dynasty period."
+    },
+    {
+      "id": "karagattam-tn",
+      "title": "Karagattam & Kummi (Tamil Nadu)",
+      "basic_overview": "Folk dances performed balancing decorated pots (Karagam) or clapping in circles (Kummi).",
+      "tags": [
+        "folk-dances",
+        "tamil-nadu",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Folk dances performed balancing decorated pots (Karagam) or clapping in circles (Kummi)."
+    }
   ]
 }

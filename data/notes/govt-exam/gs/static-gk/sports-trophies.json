@@ -1,13 +1,205 @@
 {
   "notes_list": [
-    { "id": "ranji", "title": "Ranji Trophy", "basic_overview": "Cricket (domestic first-class)" },
-    { "id": "duleep", "title": "Duleep Trophy", "basic_overview": "Cricket (zonal)" },
-    { "id": "irani", "title": "Irani Cup", "basic_overview": "Cricket (Ranji champion vs Rest of India)" },
-    { "id": "santosh", "title": "Santosh Trophy", "basic_overview": "Football (national championship, state teams)" },
-    { "id": "durand", "title": "Durand Cup", "basic_overview": "Football (one of the oldest tournaments in Asia)" },
-    { "id": "thomas", "title": "Thomas Cup", "basic_overview": "Badminton (men's team)" },
-    { "id": "uber", "title": "Uber Cup", "basic_overview": "Badminton (women's team)" },
-    { "id": "davis", "title": "Davis Cup", "basic_overview": "Tennis (men's team)" },
-    { "id": "birdie", "title": "Birdie", "basic_overview": "Golf term: par se 1 stroke kam me hole poora karna" }
+    {
+      "id": "ranji",
+      "title": "Ranji Trophy",
+      "basic_overview": "Cricket (domestic first-class)"
+    },
+    {
+      "id": "duleep",
+      "title": "Duleep Trophy",
+      "basic_overview": "Cricket (zonal)"
+    },
+    {
+      "id": "irani",
+      "title": "Irani Cup",
+      "basic_overview": "Cricket (Ranji champion vs Rest of India)"
+    },
+    {
+      "id": "santosh",
+      "title": "Santosh Trophy",
+      "basic_overview": "Football (national championship, state teams)"
+    },
+    {
+      "id": "durand",
+      "title": "Durand Cup",
+      "basic_overview": "Football (one of the oldest tournaments in Asia)"
+    },
+    {
+      "id": "thomas",
+      "title": "Thomas Cup",
+      "basic_overview": "Badminton (men's team)"
+    },
+    {
+      "id": "uber",
+      "title": "Uber Cup",
+      "basic_overview": "Badminton (women's team)"
+    },
+    {
+      "id": "davis",
+      "title": "Davis Cup",
+      "basic_overview": "Tennis (men's team)"
+    },
+    {
+      "id": "birdie",
+      "title": "Birdie",
+      "basic_overview": "Golf term: par se 1 stroke kam me hole poora karna"
+    },
+    {
+      "id": "ranji-trophy",
+      "title": "Ranji Trophy (Cricket)",
+      "basic_overview": "India's premier domestic first-class cricket championship started in 1934–35.",
+      "tags": [
+        "sports",
+        "cricket",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "India's premier domestic first-class cricket championship started in 1934–35."
+    },
+    {
+      "id": "duleep-irani-deodhar",
+      "title": "Duleep, Irani & Deodhar Trophies (Cricket)",
+      "basic_overview": "Major domestic Indian cricket tournaments across red-ball and List A formats.",
+      "tags": [
+        "sports",
+        "cricket",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Major domestic Indian cricket tournaments across red-ball and List A formats."
+    },
+    {
+      "id": "santosh-durand-football",
+      "title": "Santosh Trophy & Durand Cup (Football)",
+      "basic_overview": "Durand Cup (1888) is Asia's oldest football tournament; Santosh Trophy is inter-state.",
+      "tags": [
+        "sports",
+        "football",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Durand Cup (1888) is Asia's oldest football tournament; Santosh Trophy is inter-state."
+    },
+    {
+      "id": "subroto-rovers-football",
+      "title": "Subroto Cup & Rovers Cup (Football)",
+      "basic_overview": "Inter-school international football cup (Subroto) and historic club cup (Rovers).",
+      "tags": [
+        "sports",
+        "football",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Inter-school international football cup (Subroto) and historic club cup (Rovers)."
+    },
+    {
+      "id": "agha-khan-beighton-hockey",
+      "title": "Agha Khan Cup & Beighton Cup (Hockey)",
+      "basic_overview": "Classic Indian field hockey tournaments alongside Sultan Azlan Shah Cup.",
+      "tags": [
+        "sports",
+        "hockey",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Classic Indian field hockey tournaments alongside Sultan Azlan Shah Cup."
+    },
+    {
+      "id": "rangaswami-dhyanchand-hockey",
+      "title": "Rangaswami Cup & Dhyan Chand Trophy (Hockey)",
+      "basic_overview": "National hockey championships frequently asked in SSC Static GK.",
+      "tags": [
+        "sports",
+        "hockey",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "National hockey championships frequently asked in SSC Static GK."
+    },
+    {
+      "id": "thomas-uber-badminton",
+      "title": "Thomas Cup & Uber Cup (Badminton)",
+      "basic_overview": "World team badminton championships for men (Thomas) and women (Uber).",
+      "tags": [
+        "sports",
+        "badminton",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "World team badminton championships for men (Thomas) and women (Uber)."
+    },
+    {
+      "id": "sudirman-badminton",
+      "title": "Sudirman Cup (Badminton)",
+      "basic_overview": "Biennial mixed-team world badminton championship.",
+      "tags": [
+        "sports",
+        "badminton",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Biennial mixed-team world badminton championship."
+    },
+    {
+      "id": "davis-bjk-tennis",
+      "title": "Davis Cup & Billie Jean King Cup (Tennis)",
+      "basic_overview": "Premier international team events in men's (Davis) and women's (formerly Fed) tennis.",
+      "tags": [
+        "sports",
+        "tennis",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Premier international team events in men's (Davis) and women's (formerly Fed) tennis."
+    },
+    {
+      "id": "ryder-walker-golf",
+      "title": "Ryder Cup & Walker Cup (Golf)",
+      "basic_overview": "Biennial team golf competitions between Europe/GB&I and the United States.",
+      "tags": [
+        "sports",
+        "golf",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Biennial team golf competitions between Europe/GB&I and the United States."
+    },
+    {
+      "id": "ezra-polo",
+      "title": "Ezra Cup & Winchester Cup (Polo)",
+      "basic_overview": "Historic polo tournaments in India; Ezra Cup started in 1880 in Kolkata.",
+      "tags": [
+        "sports",
+        "polo",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Historic polo tournaments in India; Ezra Cup started in 1880 in Kolkata."
+    },
+    {
+      "id": "wellington-rowing",
+      "title": "Wellington Trophy (Rowing)",
+      "basic_overview": "Major rowing trophy frequently tested in SSC trophy-matching questions.",
+      "tags": [
+        "sports",
+        "rowing",
+        "ssc"
+      ],
+      "has_extra_info": true,
+      "extra_info_btn_color": "#0d9488",
+      "extra_info_content": "Major rowing trophy frequently tested in SSC trophy-matching questions."
+    }
   ]
 }
