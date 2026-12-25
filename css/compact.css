@@ -1,0 +1,32 @@
+/* Compact layout: extra padding, margin and side bezels hatane ke liye */
+#home-dashboard .dashboard-body { padding:6px 6px 64px !important; }
+#home-dashboard .dashboard-body > #daily-highlight-panel,
+#home-dashboard .dashboard-body > .gk-card { width:calc(100% + 12px) !important; margin-left:-6px !important; margin-right:-6px !important; }
+.app-top-bar { padding:8px 10px !important; }
+.nav-header-bar { margin-bottom:8px !important; }
+.main-menu-grid, .sub-grid, .tests-vertical-list { gap:6px !important; }
+.menu-card { padding:10px !important; border-radius:10px !important; }
+.sub-card, .test-series-card { padding:10px !important; }
+.test-series-card { gap:6px !important; }
+.question-wrapper { padding:6px 6px 16px !important; }
+.question-container { padding:8px !important; }
+.meta-bar { margin-bottom:6px !important; padding-bottom:4px !important; }
+.options-grid { margin-bottom:0 !important; }
+#options-container .option-card { padding:10px 8px !important; margin-bottom:6px !important; }
+.app-screen.report-screen, #test-analysis-screen { padding:6px 6px 16px !important; }
+.tab-content { padding:6px !important; max-width:none !important; }
+.notes-card, .score-card-banner { padding:10px !important; margin-bottom:6px !important; }
+.report-head, .report-actions, .report-tabs, .summary-grid { margin-bottom:6px !important; gap:6px !important; }
+.mock-sol-card { padding:8px !important; margin-bottom:6px !important; }
+#sol-options-container > div { padding:9px 10px !important; margin-bottom:6px !important; }
+#notes-panel .notes-container { padding:6px 4px 48px !important; }
+
+/* Solution filter aur difficulty tags */
+.rt-bar { position:sticky; top:0; z-index:5; background:var(--bg,#f8fafc); padding:4px 0; }
+.rt-row { display:flex; gap:6px; overflow-x:auto; padding:2px 0; }
+.rt-tag { display:inline-block; font-size:11px; font-weight:800; border-radius:4px; padding:1px 6px; margin-top:4px; }
+.rt-Easy { background:#dcfce7; color:#166534; }
+.rt-Medium { background:#fef3c7; color:#92400e; }
+.rt-Hard { background:#fee2e2; color:#991b1b; }
+.rt-dia { margin-top:8px; max-width:100%; overflow-x:auto; }
+.rt-dia svg, .rt-dia img, #q-diagram svg, #q-diagram img { max-width:100%; height:auto; }
