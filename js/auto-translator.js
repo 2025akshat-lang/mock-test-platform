@@ -273,8 +273,9 @@
     if (document.getElementById("asz-nav-lang-btn")) return;
 
     const items = Array.from(document.querySelectorAll("nav button, nav a, footer button, footer a, [class*='bottom'] button, [class*='bottom'] a, button, a"));
-    const reportsEl = items.find((el) => /^reports$/i.test((el.textContent || "").trim()));
-    const savedEl = items.find((el) => /^saved$/i.test((el.textContent || "").trim()));
+    const cleanTxt = (el) => (el.textContent || "").replace(/[^a-zA-Z]/g, "").toLowerCase();
+    const reportsEl = items.find((el) => cleanTxt(el) === "reports");
+    const savedEl = items.find((el) => cleanTxt(el) === "saved");
     if (!reportsEl || !savedEl || reportsEl.parentElement !== savedEl.parentElement) return;
 
     const parent = reportsEl.parentElement;
