@@ -16,28 +16,70 @@
 
   const st = document.createElement("style");
   st.textContent = `
-    #asz-lang-bar {
-      position: fixed !important;
-      right: 8px !important;
-      bottom: 62px !important;
-      z-index: 9999 !important;
-      display: inline-flex !important;
-      align-items: center !important;
-      gap: 4px !important;
+    #asz-nav-lang-btn {
+      background: transparent !important;
+      border: none !important;
       padding: 4px 6px !important;
-      border-radius: 8px !important;
-      background: #0f172a !important;
-      color: #ffffff !important;
-      border: 1px solid #334155 !important;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.25) !important;
+      margin: 0 !important;
+      display: inline-flex !important;
+      flex-direction: column !important;
+      align-items: center !important;
+      justify-content: center !important;
+      gap: 2px !important;
+      color: #475569 !important;
+      font-size: 11px !important;
+      font-weight: 500 !important;
+      line-height: 1.1 !important;
+      cursor: pointer !important;
+      flex: 1 1 0 !important;
+      min-width: 0 !important;
     }
-    #asz-lang-select {
+    #asz-nav-lang-btn.active {
+      color: #2563eb !important;
+    }
+    #asz-nav-lang-btn svg {
+      width: 20px !important;
+      height: 20px !important;
+      display: block !important;
+    }
+    #asz-lang-popover {
+      position: fixed !important;
+      left: 50% !important;
+      bottom: 64px !important;
+      transform: translateX(-50%) !important;
+      z-index: 10000 !important;
+      width: 190px !important;
+      max-height: 55vh !important;
+      overflow-y: auto !important;
       background: #ffffff !important;
       color: #0f172a !important;
+      border: 1px solid #cbd5e1 !important;
+      border-radius: 10px !important;
+      padding: 6px !important;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.2) !important;
+      display: none !important;
+    }
+    #asz-lang-popover.open {
+      display: block !important;
+    }
+    .asz-lang-opt {
+      width: 100% !important;
+      text-align: left !important;
+      background: transparent !important;
       border: none !important;
-      border-radius: 5px !important;
-      padding: 3px 6px !important;
+      border-radius: 6px !important;
+      padding: 7px 9px !important;
       font-size: 13px !important;
+      color: #0f172a !important;
+      cursor: pointer !important;
+      display: flex !important;
+      justify-content: space-between !important;
+      align-items: center !important;
+    }
+    .asz-lang-opt.selected {
+      background: #eff6ff !important;
+      color: #1d4ed8 !important;
+      font-weight: 600 !important;
     }
     #asz-gt-hidden {
       position: fixed !important;
@@ -57,7 +99,6 @@
   `;
   document.head.appendChild(st);
 
-  // Protect SVG diagrams, formulas, code, and palette numbers from distortion
   function markNoTranslate() {
     document.querySelectorAll("svg, code, pre, .qp-dot, [data-qp-state]").forEach((el) => {
       el.setAttribute("translate", "no");
@@ -65,7 +106,6 @@
     });
   }
 
-  // Fallback widget loader for mobile and browsers without built-in Translator API
   let gtLoading = false;
   function applyGoogleWidget(targetCode) {
     document.cookie = `googtrans=/en/${targetCode}; path=/`;
@@ -108,7 +148,6 @@
     document.head.appendChild(s);
   }
 
-  // On-device browser Translator API (Chrome 138+ / Edge 148+ desktop)
   const originals = new WeakMap();
   const translators = new Map();
 
@@ -129,7 +168,7 @@
       let n;
       while ((n = walker.nextNode())) {
         const parent = n.parentElement;
-        if (!parent || parent.closest("script, style, svg, code, pre, .notranslate, #asz-lang-bar")) continue;
+        if (!parent || parent.closest("script, style, svg, code, pre, .notranslate, #asz-lang-popover, #asz-nav-lang-btn")) continue;
         const raw = originals.has(n) ? originals.get(n) : n.nodeValue;
         if (!raw || raw.trim().length < 2 || /^[\d\s:./+\-%()]+$/.test(raw)) continue;
         if (!originals.has(n)) originals.set(n, raw);
@@ -159,10 +198,31 @@
     }
   }
 
+  function getSavedLang() {
+    try {
+      return localStorage.getItem(LS_LANG) || "en";
+    } catch {
+      return "en";
+    }
+  }
+
+  function refreshMenuState() {
+    const saved = getSavedLang();
+    const btn = document.getElementById("asz-nav-lang-btn");
+    if (btn) btn.classList.toggle("active", saved !== "en");
+    document.querySelectorAll(".asz-lang-opt").forEach((el) => {
+      const active = el.getAttribute("data-lang") === saved;
+      el.classList.toggle("selected", active);
+      const tick = el.querySelector(".asz-tick");
+      if (tick) tick.textContent = active ? "✓" : "";
+    });
+  }
+
   async function setLanguage(code) {
     try {
       localStorage.setItem(LS_LANG, code);
     } catch {}
+    refreshMenuState();
     markNoTranslate();
     if (code === "en") {
       restoreOriginals();
@@ -174,51 +234,89 @@
     }
   }
 
-  function mountBar() {
-    if (document.getElementById("asz-lang-bar")) return;
-    const bar = document.createElement("div");
-    bar.id = "asz-lang-bar";
-    bar.className = "notranslate";
-    bar.setAttribute("translate", "no");
+  function ensurePopover() {
+    let pop = document.getElementById("asz-lang-popover");
+    if (pop) return pop;
+    pop = document.createElement("div");
+    pop.id = "asz-lang-popover";
+    pop.className = "notranslate";
+    pop.setAttribute("translate", "no");
 
-    const lbl = document.createElement("span");
-    lbl.textContent = "Lang:";
-    lbl.style.fontSize = "12px";
-
-    const sel = document.createElement("select");
-    sel.id = "asz-lang-select";
     LANGS.forEach((l) => {
-      const opt = document.createElement("option");
-      opt.value = l.code;
-      opt.textContent = l.label;
-      sel.appendChild(opt);
+      const opt = document.createElement("button");
+      opt.type = "button";
+      opt.className = "asz-lang-opt";
+      opt.setAttribute("data-lang", l.code);
+      opt.innerHTML = `<span>${l.label}</span><span class="asz-tick"></span>`;
+      opt.addEventListener("click", (ev) => {
+        ev.stopPropagation();
+        pop.classList.remove("open");
+        setLanguage(l.code);
+      });
+      pop.appendChild(opt);
     });
 
-    let saved = "en";
-    try {
-      saved = localStorage.getItem(LS_LANG) || "en";
-    } catch {}
-    sel.value = saved;
+    document.addEventListener("click", (ev) => {
+      if (!ev.target.closest("#asz-lang-popover, #asz-nav-lang-btn")) {
+        pop.classList.remove("open");
+      }
+    });
 
-    sel.addEventListener("change", () => setLanguage(sel.value));
-    bar.appendChild(lbl);
-    bar.appendChild(sel);
-    document.body.appendChild(bar);
-
-    if (saved && saved !== "en") {
-      setTimeout(() => setLanguage(saved), 700);
-    }
+    document.body.appendChild(pop);
+    refreshMenuState();
+    return pop;
   }
 
-  // Re-translate automatically when next question loads
+  function mountBetweenReportsAndSaved() {
+    const oldBar = document.getElementById("asz-lang-bar");
+    if (oldBar) oldBar.remove();
+    if (document.getElementById("asz-nav-lang-btn")) return;
+
+    const items = Array.from(document.querySelectorAll("nav button, nav a, footer button, footer a, [class*='bottom'] button, [class*='bottom'] a, button, a"));
+    const reportsEl = items.find((el) => /^reports$/i.test((el.textContent || "").trim()));
+    const savedEl = items.find((el) => /^saved$/i.test((el.textContent || "").trim()));
+    if (!reportsEl || !savedEl || reportsEl.parentElement !== savedEl.parentElement) return;
+
+    const parent = reportsEl.parentElement;
+    const btn = document.createElement("button");
+    btn.id = "asz-nav-lang-btn";
+    btn.type = "button";
+    btn.className = "notranslate";
+    btn.setAttribute("translate", "no");
+    btn.setAttribute("aria-label", "Change language");
+    btn.innerHTML = `
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="9"></circle>
+        <path d="M3 12h18"></path>
+        <path d="M12 3a14 14 0 0 1 0 18"></path>
+        <path d="M12 3a14 14 0 0 0 0 18"></path>
+      </svg>
+      <span>Lang</span>
+    `;
+
+    btn.addEventListener("click", (ev) => {
+      ev.preventDefault();
+      ev.stopPropagation();
+      const pop = ensurePopover();
+      pop.classList.toggle("open");
+      refreshMenuState();
+    });
+
+    parent.insertBefore(btn, savedEl);
+    ensurePopover();
+    refreshMenuState();
+  }
+
   let lastTextSig = "";
+  const initialLang = getSavedLang();
+  if (initialLang && initialLang !== "en") {
+    setTimeout(() => setLanguage(initialLang), 700);
+  }
+
   setInterval(() => {
     markNoTranslate();
-    mountBar();
-    let saved = "en";
-    try {
-      saved = localStorage.getItem(LS_LANG) || "en";
-    } catch {}
+    mountBetweenReportsAndSaved();
+    const saved = getSavedLang();
     if (saved === "en") return;
     const qBox = document.getElementById("question-container") || document.getElementById("exam-viewport");
     if (!qBox) return;
@@ -227,5 +325,5 @@
       lastTextSig = sig;
       translateWithBuiltIn(saved);
     }
-  }, 1000);
+  }, 800);
 })();
