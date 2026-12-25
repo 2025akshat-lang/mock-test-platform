@@ -211,15 +211,37 @@
     });
   }
 
+  function ensureTopButton(notesPanel) {
+    // Notes panel ke top par ek alag button — chapter khole bina bhi timeline khul jaye
+    const container = notesPanel.querySelector(".notes-container");
+    if (!container) return;
+    let topBtn = document.getElementById("asz-ht-top-btn");
+    if (!topBtn) {
+      topBtn = document.createElement("button");
+      topBtn.id = "asz-ht-top-btn";
+      topBtn.type = "button";
+      topBtn.className = "asz-ht-launch-btn";
+      topBtn.textContent = "\u{1F4DC} History Year Timeline";
+      topBtn.addEventListener("click", (ev) => {
+        ev.stopPropagation();
+        renderModal();
+      });
+      const back = document.getElementById("notes-recursive-back");
+      if (back && back.parentElement === container) back.insertAdjacentElement("afterend", topBtn);
+      else container.insertBefore(topBtn, container.firstChild);
+    }
+  }
+
   function syncHistoryButton() {
     const notesPanel = document.getElementById("notes-panel");
     if (!notesPanel) return;
+    ensureTopButton(notesPanel);
 
     // Remove any old inline chart that covered Notes controls
     notesPanel.querySelectorAll(".asz-ht-wrap, .asz-ht-toggle-btn").forEach((el) => el.remove());
 
     const host = findHistoryHost(notesPanel);
-    const existingBtn = notesPanel.querySelector(".asz-ht-launch-btn");
+    const existingBtn = notesPanel.querySelector(".asz-ht-launch-btn:not(#asz-ht-top-btn)");
     if (!host) {
       if (existingBtn) existingBtn.remove();
       return;

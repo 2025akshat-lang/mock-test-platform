@@ -67,7 +67,7 @@ const DataLoader = (() => {
 // Question palette live status colors
 (function () {
   const qp = document.createElement("script");
-  qp.src = "js/palette-status.js?v=9";
+  qp.src = "js/palette-status.js?v=10";
   document.head.appendChild(qp);
 })();
 
@@ -81,7 +81,7 @@ const DataLoader = (() => {
 // Zero-API auto translator (built-in Translator API + Google widget fallback)
 (function () {
   const tr = document.createElement("script");
-  tr.src = "js/auto-translator.js?v=10";
+  tr.src = "js/auto-translator.js?v=11";
   document.head.appendChild(tr);
 })();
 
@@ -95,6 +95,6 @@ const DataLoader = (() => {
 // History Notes vertical year timeline
 (function () {
   const ht = document.createElement("script");
-  ht.src = "js/history-timeline.js?v=10";
+  ht.src = "js/history-timeline.js?v=11";
   document.head.appendChild(ht);
 })();

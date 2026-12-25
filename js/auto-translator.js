@@ -37,6 +37,22 @@
     #asz-nav-lang-btn.active {
       color: #2563eb !important;
     }
+    #asz-footer-lang-btn {
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      width: 36px !important;
+      height: 36px !important;
+      padding: 0 !important;
+      margin: 0 2px 0 0 !important;
+      border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important;
+      background: #ffffff !important;
+      color: #1e293b !important;
+      cursor: pointer !important;
+      flex: 0 0 auto !important;
+    }
+    #asz-footer-lang-btn svg { width: 18px !important; height: 18px !important; display: block !important; }
     #asz-nav-lang-btn svg {
       width: 20px !important;
       height: 20px !important;
@@ -257,7 +273,7 @@
     });
 
     document.addEventListener("click", (ev) => {
-      if (!ev.target.closest("#asz-lang-popover, #asz-nav-lang-btn")) {
+      if (!ev.target.closest("#asz-lang-popover, #asz-nav-lang-btn, #asz-footer-lang-btn")) {
         pop.classList.remove("open");
       }
     });
@@ -265,6 +281,35 @@
     document.body.appendChild(pop);
     refreshMenuState();
     return pop;
+  }
+
+  function mountExamFooterLang() {
+    const footer = document.getElementById("exam-footer");
+    if (!footer) return;
+    if (footer.style.display === "none") return;
+    if (document.getElementById("asz-footer-lang-btn")) return;
+
+    const btn = document.createElement("button");
+    btn.id = "asz-footer-lang-btn";
+    btn.type = "button";
+    btn.className = "notranslate";
+    btn.setAttribute("translate", "no");
+    btn.setAttribute("aria-label", "Change language");
+    btn.innerHTML = `
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="9"></circle>
+        <path d="M3 12h18"></path>
+        <path d="M12 3a14 14 0 0 1 0 18"></path>
+        <path d="M12 3a14 14 0 0 0 0 18"></path>
+      </svg>`;
+    btn.addEventListener("click", (ev) => {
+      ev.preventDefault();
+      ev.stopPropagation();
+      const pop = ensurePopover();
+      pop.classList.toggle("open");
+      refreshMenuState();
+    });
+    footer.insertBefore(btn, footer.firstChild);
   }
 
   function mountBetweenReportsAndSaved() {
@@ -326,6 +371,7 @@
   setInterval(() => {
     markNoTranslate();
     mountBetweenReportsAndSaved();
+    mountExamFooterLang();
     const saved = getSavedLang();
     if (saved === "en") return;
     const qBox = document.getElementById("question-container") || document.getElementById("exam-viewport");
