@@ -16,6 +16,11 @@
       "file": "data/notes/govt-exam/gs/geography.json"
     },
     {
+      "id": "geography-visual",
+      "title": "🎨 Geography Visual Revision",
+      "file": "data/notes/govt-exam/gs/geography-visual.json"
+    },
+    {
       "id": "economics",
       "title": "Economics",
       "file": "data/notes/govt-exam/gs/economics.json"

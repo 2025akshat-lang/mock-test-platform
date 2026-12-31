@@ -1,0 +1,185 @@
+{
+ "chapter_title": "Geography Visual Revision",
+ "topics": [
+  {
+   "topic_id": "viz-lakes",
+   "topic_title": "💧 Lakes",
+   "notes_list": [
+    {
+     "id": "viz-lakes",
+     "title": "Lakes",
+     "tags": [
+      "geography"
+     ],
+     "basic_overview": "Lakes",
+     "map": {
+      "file": "data/diagrams/geography/lakes.svg",
+      "vbw": 600,
+      "vbh": 1634,
+      "caption": "Tap and hold the poster to open or save it."
+     }
+    }
+   ]
+  },
+  {
+   "topic_id": "viz-mountain-passes",
+   "topic_title": "⛰️ Mountain Passes",
+   "notes_list": [
+    {
+     "id": "viz-mountain-passes",
+     "title": "Mountain Passes",
+     "tags": [
+      "geography"
+     ],
+     "basic_overview": "Mountain Passes",
+     "map": {
+      "file": "data/diagrams/geography/mountain-passes.svg",
+      "vbw": 600,
+      "vbh": 1637,
+      "caption": "Tap and hold the poster to open or save it."
+     }
+    }
+   ]
+  },
+  {
+   "topic_id": "viz-waterfalls",
+   "topic_title": "🌊 Waterfalls",
+   "notes_list": [
+    {
+     "id": "viz-waterfalls",
+     "title": "Waterfalls",
+     "tags": [
+      "geography"
+     ],
+     "basic_overview": "Waterfalls",
+     "map": {
+      "file": "data/diagrams/geography/waterfalls.svg",
+      "vbw": 600,
+      "vbh": 1449,
+      "caption": "Tap and hold the poster to open or save it."
+     }
+    }
+   ]
+  },
+  {
+   "topic_id": "viz-river-tributaries",
+   "topic_title": "🏞️ River Tributaries",
+   "notes_list": [
+    {
+     "id": "viz-river-tributaries",
+     "title": "River Tributaries",
+     "tags": [
+      "geography"
+     ],
+     "basic_overview": "River Tributaries",
+     "map": {
+      "file": "data/diagrams/geography/river-tributaries.svg",
+      "vbw": 600,
+      "vbh": 2204,
+      "caption": "Tap and hold the poster to open or save it."
+     }
+    }
+   ]
+  },
+  {
+   "topic_id": "viz-river-sangam",
+   "topic_title": "🔀 Sangam (River Meetings)",
+   "notes_list": [
+    {
+     "id": "viz-river-sangam",
+     "title": "Sangam (River Meetings)",
+     "tags": [
+      "geography"
+     ],
+     "basic_overview": "Sangam (River Meetings)",
+     "map": {
+      "file": "data/diagrams/geography/river-sangam.svg",
+      "vbw": 600,
+      "vbh": 1394,
+      "caption": "Tap and hold the poster to open or save it."
+     }
+    }
+   ]
+  },
+  {
+   "topic_id": "viz-dams-projects",
+   "topic_title": "🏗️ Dams and Projects",
+   "notes_list": [
+    {
+     "id": "viz-dams-projects",
+     "title": "Dams and Projects",
+     "tags": [
+      "geography"
+     ],
+     "basic_overview": "Dams and Projects",
+     "map": {
+      "file": "data/diagrams/geography/dams-projects.svg",
+      "vbw": 600,
+      "vbh": 1735,
+      "caption": "Tap and hold the poster to open or save it."
+     }
+    }
+   ]
+  },
+  {
+   "topic_id": "viz-national-parks",
+   "topic_title": "🐅 National Parks",
+   "notes_list": [
+    {
+     "id": "viz-national-parks",
+     "title": "National Parks",
+     "tags": [
+      "geography"
+     ],
+     "basic_overview": "National Parks",
+     "map": {
+      "file": "data/diagrams/geography/national-parks.svg",
+      "vbw": 600,
+      "vbh": 1782,
+      "caption": "Tap and hold the poster to open or save it."
+     }
+    }
+   ]
+  },
+  {
+   "topic_id": "viz-biosphere-reserves",
+   "topic_title": "🌳 Biosphere Reserves",
+   "notes_list": [
+    {
+     "id": "viz-biosphere-reserves",
+     "title": "Biosphere Reserves",
+     "tags": [
+      "geography"
+     ],
+     "basic_overview": "Biosphere Reserves",
+     "map": {
+      "file": "data/diagrams/geography/biosphere-reserves.svg",
+      "vbw": 600,
+      "vbh": 1677,
+      "caption": "Tap and hold the poster to open or save it."
+     }
+    }
+   ]
+  },
+  {
+   "topic_id": "viz-soil-types",
+   "topic_title": "🟤 Soil Types",
+   "notes_list": [
+    {
+     "id": "viz-soil-types",
+     "title": "Soil Types",
+     "tags": [
+      "geography"
+     ],
+     "basic_overview": "Soil Types",
+     "map": {
+      "file": "data/diagrams/geography/soil-types.svg",
+      "vbw": 600,
+      "vbh": 1609,
+      "caption": "Tap and hold the poster to open or save it."
+     }
+    }
+   ]
+  }
+ ]
+}
